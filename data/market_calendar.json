@@ -1,20 +1,20 @@
 {
- "updatedAtKst": "2026-12-01 06:41 KST",
- "from": "2026-12-01",
- "to": "2027-03-01",
+ "updatedAtKst": "2026-12-02 06:41 KST",
+ "from": "2026-12-02",
+ "to": "2027-03-02",
  "horizonDays": 90,
  "source": "exchange_calendars 4.13.2 (XKRX·XNYS) · 만기는 거래소 규칙으로 계산 · FOMC 는 연준 공개 일정표",
  "coverage": {
   "kr": {
    "exchange": "XKRX",
-   "lastSession": "2027-11-30"
+   "lastSession": "2027-12-01"
   },
   "us": {
    "exchange": "XNYS",
-   "lastSession": "2027-11-30"
+   "lastSession": "2027-12-01"
   }
  },
- "count": 19,
+ "count": 20,
  "events": [
   {
    "date": "2026-12-10",
@@ -159,6 +159,14 @@
    "kind": "holiday",
    "title": "한국 휴장",
    "name": "삼일절"
+  },
+  {
+   "date": "2027-03-02",
+   "market": "kr",
+   "kind": "expiry",
+   "quarterly": true,
+   "title": "한국 선물·옵션 동시 만기",
+   "detail": "매월 둘째 목요일, 휴장이라 직전 거래일로 당김"
   }
  ]
 }

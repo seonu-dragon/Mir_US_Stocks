@@ -1,11 +1,123 @@
 {
-  "updatedAtKst": "2026-11-30 13:34 KST",
-  "lastFileDate": "2026-11-27",
+  "updatedAtKst": "2026-12-01 13:34 KST",
+  "lastFileDate": "2026-11-30",
   "partialFetch": false,
   "count": 503,
   "source": "SEC EDGAR S-1 / 424B4",
   "note": "424B4=가격확정(상장 임박/직후), S-1=등록 신청. 티커는 prospectus에 표기된 경우만. offerPrice(공모가 USD)는 424B4 원문에서 단일 값으로 확정된 경우만 채운다. offerPriceKind='unit'이면 주당이 아니라 유닛당 가격(SPAC 등). offerPriceNone=true는 공모가가 존재하지 않는 공시(리세일/직상장/ATM/채권/보충서, 사유는 offerPriceNoneReason). 둘 다 없으면 '아직 모름'이다.",
   "ipos": [
+    {
+      "company": "Madison Air Solutions Corp",
+      "ticker": "MAIR",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-11-30",
+      "accession": "0001628280-26-076277:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2098430/000162828026076277/mair-20261130.htm"
+    },
+    {
+      "company": "Reformation Inc.",
+      "ticker": "REF",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-11-30",
+      "accession": "0001628280-26-076228:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026076228/lymi-20261130.htm"
+    },
+    {
+      "company": "AZIO AI HOLDINGS, INC.",
+      "ticker": "AZIO",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-11-30",
+      "accession": "0001437749-26-038469:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926038469/adom20261124_s1.htm"
+    },
+    {
+      "company": "Uptrend Holdings Ltd",
+      "ticker": null,
+      "stage": "priced",
+      "stageLabel": "상장(가격확정)",
+      "form": "424B4",
+      "fileDate": "2026-11-30",
+      "accession": "0001213900-26-124757:424B4",
+      "link": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026124757/ea0221953-30.htm",
+      "offerPrice": 1.5,
+      "offerPriceChecked": 2
+    },
+    {
+      "company": "Liftoff Mobile, Inc.",
+      "ticker": "LFTO",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-11-30",
+      "accession": "0001193125-26-480878:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1850351/000119312526480878/iron-20261130.htm"
+    },
+    {
+      "company": "Gravity Acquisition Corp.",
+      "ticker": "GVAC",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-11-30",
+      "accession": "0001185185-26-005686:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526005686/gravityacqs1a4112726.htm"
+    },
+    {
+      "company": "Gravity Acquisition Corp.",
+      "ticker": "GVAC",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-11-30",
+      "accession": "0001185185-26-005686:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526005686/gravityacqs1a4112726.htm"
+    },
+    {
+      "company": "GeoVax Labs, Inc.",
+      "ticker": "GOVX",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-11-30",
+      "accession": "0001185185-26-005677:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm"
+    },
+    {
+      "company": "GeoVax Labs, Inc.",
+      "ticker": "GOVX",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-11-30",
+      "accession": "0001185185-26-005677:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/govxs1a1112226.htm"
+    },
+    {
+      "company": "Football Manager SPAC Inc.",
+      "ticker": "FBLL",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-11-30",
+      "accession": "0001104659-26-132765:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm"
+    },
+    {
+      "company": "Football Manager SPAC Inc.",
+      "ticker": "FBLL",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-11-30",
+      "accession": "0001104659-26-132765:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm"
+    },
     {
       "company": "AUDDIA INC.",
       "ticker": "AUUD",
@@ -5025,118 +5137,6 @@
       "fileDate": "2026-10-01",
       "accession": "0001185185-26-004457:S-1",
       "link": "https://www.sec.gov/Archives/edgar/data/2143060/000118518526004457/essens1a1092926.htm"
-    },
-    {
-      "company": "Ambitious Entertainment, Inc.",
-      "ticker": null,
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-09-30",
-      "accession": "0001493152-26-045063:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/1900851/000149315226045063/forms-1a.htm"
-    },
-    {
-      "company": "Ambitious Entertainment, Inc.",
-      "ticker": null,
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-09-30",
-      "accession": "0001493152-26-045063:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/1900851/000149315226045063/forms-1a.htm"
-    },
-    {
-      "company": "Laris Growth Acquisition Corp.",
-      "ticker": "LARS",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-09-30",
-      "accession": "0001213900-26-105340:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm"
-    },
-    {
-      "company": "Laris Growth Acquisition Corp.",
-      "ticker": "LARS",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-09-30",
-      "accession": "0001213900-26-105340:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm"
-    },
-    {
-      "company": "Cryptex Digital Market Cap ETF",
-      "ticker": "BAGZ",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-09-30",
-      "accession": "0001213900-26-105231:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026105231/ea0307021-s1a5_cryptex.htm"
-    },
-    {
-      "company": "Cryptex Digital Market Cap ETF",
-      "ticker": "BAGZ",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-09-30",
-      "accession": "0001213900-26-105231:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026105231/ea0307021-s1a5_cryptex.htm"
-    },
-    {
-      "company": "BHAV Acquisition Corp II",
-      "ticker": null,
-      "stage": "filed",
-      "stageLabel": "등록 신청",
-      "form": "S-1",
-      "fileDate": "2026-09-30",
-      "accession": "0001213900-26-104979:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026104979/ea0298196-03.htm"
-    },
-    {
-      "company": "NewGenIvf Group Ltd  (NIVF, NIVFW)",
-      "ticker": null,
-      "stage": "priced",
-      "stageLabel": "상장(가격확정)",
-      "form": "424B4",
-      "fileDate": "2026-09-30",
-      "accession": "0001213900-26-104917:424B4",
-      "link": "https://www.sec.gov/Archives/edgar/data/1981662/000121390026104917/ea0307067-424b4_newgenivf.htm",
-      "offerPrice": 0.07,
-      "offerPriceChecked": 2
-    },
-    {
-      "company": "GEN Restaurant Group, Inc.",
-      "ticker": "GENK",
-      "stage": "filed",
-      "stageLabel": "등록 신청",
-      "form": "S-1",
-      "fileDate": "2026-09-30",
-      "accession": "0001193125-26-409268:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/1891856/000119312526409268/d166806ds1.htm"
-    },
-    {
-      "company": "SPACCircle Acquisition Corp.",
-      "ticker": "SCQC",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-09-30",
-      "accession": "0001185185-26-004412:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526004412/spacs1a1092826.htm"
-    },
-    {
-      "company": "SPACCircle Acquisition Corp.",
-      "ticker": "SCQC",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-09-30",
-      "accession": "0001185185-26-004412:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526004412/spacs1a1092826.htm"
     }
   ]
 }

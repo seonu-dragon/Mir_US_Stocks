@@ -1,11 +1,96 @@
 {
-  "updatedAtKst": "2026-12-03 13:34 KST",
-  "lastFileDate": "2026-12-02",
+  "updatedAtKst": "2026-12-04 13:34 KST",
+  "lastFileDate": "2026-12-03",
   "partialFetch": false,
-  "count": 497,
+  "count": 505,
   "source": "SEC EDGAR S-1 / 424B4",
   "note": "424B4=가격확정(상장 임박/직후), S-1=등록 신청. 티커는 prospectus에 표기된 경우만. offerPrice(공모가 USD)는 424B4 원문에서 단일 값으로 확정된 경우만 채운다. offerPriceKind='unit'이면 주당이 아니라 유닛당 가격(SPAC 등). offerPriceNone=true는 공모가가 존재하지 않는 공시(리세일/직상장/ATM/채권/보충서, 사유는 offerPriceNoneReason). 둘 다 없으면 '아직 모름'이다.",
   "ipos": [
+    {
+      "company": "Reformation Inc.",
+      "ticker": "REF",
+      "stage": "priced",
+      "stageLabel": "상장(가격확정)",
+      "form": "424B4",
+      "fileDate": "2026-12-03",
+      "accession": "0001628280-26-077078:424B4",
+      "link": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026077078/reformationinc-424b4.htm",
+      "offerPriceChecked": 2
+    },
+    {
+      "company": "CALLAN JMB INC.",
+      "ticker": "CJMB",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-03",
+      "accession": "0001493152-26-055226:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226055226/forms-1a.htm"
+    },
+    {
+      "company": "CALLAN JMB INC.",
+      "ticker": "CJMB",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-03",
+      "accession": "0001493152-26-055226:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226055226/forms-1a.htm"
+    },
+    {
+      "company": "Aptevo Therapeutics Inc.",
+      "ticker": "APVO",
+      "stage": "priced",
+      "stageLabel": "상장(가격확정)",
+      "form": "424B4",
+      "fileDate": "2026-12-03",
+      "accession": "0001193125-26-486942:424B4",
+      "link": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526486942/apvo-2026-_november_424b.htm",
+      "offerPrice": 428.4,
+      "offerPriceChecked": 2
+    },
+    {
+      "company": "Liftoff Mobile, Inc.",
+      "ticker": "LFTO",
+      "stage": "priced",
+      "stageLabel": "상장(가격확정)",
+      "form": "424B4",
+      "fileDate": "2026-12-03",
+      "accession": "0001193125-26-485715:424B4",
+      "link": "https://www.sec.gov/Archives/edgar/data/1850351/000119312526485715/iron_ii_-_424b4.htm",
+      "offerPrice": 23.5,
+      "offerPriceChecked": 2
+    },
+    {
+      "company": "Encore Medical, Inc.",
+      "ticker": "EMI",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-03",
+      "accession": "0001104659-26-134394:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/tm2525595-34_s1a.htm"
+    },
+    {
+      "company": "Encore Medical, Inc.",
+      "ticker": "EMI",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-03",
+      "accession": "0001104659-26-134394:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/tm2525595-34_s1a.htm"
+    },
+    {
+      "company": "Alaska Silver Corp.",
+      "ticker": "WAMFF",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-03",
+      "accession": "0001104659-26-134365:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926134365/tm2631064d1_s1.htm"
+    },
     {
       "company": "CALLAN JMB INC.",
       "ticker": "CJMB",

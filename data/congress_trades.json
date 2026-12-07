@@ -1,9 +1,9 @@
 {
   "source": "Quiver Quant (최신) + House/Senate PTR 공시 미러",
-  "updatedAtKst": "2026-12-07 06:39:27 KST",
+  "updatedAtKst": "2026-12-07 13:42:00 KST",
   "lookbackYears": 5,
   "note": "의회 PTR(Periodic Transaction Report) 공시 기반입니다. 실제 체결 후 최대 45일 지연될 수 있으며, 수익률은 최근 매수 거래의 추정값입니다.",
-  "tradeCount": 11024,
+  "tradeCount": 11023,
   "politicianCount": 199,
   "rankings": [
     {
@@ -8380,9 +8380,9 @@
       "party": "D",
       "committees": [],
       "district": "FL22",
-      "tradeCount": 119,
+      "tradeCount": 118,
       "buyCount": 57,
-      "sellCount": 62,
+      "sellCount": 61,
       "recentTrades": [
         {
           "politician": "Lois Frankel",
@@ -106574,8 +106574,8 @@
     "INTC": {
       "ticker": "INTC",
       "netBuys": 32,
-      "netSells": 29,
-      "politicianCount": 28,
+      "netSells": 28,
+      "politicianCount": 27,
       "trades": [
         {
           "politician": "Nancy Pelosi",
@@ -213053,7 +213053,7 @@
     "horizonDays": 365,
     "minTrades": 10,
     "asOf": "2026-12-04",
-    "measuredTrades": 6872,
+    "measuredTrades": 6868,
     "members": [
       {
         "name": "Debbie Wasserman Schultz",
@@ -213920,19 +213920,19 @@
       {
         "name": "Sheldon Whitehouse",
         "tx": {
-          "n": 88,
-          "avgExcess": -2.78,
+          "n": 86,
+          "avgExcess": -2.95,
           "medianExcess": 2.21,
           "winRate": 52.3
         },
         "disc": {
-          "n": 88,
-          "avgExcess": -0.47,
+          "n": 86,
+          "avgExcess": -0.56,
           "medianExcess": 2.04,
-          "winRate": 56.8
+          "winRate": 57.0
         },
-        "buyAvgExcess": -6.32,
-        "lagDays": 25,
+        "buyAvgExcess": -4.9,
+        "lagDays": 24,
         "id": "senate-sheldon-whitehouse",
         "chamber": "Senate",
         "party": "D"
@@ -213954,6 +213954,26 @@
         "buyAvgExcess": -4.06,
         "lagDays": 3,
         "id": "house-cleo-fields",
+        "chamber": "House",
+        "party": "D"
+      },
+      {
+        "name": "Earl Blumenauer",
+        "tx": {
+          "n": 13,
+          "avgExcess": -3.12,
+          "medianExcess": -4.61,
+          "winRate": 38.5
+        },
+        "disc": {
+          "n": 13,
+          "avgExcess": -2.87,
+          "medianExcess": 0.45,
+          "winRate": 53.8
+        },
+        "buyAvgExcess": 1.84,
+        "lagDays": 18,
+        "id": "house-earl-blumenauer",
         "chamber": "House",
         "party": "D"
       },
@@ -214105,26 +214125,6 @@
           "winRate": 56.2
         },
         "id": "house-george-whitesides",
-        "chamber": "House",
-        "party": "D"
-      },
-      {
-        "name": "Earl Blumenauer",
-        "tx": {
-          "n": 14,
-          "avgExcess": -6.06,
-          "medianExcess": -5.27,
-          "winRate": 35.7
-        },
-        "disc": {
-          "n": 14,
-          "avgExcess": -5.56,
-          "medianExcess": -0.58,
-          "winRate": 50.0
-        },
-        "buyAvgExcess": -3.92,
-        "lagDays": 20,
-        "id": "house-earl-blumenauer",
         "chamber": "House",
         "party": "D"
       },

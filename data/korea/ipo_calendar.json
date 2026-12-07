@@ -1,10 +1,25 @@
 {
-  "updatedAtKst": "2026-12-06 16:18 KST",
-  "lastFileDate": "2027.01.21",
-  "count": 33,
+  "updatedAtKst": "2026-12-07 16:27 KST",
+  "lastFileDate": "2027.01.25",
+  "count": 32,
   "source": "38 Communication (38.co.kr)",
   "note": "국내 신규 IPO 일정 정보. 청약 예정 및 최근 신규 상장 완료 리스트. offerPrice(원)는 확정공모가만 싣는다. offerPricePending=true는 수요예측 전이라 공모가가 아직 없는 행이고, 있으면 offerPriceBand=[하단,상단]이 희망공모가 밴드다 (중간값을 공모가로 추정하지 않는다). instCompetition·commitPct(수요예측 신청 수량 기준 의무보유 확약 비율)·subscriptionCompetition 은 build_kr_lockups.py 가 읽은 38 수요예측 결과·공모주 상세 값이다.",
   "ipos": [
+    {
+      "company": "범한메카텍(구.두산메카텍)",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "공모 청약 예정",
+      "form": "NH투자증권,유진투자증권,BNK투자증권",
+      "fileDate": "2027.01.25",
+      "accession": "kr-ipo-bidding-범한메카텍(구.두산메카텍)",
+      "link": "https://www.38.co.kr/html/fund/index.htm?o=k",
+      "offerPricePending": true,
+      "offerPriceBand": [
+        22800,
+        28000
+      ]
+    },
     {
       "company": "씨아이에스케미칼",
       "ticker": null,
@@ -21,6 +36,21 @@
       ]
     },
     {
+      "company": "태석광학",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "공모 청약 예정",
+      "form": "신한투자증권,대신증권",
+      "fileDate": "2027.01.18",
+      "accession": "kr-ipo-bidding-태석광학",
+      "link": "https://www.38.co.kr/html/fund/index.htm?o=k",
+      "offerPricePending": true,
+      "offerPriceBand": [
+        17500,
+        20200
+      ]
+    },
+    {
       "company": "BNK스팩4호",
       "ticker": null,
       "stage": "filed",
@@ -33,21 +63,6 @@
       "offerPriceBand": [
         2000,
         2000
-      ]
-    },
-    {
-      "company": "범한메카텍(구.두산메카텍)",
-      "ticker": null,
-      "stage": "filed",
-      "stageLabel": "공모 청약 예정",
-      "form": "NH투자증권,유진투자증권,BNK투자증권",
-      "fileDate": "2026.12.17",
-      "accession": "kr-ipo-bidding-범한메카텍(구.두산메카텍)",
-      "link": "https://www.38.co.kr/html/fund/index.htm?o=k",
-      "offerPricePending": true,
-      "offerPriceBand": [
-        22800,
-        28000
       ]
     },
     {
@@ -93,21 +108,6 @@
       "offerPriceBand": [
         9700,
         12200
-      ]
-    },
-    {
-      "company": "태석광학",
-      "ticker": null,
-      "stage": "filed",
-      "stageLabel": "공모 청약 예정",
-      "form": "신한투자증권,대신증권",
-      "fileDate": "2026.12.14",
-      "accession": "kr-ipo-bidding-태석광학",
-      "link": "https://www.38.co.kr/html/fund/index.htm?o=k",
-      "offerPricePending": true,
-      "offerPriceBand": [
-        17500,
-        20200
       ]
     },
     {
@@ -209,21 +209,6 @@
       "offerPriceBand": [
         12300,
         16600
-      ]
-    },
-    {
-      "company": "마더스제약",
-      "ticker": null,
-      "stage": "filed",
-      "stageLabel": "공모 청약 예정",
-      "form": "KB증권,NH투자증권",
-      "fileDate": "2026.12.08",
-      "accession": "kr-ipo-bidding-마더스제약",
-      "link": "https://www.38.co.kr/html/fund/index.htm?o=k",
-      "offerPricePending": true,
-      "offerPriceBand": [
-        11000,
-        14500
       ]
     },
     {
@@ -460,7 +445,7 @@
       "ticker": null,
       "stage": "priced",
       "stageLabel": "신규 상장 완료",
-      "form": "",
+      "form": "신한투자증권",
       "fileDate": "2026.10.29",
       "accession": "kr-ipo-listed-티앤이코리아",
       "link": "https://www.38.co.kr/html/fund/index.htm?o=nw",

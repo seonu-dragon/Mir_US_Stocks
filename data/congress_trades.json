@@ -1,10 +1,10 @@
 {
   "source": "Quiver Quant (최신) + House/Senate PTR 공시 미러",
-  "updatedAtKst": "2026-12-09 06:39:15 KST",
+  "updatedAtKst": "2026-12-09 13:42:03 KST",
   "lookbackYears": 5,
   "note": "의회 PTR(Periodic Transaction Report) 공시 기반입니다. 실제 체결 후 최대 45일 지연될 수 있으며, 수익률은 최근 매수 거래의 추정값입니다.",
-  "tradeCount": 11024,
-  "politicianCount": 199,
+  "tradeCount": 11021,
+  "politicianCount": 198,
   "rankings": [
     {
       "rank": 1,
@@ -32,18 +32,6 @@
     },
     {
       "rank": 3,
-      "id": "house-julia-letlow",
-      "name": "Julia Letlow",
-      "chamber": "House",
-      "party": "R",
-      "estReturnPct": 40.41,
-      "buyCount": 70,
-      "sellCount": 34,
-      "tradeCount": 104,
-      "committees": []
-    },
-    {
-      "rank": 4,
       "id": "senate-katie-britt",
       "name": "Katie Britt",
       "chamber": "Senate",
@@ -55,7 +43,7 @@
       "committees": []
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "senate-angus-s-king-jr",
       "name": "Angus S King, Jr.",
       "chamber": "Senate",
@@ -67,19 +55,19 @@
       "committees": []
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "house-jared-moskowitz",
       "name": "Jared Moskowitz",
       "chamber": "House",
       "party": "D",
-      "estReturnPct": 25.93,
+      "estReturnPct": 25.37,
       "buyCount": 129,
       "sellCount": 58,
       "tradeCount": 187,
       "committees": []
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "house-ed-case",
       "name": "Ed Case",
       "chamber": "House",
@@ -91,7 +79,7 @@
       "committees": []
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "house-valerie-hoyle",
       "name": "Valerie Hoyle",
       "chamber": "House",
@@ -103,7 +91,7 @@
       "committees": []
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "house-robert-e-latta",
       "name": "Robert E. Latta",
       "chamber": "House",
@@ -115,7 +103,7 @@
       "committees": []
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "house-richard-dean-mccormick",
       "name": "Richard Dean McCormick",
       "chamber": "House",
@@ -127,7 +115,7 @@
       "committees": []
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "senate-john-w-hickenlooper",
       "name": "John W Hickenlooper",
       "chamber": "Senate",
@@ -139,19 +127,7 @@
       "committees": []
     },
     {
-      "rank": 12,
-      "id": "house-thomas-h-kean",
-      "name": "Thomas H. Kean",
-      "chamber": "House",
-      "party": "R",
-      "estReturnPct": 17.54,
-      "buyCount": 44,
-      "sellCount": 15,
-      "tradeCount": 70,
-      "committees": []
-    },
-    {
-      "rank": 13,
+      "rank": 11,
       "id": "house-lloyd-doggett",
       "name": "Lloyd Doggett",
       "chamber": "House",
@@ -163,7 +139,7 @@
       "committees": []
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "house-rick-larsen",
       "name": "Rick Larsen",
       "chamber": "House",
@@ -175,21 +151,7 @@
       "committees": []
     },
     {
-      "rank": 15,
-      "id": "house-marjorie-taylor-greene",
-      "name": "Marjorie Taylor Greene",
-      "chamber": "House",
-      "party": "R",
-      "estReturnPct": 14.09,
-      "buyCount": 199,
-      "sellCount": 5,
-      "tradeCount": 204,
-      "committees": [
-        "Homeland Security"
-      ]
-    },
-    {
-      "rank": 16,
+      "rank": 13,
       "id": "house-lisa-mcclain",
       "name": "Lisa McClain",
       "chamber": "House",
@@ -201,7 +163,21 @@
       "committees": []
     },
     {
-      "rank": 17,
+      "rank": 14,
+      "id": "house-marjorie-taylor-greene",
+      "name": "Marjorie Taylor Greene",
+      "chamber": "House",
+      "party": "R",
+      "estReturnPct": 13.0,
+      "buyCount": 199,
+      "sellCount": 5,
+      "tradeCount": 204,
+      "committees": [
+        "Homeland Security"
+      ]
+    },
+    {
+      "rank": 15,
       "id": "house-byron-donalds",
       "name": "Byron Donalds",
       "chamber": "House",
@@ -213,7 +189,19 @@
       "committees": []
     },
     {
-      "rank": 18,
+      "rank": 16,
+      "id": "house-thomas-h-kean",
+      "name": "Thomas H. Kean",
+      "chamber": "House",
+      "party": "R",
+      "estReturnPct": 12.16,
+      "buyCount": 44,
+      "sellCount": 15,
+      "tradeCount": 70,
+      "committees": []
+    },
+    {
+      "rank": 17,
       "id": "senate-shelley-m-capito",
       "name": "Shelley M Capito",
       "chamber": "Senate",
@@ -225,31 +213,31 @@
       "committees": []
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "house-kevin-hern",
       "name": "Kevin Hern",
       "chamber": "House",
       "party": "R",
       "estReturnPct": 11.48,
-      "buyCount": 115,
+      "buyCount": 113,
       "sellCount": 118,
-      "tradeCount": 242,
+      "tradeCount": 240,
       "committees": []
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "house-maria-elvira-salazar",
       "name": "Maria Elvira Salazar",
       "chamber": "House",
       "party": "R",
-      "estReturnPct": 7.82,
+      "estReturnPct": 9.84,
       "buyCount": 50,
       "sellCount": 19,
       "tradeCount": 71,
       "committees": []
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "senate-gary-c-peters",
       "name": "Gary C Peters",
       "chamber": "Senate",
@@ -261,19 +249,7 @@
       "committees": []
     },
     {
-      "rank": 22,
-      "id": "senate-alan-armstrong",
-      "name": "Alan Armstrong",
-      "chamber": "Senate",
-      "party": "R",
-      "estReturnPct": 7.41,
-      "buyCount": 322,
-      "sellCount": 48,
-      "tradeCount": 370,
-      "committees": []
-    },
-    {
-      "rank": 23,
+      "rank": 21,
       "id": "house-josh-gottheimer",
       "name": "Josh Gottheimer",
       "chamber": "House",
@@ -287,12 +263,36 @@
       ]
     },
     {
+      "rank": 22,
+      "id": "house-julia-letlow",
+      "name": "Julia Letlow",
+      "chamber": "House",
+      "party": "R",
+      "estReturnPct": 7.07,
+      "buyCount": 70,
+      "sellCount": 34,
+      "tradeCount": 104,
+      "committees": []
+    },
+    {
+      "rank": 23,
+      "id": "senate-alan-armstrong",
+      "name": "Alan Armstrong",
+      "chamber": "Senate",
+      "party": "R",
+      "estReturnPct": 6.98,
+      "buyCount": 322,
+      "sellCount": 48,
+      "tradeCount": 370,
+      "committees": []
+    },
+    {
       "rank": 24,
       "id": "house-dan-newhouse",
       "name": "Dan Newhouse",
       "chamber": "House",
       "party": "R",
-      "estReturnPct": 4.42,
+      "estReturnPct": 3.95,
       "buyCount": 52,
       "sellCount": 15,
       "tradeCount": 67,
@@ -483,7 +483,7 @@
       "name": "Harriet Hageman",
       "chamber": "House",
       "party": "R",
-      "estReturnPct": -7.36,
+      "estReturnPct": -7.2,
       "buyCount": 68,
       "sellCount": 15,
       "tradeCount": 83,
@@ -495,7 +495,7 @@
       "name": "Jonathan Jackson",
       "chamber": "House",
       "party": "D",
-      "estReturnPct": -8.2,
+      "estReturnPct": -13.49,
       "buyCount": 56,
       "sellCount": 40,
       "tradeCount": 96,
@@ -503,6 +503,18 @@
     },
     {
       "rank": 41,
+      "id": "house-richard-w-allen",
+      "name": "Richard W. Allen",
+      "chamber": "House",
+      "party": "",
+      "estReturnPct": -17.21,
+      "buyCount": 18,
+      "sellCount": 33,
+      "tradeCount": 51,
+      "committees": []
+    },
+    {
+      "rank": 42,
       "id": "senate-jerry-moran",
       "name": "Jerry Moran,",
       "chamber": "Senate",
@@ -511,18 +523,6 @@
       "buyCount": 15,
       "sellCount": 39,
       "tradeCount": 54,
-      "committees": []
-    },
-    {
-      "rank": 42,
-      "id": "house-richard-w-allen",
-      "name": "Richard W. Allen",
-      "chamber": "House",
-      "party": "",
-      "estReturnPct": -21.99,
-      "buyCount": 18,
-      "sellCount": 33,
-      "tradeCount": 51,
       "committees": []
     },
     {
@@ -555,7 +555,7 @@
       "name": "Daniel Meuser",
       "chamber": "House",
       "party": "R",
-      "estReturnPct": -29.81,
+      "estReturnPct": -29.8,
       "buyCount": 1,
       "sellCount": 5,
       "tradeCount": 6,
@@ -3410,7 +3410,7 @@
           "party": "R"
         }
       ],
-      "estReturnPct": 7.41
+      "estReturnPct": 6.98
     },
     {
       "id": "senate-markwayne-mullin",
@@ -4478,360 +4478,6 @@
       "estReturnPct": null
     },
     {
-      "id": "house-kevin-hern",
-      "name": "Kevin Hern",
-      "chamber": "House",
-      "party": "R",
-      "committees": [],
-      "district": "OK01",
-      "tradeCount": 242,
-      "buyCount": 115,
-      "sellCount": 118,
-      "recentTrades": [
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "ACLLY",
-          "asset": "ACCELLERON INDS U/ADR",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$1,001 - $15,000",
-          "amountMid": 8000,
-          "transactionDate": "2026-11-10",
-          "disclosureDate": "11/19/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "NEE",
-          "asset": "NextEra Energy, Inc. Common Stock",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$15,001",
-          "amountMid": 15001,
-          "transactionDate": "2026-10-02",
-          "disclosureDate": "10/02/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "CB",
-          "asset": "Chubb Limited Common Stock",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$1,001 - $15,000",
-          "amountMid": 8000,
-          "transactionDate": "2026-09-23",
-          "disclosureDate": "10/02/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "DVN",
-          "asset": "Devon Energy Corporation Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$50,001 - $100,000",
-          "amountMid": 75000,
-          "transactionDate": "2026-09-23",
-          "disclosureDate": "10/02/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "HD",
-          "asset": "Home Depot, Inc.",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$1,001 - $15,000",
-          "amountMid": 8000,
-          "transactionDate": "2026-09-23",
-          "disclosureDate": "10/02/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "LMT",
-          "asset": "Lockheed Martin Corporation Common Stock",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$15,001 - $50,000",
-          "amountMid": 32500,
-          "transactionDate": "2026-09-23",
-          "disclosureDate": "10/02/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "MRSH",
-          "asset": "Marsh Common Stock",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$50,001 - $100,000",
-          "amountMid": 75000,
-          "transactionDate": "2026-09-23",
-          "disclosureDate": "10/02/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "SBUX",
-          "asset": "Starbucks Corporation - Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$15,001 - $50,000",
-          "amountMid": 32500,
-          "transactionDate": "2026-09-23",
-          "disclosureDate": "10/02/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "UNH",
-          "asset": "UnitedHealth Group Incorporated Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$15,001 - $50,000",
-          "amountMid": 32500,
-          "transactionDate": "2026-09-23",
-          "disclosureDate": "10/02/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "CNP",
-          "asset": "CenterPoint Energy, Inc",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$15,001 - $50,000",
-          "amountMid": 32500,
-          "transactionDate": "2026-09-15",
-          "disclosureDate": "09/15/2026",
-          "owner": "Self",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "STE",
-          "asset": "STERIS plc",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$15,001 - $50,000",
-          "amountMid": 32500,
-          "transactionDate": "2026-09-15",
-          "disclosureDate": "09/15/2026",
-          "owner": "Self",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "TJX",
-          "asset": "TJX Companies, Inc.",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$1,001 - $15,000",
-          "amountMid": 8000,
-          "transactionDate": "2026-09-15",
-          "disclosureDate": "09/15/2026",
-          "owner": "Self",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "HD",
-          "asset": "Home Depot, Inc.",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$15,001 - $50,000",
-          "amountMid": 32500,
-          "transactionDate": "2026-09-14",
-          "disclosureDate": "09/15/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "IQV",
-          "asset": "IQVIA Holdings, Inc. Common Stock",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$15,001",
-          "amountMid": 15001,
-          "transactionDate": "2026-09-14",
-          "disclosureDate": "09/15/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "OKE",
-          "asset": "ONEOK, Inc. Common Stock",
-          "side": "exchange",
-          "type": "Exchange",
-          "amount": "$500,001",
-          "amountMid": 500001,
-          "transactionDate": "2026-09-11",
-          "disclosureDate": "09/15/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "OKE",
-          "asset": "ONEOK, Inc. Common Stock",
-          "side": "exchange",
-          "type": "Exchange",
-          "amount": "$100,001 - $250,000",
-          "amountMid": 175000,
-          "transactionDate": "2026-09-11",
-          "disclosureDate": "09/15/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "NVO",
-          "asset": "Novo Nordisk A/S Common Stock",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$1,001 - $15,000",
-          "amountMid": 8000,
-          "transactionDate": "2026-09-10",
-          "disclosureDate": "09/15/2026",
-          "owner": "Self",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "UNH",
-          "asset": "UnitedHealth Group Incorporated Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$15,001 - $50,000",
-          "amountMid": 32500,
-          "transactionDate": "2026-09-10",
-          "disclosureDate": "09/15/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "BSX",
-          "asset": "Boston Scientific Corporation Common Stock",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$50,001 - $100,000",
-          "amountMid": 75000,
-          "transactionDate": "2026-09-09",
-          "disclosureDate": "09/15/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "ITW",
-          "asset": "Illinois Tool Works Inc. Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$15,001 - $50,000",
-          "amountMid": 32500,
-          "transactionDate": "2026-09-09",
-          "disclosureDate": "09/15/2026",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        }
-      ],
-      "estReturnPct": 11.48
-    },
-    {
       "id": "house-julie-johnson",
       "name": "Julie Johnson",
       "chamber": "House",
@@ -5184,6 +4830,360 @@
         }
       ],
       "estReturnPct": -4.36
+    },
+    {
+      "id": "house-kevin-hern",
+      "name": "Kevin Hern",
+      "chamber": "House",
+      "party": "R",
+      "committees": [],
+      "district": "OK01",
+      "tradeCount": 240,
+      "buyCount": 113,
+      "sellCount": 118,
+      "recentTrades": [
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "ACLLY",
+          "asset": "ACCELLERON INDS U/ADR",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$1,001 - $15,000",
+          "amountMid": 8000,
+          "transactionDate": "2026-11-10",
+          "disclosureDate": "11/19/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "NEE",
+          "asset": "NextEra Energy, Inc. Common Stock",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$15,001",
+          "amountMid": 15001,
+          "transactionDate": "2026-10-02",
+          "disclosureDate": "10/02/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "CB",
+          "asset": "Chubb Limited Common Stock",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$1,001 - $15,000",
+          "amountMid": 8000,
+          "transactionDate": "2026-09-23",
+          "disclosureDate": "10/02/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "DVN",
+          "asset": "Devon Energy Corporation Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$50,001 - $100,000",
+          "amountMid": 75000,
+          "transactionDate": "2026-09-23",
+          "disclosureDate": "10/02/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "HD",
+          "asset": "Home Depot, Inc.",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$1,001 - $15,000",
+          "amountMid": 8000,
+          "transactionDate": "2026-09-23",
+          "disclosureDate": "10/02/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "LMT",
+          "asset": "Lockheed Martin Corporation Common Stock",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$15,001 - $50,000",
+          "amountMid": 32500,
+          "transactionDate": "2026-09-23",
+          "disclosureDate": "10/02/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "MRSH",
+          "asset": "Marsh Common Stock",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$50,001 - $100,000",
+          "amountMid": 75000,
+          "transactionDate": "2026-09-23",
+          "disclosureDate": "10/02/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "SBUX",
+          "asset": "Starbucks Corporation - Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$15,001 - $50,000",
+          "amountMid": 32500,
+          "transactionDate": "2026-09-23",
+          "disclosureDate": "10/02/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "UNH",
+          "asset": "UnitedHealth Group Incorporated Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$15,001 - $50,000",
+          "amountMid": 32500,
+          "transactionDate": "2026-09-23",
+          "disclosureDate": "10/02/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "CNP",
+          "asset": "CenterPoint Energy, Inc",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$15,001 - $50,000",
+          "amountMid": 32500,
+          "transactionDate": "2026-09-15",
+          "disclosureDate": "09/15/2026",
+          "owner": "Self",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "STE",
+          "asset": "STERIS plc",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$15,001 - $50,000",
+          "amountMid": 32500,
+          "transactionDate": "2026-09-15",
+          "disclosureDate": "09/15/2026",
+          "owner": "Self",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "TJX",
+          "asset": "TJX Companies, Inc.",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$1,001 - $15,000",
+          "amountMid": 8000,
+          "transactionDate": "2026-09-15",
+          "disclosureDate": "09/15/2026",
+          "owner": "Self",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "HD",
+          "asset": "Home Depot, Inc.",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$15,001 - $50,000",
+          "amountMid": 32500,
+          "transactionDate": "2026-09-14",
+          "disclosureDate": "09/15/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "IQV",
+          "asset": "IQVIA Holdings, Inc. Common Stock",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$15,001",
+          "amountMid": 15001,
+          "transactionDate": "2026-09-14",
+          "disclosureDate": "09/15/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "OKE",
+          "asset": "ONEOK, Inc. Common Stock",
+          "side": "exchange",
+          "type": "Exchange",
+          "amount": "$500,001",
+          "amountMid": 500001,
+          "transactionDate": "2026-09-11",
+          "disclosureDate": "09/15/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "OKE",
+          "asset": "ONEOK, Inc. Common Stock",
+          "side": "exchange",
+          "type": "Exchange",
+          "amount": "$100,001 - $250,000",
+          "amountMid": 175000,
+          "transactionDate": "2026-09-11",
+          "disclosureDate": "09/15/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "NVO",
+          "asset": "Novo Nordisk A/S Common Stock",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$1,001 - $15,000",
+          "amountMid": 8000,
+          "transactionDate": "2026-09-10",
+          "disclosureDate": "09/15/2026",
+          "owner": "Self",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "UNH",
+          "asset": "UnitedHealth Group Incorporated Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$15,001 - $50,000",
+          "amountMid": 32500,
+          "transactionDate": "2026-09-10",
+          "disclosureDate": "09/15/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "BSX",
+          "asset": "Boston Scientific Corporation Common Stock",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$50,001 - $100,000",
+          "amountMid": 75000,
+          "transactionDate": "2026-09-09",
+          "disclosureDate": "09/15/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        },
+        {
+          "politician": "Kevin Hern",
+          "chamber": "House",
+          "ticker": "ITW",
+          "asset": "Illinois Tool Works Inc. Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust",
+          "side": "sell",
+          "type": "Sale",
+          "amount": "$15,001 - $50,000",
+          "amountMid": 32500,
+          "transactionDate": "2026-09-09",
+          "disclosureDate": "09/15/2026",
+          "owner": "Joint",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+          "district": "OK01",
+          "source": "house_ptr",
+          "party": "R"
+        }
+      ],
+      "estReturnPct": 11.48
     },
     {
       "id": "house-kathy-manning",
@@ -5893,7 +5893,7 @@
           "party": "R"
         }
       ],
-      "estReturnPct": 14.09
+      "estReturnPct": 13.0
     },
     {
       "id": "senate-shelley-m-capito",
@@ -6955,7 +6955,7 @@
           "party": "D"
         }
       ],
-      "estReturnPct": 25.93
+      "estReturnPct": 25.37
     },
     {
       "id": "house-valerie-hoyle",
@@ -9790,7 +9790,7 @@
           "party": "R"
         }
       ],
-      "estReturnPct": 40.41
+      "estReturnPct": 7.07
     },
     {
       "id": "house-bruce-westerman",
@@ -10498,7 +10498,7 @@
           "party": "D"
         }
       ],
-      "estReturnPct": -8.2
+      "estReturnPct": -13.49
     },
     {
       "id": "senate-john-w-hickenlooper",
@@ -11560,7 +11560,7 @@
           "party": "R"
         }
       ],
-      "estReturnPct": -7.36
+      "estReturnPct": -7.2
     },
     {
       "id": "house-christopher-l-jacobs",
@@ -14392,7 +14392,7 @@
           "party": "R"
         }
       ],
-      "estReturnPct": 7.82
+      "estReturnPct": 9.84
     },
     {
       "id": "house-thomas-h-kean",
@@ -14746,7 +14746,7 @@
           "party": "R"
         }
       ],
-      "estReturnPct": 17.54
+      "estReturnPct": 12.16
     },
     {
       "id": "house-william-r-keating",
@@ -15454,7 +15454,7 @@
           "party": "R"
         }
       ],
-      "estReturnPct": 4.42
+      "estReturnPct": 3.95
     },
     {
       "id": "house-ritchie-john-torres",
@@ -17558,7 +17558,7 @@
           "source": "house_ptr"
         }
       ],
-      "estReturnPct": -21.99
+      "estReturnPct": -17.21
     },
     {
       "id": "house-john-rutherford",
@@ -34931,7 +34931,7 @@
           "party": "R"
         }
       ],
-      "estReturnPct": -29.81
+      "estReturnPct": -29.8
     },
     {
       "id": "house-brian-babin",
@@ -39494,37 +39494,6 @@
           "owner": "Self",
           "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20020070.pdf",
           "district": "CA28",
-          "source": "house_ptr",
-          "party": "D"
-        }
-      ],
-      "estReturnPct": null
-    },
-    {
-      "id": "house-bradley-s-schneider",
-      "name": "Bradley S. Schneider",
-      "chamber": "House",
-      "party": "D",
-      "committees": [],
-      "district": "IL10",
-      "tradeCount": 1,
-      "buyCount": 0,
-      "sellCount": 0,
-      "recentTrades": [
-        {
-          "politician": "Bradley S. Schneider",
-          "chamber": "House",
-          "ticker": "TRUP",
-          "asset": "Trupanion, Inc.",
-          "side": "exchange",
-          "type": "Exchange",
-          "amount": "$50,001 - $100,000",
-          "amountMid": 75000,
-          "transactionDate": "2021-12-10",
-          "disclosureDate": "12/10/2021",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020104.pdf",
-          "district": "IL10",
           "source": "house_ptr",
           "party": "D"
         }
@@ -105056,7 +105025,7 @@
     },
     "EMR": {
       "ticker": "EMR",
-      "netBuys": 13,
+      "netBuys": 12,
       "netSells": 4,
       "politicianCount": 11,
       "trades": [
@@ -105328,23 +105297,6 @@
           "disclosureDate": "03/11/2022",
           "owner": "Joint",
           "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020789.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "EMR",
-          "asset": "Emerson Electric Company",
-          "side": "buy",
-          "type": "Purchase",
-          "amount": "$1,001 - $15,000",
-          "amountMid": 8000,
-          "transactionDate": "2021-12-10",
-          "disclosureDate": "12/11/2021",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020202.pdf",
           "district": "OK01",
           "source": "house_ptr",
           "party": "R"
@@ -178154,7 +178106,7 @@
     },
     "ROK": {
       "ticker": "ROK",
-      "netBuys": 11,
+      "netBuys": 10,
       "netSells": 5,
       "politicianCount": 6,
       "trades": [
@@ -178409,23 +178361,6 @@
           "disclosureDate": "03/11/2022",
           "owner": "Joint",
           "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020789.pdf",
-          "district": "OK01",
-          "source": "house_ptr",
-          "party": "R"
-        },
-        {
-          "politician": "Kevin Hern",
-          "chamber": "House",
-          "ticker": "ROK",
-          "asset": "Rockwell Automation, Inc.",
-          "side": "buy",
-          "type": "Purchase",
-          "amount": "$1,001 - $15,000",
-          "amountMid": 8000,
-          "transactionDate": "2021-12-10",
-          "disclosureDate": "12/11/2021",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020202.pdf",
           "district": "OK01",
           "source": "house_ptr",
           "party": "R"
@@ -213055,31 +212990,6 @@
           "party": "R"
         }
       ]
-    },
-    "TRUP": {
-      "ticker": "TRUP",
-      "netBuys": 0,
-      "netSells": 0,
-      "politicianCount": 1,
-      "trades": [
-        {
-          "politician": "Bradley S. Schneider",
-          "chamber": "House",
-          "ticker": "TRUP",
-          "asset": "Trupanion, Inc.",
-          "side": "exchange",
-          "type": "Exchange",
-          "amount": "$50,001 - $100,000",
-          "amountMid": 75000,
-          "transactionDate": "2021-12-10",
-          "disclosureDate": "12/10/2021",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020104.pdf",
-          "district": "IL10",
-          "source": "house_ptr",
-          "party": "D"
-        }
-      ]
     }
   },
   "performance": {
@@ -213087,21 +212997,35 @@
     "horizonDays": 365,
     "minTrades": 10,
     "asOf": "2026-12-08",
-    "measuredTrades": 6765,
+    "measuredTrades": 6912,
     "members": [
+      {
+        "name": "Debbie Wasserman Schultz",
+        "tx": {
+          "n": 10,
+          "avgExcess": 27.74,
+          "medianExcess": 24.35,
+          "winRate": 70.0
+        },
+        "buyAvgExcess": 35.92,
+        "lagDays": 1,
+        "id": "house-debbie-wasserman-schultz",
+        "chamber": "House",
+        "party": "D"
+      },
       {
         "name": "Jerry Moran,",
         "tx": {
-          "n": 25,
-          "avgExcess": 17.02,
-          "medianExcess": 16.9,
-          "winRate": 68.0
+          "n": 26,
+          "avgExcess": 16.82,
+          "medianExcess": 14.38,
+          "winRate": 69.2
         },
         "disc": {
-          "n": 25,
-          "avgExcess": 16.43,
-          "medianExcess": 16.93,
-          "winRate": 68.0
+          "n": 26,
+          "avgExcess": 15.95,
+          "medianExcess": 13.82,
+          "winRate": 69.2
         },
         "buyAvgExcess": 41.03,
         "lagDays": 34,
@@ -213112,40 +213036,20 @@
       {
         "name": "Tim Walberg",
         "tx": {
-          "n": 13,
-          "avgExcess": 16.15,
-          "medianExcess": 6.43,
-          "winRate": 69.2
+          "n": 14,
+          "avgExcess": 15.19,
+          "medianExcess": 6.07,
+          "winRate": 71.4
         },
         "disc": {
-          "n": 13,
-          "avgExcess": 1.38,
-          "medianExcess": -0.38,
-          "winRate": 46.2
+          "n": 14,
+          "avgExcess": 1.8,
+          "medianExcess": 3.49,
+          "winRate": 50.0
         },
-        "buyAvgExcess": 16.23,
+        "buyAvgExcess": 15.1,
         "lagDays": 476,
         "id": "house-tim-walberg",
-        "chamber": "House",
-        "party": "R"
-      },
-      {
-        "name": "John James",
-        "tx": {
-          "n": 63,
-          "avgExcess": 8.88,
-          "medianExcess": 10.29,
-          "winRate": 68.3
-        },
-        "disc": {
-          "n": 63,
-          "avgExcess": 6.63,
-          "medianExcess": 9.25,
-          "winRate": 61.9
-        },
-        "buyAvgExcess": 14.08,
-        "lagDays": 1,
-        "id": "house-john-james",
         "chamber": "House",
         "party": "R"
       },
@@ -213170,6 +213074,26 @@
         "party": "R"
       },
       {
+        "name": "John James",
+        "tx": {
+          "n": 65,
+          "avgExcess": 8.61,
+          "medianExcess": 10.29,
+          "winRate": 67.7
+        },
+        "disc": {
+          "n": 65,
+          "avgExcess": 6.44,
+          "medianExcess": 9.25,
+          "winRate": 61.5
+        },
+        "buyAvgExcess": 14.08,
+        "lagDays": 1,
+        "id": "house-john-james",
+        "chamber": "House",
+        "party": "R"
+      },
+      {
         "name": "Katie Britt",
         "tx": {
           "n": 24,
@@ -213186,26 +213110,6 @@
         "buyAvgExcess": 6.22,
         "lagDays": 271,
         "id": "senate-katie-britt",
-        "chamber": "Senate",
-        "party": "R"
-      },
-      {
-        "name": "Shelley M Capito",
-        "tx": {
-          "n": 128,
-          "avgExcess": 6.67,
-          "medianExcess": 6.48,
-          "winRate": 59.4
-        },
-        "disc": {
-          "n": 128,
-          "avgExcess": 6.32,
-          "medianExcess": 3.87,
-          "winRate": 57.0
-        },
-        "buyAvgExcess": 17.62,
-        "lagDays": 19,
-        "id": "senate-shelley-m-capito",
         "chamber": "Senate",
         "party": "R"
       },
@@ -213230,6 +213134,40 @@
         "party": "I"
       },
       {
+        "name": "Shelley M Capito",
+        "tx": {
+          "n": 131,
+          "avgExcess": 6.26,
+          "medianExcess": 6.38,
+          "winRate": 58.8
+        },
+        "disc": {
+          "n": 131,
+          "avgExcess": 6.15,
+          "medianExcess": 3.05,
+          "winRate": 57.3
+        },
+        "buyAvgExcess": 15.43,
+        "lagDays": 18,
+        "id": "senate-shelley-m-capito",
+        "chamber": "Senate",
+        "party": "R"
+      },
+      {
+        "name": "Kelly Louise Morrison",
+        "tx": {
+          "n": 23,
+          "avgExcess": 5.85,
+          "medianExcess": 2.49,
+          "winRate": 52.2
+        },
+        "buyAvgExcess": 10.02,
+        "lagDays": 15,
+        "id": "house-kelly-louise-morrison",
+        "chamber": "House",
+        "party": "D"
+      },
+      {
         "name": "Gary C Peters",
         "tx": {
           "n": 18,
@@ -213248,6 +213186,46 @@
         "id": "senate-gary-c-peters",
         "chamber": "Senate",
         "party": "D"
+      },
+      {
+        "name": "Thomas H Tuberville",
+        "tx": {
+          "n": 270,
+          "avgExcess": 5.43,
+          "medianExcess": 5.87,
+          "winRate": 56.3
+        },
+        "disc": {
+          "n": 270,
+          "avgExcess": -1.09,
+          "medianExcess": -3.87,
+          "winRate": 42.2
+        },
+        "buyAvgExcess": -18.37,
+        "lagDays": 136,
+        "id": "senate-thomas-h-tuberville",
+        "chamber": "Senate",
+        "party": "R"
+      },
+      {
+        "name": "Jefferson Shreve",
+        "tx": {
+          "n": 246,
+          "avgExcess": 5.41,
+          "medianExcess": 8.49,
+          "winRate": 55.7
+        },
+        "disc": {
+          "n": 246,
+          "avgExcess": 5.35,
+          "medianExcess": 7.19,
+          "winRate": 56.9
+        },
+        "buyAvgExcess": -0.91,
+        "lagDays": 5,
+        "id": "house-jefferson-shreve",
+        "chamber": "House",
+        "party": "R"
       },
       {
         "name": "Tim Moore",
@@ -213270,46 +213248,6 @@
         "party": "R"
       },
       {
-        "name": "Jefferson Shreve",
-        "tx": {
-          "n": 237,
-          "avgExcess": 5.33,
-          "medianExcess": 8.66,
-          "winRate": 55.7
-        },
-        "disc": {
-          "n": 237,
-          "avgExcess": 5.23,
-          "medianExcess": 7.2,
-          "winRate": 56.5
-        },
-        "buyAvgExcess": -2.44,
-        "lagDays": 5,
-        "id": "house-jefferson-shreve",
-        "chamber": "House",
-        "party": "R"
-      },
-      {
-        "name": "Thomas H Tuberville",
-        "tx": {
-          "n": 269,
-          "avgExcess": 5.17,
-          "medianExcess": 5.73,
-          "winRate": 56.1
-        },
-        "disc": {
-          "n": 269,
-          "avgExcess": -1.33,
-          "medianExcess": -3.87,
-          "winRate": 42.0
-        },
-        "buyAvgExcess": -18.37,
-        "lagDays": 231,
-        "id": "senate-thomas-h-tuberville",
-        "chamber": "Senate",
-        "party": "R"
-      },
-      {
         "name": "Robert E. Latta",
         "tx": {
           "n": 15,
@@ -213320,26 +213258,6 @@
         "buyAvgExcess": 4.59,
         "lagDays": 1,
         "id": "house-robert-e-latta",
-        "chamber": "House",
-        "party": "R"
-      },
-      {
-        "name": "Byron Donalds",
-        "tx": {
-          "n": 73,
-          "avgExcess": 4.21,
-          "medianExcess": -2.55,
-          "winRate": 49.3
-        },
-        "disc": {
-          "n": 73,
-          "avgExcess": 5.76,
-          "medianExcess": 8.21,
-          "winRate": 58.9
-        },
-        "buyAvgExcess": -8.54,
-        "lagDays": 19,
-        "id": "house-byron-donalds",
         "chamber": "House",
         "party": "R"
       },
@@ -213355,6 +213273,26 @@
         "id": "house-nancy-pelosi",
         "chamber": "House",
         "party": "D"
+      },
+      {
+        "name": "Byron Donalds",
+        "tx": {
+          "n": 75,
+          "avgExcess": 3.8,
+          "medianExcess": -2.55,
+          "winRate": 49.3
+        },
+        "disc": {
+          "n": 75,
+          "avgExcess": 5.82,
+          "medianExcess": 8.21,
+          "winRate": 58.7
+        },
+        "buyAvgExcess": -8.19,
+        "lagDays": 20,
+        "id": "house-byron-donalds",
+        "chamber": "House",
+        "party": "R"
       },
       {
         "name": "Matthew Robert Van Epps",
@@ -213398,18 +213336,18 @@
       {
         "name": "Jared Moskowitz",
         "tx": {
-          "n": 154,
-          "avgExcess": 2.76,
-          "medianExcess": 1.9,
-          "winRate": 52.6
+          "n": 156,
+          "avgExcess": 3.14,
+          "medianExcess": 2.43,
+          "winRate": 53.2
         },
         "disc": {
-          "n": 147,
-          "avgExcess": 1.9,
-          "medianExcess": 2.1,
-          "winRate": 53.1
+          "n": 149,
+          "avgExcess": 2.26,
+          "medianExcess": 2.69,
+          "winRate": 53.7
         },
-        "buyAvgExcess": 3.96,
+        "buyAvgExcess": 4.34,
         "lagDays": 22,
         "id": "house-jared-moskowitz",
         "chamber": "House",
@@ -213418,52 +213356,38 @@
       {
         "name": "Valerie Hoyle",
         "tx": {
-          "n": 174,
-          "avgExcess": 2.7,
+          "n": 180,
+          "avgExcess": 2.78,
           "medianExcess": 0.51,
           "winRate": 51.1
         },
         "disc": {
-          "n": 103,
-          "avgExcess": 2.97,
-          "medianExcess": -4.03,
-          "winRate": 48.5
+          "n": 107,
+          "avgExcess": 2.92,
+          "medianExcess": -3.96,
+          "winRate": 48.6
         },
-        "buyAvgExcess": -2.84,
+        "buyAvgExcess": -2.77,
         "lagDays": 317,
         "id": "house-valerie-hoyle",
         "chamber": "House",
         "party": "D"
       },
       {
-        "name": "Kelly Louise Morrison",
-        "tx": {
-          "n": 21,
-          "avgExcess": 2.2,
-          "medianExcess": -12.48,
-          "winRate": 47.6
-        },
-        "buyAvgExcess": 10.02,
-        "lagDays": 15,
-        "id": "house-kelly-louise-morrison",
-        "chamber": "House",
-        "party": "D"
-      },
-      {
         "name": "Josh Gottheimer",
         "tx": {
-          "n": 265,
-          "avgExcess": 2.09,
-          "medianExcess": 1.42,
-          "winRate": 51.7
+          "n": 271,
+          "avgExcess": 1.71,
+          "medianExcess": 0.76,
+          "winRate": 50.9
         },
         "disc": {
-          "n": 265,
-          "avgExcess": 2.26,
-          "medianExcess": -0.85,
-          "winRate": 49.4
+          "n": 271,
+          "avgExcess": 1.96,
+          "medianExcess": -1.23,
+          "winRate": 48.7
         },
-        "buyAvgExcess": 0.22,
+        "buyAvgExcess": -0.24,
         "lagDays": 21,
         "id": "house-josh-gottheimer",
         "chamber": "House",
@@ -213490,40 +213414,20 @@
         "party": "D"
       },
       {
-        "name": "Bruce Westerman",
-        "tx": {
-          "n": 94,
-          "avgExcess": 1.56,
-          "medianExcess": 0.68,
-          "winRate": 52.1
-        },
-        "disc": {
-          "n": 94,
-          "avgExcess": 0.67,
-          "medianExcess": 1.45,
-          "winRate": 53.2
-        },
-        "buyAvgExcess": 3.78,
-        "lagDays": 10,
-        "id": "house-bruce-westerman",
-        "chamber": "House",
-        "party": "R"
-      },
-      {
         "name": "Julie Johnson",
         "tx": {
-          "n": 229,
-          "avgExcess": 1.39,
+          "n": 231,
+          "avgExcess": 1.55,
           "medianExcess": 4.57,
-          "winRate": 55.5
+          "winRate": 55.4
         },
         "disc": {
-          "n": 229,
-          "avgExcess": 2.58,
+          "n": 231,
+          "avgExcess": 2.78,
           "medianExcess": 4.54,
           "winRate": 56.3
         },
-        "buyAvgExcess": -7.56,
+        "buyAvgExcess": -7.5,
         "lagDays": 22,
         "id": "house-julie-johnson",
         "chamber": "House",
@@ -213550,42 +213454,42 @@
         "party": "D"
       },
       {
-        "name": "Markwayne Mullin",
+        "name": "Alan Armstrong",
         "tx": {
-          "n": 219,
-          "avgExcess": 1.27,
-          "medianExcess": 1.81,
-          "winRate": 51.1
+          "n": 364,
+          "avgExcess": 1.18,
+          "medianExcess": 0.52,
+          "winRate": 50.5
         },
         "disc": {
-          "n": 219,
-          "avgExcess": 2.26,
-          "medianExcess": 0.51,
-          "winRate": 50.2
+          "n": 364,
+          "avgExcess": 2.93,
+          "medianExcess": 2.87,
+          "winRate": 55.2
         },
-        "buyAvgExcess": 2.51,
-        "lagDays": 26,
-        "id": "senate-markwayne-mullin",
+        "buyAvgExcess": 1.19,
+        "lagDays": 116,
+        "id": "senate-alan-armstrong",
         "chamber": "Senate",
         "party": "R"
       },
       {
-        "name": "Alan Armstrong",
+        "name": "Markwayne Mullin",
         "tx": {
-          "n": 359,
-          "avgExcess": 1.2,
-          "medianExcess": 0.55,
-          "winRate": 50.7
+          "n": 225,
+          "avgExcess": 1.09,
+          "medianExcess": 1.81,
+          "winRate": 51.1
         },
         "disc": {
-          "n": 359,
-          "avgExcess": 3.02,
-          "medianExcess": 3.15,
-          "winRate": 55.4
+          "n": 225,
+          "avgExcess": 2.35,
+          "medianExcess": 0.51,
+          "winRate": 50.2
         },
-        "buyAvgExcess": 1.22,
-        "lagDays": 116,
-        "id": "senate-alan-armstrong",
+        "buyAvgExcess": 1.53,
+        "lagDays": 26,
+        "id": "senate-markwayne-mullin",
         "chamber": "Senate",
         "party": "R"
       },
@@ -213650,32 +213554,44 @@
         "party": "D"
       },
       {
-        "name": "Rob Bresnahan",
+        "name": "Bruce Westerman",
         "tx": {
-          "n": 260,
-          "avgExcess": 0.06,
-          "medianExcess": 5.37,
-          "winRate": 53.1
+          "n": 97,
+          "avgExcess": 0.63,
+          "medianExcess": 0.18,
+          "winRate": 51.5
         },
-        "buyAvgExcess": -4.97,
-        "lagDays": 11,
-        "id": "house-rob-bresnahan",
+        "disc": {
+          "n": 97,
+          "avgExcess": -0.36,
+          "medianExcess": 1.29,
+          "winRate": 52.6
+        },
+        "buyAvgExcess": 4.42,
+        "lagDays": 10,
+        "id": "house-bruce-westerman",
         "chamber": "House",
         "party": "R"
       },
       {
-        "name": "Harriet Hageman",
+        "name": "A. Mitchell McConnell, Jr.",
         "tx": {
-          "n": 74,
-          "avgExcess": 0.03,
-          "medianExcess": -1.01,
-          "winRate": 48.6
+          "n": 11,
+          "avgExcess": 0.54,
+          "medianExcess": -3.56,
+          "winRate": 45.5
         },
-        "buyAvgExcess": 0.23,
-        "lagDays": 3,
-        "id": "house-harriet-hageman",
-        "chamber": "House",
-        "party": "R"
+        "disc": {
+          "n": 11,
+          "avgExcess": 3.41,
+          "medianExcess": -1.35,
+          "winRate": 36.4
+        },
+        "buyAvgExcess": 0.54,
+        "lagDays": 18,
+        "id": "senate-a-mitchell-mcconnell-jr",
+        "chamber": "Senate",
+        "party": ""
       },
       {
         "name": "William R. Keating",
@@ -213718,6 +213634,20 @@
         "party": "R"
       },
       {
+        "name": "Harriet Hageman",
+        "tx": {
+          "n": 77,
+          "avgExcess": -0.32,
+          "medianExcess": -1.49,
+          "winRate": 48.1
+        },
+        "buyAvgExcess": -0.26,
+        "lagDays": 3,
+        "id": "house-harriet-hageman",
+        "chamber": "House",
+        "party": "R"
+      },
+      {
         "name": "Richard Dean McCormick",
         "tx": {
           "n": 43,
@@ -213731,7 +213661,7 @@
           "medianExcess": -3.67,
           "winRate": 39.5
         },
-        "buyAvgExcess": 10.19,
+        "buyAvgExcess": 10.23,
         "lagDays": 13,
         "id": "house-richard-dean-mccormick",
         "chamber": "House",
@@ -213740,18 +213670,18 @@
       {
         "name": "John Boozman",
         "tx": {
-          "n": 399,
-          "avgExcess": -0.44,
-          "medianExcess": -0.07,
-          "winRate": 47.1
+          "n": 413,
+          "avgExcess": -0.46,
+          "medianExcess": -0.05,
+          "winRate": 47.5
         },
         "disc": {
-          "n": 395,
-          "avgExcess": -0.17,
+          "n": 409,
+          "avgExcess": -0.21,
           "medianExcess": -0.07,
-          "winRate": 47.3
+          "winRate": 47.4
         },
-        "buyAvgExcess": -1.16,
+        "buyAvgExcess": -1.23,
         "lagDays": 28,
         "id": "senate-john-boozman",
         "chamber": "Senate",
@@ -213778,20 +213708,34 @@
         "party": "R"
       },
       {
+        "name": "Rob Bresnahan",
+        "tx": {
+          "n": 270,
+          "avgExcess": -0.59,
+          "medianExcess": 4.39,
+          "winRate": 52.6
+        },
+        "buyAvgExcess": -5.78,
+        "lagDays": 10,
+        "id": "house-rob-bresnahan",
+        "chamber": "House",
+        "party": "R"
+      },
+      {
         "name": "Lisa McClain",
         "tx": {
-          "n": 630,
-          "avgExcess": -1.04,
-          "medianExcess": -2.59,
-          "winRate": 47.6
+          "n": 643,
+          "avgExcess": -0.82,
+          "medianExcess": -2.3,
+          "winRate": 47.9
         },
         "disc": {
-          "n": 630,
-          "avgExcess": -0.47,
-          "medianExcess": -0.81,
-          "winRate": 49.5
+          "n": 643,
+          "avgExcess": -0.24,
+          "medianExcess": -0.4,
+          "winRate": 49.8
         },
-        "buyAvgExcess": -6.23,
+        "buyAvgExcess": -6.04,
         "lagDays": 20,
         "id": "house-lisa-mcclain",
         "chamber": "House",
@@ -213801,17 +213745,17 @@
         "name": "Maria Elvira Salazar",
         "tx": {
           "n": 63,
-          "avgExcess": -1.33,
-          "medianExcess": -3.15,
+          "avgExcess": -1.26,
+          "medianExcess": -2.52,
           "winRate": 39.7
         },
         "disc": {
           "n": 58,
-          "avgExcess": -2.48,
-          "medianExcess": -1.96,
+          "avgExcess": -2.41,
+          "medianExcess": -1.42,
           "winRate": 44.8
         },
-        "buyAvgExcess": -0.39,
+        "buyAvgExcess": -0.27,
         "lagDays": 13,
         "id": "house-maria-elvira-salazar",
         "chamber": "House",
@@ -213860,18 +213804,18 @@
       {
         "name": "Gilbert Cisneros",
         "tx": {
-          "n": 673,
-          "avgExcess": -2.3,
-          "medianExcess": -1.67,
-          "winRate": 46.1
+          "n": 691,
+          "avgExcess": -2.19,
+          "medianExcess": -1.48,
+          "winRate": 46.3
         },
         "disc": {
-          "n": 633,
-          "avgExcess": -2.82,
-          "medianExcess": -4.53,
-          "winRate": 44.4
+          "n": 649,
+          "avgExcess": -2.76,
+          "medianExcess": -4.47,
+          "winRate": 44.5
         },
-        "buyAvgExcess": -2.56,
+        "buyAvgExcess": -2.65,
         "lagDays": 23,
         "id": "house-gilbert-cisneros",
         "chamber": "House",
@@ -213918,6 +213862,26 @@
         "party": "D"
       },
       {
+        "name": "Cleo Fields",
+        "tx": {
+          "n": 117,
+          "avgExcess": -2.83,
+          "medianExcess": -2.27,
+          "winRate": 45.3
+        },
+        "disc": {
+          "n": 18,
+          "avgExcess": 12.23,
+          "medianExcess": 1.61,
+          "winRate": 66.7
+        },
+        "buyAvgExcess": -4.03,
+        "lagDays": 3,
+        "id": "house-cleo-fields",
+        "chamber": "House",
+        "party": "D"
+      },
+      {
         "name": "Earl Blumenauer",
         "tx": {
           "n": 13,
@@ -213960,42 +213924,22 @@
       {
         "name": "Julia Letlow",
         "tx": {
-          "n": 97,
-          "avgExcess": -3.83,
-          "medianExcess": -10.92,
-          "winRate": 37.1
+          "n": 98,
+          "avgExcess": -3.5,
+          "medianExcess": -10.4,
+          "winRate": 37.8
         },
         "disc": {
-          "n": 97,
-          "avgExcess": -4.43,
-          "medianExcess": -7.55,
-          "winRate": 41.2
+          "n": 98,
+          "avgExcess": -3.83,
+          "medianExcess": -7.42,
+          "winRate": 41.8
         },
-        "buyAvgExcess": -9.1,
+        "buyAvgExcess": -8.52,
         "lagDays": 105,
         "id": "house-julia-letlow",
         "chamber": "House",
         "party": "R"
-      },
-      {
-        "name": "Richard W. Allen",
-        "tx": {
-          "n": 36,
-          "avgExcess": -3.87,
-          "medianExcess": -3.35,
-          "winRate": 33.3
-        },
-        "disc": {
-          "n": 36,
-          "avgExcess": -3.24,
-          "medianExcess": -4.67,
-          "winRate": 38.9
-        },
-        "buyAvgExcess": -16.57,
-        "lagDays": 23,
-        "id": "house-richard-w-allen",
-        "chamber": "House",
-        "party": ""
       },
       {
         "name": "Jonathan Jackson",
@@ -214020,16 +213964,16 @@
       {
         "name": "Carol Devine Miller",
         "tx": {
-          "n": 14,
-          "avgExcess": -4.46,
-          "medianExcess": 1.46,
+          "n": 16,
+          "avgExcess": -4.24,
+          "medianExcess": -0.31,
           "winRate": 50.0
         },
         "disc": {
-          "n": 14,
-          "avgExcess": -3.61,
+          "n": 16,
+          "avgExcess": -4.04,
           "medianExcess": -2.95,
-          "winRate": 42.9
+          "winRate": 43.8
         },
         "buyAvgExcess": -11.36,
         "lagDays": 32,
@@ -214038,22 +213982,42 @@
         "party": "R"
       },
       {
-        "name": "Cleo Fields",
+        "name": "Richard W. Allen",
         "tx": {
-          "n": 107,
-          "avgExcess": -5.69,
-          "medianExcess": -5.77,
-          "winRate": 43.0
+          "n": 39,
+          "avgExcess": -4.69,
+          "medianExcess": -8.01,
+          "winRate": 30.8
         },
         "disc": {
-          "n": 14,
-          "avgExcess": 0.33,
-          "medianExcess": 0.33,
-          "winRate": 57.1
+          "n": 39,
+          "avgExcess": -4.12,
+          "medianExcess": -7.81,
+          "winRate": 35.9
         },
-        "buyAvgExcess": -7.18,
-        "lagDays": 3,
-        "id": "house-cleo-fields",
+        "buyAvgExcess": -16.1,
+        "lagDays": 24,
+        "id": "house-richard-w-allen",
+        "chamber": "House",
+        "party": ""
+      },
+      {
+        "name": "Rick Larsen",
+        "tx": {
+          "n": 27,
+          "avgExcess": -5.52,
+          "medianExcess": -12.01,
+          "winRate": 25.9
+        },
+        "disc": {
+          "n": 27,
+          "avgExcess": -5.99,
+          "medianExcess": -12.33,
+          "winRate": 22.2
+        },
+        "buyAvgExcess": -10.46,
+        "lagDays": 2,
+        "id": "house-rick-larsen",
         "chamber": "House",
         "party": "D"
       },
@@ -214128,26 +214092,6 @@
         "id": "house-scott-franklin",
         "chamber": "House",
         "party": "R"
-      },
-      {
-        "name": "Rick Larsen",
-        "tx": {
-          "n": 25,
-          "avgExcess": -7.01,
-          "medianExcess": -12.01,
-          "winRate": 24.0
-        },
-        "disc": {
-          "n": 25,
-          "avgExcess": -7.5,
-          "medianExcess": -12.33,
-          "winRate": 20.0
-        },
-        "buyAvgExcess": -7.41,
-        "lagDays": 2,
-        "id": "house-rick-larsen",
-        "chamber": "House",
-        "party": "D"
       },
       {
         "name": "Mike Kelly",
@@ -214228,44 +214172,44 @@
         "party": "R"
       },
       {
-        "name": "Thomas R Carper",
+        "name": "Kevin Hern",
         "tx": {
-          "n": 58,
-          "avgExcess": -7.99,
-          "medianExcess": -9.66,
-          "winRate": 37.9
+          "n": 110,
+          "avgExcess": -8.18,
+          "medianExcess": -8.25,
+          "winRate": 27.3
         },
         "disc": {
-          "n": 58,
-          "avgExcess": -8.85,
-          "medianExcess": -6.63,
-          "winRate": 39.7
+          "n": 100,
+          "avgExcess": -8.74,
+          "medianExcess": -8.12,
+          "winRate": 27.0
         },
-        "buyAvgExcess": -15.51,
+        "buyAvgExcess": -1.09,
+        "lagDays": 9,
+        "id": "house-kevin-hern",
+        "chamber": "House",
+        "party": "R"
+      },
+      {
+        "name": "Thomas R Carper",
+        "tx": {
+          "n": 60,
+          "avgExcess": -8.79,
+          "medianExcess": -9.66,
+          "winRate": 36.7
+        },
+        "disc": {
+          "n": 60,
+          "avgExcess": -9.87,
+          "medianExcess": -6.63,
+          "winRate": 38.3
+        },
+        "buyAvgExcess": -15.13,
         "lagDays": 18,
         "id": "senate-thomas-r-carper",
         "chamber": "Senate",
         "party": "D"
-      },
-      {
-        "name": "Kevin Hern",
-        "tx": {
-          "n": 108,
-          "avgExcess": -8.69,
-          "medianExcess": -8.29,
-          "winRate": 26.9
-        },
-        "disc": {
-          "n": 99,
-          "avgExcess": -9.31,
-          "medianExcess": -8.69,
-          "winRate": 26.3
-        },
-        "buyAvgExcess": -1.09,
-        "lagDays": 8,
-        "id": "house-kevin-hern",
-        "chamber": "House",
-        "party": "R"
       },
       {
         "name": "Michael Rulli",

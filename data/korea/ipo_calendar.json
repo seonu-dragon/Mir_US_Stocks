@@ -1,7 +1,7 @@
 {
-  "updatedAtKst": "2026-12-10 16:21 KST",
+  "updatedAtKst": "2026-12-11 16:24 KST",
   "lastFileDate": "2027.01.25",
-  "count": 31,
+  "count": 30,
   "source": "38 Communication (38.co.kr)",
   "note": "국내 신규 IPO 일정 정보. 청약 예정 및 최근 신규 상장 완료 리스트. offerPrice(원)는 확정공모가만 싣는다. offerPricePending=true는 수요예측 전이라 공모가가 아직 없는 행이고, 있으면 offerPriceBand=[하단,상단]이 희망공모가 밴드다 (중간값을 공모가로 추정하지 않는다). instCompetition·commitPct(수요예측 신청 수량 기준 의무보유 확약 비율)·subscriptionCompetition 은 build_kr_lockups.py 가 읽은 38 수요예측 결과·공모주 상세 값이다.",
   "ipos": [
@@ -81,6 +81,34 @@
       ]
     },
     {
+      "company": "엠디에스코리아",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "신규 상장 예정",
+      "form": "미래에셋증권",
+      "fileDate": "2026.12.23",
+      "accession": "kr-ipo-listed-엠디에스코리아",
+      "link": "https://www.38.co.kr/html/fund/index.htm?o=nw",
+      "offerPricePending": true,
+      "offerPriceBand": [
+        9500,
+        11500
+      ]
+    },
+    {
+      "company": "데스틴파워",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "신규 상장 예정",
+      "form": "한국투자증권",
+      "fileDate": "2026.12.22",
+      "accession": "kr-ipo-listed-데스틴파워",
+      "link": "https://www.38.co.kr/html/fund/index.htm?o=nw",
+      "offerPrice": 6000,
+      "instCompetition": 217.02,
+      "commitPct": 1.85
+    },
+    {
       "company": "인터엑스",
       "ticker": null,
       "stage": "filed",
@@ -103,7 +131,8 @@
       "accession": "kr-ipo-listed-다비오",
       "link": "https://www.38.co.kr/html/fund/index.htm?o=nw",
       "offerPrice": 10000,
-      "instCompetition": 74.28
+      "instCompetition": 74.28,
+      "subscriptionCompetition": 5.22
     },
     {
       "company": "피지티",
@@ -129,41 +158,7 @@
       "fileDate": "2026.12.14",
       "accession": "kr-ipo-bidding-제논",
       "link": "https://www.38.co.kr/html/fund/index.htm?o=k",
-      "offerPricePending": true,
-      "offerPriceBand": [
-        9700,
-        12200
-      ]
-    },
-    {
-      "company": "엠디에스코리아",
-      "ticker": null,
-      "stage": "filed",
-      "stageLabel": "공모 청약 예정",
-      "form": "미래에셋증권",
-      "fileDate": "2026.12.14",
-      "accession": "kr-ipo-bidding-엠디에스코리아",
-      "link": "https://www.38.co.kr/html/fund/index.htm?o=k",
-      "offerPricePending": true,
-      "offerPriceBand": [
-        9500,
-        11500
-      ]
-    },
-    {
-      "company": "KTE",
-      "ticker": null,
-      "stage": "filed",
-      "stageLabel": "공모 청약 예정",
-      "form": "NH투자증권",
-      "fileDate": "2026.12.14",
-      "accession": "kr-ipo-bidding-KTE",
-      "link": "https://www.38.co.kr/html/fund/index.htm?o=k",
-      "offerPricePending": true,
-      "offerPriceBand": [
-        19000,
-        23000
-      ]
+      "offerPrice": 8000
     },
     {
       "company": "우리투자스팩1호",
@@ -178,25 +173,10 @@
       "instCompetition": 1150.14
     },
     {
-      "company": "데스틴파워",
-      "ticker": null,
-      "stage": "filed",
-      "stageLabel": "공모 청약 예정",
-      "form": "한국투자증권",
-      "fileDate": "2026.12.11",
-      "accession": "kr-ipo-bidding-데스틴파워",
-      "link": "https://www.38.co.kr/html/fund/index.htm?o=k",
-      "offerPricePending": true,
-      "offerPriceBand": [
-        8000,
-        11000
-      ]
-    },
-    {
       "company": "엔키화이트햇",
       "ticker": null,
-      "stage": "filed",
-      "stageLabel": "신규 상장 예정",
+      "stage": "priced",
+      "stageLabel": "신규 상장 완료",
       "form": "신영증권",
       "fileDate": "2026.12.11",
       "accession": "kr-ipo-listed-엔키화이트햇",
@@ -397,27 +377,14 @@
       "subscriptionCompetition": 684.73
     },
     {
-      "company": "크리에이츠",
-      "ticker": "439270",
-      "stage": "priced",
-      "stageLabel": "신규 상장 완료",
-      "form": "",
-      "fileDate": "2026.10.30",
-      "accession": "kr-ipo-listed-크리에이츠",
-      "link": "https://www.38.co.kr/html/fund/index.htm?o=nw",
-      "offerPrice": 15000,
-      "instCompetition": 240.46,
-      "subscriptionCompetition": 6.92
-    },
-    {
       "company": "인텔리빅스",
       "ticker": "420610",
-      "stage": "priced",
-      "stageLabel": "신규 상장 완료",
+      "stage": "filed",
+      "stageLabel": "공모 청약 예정",
       "form": "미래에셋증권",
-      "fileDate": "2026.10.30",
-      "accession": "kr-ipo-listed-인텔리빅스",
-      "link": "https://www.38.co.kr/html/fund/index.htm?o=nw",
+      "fileDate": "2026.10.21",
+      "accession": "kr-ipo-bidding-인텔리빅스",
+      "link": "https://www.38.co.kr/html/fund/index.htm?o=k",
       "offerPrice": 9000,
       "instCompetition": 1234.3,
       "commitPct": 6.14,
@@ -436,6 +403,19 @@
       "instCompetition": 1041.02,
       "commitPct": 29.52,
       "subscriptionCompetition": 1253.39
+    },
+    {
+      "company": "크리에이츠",
+      "ticker": "439270",
+      "stage": "filed",
+      "stageLabel": "공모 청약 예정",
+      "form": "삼성증권",
+      "fileDate": "2026.10.20",
+      "accession": "kr-ipo-bidding-크리에이츠",
+      "link": "https://www.38.co.kr/html/fund/index.htm?o=k",
+      "offerPrice": 15000,
+      "instCompetition": 240.46,
+      "subscriptionCompetition": 6.92
     }
   ]
 }

@@ -1,12 +1,918 @@
 {
-  "updatedAtKst": "2026-12-10 13:24 KST",
-  "lastFileDate": "2026-12-09",
+  "updatedAtKst": "2026-12-11 13:25 KST",
+  "lastFileDate": "2026-12-10",
   "partialFetch": false,
-  "count": 1097,
+  "count": 996,
   "source": "SEC EDGAR 8-K",
   "note": "추적 종목 한정. item 코드 기반 이벤트 분류이며 상세는 원문 링크 참조. kind=buyback 은 전문검색 매칭 자사주 발표, amountUsd 는 원문에서 단일 값으로 확정된 경우만. summary 는 8-K 본문에서 규칙(템플릿+정규식)으로 뽑은 3줄 요약(숫자·이름은 원문 표기 그대로), aiSummary 는 시총 상위 일부만 Gemini 요약 후 원문에 없는 숫자가 든 줄을 버린 것.",
-  "summaryCount": 628,
+  "summaryCount": 591,
   "events": [
+    {
+      "ticker": "CASY",
+      "company": "CASEYS GENERAL STORES INC  (CASY)",
+      "items": [
+        {
+          "code": "5.04",
+          "label": "Item 5.04"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001999371-26-027429",
+      "link": "https://www.sec.gov/Archives/edgar/data/726958/000199937126027429/casey-8k_121026.htm"
+    },
+    {
+      "ticker": "ERIE",
+      "company": "ERIE INDEMNITY CO  (ERIE)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001628280-26-078401",
+      "link": "https://www.sec.gov/Archives/edgar/data/922621/000162828026078401/erie-20261204.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 사임 1명",
+        "who": "Brian A. Hudson(이사) 사임",
+        "amount": "",
+        "date": "2026-12-04",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "MRVL",
+      "company": "Marvell Technology, Inc.  (MRVL)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001628280-26-078397",
+      "link": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
+      "summary": {
+        "item": "8.01",
+        "what": "배당 결의 — 주당 $0.06",
+        "who": "",
+        "amount": "기준일 2027-01-08 · 지급일 2027-01-28",
+        "date": "2026-12-10",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "MPWR",
+      "company": "MONOLITHIC POWER SYSTEMS, INC.  (MPWR)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001628280-26-078385",
+      "link": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-20261210.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "CCIF",
+      "company": "Carlyle Credit Income Fund  (CCID, CCIF)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001628280-26-078384",
+      "link": "https://www.sec.gov/Archives/edgar/data/1517767/000162828026078384/ccif-20261210.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "PM",
+      "company": "Philip Morris International Inc.  (PM)",
+      "items": [
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001628280-26-078322",
+      "link": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026078322/pm-20261210.htm",
+      "summary": {
+        "item": "7.01",
+        "what": "보도자료 제출(Reg FD)",
+        "who": "",
+        "amount": "",
+        "date": "2026-12-10",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "CIEN",
+      "company": "CIENA CORP  (CIEN)",
+      "items": [
+        {
+          "code": "2.02",
+          "label": "실적 발표"
+        },
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001628280-26-078279",
+      "link": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/cien-20261210.htm",
+      "buybackMention": true,
+      "buybackChecked": true,
+      "summary": {
+        "item": "8.01",
+        "what": "자사주 매입 프로그램",
+        "who": "",
+        "amount": "$5.0 billion",
+        "date": "2026-12-10",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "WAL",
+      "company": "WESTERN ALLIANCE BANCORPORATION  (WAL, WAL-PA)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001628280-26-078267",
+      "link": "https://www.sec.gov/Archives/edgar/data/1212545/000162828026078267/wal-20261209.htm",
+      "buybackMention": true,
+      "amountUsd": 400000000.0,
+      "kind": "buyback",
+      "buybackChecked": true,
+      "summary": {
+        "item": "8.01",
+        "what": "자사주 매입 프로그램",
+        "who": "",
+        "amount": "$400 million",
+        "date": "2026-12-09",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "NWSA",
+      "company": "NEWS CORP  (NWS, NWSA, NWSLL)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001564708-26-000279",
+      "link": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000279/nws-20261209.htm",
+      "buybackMention": true,
+      "amountUsd": 1000000000.0,
+      "kind": "buyback",
+      "buybackChecked": true,
+      "summary": {
+        "item": "8.01",
+        "what": "자사주 매입 프로그램",
+        "who": "",
+        "amount": "$1 billion",
+        "date": "",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "ZTS",
+      "company": "Zoetis Inc.  (ZTS)",
+      "items": [
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001555280-26-000052",
+      "link": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000052/zts-20261210.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "VOYA",
+      "company": "Voya Financial, Inc.  (VOYA, VOYA-PB)",
+      "items": [
+        {
+          "code": "3.03",
+          "label": "주주 권리 변경"
+        },
+        {
+          "code": "5.03",
+          "label": "정관 변경"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001535929-26-000197",
+      "link": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000197/voya-20261210.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "PRMB",
+      "company": "Primo Brands Corp  (PRMB)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001493152-26-056181",
+      "link": "https://www.sec.gov/Archives/edgar/data/2042694/000149315226056181/form8-k.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "SCHW",
+      "company": "SCHWAB CHARLES CORP  (SCHW, SCHW-PD, SCHW-PJ)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001193125-26-493280",
+      "link": "https://www.sec.gov/Archives/edgar/data/316709/000119312526493280/d183716d8k.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 선임 1명",
+        "who": "Stephen Klar(이사) 선임",
+        "amount": "",
+        "date": "2026-12-10",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "GME",
+      "company": "GameStop Corp.  (GME)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001193125-26-493260",
+      "link": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160d8k.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "GKOS",
+      "company": "GLAUKOS Corp  (GKOS)",
+      "items": [
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001193125-26-492970",
+      "link": "https://www.sec.gov/Archives/edgar/data/1192448/000119312526492970/gkos-20261210.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "PCAR",
+      "company": "PACCAR INC  (PCAR)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001193125-26-492836",
+      "link": "https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/pcar-20261208.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 선임 1명",
+        "who": "Kevin D. Baney(이사) 선임",
+        "amount": "",
+        "date": "2027-03-01",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "SBAC",
+      "company": "SBA COMMUNICATIONS CORP  (SBAC)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001193125-26-492731",
+      "link": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526492731/d332725d8k.htm",
+      "summary": {
+        "item": "7.01",
+        "what": "보도자료 제출(Reg FD)",
+        "who": "",
+        "amount": "",
+        "date": "",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "PANW",
+      "company": "Palo Alto Networks Inc  (PANW)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "5.07",
+          "label": "주총 투표결과"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001193125-26-492721",
+      "link": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/d141289d8k.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 보수·계약 변경",
+        "who": "",
+        "amount": "",
+        "date": "2026-12-08",
+        "src": "rule"
+      },
+      "summaryChecked": true,
+      "aiChecked": true,
+      "aiSummary": {
+        "lines": [
+          "주주총회에서 2021년 주식 보상 계획 수정안 승인",
+          "이사 4명 선임: Nikesh Arora, Aparna Bawa, Carl Eschenbach, Lorraine Twohill",
+          ""
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "droppedLines": 1,
+        "src": "ai"
+      }
+    },
+    {
+      "ticker": "VCTR",
+      "company": "Victory Capital Holdings, Inc.  (VCTR)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001193125-26-492711",
+      "link": "https://www.sec.gov/Archives/edgar/data/1570827/000119312526492711/vctr-20261210.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "AA",
+      "company": "Alcoa Corp  (AA)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001193125-26-492710",
+      "link": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526492710/d138605d8k.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "CRH",
+      "company": "CRH PUBLIC LTD CO  (CRH)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001193125-26-492693",
+      "link": "https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/d121621d8k.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 퇴임 1명",
+        "who": "Gillian L. Platt(이사) 퇴임",
+        "amount": "",
+        "date": "2026-12-09",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "SUNB",
+      "company": "Sunbelt Rentals Holdings, Inc.  (SUNB)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001193125-26-492526",
+      "link": "https://www.sec.gov/Archives/edgar/data/2083785/000119312526492526/d159028d8k.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 선임 1명",
+        "who": "Angus Cockburn(이사) 선임",
+        "amount": "",
+        "date": "2026-12-08",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "ELV",
+      "company": "Elevance Health, Inc.  (ELV)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001156039-26-000077",
+      "link": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000077/elv-20261209.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 퇴임 1명",
+        "who": "Ronald W. Penczek(CAO) 퇴임",
+        "amount": "",
+        "date": "2026-12-09",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "HPQ",
+      "company": "HP INC  (HPQ)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "5.03",
+          "label": "정관 변경"
+        },
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001140361-26-047696",
+      "link": "https://www.sec.gov/Archives/edgar/data/47217/000114036126047696/ef20087471_8k.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 선임 1명",
+        "who": "George Davis(이사) 선임",
+        "amount": "",
+        "date": "2026-12-10",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "C",
+      "company": "CITIGROUP INC  (C, C-PN, C-PR)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001104659-26-136290",
+      "link": "https://www.sec.gov/Archives/edgar/data/831001/000110465926136290/c-20261209x8k.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 선임 1명",
+        "who": "Charles Kaye(이사) 선임",
+        "amount": "",
+        "date": "2026-12-09",
+        "src": "rule"
+      },
+      "summaryChecked": true,
+      "aiChecked": true
+    },
+    {
+      "ticker": "RHP",
+      "company": "Ryman Hospitality Properties, Inc.  (RHP)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0001104659-26-136265",
+      "link": "https://www.sec.gov/Archives/edgar/data/1040829/000110465926136265/tm2631621d1_8k.htm",
+      "summary": {
+        "item": "8.01",
+        "what": "배당 결의 — 주당 $1.25",
+        "who": "",
+        "amount": "기준일 2025-12-31 · 지급일 2027-01-15",
+        "date": "2026-12-10",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "BWXT",
+      "company": "BWX Technologies, Inc.  (BWXT)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0001104659-26-136103",
+      "link": "https://www.sec.gov/Archives/edgar/data/1486957/000110465926136103/tm2631570d1_8k.htm",
+      "summary": {
+        "item": "7.01",
+        "what": "보도자료 제출(Reg FD)",
+        "who": "",
+        "amount": "",
+        "date": "2027-04-28",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "CRL",
+      "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.  (CRL)",
+      "items": [
+        {
+          "code": "1.01",
+          "label": "중요계약 체결"
+        },
+        {
+          "code": "2.03",
+          "label": "채무·부외부채 발생"
+        },
+        {
+          "code": "3.02",
+          "label": "주식 비등록 매각"
+        },
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0000950103-26-019111",
+      "link": "https://www.sec.gov/Archives/edgar/data/1100682/000095010326019111/dp258372_8k.htm",
+      "buybackMention": true,
+      "buybackChecked": true,
+      "summary": {
+        "item": "1.01",
+        "what": "중요 계약 체결 — Notes",
+        "who": "",
+        "amount": "$150,000,000",
+        "date": "2026-12-10",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "THG",
+      "company": "HANOVER INSURANCE GROUP, INC.  (THG)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0000944695-26-000028",
+      "link": "https://www.sec.gov/Archives/edgar/data/944695/000094469526000028/thg-20261210.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 선임 1명",
+        "who": "Richard W. Lavey(EVP) 선임",
+        "amount": "기본급 $1.1",
+        "date": "2026-12-10",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "SEIC",
+      "company": "SEI INVESTMENTS CO  (SEIC)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0000929638-26-004666",
+      "link": "https://www.sec.gov/Archives/edgar/data/350894/000092963826004666/a8k.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "COST",
+      "company": "COSTCO WHOLESALE CORP /NEW  (COST)",
+      "items": [
+        {
+          "code": "2.02",
+          "label": "실적 발표"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0000909832-26-000181",
+      "link": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm"
+    },
+    {
+      "ticker": "EIX",
+      "company": "EDISON INTERNATIONAL  (EIX)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0000827052-26-000079",
+      "link": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000079/eix-20261204x8k.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 사임 1명 · 퇴임 1명 · 선임 2명",
+        "who": "Pedro J. Pizarro(CEO·사장) 퇴임, Steven D. Powell(사장·CEO) 사임, Chonda Nwamu(EVP·법무총괄) 선임 외 1명",
+        "amount": "",
+        "date": "2026-12-10",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "PPG",
+      "company": "PPG INDUSTRIES INC  (PPG)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-10",
+      "accession": "0000079879-26-000345",
+      "link": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000345/ppg-20261210.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 퇴임 1명 · 선임 1명",
+        "who": "Molly S. Beerman(이사) 선임, Catherine R. Smith(이사) 퇴임",
+        "amount": "",
+        "date": "2026-12-10",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "ORI",
+      "company": "OLD REPUBLIC INTERNATIONAL CORP  (ORI)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0000074260-26-000110",
+      "link": "https://www.sec.gov/Archives/edgar/data/74260/000007426026000110/ori-20261210.htm",
+      "buybackMention": true,
+      "buybackChecked": true,
+      "summary": {
+        "item": "8.01",
+        "what": "배당 결의 — 주당 $1.50",
+        "who": "",
+        "amount": "기준일 2027-01-04 · 지급일 2027-01-18",
+        "date": "2026-12-10",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "MKC",
+      "company": "MCCORMICK & CO INC  (MKC, MKC-V)",
+      "items": [
+        {
+          "code": "5.04",
+          "label": "Item 5.04"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0000063754-26-000355",
+      "link": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000355/mkc-20261210.htm"
+    },
+    {
+      "ticker": "AXP",
+      "company": "AMERICAN EXPRESS CO  (AXP)",
+      "items": [
+        {
+          "code": "5.04",
+          "label": "Item 5.04"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-10",
+      "accession": "0000004962-26-000450",
+      "link": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000450/axp-20261209.htm"
+    },
     {
       "ticker": "TPG",
       "company": "TPG Inc.  (TPG, TPGXL)",
@@ -1138,6 +2044,43 @@
         "src": "rule"
       },
       "summaryChecked": true
+    },
+    {
+      "ticker": "CPB",
+      "company": "CAMPBELL'S Co  (CPB)",
+      "items": [
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-09",
+      "accession": "0000016732-26-000044",
+      "link": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000044/cpb-20261209.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "CPB",
+      "company": "CAMPBELL'S Co  (CPB)",
+      "items": [
+        {
+          "code": "2.02",
+          "label": "실적 발표"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-09",
+      "accession": "0000016732-26-000040",
+      "link": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/cpb-20261209.htm"
     },
     {
       "ticker": "CNM",
@@ -24136,3271 +25079,6 @@
       "fileDate": "2026-11-10",
       "accession": "0000701347-26-000081",
       "link": "https://www.sec.gov/Archives/edgar/data/701347/000070134726000081/cpf-20261110.htm"
-    },
-    {
-      "ticker": "SKYD",
-      "company": "Skydance Corp  (SKYD, SKYD-WT)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0002041610-26-000062",
-      "link": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000062/skyd-20261109.htm"
-    },
-    {
-      "ticker": "FERG",
-      "company": "Ferguson Enterprises Inc. /DE/  (FERG)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0002011641-26-000042",
-      "link": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000042/ferg-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true
-    },
-    {
-      "ticker": "WBTN",
-      "company": "WEBTOON Entertainment Inc.  (WBTN)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001997859-26-000098",
-      "link": "https://www.sec.gov/Archives/edgar/data/1997859/000199785926000098/wbtn-20261109.htm"
-    },
-    {
-      "ticker": "CRBG",
-      "company": "Corebridge Financial, Inc.  (CRBD, CRBG)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001889539-26-000162",
-      "link": "https://www.sec.gov/Archives/edgar/data/1889539/000188953926000162/crbg-20261109.htm",
-      "buybackMention": true,
-      "amountUsd": 110000000.0,
-      "kind": "buyback",
-      "buybackChecked": true,
-      "summary": {
-        "item": "1.01",
-        "what": "중요 계약 체결 — Share Repurchase Agreement",
-        "who": "상대방 Argon Holdco LLC",
-        "amount": "$34.09",
-        "date": "2026-11-06",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "DOUG",
-      "company": "Douglas Elliman Inc.  (DOUG)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001878897-26-000051",
-      "link": "https://www.sec.gov/Archives/edgar/data/1878897/000187889726000051/doug-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true
-    },
-    {
-      "ticker": "CEG",
-      "company": "Constellation Energy Corp  (CEG)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001868275-26-000116",
-      "link": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true,
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "LINE",
-      "company": "Lineage, Inc.  (LINE)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001868159-26-000050",
-      "link": "https://www.sec.gov/Archives/edgar/data/1868159/000186815926000050/line-20261109.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "DOLE",
-      "company": "Dole plc  (DOLE)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001857475-26-000091",
-      "link": "https://www.sec.gov/Archives/edgar/data/1857475/000185747526000091/dole-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true,
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "PIII",
-      "company": "P3 Health Partners Inc.  (PIII, PIIIW)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001832511-26-000045",
-      "link": "https://www.sec.gov/Archives/edgar/data/1832511/000183251126000045/piii-20261109.htm"
-    },
-    {
-      "ticker": "SOC",
-      "company": "Sable Offshore Corp.  (SOC)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001831481-26-000121",
-      "link": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000121/socc-20261109.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "KALA",
-      "company": "KALA BIO, Inc.  (KALA)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001829126-26-012118",
-      "link": "https://www.sec.gov/Archives/edgar/data/1479419/000182912626012118/kalabio_8k.htm"
-    },
-    {
-      "ticker": "FVN",
-      "company": "Future Vision II Acquisition Corp.  (FVN, FVNNR, FVNNU)",
-      "items": [
-        {
-          "code": "3.01",
-          "label": "상장폐지·규정 미준수"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001829126-26-012116",
-      "link": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626012116/futurevision2_8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "FSHP",
-      "company": "Flag Ship Acquisition Corp  (FSHP, FSHPR, FSHPU)",
-      "items": [
-        {
-          "code": "5.07",
-          "label": "주총 투표결과"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001829126-26-012106",
-      "link": "https://www.sec.gov/Archives/edgar/data/1850059/000182912626012106/flagshipacq_8k.htm",
-      "summary": {
-        "item": "5.07",
-        "what": "연례 주주총회 투표 결과",
-        "who": "",
-        "amount": "안건 3건 (안건별 표 수는 원문)",
-        "date": "2026-09-10",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "RKLB",
-      "company": "Rocket Lab Corp  (RKLB)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001819994-26-000073",
-      "link": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-20261109.htm"
-    },
-    {
-      "ticker": "CTEV",
-      "company": "Claritev Corp  (CTEV)",
-      "items": [
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001793229-26-000080",
-      "link": "https://www.sec.gov/Archives/edgar/data/1793229/000179322926000080/ctev-20261103.htm"
-    },
-    {
-      "ticker": "JBS",
-      "company": "JBS N.V.  (JBS)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001791942-26-000009",
-      "link": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000009/jbsay-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true
-    },
-    {
-      "ticker": "IMRX",
-      "company": "Immuneering Corp  (IMRX)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001790340-26-000099",
-      "link": "https://www.sec.gov/Archives/edgar/data/1790340/000179034026000099/imrx-20261109.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 선임 1명",
-        "who": "Grant C. Bogle(이사) 선임",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "KGS",
-      "company": "Kodiak Gas Services, Inc.  (KGS)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001767042-26-000076",
-      "link": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000076/kgs-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true
-    },
-    {
-      "ticker": "IMVT",
-      "company": "Immunovant, Inc.  (IMVT)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001764013-26-000121",
-      "link": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000121/imvt-20261109.htm"
-    },
-    {
-      "ticker": "BTGO",
-      "company": "BITGO HOLDINGS, INC.  (BTGO)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001740604-26-000068",
-      "link": "https://www.sec.gov/Archives/edgar/data/1740604/000174060426000068/btgo-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true
-    },
-    {
-      "ticker": "PRAX",
-      "company": "Praxis Precision Medicines, Inc.  (PRAX)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001689548-26-000086",
-      "link": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000086/prax-20261109.htm"
-    },
-    {
-      "ticker": "LTRX",
-      "company": "LANTRONIX INC  (LTRX)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001683168-26-008441",
-      "link": "https://www.sec.gov/Archives/edgar/data/1114925/000168316826008441/lantronix_8k-earnings.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "PAYS",
-      "company": "Paysign, Inc.  (PAYS)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001683168-26-008440",
-      "link": "https://www.sec.gov/Archives/edgar/data/1496443/000168316826008440/paysign_8k.htm"
-    },
-    {
-      "ticker": "TTD",
-      "company": "Trade Desk, Inc.  (TTD)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001671933-26-000115",
-      "link": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000115/ttd-20261109.htm",
-      "buybackMention": true,
-      "amountUsd": 731000000.0,
-      "kind": "buyback",
-      "buybackChecked": true,
-      "summary": {
-        "item": "8.01",
-        "what": "자사주 매입 프로그램",
-        "who": "",
-        "amount": "$731 million",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "CXDO",
-      "company": "Crexendo, Inc.  (CXDO)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001654954-26-009615",
-      "link": "https://www.sec.gov/Archives/edgar/data/1075736/000165495426009615/cxdo_8k.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "UPST",
-      "company": "Upstart Holdings, Inc.  (UPST)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001647639-26-000086",
-      "link": "https://www.sec.gov/Archives/edgar/data/1647639/000164763926000086/upst-20261103.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 사임 2명",
-        "who": "Natalia Mirgorodskaya(CAO) 사임, Andrea Blankmeyer(CFO) 사임",
-        "amount": "",
-        "date": "2026-11-03",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "SGRY",
-      "company": "Surgery Partners, Inc.  (SGRY)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001638833-26-000089",
-      "link": "https://www.sec.gov/Archives/edgar/data/1638833/000163883326000089/sgry-20261109.htm"
-    },
-    {
-      "ticker": "ROIV",
-      "company": "Roivant Sciences Ltd.  (ROIV)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001635088-26-000130",
-      "link": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000130/roiv-20261109.htm"
-    },
-    {
-      "ticker": "BKKT",
-      "company": "Bakkt, Inc.  (BKKT)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-072262",
-      "link": "https://www.sec.gov/Archives/edgar/data/1820302/000162828026072262/bakkt-20261109.htm"
-    },
-    {
-      "ticker": "OXY",
-      "company": "OCCIDENTAL PETROLEUM CORP /DE/  (OXY, OXY-WT)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-072193",
-      "link": "https://www.sec.gov/Archives/edgar/data/797468/000162828026072193/oxy-20261109.htm"
-    },
-    {
-      "ticker": "QMCO",
-      "company": "QUANTUM CORP /DE/  (QMCO)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-072188",
-      "link": "https://www.sec.gov/Archives/edgar/data/709283/000162828026072188/qtm-20261109.htm"
-    },
-    {
-      "ticker": "CWEN",
-      "company": "Clearway Energy, Inc.  (CWEN)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-072177",
-      "link": "https://www.sec.gov/Archives/edgar/data/1567683/000162828026072177/cwen-20261109.htm"
-    },
-    {
-      "ticker": "TTWO",
-      "company": "TAKE TWO INTERACTIVE SOFTWARE INC  (TTWO)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-072175",
-      "link": "https://www.sec.gov/Archives/edgar/data/946581/000162828026072175/ttwo-20261109.htm"
-    },
-    {
-      "ticker": "AMRC",
-      "company": "Ameresco, Inc.  (AMRC)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-072159",
-      "link": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072159/amrc-20261109.htm"
-    },
-    {
-      "ticker": "PAAI",
-      "company": "Paradium.AI, Inc.  (PAAI)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-072155",
-      "link": "https://www.sec.gov/Archives/edgar/data/894871/000162828026072155/aren-20261109.htm"
-    },
-    {
-      "ticker": "FSBC",
-      "company": "FIVE STAR BANCORP  (FSBC)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-071988",
-      "link": "https://www.sec.gov/Archives/edgar/data/1275168/000162828026071988/fsbc-20261104.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 선임 1명",
-        "who": "Christopher Myers(이사) 선임",
-        "amount": "",
-        "date": "2026-11-04",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "OPY",
-      "company": "OPPENHEIMER HOLDINGS INC  (OPY)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "2.03",
-          "label": "채무·부외부채 발생"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-071942",
-      "link": "https://www.sec.gov/Archives/edgar/data/791963/000162828026071942/opy-20261105.htm",
-      "summary": {
-        "item": "1.01",
-        "what": "중요 계약 체결",
-        "who": "상대방 RXR",
-        "amount": "$13.3 million",
-        "date": "2026-11-05",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "RBA",
-      "company": "RB GLOBAL INC.  (RBA)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-071893",
-      "link": "https://www.sec.gov/Archives/edgar/data/1046102/000162828026071893/rba-20261109.htm",
-      "summary": {
-        "item": "8.01",
-        "what": "배당 결의 — 주당 $0.33",
-        "who": "",
-        "amount": "기준일 2026-11-25 · 지급일 2026-12-17",
-        "date": "2026-11-06",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "GT",
-      "company": "GOODYEAR TIRE & RUBBER CO /OH/  (GT)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-071879",
-      "link": "https://www.sec.gov/Archives/edgar/data/42582/000162828026071879/gt-20261108.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 선임 2명",
-        "who": "Roger J. Wood 선임, Mark W. Stewart 선임",
-        "amount": "",
-        "date": "2026-11-08",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "AMG",
-      "company": "AFFILIATED MANAGERS GROUP, INC.  (AMG, MGR, MGRB, MGRD, MGRE)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-071872",
-      "link": "https://www.sec.gov/Archives/edgar/data/1004434/000162828026071872/amg-20261109.htm",
-      "summary": {
-        "item": "8.01",
-        "what": "배당 결의 — 주당 $0.01",
-        "who": "",
-        "amount": "지급일 2026-12-03",
-        "date": "2026-12-03",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "TGTX",
-      "company": "TG THERAPEUTICS, INC.  (TGTX)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-071870",
-      "link": "https://www.sec.gov/Archives/edgar/data/1001316/000162828026071870/tgtx-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true
-    },
-    {
-      "ticker": "QXO",
-      "company": "QXO, Inc.  (QXO, QXO-PB)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001628280-26-071846",
-      "link": "https://www.sec.gov/Archives/edgar/data/1236275/000162828026071846/qxo-20261109.htm"
-    },
-    {
-      "ticker": "ZIP",
-      "company": "ZIPRECRUITER, INC.  (ZIP)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001617553-26-000055",
-      "link": "https://www.sec.gov/Archives/edgar/data/1617553/000161755326000055/zip-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true,
-      "summary": {
-        "item": "7.01",
-        "what": "보도자료 제출(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "LIF",
-      "company": "Life360, Inc.  (LIF, LIFX)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001581760-26-000185",
-      "link": "https://www.sec.gov/Archives/edgar/data/1581760/000158176026000185/lifx-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true,
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "CNH",
-      "company": "CNH Industrial N.V.  (CNH)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001567094-26-000020",
-      "link": "https://www.sec.gov/Archives/edgar/data/1567094/000156709426000020/cnhi-20261109.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "NWSA",
-      "company": "NEWS CORP  (NWS, NWSA, NWSLL)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001564708-26-000256",
-      "link": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000256/nws-20261106.htm",
-      "buybackMention": true,
-      "amountUsd": 1000000000.0,
-      "kind": "buyback",
-      "buybackChecked": true,
-      "summary": {
-        "item": "8.01",
-        "what": "자사주 매입 프로그램",
-        "who": "",
-        "amount": "$1 billion",
-        "date": "",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "XGPU",
-      "company": "Reliance Global Group, Inc.  (EZRA)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "2.01",
-          "label": "자산 인수·처분"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001493152-26-050810",
-      "link": "https://www.sec.gov/Archives/edgar/data/1812727/000149315226050810/form8-k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "BMNR",
-      "company": "BITMINE IMMERSION TECHNOLOGIES, INC.  (BMNP, BMNR)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001493152-26-050647",
-      "link": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226050647/form8-k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "CDT",
-      "company": "CDT Equity Inc.  (CDT, CDTTW)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001493152-26-050631",
-      "link": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226050631/form8-k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "CEVA",
-      "company": "CEVA INC  (CEVA)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001437749-26-035705",
-      "link": "https://www.sec.gov/Archives/edgar/data/1173489/000143774926035705/ceva20261108c_8k.htm"
-    },
-    {
-      "ticker": "KKR",
-      "company": "KKR & Co. Inc.  (KKR, KKRS, KKRT, KKR-PD)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001404912-26-000030",
-      "link": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000030/kkr-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true
-    },
-    {
-      "ticker": "TNL",
-      "company": "Travel & Leisure Co.  (TNL)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001361658-26-000066",
-      "link": "https://www.sec.gov/Archives/edgar/data/1361658/000136165826000066/wyn-20261109.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "IBRX",
-      "company": "ImmunityBio, Inc.  (IBRX)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001326110-26-000097",
-      "link": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000097/ibrx-20261109.htm"
-    },
-    {
-      "ticker": "IBRX",
-      "company": "ImmunityBio, Inc.  (IBRX)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001326110-26-000091",
-      "link": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000091/ibrx-20261109.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "보도자료 제출(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "GAIN",
-      "company": "GLADSTONE INVESTMENT CORPORATION\\DE  (GAIN, GAING, GAINI, GAINZ)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001321741-26-000024",
-      "link": "https://www.sec.gov/Archives/edgar/data/1321741/000132174126000024/gain-20261109.htm"
-    },
-    {
-      "ticker": "GNW",
-      "company": "GENWORTH FINANCIAL INC  (GNW)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001276520-26-000049",
-      "link": "https://www.sec.gov/Archives/edgar/data/1276520/000127652026000049/gnw-20261106.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 사임 2명",
-        "who": "Darren W. Woodell(부사장·회계담당) 사임, Jerome T. Upton(EVP·CFO) 사임",
-        "amount": "",
-        "date": "2026-11-06",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "STI",
-      "company": "Solidion Technology Inc.  (STI)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117631",
-      "link": "https://www.sec.gov/Archives/edgar/data/1881551/000121390026117631/ea0311573-8k_solidion.htm",
-      "buybackMention": true,
-      "amountUsd": 1000000.0,
-      "kind": "buyback",
-      "buybackChecked": true
-    },
-    {
-      "ticker": "ISPC",
-      "company": "iSpecimen Inc.  (ISPC)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "3.02",
-          "label": "주식 비등록 매각"
-        },
-        {
-          "code": "5.03",
-          "label": "정관 변경"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117610",
-      "link": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026117610/ea0311416-8k_ispecimen.htm",
-      "summary": {
-        "item": "1.01",
-        "what": "중요 계약 체결 — Securities Purchase Agreement",
-        "who": "",
-        "amount": "$800 per share",
-        "date": "2026-11-06",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "JBS",
-      "company": "JBS N.V.  (JBS)",
-      "items": [
-        {
-          "code": "3.02",
-          "label": "주식 비등록 매각"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117580",
-      "link": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026117580/ea0311486-8k_jbs.htm",
-      "summary": {
-        "item": "3.02",
-        "what": "미등록 증권 발행(사모)",
-        "who": "",
-        "amount": "",
-        "date": "",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "RILY",
-      "company": "BRC Group Holdings, Inc.  (RILY, RILYG, RILYL, RILYP, RILYT, RILYZ)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117572",
-      "link": "https://www.sec.gov/Archives/edgar/data/1464790/000121390026117572/ea0311014-8ka1_brcgroup.htm",
-      "summary": {
-        "item": "1.01",
-        "what": "중요 계약 체결",
-        "who": "상대방 Oaktree",
-        "amount": "$62,250,000",
-        "date": "2026-11-03",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "KCHV",
-      "company": "Kochav Defense Acquisition Corp.  (KCHV, KCHVR, KCHVU)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117540",
-      "link": "https://www.sec.gov/Archives/edgar/data/2053799/000121390026117540/ea031153301-8k_kochav.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "LPAA",
-      "company": "Launch One Acquisition Corp.  (LPAA, LPAAU, LPAAW)",
-      "items": [
-        {
-          "code": "3.01",
-          "label": "상장폐지·규정 미준수"
-        },
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117530",
-      "link": "https://www.sec.gov/Archives/edgar/data/2015502/000121390026117530/ea0311491-8k_launch.htm",
-      "summary": {
-        "item": "3.01",
-        "what": "상장 관련 — 상장 유지 요건 관련 통지",
-        "who": "거래소 Nasdaq",
-        "amount": "",
-        "date": "2026-12-06",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "VAI",
-      "company": "Valor Energy Inc  (VAI)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117528",
-      "link": "https://www.sec.gov/Archives/edgar/data/1711012/000121390026117528/ea0311302-8k_valor.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "RIBB",
-      "company": "Ribbon Acquisition Corp.  (RIBB, RIBBR, RIBBU)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117482",
-      "link": "https://www.sec.gov/Archives/edgar/data/2035016/000121390026117482/ea0311275-8k_ribbon.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "IPFX",
-      "company": "Inflection Point Acquisition Corp. VI  (IPFX, IPFXU, IPFXW)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117271",
-      "link": "https://www.sec.gov/Archives/edgar/data/2102041/000121390026117271/ea0311290-8k425_inflect6.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "JSPR",
-      "company": "Jasper Therapeutics, Inc.  (JSPR)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117230",
-      "link": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026117230/ea0311433-8k_jasper.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "ONCO",
-      "company": "Onconetix, Inc.  (ONCO)",
-      "items": [
-        {
-          "code": "5.03",
-          "label": "정관 변경"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117223",
-      "link": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026117223/ea0311328-8k_onconetix.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "CRMD",
-      "company": "CorMedix Inc.  (CRMD)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "2.03",
-          "label": "채무·부외부채 발생"
-        },
-        {
-          "code": "3.02",
-          "label": "주식 비등록 매각"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117213",
-      "link": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026117213/ea0311423-8k_cormedix.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "FACT",
-      "company": "FACT II Acquisition Corp.  (FACT, FACTU, FACTW)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001213900-26-117193",
-      "link": "https://www.sec.gov/Archives/edgar/data/2028935/000121390026117193/ea0311432-8k_fact2acq.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "SGI",
-      "company": "SOMNIGROUP INTERNATIONAL INC.  (SGI)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001206264-26-000132",
-      "link": "https://www.sec.gov/Archives/edgar/data/1206264/000120626426000132/sgi-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true,
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "SGI",
-      "company": "SOMNIGROUP INTERNATIONAL INC.  (SGI)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001206264-26-000129",
-      "link": "https://www.sec.gov/Archives/edgar/data/1206264/000120626426000129/sgi-20261109.htm",
-      "summary": {
-        "item": "8.01",
-        "what": "배당 결의 — 주당 $0.17",
-        "who": "",
-        "amount": "기준일 2026-11-23 · 지급일 2026-12-07",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "RANI",
-      "company": "Rani Therapeutics Holdings, Inc.  (RANI)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453804",
-      "link": "https://www.sec.gov/Archives/edgar/data/1856725/000119312526453804/rani-20261109.htm"
-    },
-    {
-      "ticker": "GTEN",
-      "company": "Gores Holdings X, Inc. / CI  (GTEN, GTENU, GTENW)",
-      "items": [
-        {
-          "code": "4.02",
-          "label": "과거 재무제표 신뢰불가"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453778",
-      "link": "https://www.sec.gov/Archives/edgar/data/1986817/000119312526453778/ck0001986817-20261109.htm",
-      "summary": {
-        "item": "4.02",
-        "what": "과거 재무제표 신뢰 불가(재작성 예정)",
-        "who": "감사위원회 결정",
-        "amount": "대상 기간 2025-09-30, 2026-09-30, 2025-12-31",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "ASTS",
-      "company": "AST SpaceMobile, Inc.  (ASTS)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453758",
-      "link": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453758/asts-20261109.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "AWI",
-      "company": "ARMSTRONG WORLD INDUSTRIES INC  (AWI)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453697",
-      "link": "https://www.sec.gov/Archives/edgar/data/7431/000119312526453697/awi-20261109.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "TRVI",
-      "company": "Trevi Therapeutics, Inc.  (TRVI)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453670",
-      "link": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526453670/trvi-20261109.htm"
-    },
-    {
-      "ticker": "PSA",
-      "company": "Public Storage  (PSA, PSA-PF, PSA-PG, PSA-PH, PSA-PI, PSA-PJ, PSA-PK, PSA-PL, PSA-PM, PSA-PN, PSA-PO, PSA-PP, PSA-PU)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453645",
-      "link": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526453645/d139771d8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "SYK",
-      "company": "STRYKER CORP  (SYK)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453635",
-      "link": "https://www.sec.gov/Archives/edgar/data/310764/000119312526453635/d101928d8k.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 선임 1명",
-        "who": "James E. Davis(이사) 선임",
-        "amount": "",
-        "date": "2026-11-03",
-        "src": "rule"
-      },
-      "summaryChecked": true,
-      "aiChecked": true,
-      "aiSummary": {
-        "lines": [
-          "이사회 이사 정원을 11명에서 12명으로 늘렸다.",
-          "제임스 E. 데이비스를 이사로 선임했다.",
-          "2027년 1월 1일에 효력이 발생한다."
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "droppedLines": 0,
-        "src": "ai"
-      }
-    },
-    {
-      "ticker": "TXN",
-      "company": "TEXAS INSTRUMENTS INC  (TXN)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453606",
-      "link": "https://www.sec.gov/Archives/edgar/data/97476/000119312526453606/d180182d8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "NI",
-      "company": "NISOURCE INC.  (NI)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453603",
-      "link": "https://www.sec.gov/Archives/edgar/data/1111711/000119312526453603/d166935d8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "DFTX",
-      "company": "Definium Therapeutics, Inc.  (DFTX)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453595",
-      "link": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526453595/dftx-20261109.htm"
-    },
-    {
-      "ticker": "ONTO",
-      "company": "ONTO INNOVATION INC.  (ONTO)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453582",
-      "link": "https://www.sec.gov/Archives/edgar/data/704532/000119312526453582/onto-20261109.htm"
-    },
-    {
-      "ticker": "ZETA",
-      "company": "Zeta Global Holdings Corp.  (ZETA)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453558",
-      "link": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526453558/zeta-20261109.htm"
-    },
-    {
-      "ticker": "IMNM",
-      "company": "Immunome Inc.  (IMNM)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453556",
-      "link": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526453556/imnm-20261109.htm"
-    },
-    {
-      "ticker": "CRH",
-      "company": "CRH PUBLIC LTD CO  (CRH)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-453333",
-      "link": "https://www.sec.gov/Archives/edgar/data/849395/000119312526453333/d191853d8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "RPM",
-      "company": "RPM INTERNATIONAL INC/DE/  (RPM)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452970",
-      "link": "https://www.sec.gov/Archives/edgar/data/110621/000119312526452970/d152872d8k.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "FOXA",
-      "company": "Fox Corp  (FOX, FOXA)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452778",
-      "link": "https://www.sec.gov/Archives/edgar/data/1754301/000119312526452778/d85827d8ka.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "WMG",
-      "company": "Warner Music Group Corp.  (WMG)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452761",
-      "link": "https://www.sec.gov/Archives/edgar/data/1319161/000119312526452761/d165010d8k.htm",
-      "summary": {
-        "item": "8.01",
-        "what": "배당 결의 — 주당 $0.20",
-        "who": "",
-        "amount": "지급일 2026-12-01",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "SSNC",
-      "company": "SS&C Technologies Holdings Inc  (SSNC)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "2.03",
-          "label": "채무·부외부채 발생"
-        },
-        {
-          "code": "3.02",
-          "label": "주식 비등록 매각"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452749",
-      "link": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526452749/ssnc-20261104.htm",
-      "buybackMention": true,
-      "buybackChecked": true,
-      "summary": {
-        "item": "1.01",
-        "what": "중요 계약 체결 — Notes",
-        "who": "",
-        "amount": "$150,000,000",
-        "date": "2026-11-06",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "MREO",
-      "company": "Mereo BioPharma Group plc  (MREO)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452716",
-      "link": "https://www.sec.gov/Archives/edgar/data/1719714/000119312526452716/mreo-20261109.htm"
-    },
-    {
-      "ticker": "WHWK",
-      "company": "Whitehawk Therapeutics, Inc.  (WHWK)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452704",
-      "link": "https://www.sec.gov/Archives/edgar/data/1422142/000119312526452704/whwk-20261109.htm"
-    },
-    {
-      "ticker": "CNH",
-      "company": "CNH Industrial N.V.  (CNH)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452698",
-      "link": "https://www.sec.gov/Archives/edgar/data/1567094/000119312526452698/d127826d8k.htm",
-      "summary": {
-        "item": "1.01",
-        "what": "중요 계약 체결 — Transaction Agreement",
-        "who": "상대방 Kobelco Construction Machinery Co.",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "OFIX",
-      "company": "Orthofix Medical Inc.  (OFIX)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452696",
-      "link": "https://www.sec.gov/Archives/edgar/data/884624/000119312526452696/ofix-20261109.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-12-31",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "MSTR",
-      "company": "Strategy Inc  (MSTR, STRC, STRD, STRF, STRK)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452693",
-      "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526452693/mstr-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true,
-      "summaryChecked": true
-    },
-    {
-      "ticker": "BPOP",
-      "company": "POPULAR, INC.  (BPOP, BPOPM, BPOPO)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452671",
-      "link": "https://www.sec.gov/Archives/edgar/data/763901/000119312526452671/d186694d8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "INO",
-      "company": "INOVIO PHARMACEUTICALS, INC.  (INO)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452658",
-      "link": "https://www.sec.gov/Archives/edgar/data/1055726/000119312526452658/d192373d8k.htm",
-      "summary": {
-        "item": "1.01",
-        "what": "중요 계약 체결 — Underwriting Agreement",
-        "who": "상대방 Jefferies LLC",
-        "amount": "$1.05",
-        "date": "2026-11-05",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "AKAM",
-      "company": "AKAMAI TECHNOLOGIES INC  (AKAM)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "2.03",
-          "label": "채무·부외부채 발생"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452631",
-      "link": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526452631/d137487d8k.htm",
-      "summary": {
-        "item": "1.01",
-        "what": "중요 계약 체결 — Amendment",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-05",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "SBAC",
-      "company": "SBA COMMUNICATIONS CORP  (SBAC)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "2.03",
-          "label": "채무·부외부채 발생"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001193125-26-452559",
-      "link": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526452559/d165122d8k.htm",
-      "summary": {
-        "item": "1.01",
-        "what": "중요 계약 체결 — Term Loan Credit Agreement",
-        "who": "",
-        "amount": "$2.0 billion",
-        "date": "2026-11-06",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "SCQC",
-      "company": "SPACCircle Acquisition Corp.  (SCQC, SCQCU)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001185185-26-005247",
-      "link": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526005247/spac8k110626.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "LSTA",
-      "company": "LISATA THERAPEUTICS, INC.  (LSTA)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        },
-        {
-          "code": "5.07",
-          "label": "주총 투표결과"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001140361-26-042818",
-      "link": "https://www.sec.gov/Archives/edgar/data/320017/000114036126042818/ef20085190_8k.htm",
-      "summary": {
-        "item": "5.07",
-        "what": "연례 주주총회 투표 결과",
-        "who": "",
-        "amount": "안건 8건 (안건별 표 수는 원문)",
-        "date": "2026-12-31",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "AAPL",
-      "company": "Apple Inc.  (AAPL)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001140361-26-042798",
-      "link": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "VST",
-      "company": "Vistra Corp.  (VST)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001140361-26-042795",
-      "link": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042795/ef20085053_8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "LINC",
-      "company": "LINCOLN EDUCATIONAL SERVICES CORP  (LINC)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001140361-26-042792",
-      "link": "https://www.sec.gov/Archives/edgar/data/1286613/000114036126042792/ef20085242_8k.htm",
-      "buybackMention": true,
-      "buybackChecked": true
-    },
-    {
-      "ticker": "GCBC",
-      "company": "GREENE BANCORP, INC.  (GCBC)",
-      "items": [
-        {
-          "code": "5.03",
-          "label": "정관 변경"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001140361-26-042702",
-      "link": "https://www.sec.gov/Archives/edgar/data/1070524/000114036126042702/ef20085120_8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "FTAI",
-      "company": "FTAI Aviation Ltd.  (FTAI, FTAIM)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001140361-26-042548",
-      "link": "https://www.sec.gov/Archives/edgar/data/1590364/000114036126042548/ef20085046_8k.htm",
-      "buybackMention": true,
-      "amountUsd": 500000000.0,
-      "kind": "buyback",
-      "buybackChecked": true,
-      "summary": {
-        "item": "1.01",
-        "what": "중요 계약 체결 — Notes",
-        "who": "",
-        "amount": "$1.0 billion",
-        "date": "2026-11-06",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "QLYS",
-      "company": "QUALYS, INC.  (QLYS)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001107843-26-000043",
-      "link": "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000043/qlys-20261109.htm"
-    },
-    {
-      "ticker": "VGZ",
-      "company": "VISTA GOLD CORP  (VGZ)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124592",
-      "link": "https://www.sec.gov/Archives/edgar/data/783324/000110465926124592/tm2629390d1_8k.htm"
-    },
-    {
-      "ticker": "DV",
-      "company": "DoubleVerify Holdings, Inc.  (DV)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124574",
-      "link": "https://www.sec.gov/Archives/edgar/data/1819928/000110465926124574/tm2629362d1_8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "VSTS",
-      "company": "Vestis Corp  (VSTS)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124534",
-      "link": "https://www.sec.gov/Archives/edgar/data/1967649/000110465926124534/tm2629244d1_8k.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 사임 2명",
-        "who": "John Laveck(부사장·CAO) 사임, Russell T. Tiejema(EVP·CFO) 사임",
-        "amount": "",
-        "date": "2026-11-04",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "EQIX",
-      "company": "EQUINIX INC  (EQIX)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124509",
-      "link": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926124509/tm2628000d9_8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "FDX",
-      "company": "FEDEX CORP  (FDX)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124508",
-      "link": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926124508/tm2629226d1_8k.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 선임 1명",
-        "who": "Katherine M. Boyle(이사) 선임",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "DIT",
-      "company": "AMCON DISTRIBUTING CO  (DIT)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124504",
-      "link": "https://www.sec.gov/Archives/edgar/data/928465/000110465926124504/tm2626093d4_8k.htm"
-    },
-    {
-      "ticker": "SENS",
-      "company": "Senseonics Holdings, Inc.  (SENS)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124500",
-      "link": "https://www.sec.gov/Archives/edgar/data/1616543/000110465926124500/sens-20261109x8k.htm"
-    },
-    {
-      "ticker": "SGRY",
-      "company": "Surgery Partners, Inc.  (SGRY)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124236",
-      "link": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926124236/tm2629312d1_8k.htm",
-      "summary": {
-        "item": "1.01",
-        "what": "중요 계약 체결 — Amendment",
-        "who": "상대방 Spyglass Topco, LLC",
-        "amount": "$8.25 million",
-        "date": "2026-11-08",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "SIRI",
-      "company": "SIRIUS XM HOLDINGS INC.  (SIRI)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124177",
-      "link": "https://www.sec.gov/Archives/edgar/data/908937/000110465926124177/tm2629270d1_8k.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 사임 2명",
-        "who": "Jennifer C. Witz(CEO) 사임, Anjali Sud(CEO) 사임",
-        "amount": "기본급 $2,600,000",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "PLCE",
-      "company": "Childrens Place, Inc.  (PLCE)",
-      "items": [
-        {
-          "code": "1.01",
-          "label": "중요계약 체결"
-        },
-        {
-          "code": "1.03",
-          "label": "파산/법정관리"
-        },
-        {
-          "code": "2.04",
-          "label": "채무 조기상환 사유"
-        },
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124175",
-      "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/tm2629319d1_8k.htm",
-      "summary": {
-        "item": "1.03",
-        "what": "파산·회생 절차 신청 — Chapter 11",
-        "who": "법원 District of New Jersey",
-        "amount": "",
-        "date": "2026-11-08",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "OCUL",
-      "company": "OCULAR THERAPEUTIX, INC  (OCUL)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124159",
-      "link": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926124159/tm2629303d1_8k.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 사임 1명 · 선임 1명",
-        "who": "Riad Sherif(이사) 선임, Seung Suh Hong 사임",
-        "amount": "",
-        "date": "2026-11-06",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "OCUL",
-      "company": "OCULAR THERAPEUTIX, INC  (OCUL)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124151",
-      "link": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926124151/tm2629079d2_8k.htm"
-    },
-    {
-      "ticker": "NRG",
-      "company": "NRG ENERGY, INC.  (NRG)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124147",
-      "link": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926124147/tm2629302d1_8k.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "DVLT",
-      "company": "Datavault AI Inc.  (DVLT)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001104659-26-124046",
-      "link": "https://www.sec.gov/Archives/edgar/data/1682149/000110465926124046/tm2629197d1_8k.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 선임 4명",
-        "who": "Brett Moyer(CFO) 선임, Stanley Mbugua(CAO) 선임, Teresa Gallo(COO) 선임 외 1명",
-        "amount": "",
-        "date": "2026-11-06",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "NTIP",
-      "company": "NETWORK-1 TECHNOLOGIES, INC.  (NTIP)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001072613-26-000859",
-      "link": "https://www.sec.gov/Archives/edgar/data/1065078/000107261326000859/form8k.htm",
-      "buybackMention": true,
-      "buybackChecked": true
-    },
-    {
-      "ticker": "AMT",
-      "company": "AMERICAN TOWER CORP /MA/  (AMT)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0001053507-26-000163",
-      "link": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000163/amt-20261109.htm",
-      "summary": {
-        "item": "8.01",
-        "what": "증권 공모 가격 결정",
-        "who": "",
-        "amount": "$450.0 million",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "NRG",
-      "company": "NRG ENERGY, INC.  (NRG)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0001013871-26-000022",
-      "link": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrg-20261109.htm",
-      "buybackMention": true,
-      "buybackChecked": true
-    },
-    {
-      "ticker": "QXO",
-      "company": "QXO, Inc.  (QXO, QXO-PB)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0000950142-26-002986",
-      "link": "https://www.sec.gov/Archives/edgar/data/1236275/000095014226002986/eh260853599_8k.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "CRL",
-      "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.  (CRL)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0000950103-26-017127",
-      "link": "https://www.sec.gov/Archives/edgar/data/1100682/000095010326017127/dp256497_8k.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "보도자료 제출(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "CASH",
-      "company": "PATHWARD FINANCIAL, INC.  (CASH)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0000907471-26-000046",
-      "link": "https://www.sec.gov/Archives/edgar/data/907471/000090747126000046/cash-20261103.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 사임 1명",
-        "who": "Anthony Sharett(사장) 사임",
-        "amount": "",
-        "date": "2026-11-03",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "SANM",
-      "company": "SANMINA CORP  (SANM)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0000897723-26-000044",
-      "link": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000044/sanm-20261027.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "SM",
-      "company": "SM Energy Co  (SM)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0000893538-26-000149",
-      "link": "https://www.sec.gov/Archives/edgar/data/893538/000089353826000149/sm-20261109.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 선임 1명",
-        "who": "George Green(SVP) 선임",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "NHI",
-      "company": "NATIONAL HEALTH INVESTORS INC  (NHI)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0000877860-26-000226",
-      "link": "https://www.sec.gov/Archives/edgar/data/877860/000087786026000226/nhi-20261109.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "NHI",
-      "company": "NATIONAL HEALTH INVESTORS INC  (NHI)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0000877860-26-000223",
-      "link": "https://www.sec.gov/Archives/edgar/data/877860/000087786026000223/nhi-20261109.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "NHI",
-      "company": "NATIONAL HEALTH INVESTORS INC  (NHI)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0000877860-26-000222",
-      "link": "https://www.sec.gov/Archives/edgar/data/877860/000087786026000222/nhi-20261109.htm"
-    },
-    {
-      "ticker": "AAON",
-      "company": "AAON, INC.  (AAON)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "4.02",
-          "label": "과거 재무제표 신뢰불가"
-        },
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0000824142-26-000083",
-      "link": "https://www.sec.gov/Archives/edgar/data/824142/000082414226000083/aaon-20261109.htm",
-      "summary": {
-        "item": "4.02",
-        "what": "과거 재무제표 신뢰 불가(재작성 예정)",
-        "who": "감사위원회 결정",
-        "amount": "대상 기간 2026-03-31, 2026-06-30, 2026-09-30",
-        "date": "2026-11-03",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "UNH",
-      "company": "UNITEDHEALTH GROUP INC  (UNH)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0000731766-26-000274",
-      "link": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000274/unh-20261103.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 선임 1명",
-        "who": "Madeline Bell 선임",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true,
-      "aiChecked": true,
-      "aiSummary": {
-        "lines": [
-          "마들린 벨이 독립 이사로 임명됨",
-          "마들린 벨, 유나이티드헬스 그룹 이사",
-          ""
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "droppedLines": 1,
-        "src": "ai"
-      }
-    },
-    {
-      "ticker": "NKE",
-      "company": "NIKE, Inc.  (NKE)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0000320187-26-000197",
-      "link": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000197/nke-20261104.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 선임 1명",
-        "who": "Dan McKenzie(부사장) 선임",
-        "amount": "기본급 $500,000",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "TLS",
-      "company": "TELOS CORP  (TLS)",
-      "items": [
-        {
-          "code": "2.02",
-          "label": "실적 발표"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0000320121-26-000041",
-      "link": "https://www.sec.gov/Archives/edgar/data/320121/000032012126000041/tls-20261109.htm"
-    },
-    {
-      "ticker": "MLI",
-      "company": "MUELLER INDUSTRIES INC  (MLI)",
-      "items": [
-        {
-          "code": "5.02",
-          "label": "임원·이사 변동"
-        },
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": true,
-      "fileDate": "2026-11-09",
-      "accession": "0000089439-26-000044",
-      "link": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000044/mli-20261106.htm",
-      "summary": {
-        "item": "5.02",
-        "what": "임원·이사 변동 — 선임 1명",
-        "who": "Devin K. Denner(이사) 선임",
-        "amount": "",
-        "date": "2026-11-06",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "HUM",
-      "company": "HUMANA INC  (HUM)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0000049071-26-000068",
-      "link": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000068/hum-20261109.htm",
-      "summaryChecked": true
-    },
-    {
-      "ticker": "GPC",
-      "company": "GENUINE PARTS CO  (GPC)",
-      "items": [
-        {
-          "code": "8.01",
-          "label": "기타 주요 이벤트"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0000040987-26-000043",
-      "link": "https://www.sec.gov/Archives/edgar/data/40987/000004098726000043/gpc-20261109.htm",
-      "summary": {
-        "item": "8.01",
-        "what": "배당 결의 — 주당 $1.0625",
-        "who": "",
-        "amount": "기준일 2026-12-04 · 지급일 2027-01-05",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
-    },
-    {
-      "ticker": "CINF",
-      "company": "CINCINNATI FINANCIAL CORP  (CINF)",
-      "items": [
-        {
-          "code": "7.01",
-          "label": "Reg FD 공시"
-        },
-        {
-          "code": "9.01",
-          "label": "재무제표·첨부"
-        }
-      ],
-      "hot": false,
-      "fileDate": "2026-11-09",
-      "accession": "0000020286-26-000062",
-      "link": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000062/cinf-20261109.htm",
-      "summary": {
-        "item": "7.01",
-        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
-        "who": "",
-        "amount": "",
-        "date": "2026-11-09",
-        "src": "rule"
-      },
-      "summaryChecked": true
     }
   ]
 }

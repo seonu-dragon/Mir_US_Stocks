@@ -1,7 +1,7 @@
 {
-  "updatedAtKst": "2026-12-11 16:26 KST",
+  "updatedAtKst": "2026-12-12 16:20 KST",
   "baseDate": "2026-12-11",
-  "count": 463,
+  "count": 464,
   "sources": {
     "kind": "KRX KIND 시장경보·투자유의 (kind.krx.co.kr)",
     "limits": "네이버 금융 m.stock 등락률 목록 (상한·하한 표시)",
@@ -11,7 +11,7 @@
   "sections": {
     "caution": {
       "asOf": "2026-12-11",
-      "status": "ok",
+      "status": "carried",
       "rows": [
         {
           "ticker": "446440",
@@ -169,7 +169,7 @@
     },
     "warning": {
       "asOf": "2026-12-11",
-      "status": "ok",
+      "status": "carried",
       "rows": [
         {
           "ticker": "263860",
@@ -431,7 +431,7 @@
     },
     "risk": {
       "asOf": "2026-12-11",
-      "status": "ok",
+      "status": "carried",
       "rows": [
         {
           "ticker": "208640",
@@ -445,7 +445,7 @@
     },
     "halt": {
       "asOf": "2026-12-11",
-      "status": "ok",
+      "status": "carried",
       "rows": [
         {
           "ticker": "265690",
@@ -1195,7 +1195,7 @@
     },
     "admin": {
       "asOf": "2026-12-11",
-      "status": "ok",
+      "status": "carried",
       "rows": [
         {
           "ticker": "023150",
@@ -2618,6 +2618,13 @@
       "status": "ok",
       "rows": [
         {
+          "ticker": "468670",
+          "company": "브릴스",
+          "market": "kosdaq",
+          "price": 16790.0,
+          "changePct": 29.95
+        },
+        {
           "ticker": "420610",
           "company": "인텔리빅스",
           "market": "kosdaq",
@@ -2630,13 +2637,6 @@
           "market": "kosdaq",
           "price": 3250.0,
           "changePct": 30.0
-        },
-        {
-          "ticker": "00499K",
-          "company": "롯데지주우",
-          "market": "",
-          "price": 32650.0,
-          "changePct": 29.82
         }
       ]
     },
@@ -2648,7 +2648,7 @@
     "newHigh": {
       "asOf": "2026-12-11",
       "status": "ok",
-      "covered": 2465,
+      "covered": 2464,
       "rows": [
         {
           "ticker": "089590",
@@ -2687,7 +2687,7 @@
           "company": "나우IB",
           "market": "kosdaq",
           "price": 3885.0,
-          "changePct": -4.8,
+          "changePct": 280.9,
           "level": 4322.0
         },
         {
@@ -2711,7 +2711,7 @@
     "newLow": {
       "asOf": "2026-12-11",
       "status": "ok",
-      "covered": 2465,
+      "covered": 2464,
       "rows": [
         {
           "ticker": "241560",
@@ -2792,6 +2792,14 @@
           "price": 1008.0,
           "changePct": -3.9,
           "level": 1007.0
+        },
+        {
+          "ticker": "334970",
+          "company": "프레스티지바이오로직스",
+          "market": "kosdaq",
+          "price": 1036.0,
+          "changePct": 0.0,
+          "level": 991.0
         },
         {
           "ticker": "322510",
@@ -2998,7 +3006,7 @@
     "valueSurge": {
       "asOf": "2026-12-11",
       "status": "ok",
-      "covered": 2465,
+      "covered": 2464,
       "rows": [
         {
           "ticker": "089850",
@@ -3036,9 +3044,9 @@
           "market": "kosdaq",
           "price": 4655.0,
           "changePct": -29.9,
-          "valueEok": 193.8,
+          "valueEok": 209.2,
           "avgValueEok": 5.8,
-          "ratio": 33.4
+          "ratio": 36.0
         },
         {
           "ticker": "289220",
@@ -3051,24 +3059,24 @@
           "ratio": 30.1
         },
         {
-          "ticker": "060250",
-          "company": "NHN KCP",
-          "market": "kosdaq",
-          "price": 15200.0,
-          "changePct": 11.3,
-          "valueEok": 714.2,
-          "avgValueEok": 32.9,
-          "ratio": 21.7
-        },
-        {
           "ticker": "126640",
           "company": "화신정공",
           "market": "kosdaq",
           "price": 3635.0,
           "changePct": 19.6,
-          "valueEok": 789.8,
+          "valueEok": 830.7,
           "avgValueEok": 36.5,
-          "ratio": 21.6
+          "ratio": 22.7
+        },
+        {
+          "ticker": "060250",
+          "company": "NHN KCP",
+          "market": "kosdaq",
+          "price": 15200.0,
+          "changePct": 11.3,
+          "valueEok": 730.9,
+          "avgValueEok": 32.9,
+          "ratio": 22.2
         },
         {
           "ticker": "290720",
@@ -3081,24 +3089,14 @@
           "ratio": 21.5
         },
         {
-          "ticker": "020560",
-          "company": "아시아나항공",
-          "market": "kospi",
-          "price": 8550.0,
-          "changePct": -1.0,
-          "valueEok": 187.9,
-          "avgValueEok": 9.8,
-          "ratio": 19.1
-        },
-        {
           "ticker": "058730",
           "company": "다스코",
           "market": "kospi",
           "price": 2925.0,
           "changePct": 6.8,
-          "valueEok": 215.4,
+          "valueEok": 222.3,
           "avgValueEok": 11.7,
-          "ratio": 18.4
+          "ratio": 19.0
         },
         {
           "ticker": "304100",
@@ -3116,9 +3114,19 @@
           "market": "kospi",
           "price": 6860.0,
           "changePct": 1.3,
-          "valueEok": 153.4,
+          "valueEok": 158.6,
           "avgValueEok": 11.3,
-          "ratio": 13.6
+          "ratio": 14.0
+        },
+        {
+          "ticker": "020560",
+          "company": "아시아나항공",
+          "market": "kospi",
+          "price": 8550.0,
+          "changePct": -1.0,
+          "valueEok": 127.6,
+          "avgValueEok": 9.8,
+          "ratio": 13.0
         },
         {
           "ticker": "322510",
@@ -3136,9 +3144,9 @@
           "market": "kosdaq",
           "price": 84400.0,
           "changePct": 19.2,
-          "valueEok": 1326.6,
+          "valueEok": 1364.6,
           "avgValueEok": 117.0,
-          "ratio": 11.3
+          "ratio": 11.7
         },
         {
           "ticker": "199430",
@@ -3166,9 +3174,9 @@
           "market": "kosdaq",
           "price": 16620.0,
           "changePct": 28.6,
-          "valueEok": 694.4,
+          "valueEok": 737.5,
           "avgValueEok": 75.7,
-          "ratio": 9.2
+          "ratio": 9.7
         },
         {
           "ticker": "438700",
@@ -3176,9 +3184,9 @@
           "market": "kosdaq",
           "price": 1588.0,
           "changePct": -2.3,
-          "valueEok": 83.9,
+          "valueEok": 85.4,
           "avgValueEok": 9.1,
-          "ratio": 9.2
+          "ratio": 9.4
         },
         {
           "ticker": "160190",
@@ -3186,9 +3194,9 @@
           "market": "kosdaq",
           "price": 30300.0,
           "changePct": 19.8,
-          "valueEok": 527.8,
+          "valueEok": 552.8,
           "avgValueEok": 62.6,
-          "ratio": 8.4
+          "ratio": 8.8
         },
         {
           "ticker": "212560",
@@ -3211,6 +3219,16 @@
           "ratio": 8.0
         },
         {
+          "ticker": "402030",
+          "company": "코난테크놀로지",
+          "market": "kosdaq",
+          "price": 15270.0,
+          "changePct": -2.4,
+          "valueEok": 95.3,
+          "avgValueEok": 12.2,
+          "ratio": 7.8
+        },
+        {
           "ticker": "009900",
           "company": "명신산업",
           "market": "kospi",
@@ -3221,6 +3239,16 @@
           "ratio": 7.2
         },
         {
+          "ticker": "403850",
+          "company": "더핑크퐁컴퍼니",
+          "market": "kosdaq",
+          "price": 13170.0,
+          "changePct": 0.9,
+          "valueEok": 64.5,
+          "avgValueEok": 9.0,
+          "ratio": 7.1
+        },
+        {
           "ticker": "348340",
           "company": "뉴로메카",
           "market": "kosdaq",
@@ -3229,26 +3257,6 @@
           "valueEok": 419.7,
           "avgValueEok": 60.1,
           "ratio": 7.0
-        },
-        {
-          "ticker": "403850",
-          "company": "더핑크퐁컴퍼니",
-          "market": "kosdaq",
-          "price": 13170.0,
-          "changePct": 0.9,
-          "valueEok": 62.0,
-          "avgValueEok": 9.0,
-          "ratio": 6.9
-        },
-        {
-          "ticker": "402030",
-          "company": "코난테크놀로지",
-          "market": "kosdaq",
-          "price": 15270.0,
-          "changePct": -2.4,
-          "valueEok": 82.8,
-          "avgValueEok": 12.2,
-          "ratio": 6.8
         },
         {
           "ticker": "025770",
@@ -3291,16 +3299,6 @@
           "ratio": 6.1
         },
         {
-          "ticker": "083650",
-          "company": "비에이치아이",
-          "market": "kosdaq",
-          "price": 36950.0,
-          "changePct": -1.7,
-          "valueEok": 429.0,
-          "avgValueEok": 71.9,
-          "ratio": 6.0
-        },
-        {
           "ticker": "486990",
           "company": "노타",
           "market": "kosdaq",
@@ -3311,14 +3309,24 @@
           "ratio": 5.9
         },
         {
+          "ticker": "083650",
+          "company": "비에이치아이",
+          "market": "kosdaq",
+          "price": 36950.0,
+          "changePct": -1.7,
+          "valueEok": 418.3,
+          "avgValueEok": 71.9,
+          "ratio": 5.8
+        },
+        {
           "ticker": "455900",
           "company": "엔젤로보틱스",
           "market": "kosdaq",
           "price": 21950.0,
           "changePct": 2.8,
-          "valueEok": 59.8,
+          "valueEok": 62.2,
           "avgValueEok": 11.3,
-          "ratio": 5.3
+          "ratio": 5.5
         },
         {
           "ticker": "011790",
@@ -3326,9 +3334,9 @@
           "market": "kospi",
           "price": 66800.0,
           "changePct": -9.1,
-          "valueEok": 464.5,
+          "valueEok": 469.1,
           "avgValueEok": 88.5,
-          "ratio": 5.2
+          "ratio": 5.3
         },
         {
           "ticker": "389260",
@@ -3336,9 +3344,19 @@
           "market": "kosdaq",
           "price": 13230.0,
           "changePct": 7.8,
-          "valueEok": 211.7,
+          "valueEok": 216.3,
           "avgValueEok": 42.4,
-          "ratio": 5.0
+          "ratio": 5.1
+        },
+        {
+          "ticker": "452260",
+          "company": "한화갤러리아",
+          "market": "kospi",
+          "price": 2070.0,
+          "changePct": 1.7,
+          "valueEok": 62.0,
+          "avgValueEok": 12.8,
+          "ratio": 4.9
         },
         {
           "ticker": "290270",
@@ -3351,6 +3369,16 @@
           "ratio": 4.9
         },
         {
+          "ticker": "122870",
+          "company": "와이지엔터테인먼트",
+          "market": "kosdaq",
+          "price": 47600.0,
+          "changePct": 0.2,
+          "valueEok": 412.4,
+          "avgValueEok": 85.2,
+          "ratio": 4.8
+        },
+        {
           "ticker": "015750",
           "company": "성우하이텍",
           "market": "kosdaq",
@@ -3361,22 +3389,12 @@
           "ratio": 4.7
         },
         {
-          "ticker": "452260",
-          "company": "한화갤러리아",
-          "market": "kospi",
-          "price": 2070.0,
-          "changePct": 1.7,
-          "valueEok": 60.0,
-          "avgValueEok": 12.8,
-          "ratio": 4.7
-        },
-        {
           "ticker": "420610",
           "company": "인텔리빅스",
           "market": "kosdaq",
           "price": 10280.0,
           "changePct": 30.0,
-          "valueEok": 247.5,
+          "valueEok": 249.8,
           "avgValueEok": 53.1,
           "ratio": 4.7
         },
@@ -3386,19 +3404,9 @@
           "market": "kospi",
           "price": 21700.0,
           "changePct": 2.8,
-          "valueEok": 114.5,
+          "valueEok": 111.2,
           "avgValueEok": 24.9,
-          "ratio": 4.6
-        },
-        {
-          "ticker": "003540",
-          "company": "대신증권",
-          "market": "kospi",
-          "price": 23050.0,
-          "changePct": -0.4,
-          "valueEok": 61.1,
-          "avgValueEok": 14.3,
-          "ratio": 4.3
+          "ratio": 4.5
         }
       ]
     }

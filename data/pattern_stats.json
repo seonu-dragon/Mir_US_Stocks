@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-12 07:08 KST",
+  "generated": "2026-12-13 07:06 KST",
   "tickers_scanned": 4768,
   "tickers_skipped": 2429,
-  "events_total": 6325745,
+  "events_total": 6327008,
   "horizons": [
     1,
     3,
@@ -15,44 +15,44 @@
   "return_basis": "total (dividends included when detail has them)",
   "discontinuity_cleaning": {
     "max_bar_ratio": 4.0,
-    "breaks": 442
+    "breaks": 440
   },
   "baseline": {
     "1": {
-      "n": 529259,
+      "n": 529363,
       "up_rate": 48.0,
       "avg_ret": -0.01,
       "median_ret": 0.0
     },
     "3": {
-      "n": 529010,
+      "n": 529111,
       "up_rate": 49.3,
       "avg_ret": 0.1,
       "median_ret": 0.0
     },
     "5": {
-      "n": 525235,
+      "n": 525336,
       "up_rate": 48.9,
       "avg_ret": 0.08,
       "median_ret": 0.0
     },
     "10": {
-      "n": 524510,
+      "n": 524610,
       "up_rate": 49.3,
       "avg_ret": 0.15,
       "median_ret": 0.0
     },
     "20": {
-      "n": 519608,
+      "n": 519708,
       "up_rate": 48.9,
-      "avg_ret": 0.25,
+      "avg_ret": 0.24,
       "median_ret": -0.2
     },
     "60": {
-      "n": 500000,
+      "n": 500100,
       "up_rate": 49.1,
       "avg_ret": 1.3,
-      "median_ret": -0.3
+      "median_ret": -0.31
     }
   },
   "patterns": {
@@ -60,45 +60,45 @@
       "label": "쌍천장(이중 천장)",
       "dir": -1,
       "1": {
-        "n": 53789,
+        "n": 53794,
         "up_rate": 49.3,
         "avg_ret": 0.03,
         "median_ret": 0.0,
         "edge": 1.3
       },
       "3": {
-        "n": 53691,
+        "n": 53696,
         "up_rate": 50.5,
-        "avg_ret": 0.14,
+        "avg_ret": 0.13,
         "median_ret": 0.06,
         "edge": 1.2
       },
       "5": {
-        "n": 53634,
+        "n": 53639,
         "up_rate": 50.4,
         "avg_ret": 0.22,
         "median_ret": 0.06,
         "edge": 1.5
       },
       "10": {
-        "n": 53564,
+        "n": 53568,
         "up_rate": 51.6,
         "avg_ret": 0.48,
         "median_ret": 0.27,
         "edge": 2.3
       },
       "20": {
-        "n": 52963,
-        "up_rate": 52.5,
+        "n": 52967,
+        "up_rate": 52.4,
         "avg_ret": 0.96,
-        "median_ret": 0.56,
-        "edge": 3.6
+        "median_ret": 0.55,
+        "edge": 3.5
       },
       "60": {
-        "n": 51008,
+        "n": 51013,
         "up_rate": 54.4,
-        "avg_ret": 2.86,
-        "median_ret": 1.6,
+        "avg_ret": 2.85,
+        "median_ret": 1.59,
         "edge": 5.3
       }
     },
@@ -106,42 +106,42 @@
       "label": "쌍바닥(이중 바닥)",
       "dir": 1,
       "1": {
-        "n": 52515,
+        "n": 52520,
         "up_rate": 48.2,
         "avg_ret": -0.01,
         "median_ret": -0.02,
         "edge": 0.2
       },
       "3": {
-        "n": 52473,
+        "n": 52478,
         "up_rate": 49.6,
         "avg_ret": 0.04,
         "median_ret": 0.0,
         "edge": 0.3
       },
       "5": {
-        "n": 52439,
+        "n": 52444,
         "up_rate": 50.3,
         "avg_ret": 0.07,
         "median_ret": 0.04,
         "edge": 1.4
       },
       "10": {
-        "n": 52222,
+        "n": 52227,
         "up_rate": 51.5,
         "avg_ret": 0.36,
         "median_ret": 0.22,
         "edge": 2.2
       },
       "20": {
-        "n": 52088,
+        "n": 52093,
         "up_rate": 51.1,
         "avg_ret": 0.71,
         "median_ret": 0.26,
         "edge": 2.2
       },
       "60": {
-        "n": 50338,
+        "n": 50344,
         "up_rate": 49.9,
         "avg_ret": 1.25,
         "median_ret": 0.0,
@@ -152,42 +152,42 @@
       "label": "헤드앤숄더(천장)",
       "dir": -1,
       "1": {
-        "n": 18269,
+        "n": 18270,
         "up_rate": 48.2,
         "avg_ret": -0.03,
         "median_ret": 0.0,
         "edge": 0.2
       },
       "3": {
-        "n": 18212,
+        "n": 18213,
         "up_rate": 49.7,
         "avg_ret": 0.1,
         "median_ret": 0.0,
         "edge": 0.4
       },
       "5": {
-        "n": 18171,
+        "n": 18172,
         "up_rate": 50.2,
         "avg_ret": 0.32,
         "median_ret": 0.04,
         "edge": 1.3
       },
       "10": {
-        "n": 18125,
+        "n": 18126,
         "up_rate": 50.8,
-        "avg_ret": 0.39,
+        "avg_ret": 0.38,
         "median_ret": 0.16,
         "edge": 1.5
       },
       "20": {
-        "n": 17931,
+        "n": 17932,
         "up_rate": 50.0,
         "avg_ret": 0.67,
         "median_ret": 0.0,
         "edge": 1.1
       },
       "60": {
-        "n": 17196,
+        "n": 17197,
         "up_rate": 54.1,
         "avg_ret": 3.05,
         "median_ret": 1.62,
@@ -198,46 +198,46 @@
       "label": "역헤드앤숄더(바닥)",
       "dir": 1,
       "1": {
-        "n": 18212,
+        "n": 18215,
         "up_rate": 49.3,
         "avg_ret": 0.05,
         "median_ret": 0.0,
         "edge": 1.3
       },
       "3": {
-        "n": 18196,
+        "n": 18199,
         "up_rate": 50.1,
-        "avg_ret": 0.11,
+        "avg_ret": 0.1,
         "median_ret": 0.02,
         "edge": 0.8
       },
       "5": {
-        "n": 18182,
+        "n": 18185,
         "up_rate": 50.9,
         "avg_ret": 0.2,
         "median_ret": 0.1,
         "edge": 2.0
       },
       "10": {
-        "n": 18109,
+        "n": 18112,
         "up_rate": 51.5,
         "avg_ret": 0.45,
         "median_ret": 0.23,
         "edge": 2.2
       },
       "20": {
-        "n": 18052,
+        "n": 18055,
         "up_rate": 51.3,
         "avg_ret": 0.88,
         "median_ret": 0.29,
         "edge": 2.4
       },
       "60": {
-        "n": 17534,
-        "up_rate": 49.7,
-        "avg_ret": 1.23,
+        "n": 17538,
+        "up_rate": 49.6,
+        "avg_ret": 1.22,
         "median_ret": -0.12,
-        "edge": 0.6
+        "edge": 0.5
       }
     },
     "ascending_triangle": {
@@ -290,7 +290,7 @@
       "label": "하락 삼각수렴",
       "dir": -1,
       "1": {
-        "n": 12998,
+        "n": 12999,
         "up_rate": 47.5,
         "avg_ret": -0.06,
         "median_ret": 0.0,
@@ -298,10 +298,10 @@
       },
       "3": {
         "n": 12963,
-        "up_rate": 49.3,
+        "up_rate": 49.2,
         "avg_ret": -0.0,
         "median_ret": 0.0,
-        "edge": 0.0
+        "edge": -0.1
       },
       "5": {
         "n": 12951,
@@ -313,21 +313,21 @@
       "10": {
         "n": 12931,
         "up_rate": 50.5,
-        "avg_ret": 0.33,
+        "avg_ret": 0.32,
         "median_ret": 0.1,
         "edge": 1.2
       },
       "20": {
-        "n": 12796,
+        "n": 12797,
         "up_rate": 50.4,
-        "avg_ret": 0.58,
+        "avg_ret": 0.59,
         "median_ret": 0.09,
         "edge": 1.5
       },
       "60": {
         "n": 12210,
         "up_rate": 54.1,
-        "avg_ret": 2.5,
+        "avg_ret": 2.51,
         "median_ret": 1.36,
         "edge": 5.0
       }
@@ -336,42 +336,42 @@
       "label": "대칭 삼각수렴",
       "dir": 1,
       "1": {
-        "n": 36076,
+        "n": 36083,
         "up_rate": 47.7,
         "avg_ret": -0.02,
         "median_ret": 0.0,
         "edge": -0.3
       },
       "3": {
-        "n": 36042,
+        "n": 36049,
         "up_rate": 47.9,
-        "avg_ret": 0.06,
+        "avg_ret": 0.07,
         "median_ret": -0.08,
         "edge": -1.4
       },
       "5": {
-        "n": 36021,
+        "n": 36028,
         "up_rate": 47.9,
         "avg_ret": 0.18,
         "median_ret": -0.14,
         "edge": -1.0
       },
       "10": {
-        "n": 35931,
+        "n": 35938,
         "up_rate": 47.9,
-        "avg_ret": 0.26,
+        "avg_ret": 0.27,
         "median_ret": -0.36,
         "edge": -1.4
       },
       "20": {
-        "n": 35758,
+        "n": 35765,
         "up_rate": 47.5,
         "avg_ret": 0.42,
         "median_ret": -0.67,
         "edge": -1.4
       },
       "60": {
-        "n": 34311,
+        "n": 34319,
         "up_rate": 46.8,
         "avg_ret": 1.47,
         "median_ret": -1.59,
@@ -382,45 +382,45 @@
       "label": "하락 쐐기형",
       "dir": 1,
       "1": {
-        "n": 32150,
+        "n": 32159,
         "up_rate": 46.9,
         "avg_ret": -0.08,
         "median_ret": -0.09,
         "edge": -1.1
       },
       "3": {
-        "n": 32097,
+        "n": 32106,
         "up_rate": 47.8,
-        "avg_ret": -0.06,
+        "avg_ret": -0.07,
         "median_ret": -0.15,
         "edge": -1.5
       },
       "5": {
-        "n": 32069,
+        "n": 32078,
         "up_rate": 47.6,
         "avg_ret": -0.16,
         "median_ret": -0.28,
         "edge": -1.3
       },
       "10": {
-        "n": 31905,
+        "n": 31914,
         "up_rate": 48.6,
         "avg_ret": 0.02,
-        "median_ret": -0.21,
+        "median_ret": -0.22,
         "edge": -0.7
       },
       "20": {
-        "n": 31741,
+        "n": 31750,
         "up_rate": 48.1,
         "avg_ret": 0.43,
-        "median_ret": -0.52,
+        "median_ret": -0.53,
         "edge": -0.8
       },
       "60": {
-        "n": 30298,
+        "n": 30308,
         "up_rate": 44.8,
-        "avg_ret": 0.53,
-        "median_ret": -2.75,
+        "avg_ret": 0.52,
+        "median_ret": -2.76,
         "edge": -4.3
       }
     },
@@ -428,42 +428,42 @@
       "label": "상승 쐐기형",
       "dir": -1,
       "1": {
-        "n": 33598,
+        "n": 33601,
         "up_rate": 48.9,
         "avg_ret": 0.02,
         "median_ret": 0.0,
         "edge": 0.9
       },
       "3": {
-        "n": 33546,
+        "n": 33549,
         "up_rate": 49.4,
         "avg_ret": 0.08,
         "median_ret": 0.0,
         "edge": 0.1
       },
       "5": {
-        "n": 33521,
+        "n": 33524,
         "up_rate": 49.0,
         "avg_ret": 0.12,
         "median_ret": -0.04,
         "edge": 0.1
       },
       "10": {
-        "n": 33476,
+        "n": 33479,
         "up_rate": 48.9,
         "avg_ret": 0.19,
         "median_ret": -0.16,
         "edge": -0.4
       },
       "20": {
-        "n": 33277,
+        "n": 33280,
         "up_rate": 50.7,
         "avg_ret": 0.77,
         "median_ret": 0.19,
         "edge": 1.8
       },
       "60": {
-        "n": 31981,
+        "n": 31984,
         "up_rate": 50.4,
         "avg_ret": 2.63,
         "median_ret": 0.21,
@@ -474,7 +474,7 @@
       "label": "박스권 상향 돌파",
       "dir": 1,
       "1": {
-        "n": 16450,
+        "n": 16451,
         "up_rate": 44.7,
         "avg_ret": 0.02,
         "median_ret": 0.0,
@@ -566,44 +566,44 @@
       "label": "상승 깃발형",
       "dir": 1,
       "1": {
-        "n": 25893,
+        "n": 25899,
         "up_rate": 47.1,
         "avg_ret": -0.04,
         "median_ret": -0.1,
         "edge": -0.9
       },
       "3": {
-        "n": 25864,
+        "n": 25870,
         "up_rate": 47.6,
-        "avg_ret": 0.02,
+        "avg_ret": 0.03,
         "median_ret": -0.2,
         "edge": -1.7
       },
       "5": {
-        "n": 25833,
+        "n": 25839,
         "up_rate": 47.2,
         "avg_ret": -0.01,
         "median_ret": -0.35,
         "edge": -1.7
       },
       "10": {
-        "n": 25735,
+        "n": 25741,
         "up_rate": 48.6,
         "avg_ret": 0.18,
         "median_ret": -0.24,
         "edge": -0.7
       },
       "20": {
-        "n": 25645,
+        "n": 25651,
         "up_rate": 46.8,
         "avg_ret": 0.43,
-        "median_ret": -0.92,
+        "median_ret": -0.93,
         "edge": -2.1
       },
       "60": {
-        "n": 24822,
+        "n": 24829,
         "up_rate": 44.1,
-        "avg_ret": 0.37,
+        "avg_ret": 0.36,
         "median_ret": -3.23,
         "edge": -5.0
       }
@@ -612,42 +612,42 @@
       "label": "하락 깃발형",
       "dir": -1,
       "1": {
-        "n": 26378,
+        "n": 26385,
         "up_rate": 48.4,
         "avg_ret": 0.03,
         "median_ret": 0.0,
         "edge": 0.4
       },
       "3": {
-        "n": 26324,
+        "n": 26331,
         "up_rate": 48.3,
         "avg_ret": 0.02,
         "median_ret": -0.05,
         "edge": -1.0
       },
       "5": {
-        "n": 26293,
+        "n": 26300,
         "up_rate": 48.3,
         "avg_ret": 0.09,
         "median_ret": -0.12,
         "edge": -0.6
       },
       "10": {
-        "n": 26232,
+        "n": 26239,
         "up_rate": 47.8,
         "avg_ret": 0.12,
         "median_ret": -0.44,
         "edge": -1.5
       },
       "20": {
-        "n": 25908,
+        "n": 25916,
         "up_rate": 47.1,
-        "avg_ret": 0.23,
+        "avg_ret": 0.22,
         "median_ret": -0.88,
         "edge": -1.8
       },
       "60": {
-        "n": 24406,
+        "n": 24413,
         "up_rate": 47.9,
         "avg_ret": 2.11,
         "median_ret": -1.23,
@@ -842,45 +842,45 @@
       "label": "확산형 삼각수렴",
       "dir": -1,
       "1": {
-        "n": 17782,
+        "n": 17789,
         "up_rate": 46.6,
         "avg_ret": -0.03,
         "median_ret": -0.07,
         "edge": -1.4
       },
       "3": {
-        "n": 17723,
+        "n": 17730,
         "up_rate": 46.9,
         "avg_ret": -0.1,
         "median_ret": -0.26,
         "edge": -2.4
       },
       "5": {
-        "n": 17683,
+        "n": 17690,
         "up_rate": 47.3,
-        "avg_ret": -0.09,
-        "median_ret": -0.33,
+        "avg_ret": -0.1,
+        "median_ret": -0.34,
         "edge": -1.6
       },
       "10": {
-        "n": 17587,
+        "n": 17594,
         "up_rate": 47.3,
         "avg_ret": -0.23,
         "median_ret": -0.53,
         "edge": -2.0
       },
       "20": {
-        "n": 17292,
+        "n": 17299,
         "up_rate": 47.0,
-        "avg_ret": -0.11,
+        "avg_ret": -0.12,
         "median_ret": -0.92,
         "edge": -1.9
       },
       "60": {
-        "n": 16453,
+        "n": 16460,
         "up_rate": 46.9,
-        "avg_ret": 1.45,
-        "median_ret": -1.82,
+        "avg_ret": 1.43,
+        "median_ret": -1.83,
         "edge": -2.2
       }
     },
@@ -888,42 +888,42 @@
       "label": "다이아몬드 상방 돌파",
       "dir": 1,
       "1": {
-        "n": 52794,
+        "n": 52798,
         "up_rate": 48.0,
         "avg_ret": 0.03,
         "median_ret": 0.0,
         "edge": 0.0
       },
       "3": {
-        "n": 52739,
+        "n": 52743,
         "up_rate": 49.5,
         "avg_ret": 0.13,
         "median_ret": 0.0,
         "edge": 0.2
       },
       "5": {
-        "n": 52685,
+        "n": 52689,
         "up_rate": 50.2,
         "avg_ret": 0.2,
         "median_ret": 0.04,
         "edge": 1.3
       },
       "10": {
-        "n": 52428,
+        "n": 52432,
         "up_rate": 50.9,
         "avg_ret": 0.47,
         "median_ret": 0.11,
         "edge": 1.6
       },
       "20": {
-        "n": 52261,
+        "n": 52265,
         "up_rate": 51.1,
         "avg_ret": 0.87,
         "median_ret": 0.21,
         "edge": 2.2
       },
       "60": {
-        "n": 50770,
+        "n": 50775,
         "up_rate": 50.3,
         "avg_ret": 1.6,
         "median_ret": 0.1,
@@ -934,44 +934,44 @@
       "label": "다이아몬드 하방 이탈",
       "dir": -1,
       "1": {
-        "n": 55825,
+        "n": 55841,
         "up_rate": 48.1,
         "avg_ret": 0.0,
         "median_ret": 0.0,
         "edge": 0.1
       },
       "3": {
-        "n": 55653,
+        "n": 55669,
         "up_rate": 48.5,
         "avg_ret": 0.0,
         "median_ret": 0.0,
         "edge": -0.8
       },
       "5": {
-        "n": 55534,
+        "n": 55550,
         "up_rate": 49.0,
-        "avg_ret": 0.08,
+        "avg_ret": 0.07,
         "median_ret": 0.0,
         "edge": 0.1
       },
       "10": {
-        "n": 55376,
+        "n": 55391,
         "up_rate": 49.1,
-        "avg_ret": 0.1,
-        "median_ret": -0.04,
+        "avg_ret": 0.09,
+        "median_ret": -0.05,
         "edge": -0.2
       },
       "20": {
-        "n": 54709,
+        "n": 54725,
         "up_rate": 50.0,
-        "avg_ret": 0.52,
+        "avg_ret": 0.51,
         "median_ret": 0.0,
         "edge": 1.1
       },
       "60": {
-        "n": 52245,
+        "n": 52260,
         "up_rate": 50.7,
-        "avg_ret": 2.2,
+        "avg_ret": 2.19,
         "median_ret": 0.32,
         "edge": 1.6
       }
@@ -980,45 +980,45 @@
       "label": "라운딩 바닥형(U자형)",
       "dir": 1,
       "1": {
-        "n": 98814,
+        "n": 98831,
         "up_rate": 48.1,
         "avg_ret": 0.05,
         "median_ret": 0.0,
         "edge": 0.1
       },
       "3": {
-        "n": 98737,
+        "n": 98754,
         "up_rate": 47.9,
         "avg_ret": 0.05,
         "median_ret": -0.13,
         "edge": -1.4
       },
       "5": {
-        "n": 98572,
+        "n": 98589,
         "up_rate": 49.3,
         "avg_ret": 0.19,
         "median_ret": 0.0,
         "edge": 0.4
       },
       "10": {
-        "n": 98323,
+        "n": 98341,
         "up_rate": 49.6,
         "avg_ret": 0.41,
         "median_ret": 0.0,
         "edge": 0.3
       },
       "20": {
-        "n": 97661,
+        "n": 97677,
         "up_rate": 48.1,
         "avg_ret": 0.56,
         "median_ret": -0.45,
         "edge": -0.8
       },
       "60": {
-        "n": 94048,
+        "n": 94066,
         "up_rate": 47.1,
-        "avg_ret": 0.85,
-        "median_ret": -1.41,
+        "avg_ret": 0.84,
+        "median_ret": -1.42,
         "edge": -2.0
       }
     },
@@ -1026,44 +1026,44 @@
       "label": "복합 헤드앤숄더",
       "dir": -1,
       "1": {
-        "n": 48984,
+        "n": 48993,
         "up_rate": 48.1,
         "avg_ret": 0.03,
         "median_ret": 0.0,
         "edge": 0.1
       },
       "3": {
-        "n": 48897,
+        "n": 48906,
         "up_rate": 49.0,
         "avg_ret": 0.06,
         "median_ret": 0.0,
         "edge": -0.3
       },
       "5": {
-        "n": 48834,
+        "n": 48843,
         "up_rate": 49.8,
         "avg_ret": 0.15,
         "median_ret": 0.0,
         "edge": 0.9
       },
       "10": {
-        "n": 48690,
+        "n": 48699,
         "up_rate": 50.5,
         "avg_ret": 0.37,
         "median_ret": 0.1,
         "edge": 1.2
       },
       "20": {
-        "n": 48061,
+        "n": 48070,
         "up_rate": 50.2,
         "avg_ret": 0.64,
         "median_ret": 0.07,
         "edge": 1.3
       },
       "60": {
-        "n": 46043,
+        "n": 46054,
         "up_rate": 52.0,
-        "avg_ret": 2.51,
+        "avg_ret": 2.5,
         "median_ret": 0.81,
         "edge": 2.9
       }
@@ -1072,44 +1072,44 @@
       "label": "컵 앤 핸들",
       "dir": 1,
       "1": {
-        "n": 17363,
+        "n": 17365,
         "up_rate": 48.1,
         "avg_ret": 0.02,
         "median_ret": 0.0,
         "edge": 0.1
       },
       "3": {
-        "n": 17351,
+        "n": 17353,
         "up_rate": 49.7,
         "avg_ret": 0.13,
         "median_ret": 0.0,
         "edge": 0.4
       },
       "5": {
-        "n": 17338,
+        "n": 17340,
         "up_rate": 49.9,
         "avg_ret": 0.19,
         "median_ret": 0.0,
         "edge": 1.0
       },
       "10": {
-        "n": 17258,
+        "n": 17260,
         "up_rate": 50.9,
         "avg_ret": 0.57,
         "median_ret": 0.19,
         "edge": 1.6
       },
       "20": {
-        "n": 17213,
+        "n": 17215,
         "up_rate": 50.9,
         "avg_ret": 1.08,
         "median_ret": 0.29,
         "edge": 2.0
       },
       "60": {
-        "n": 16664,
+        "n": 16666,
         "up_rate": 47.7,
-        "avg_ret": 1.21,
+        "avg_ret": 1.2,
         "median_ret": -1.0,
         "edge": -1.4
       }
@@ -1118,42 +1118,42 @@
       "label": "상승 채널 돌파",
       "dir": 1,
       "1": {
-        "n": 39927,
-        "up_rate": 48.2,
+        "n": 39929,
+        "up_rate": 48.3,
         "avg_ret": 0.03,
         "median_ret": -0.03,
-        "edge": 0.2
+        "edge": 0.3
       },
       "3": {
-        "n": 39892,
+        "n": 39894,
         "up_rate": 49.7,
         "avg_ret": 0.14,
         "median_ret": 0.0,
         "edge": 0.4
       },
       "5": {
-        "n": 39863,
+        "n": 39865,
         "up_rate": 50.7,
         "avg_ret": 0.14,
         "median_ret": 0.07,
         "edge": 1.8
       },
       "10": {
-        "n": 39726,
+        "n": 39728,
         "up_rate": 50.6,
         "avg_ret": 0.26,
         "median_ret": 0.09,
         "edge": 1.3
       },
       "20": {
-        "n": 39592,
+        "n": 39594,
         "up_rate": 50.1,
         "avg_ret": 0.53,
         "median_ret": 0.05,
         "edge": 1.2
       },
       "60": {
-        "n": 38602,
+        "n": 38604,
         "up_rate": 50.2,
         "avg_ret": 1.66,
         "median_ret": 0.07,
@@ -1164,42 +1164,42 @@
       "label": "하락 채널 이탈",
       "dir": -1,
       "1": {
-        "n": 39033,
+        "n": 39037,
         "up_rate": 49.0,
         "avg_ret": -0.01,
         "median_ret": 0.0,
         "edge": 1.0
       },
       "3": {
-        "n": 38961,
+        "n": 38965,
         "up_rate": 49.7,
         "avg_ret": 0.07,
         "median_ret": 0.0,
         "edge": 0.4
       },
       "5": {
-        "n": 38923,
+        "n": 38927,
         "up_rate": 49.5,
         "avg_ret": 0.09,
         "median_ret": 0.0,
         "edge": 0.6
       },
       "10": {
-        "n": 38869,
+        "n": 38873,
         "up_rate": 49.8,
         "avg_ret": 0.27,
         "median_ret": 0.0,
         "edge": 0.5
       },
       "20": {
-        "n": 38584,
+        "n": 38588,
         "up_rate": 51.1,
         "avg_ret": 0.73,
         "median_ret": 0.27,
         "edge": 2.2
       },
       "60": {
-        "n": 37089,
+        "n": 37093,
         "up_rate": 52.5,
         "avg_ret": 2.64,
         "median_ret": 1.0,
@@ -1210,44 +1210,44 @@
       "label": "1-2-3 반전(상승)",
       "dir": 1,
       "1": {
-        "n": 84416,
+        "n": 84424,
         "up_rate": 47.7,
         "avg_ret": 0.01,
         "median_ret": 0.0,
         "edge": -0.3
       },
       "3": {
-        "n": 84346,
+        "n": 84354,
         "up_rate": 48.8,
         "avg_ret": 0.07,
         "median_ret": 0.0,
         "edge": -0.5
       },
       "5": {
-        "n": 84275,
+        "n": 84283,
         "up_rate": 49.3,
         "avg_ret": 0.1,
         "median_ret": 0.0,
         "edge": 0.4
       },
       "10": {
-        "n": 83915,
+        "n": 83923,
         "up_rate": 49.7,
         "avg_ret": 0.24,
         "median_ret": 0.0,
         "edge": 0.4
       },
       "20": {
-        "n": 83623,
+        "n": 83631,
         "up_rate": 50.2,
         "avg_ret": 0.53,
         "median_ret": 0.07,
         "edge": 1.3
       },
       "60": {
-        "n": 81410,
+        "n": 81420,
         "up_rate": 49.5,
-        "avg_ret": 1.06,
+        "avg_ret": 1.05,
         "median_ret": -0.14,
         "edge": 0.4
       }
@@ -1256,42 +1256,42 @@
       "label": "1-2-3 반전(하락)",
       "dir": -1,
       "1": {
-        "n": 91263,
+        "n": 91284,
         "up_rate": 47.8,
         "avg_ret": -0.0,
         "median_ret": 0.0,
         "edge": -0.2
       },
       "3": {
-        "n": 90985,
+        "n": 91006,
         "up_rate": 48.5,
         "avg_ret": 0.06,
         "median_ret": 0.0,
         "edge": -0.8
       },
       "5": {
-        "n": 90814,
+        "n": 90835,
         "up_rate": 49.1,
         "avg_ret": 0.16,
         "median_ret": 0.0,
         "edge": 0.2
       },
       "10": {
-        "n": 90621,
+        "n": 90642,
         "up_rate": 49.8,
         "avg_ret": 0.26,
         "median_ret": 0.0,
         "edge": 0.5
       },
       "20": {
-        "n": 89208,
+        "n": 89230,
         "up_rate": 50.3,
         "avg_ret": 0.75,
         "median_ret": 0.11,
         "edge": 1.4
       },
       "60": {
-        "n": 84912,
+        "n": 84933,
         "up_rate": 50.8,
         "avg_ret": 2.27,
         "median_ret": 0.41,
@@ -1302,42 +1302,42 @@
       "label": "2B 바닥",
       "dir": 1,
       "1": {
-        "n": 20507,
+        "n": 20509,
         "up_rate": 47.5,
         "avg_ret": -0.01,
         "median_ret": -0.05,
         "edge": -0.5
       },
       "3": {
-        "n": 20491,
+        "n": 20493,
         "up_rate": 48.8,
-        "avg_ret": 0.01,
+        "avg_ret": 0.02,
         "median_ret": -0.03,
         "edge": -0.5
       },
       "5": {
-        "n": 20481,
+        "n": 20483,
         "up_rate": 50.1,
         "avg_ret": 0.06,
         "median_ret": 0.03,
         "edge": 1.2
       },
       "10": {
-        "n": 20394,
-        "up_rate": 51.7,
+        "n": 20396,
+        "up_rate": 51.8,
         "avg_ret": 0.32,
         "median_ret": 0.23,
-        "edge": 2.4
+        "edge": 2.5
       },
       "20": {
-        "n": 20336,
-        "up_rate": 51.3,
-        "avg_ret": 0.7,
-        "median_ret": 0.28,
-        "edge": 2.4
+        "n": 20338,
+        "up_rate": 51.2,
+        "avg_ret": 0.69,
+        "median_ret": 0.27,
+        "edge": 2.3
       },
       "60": {
-        "n": 19558,
+        "n": 19560,
         "up_rate": 50.3,
         "avg_ret": 1.07,
         "median_ret": 0.1,
@@ -1348,42 +1348,42 @@
       "label": "2B 천장",
       "dir": -1,
       "1": {
-        "n": 21952,
+        "n": 21954,
         "up_rate": 49.5,
         "avg_ret": -0.0,
         "median_ret": 0.0,
         "edge": 1.5
       },
       "3": {
-        "n": 21920,
+        "n": 21922,
         "up_rate": 50.7,
         "avg_ret": 0.11,
         "median_ret": 0.08,
         "edge": 1.4
       },
       "5": {
-        "n": 21905,
+        "n": 21907,
         "up_rate": 50.8,
         "avg_ret": 0.23,
         "median_ret": 0.09,
         "edge": 1.9
       },
       "10": {
-        "n": 21876,
+        "n": 21878,
         "up_rate": 51.6,
         "avg_ret": 0.39,
         "median_ret": 0.24,
         "edge": 2.3
       },
       "20": {
-        "n": 21614,
+        "n": 21616,
         "up_rate": 53.0,
-        "avg_ret": 0.78,
+        "avg_ret": 0.77,
         "median_ret": 0.58,
         "edge": 4.1
       },
       "60": {
-        "n": 20853,
+        "n": 20855,
         "up_rate": 54.6,
         "avg_ret": 2.51,
         "median_ret": 1.52,
@@ -1394,42 +1394,42 @@
       "label": "불 트랩(가짜 돌파)",
       "dir": -1,
       "1": {
-        "n": 65486,
+        "n": 65487,
         "up_rate": 51.9,
         "avg_ret": 0.14,
         "median_ret": 0.09,
         "edge": 3.9
       },
       "3": {
-        "n": 65479,
+        "n": 65480,
         "up_rate": 52.5,
         "avg_ret": 0.26,
         "median_ret": 0.18,
         "edge": 3.2
       },
       "5": {
-        "n": 65473,
+        "n": 65474,
         "up_rate": 52.8,
         "avg_ret": 0.4,
         "median_ret": 0.24,
         "edge": 3.9
       },
       "10": {
-        "n": 65408,
+        "n": 65410,
         "up_rate": 52.6,
         "avg_ret": 0.61,
         "median_ret": 0.32,
         "edge": 3.3
       },
       "20": {
-        "n": 65092,
+        "n": 65093,
         "up_rate": 52.3,
         "avg_ret": 0.73,
         "median_ret": 0.45,
         "edge": 3.4
       },
       "60": {
-        "n": 63316,
+        "n": 63317,
         "up_rate": 53.6,
         "avg_ret": 2.48,
         "median_ret": 1.18,
@@ -1440,44 +1440,44 @@
       "label": "베어 트랩(가짜 이탈)",
       "dir": 1,
       "1": {
-        "n": 64851,
+        "n": 64883,
         "up_rate": 45.9,
-        "avg_ret": -0.16,
+        "avg_ret": -0.17,
         "median_ret": -0.17,
         "edge": -2.1
       },
       "3": {
-        "n": 64848,
+        "n": 64880,
         "up_rate": 47.8,
         "avg_ret": 0.03,
         "median_ret": -0.14,
         "edge": -1.5
       },
       "5": {
-        "n": 64814,
-        "up_rate": 47.7,
+        "n": 64846,
+        "up_rate": 47.6,
         "avg_ret": -0.01,
-        "median_ret": -0.25,
-        "edge": -1.2
+        "median_ret": -0.26,
+        "edge": -1.3
       },
       "10": {
-        "n": 63938,
+        "n": 63978,
         "up_rate": 48.3,
-        "avg_ret": 0.05,
+        "avg_ret": 0.04,
         "median_ret": -0.24,
         "edge": -1.0
       },
       "20": {
-        "n": 62017,
+        "n": 62053,
         "up_rate": 50.5,
         "avg_ret": 0.38,
         "median_ret": 0.18,
         "edge": 1.6
       },
       "60": {
-        "n": 57105,
+        "n": 57137,
         "up_rate": 52.8,
-        "avg_ret": 2.58,
+        "avg_ret": 2.57,
         "median_ret": 1.39,
         "edge": 3.7
       }
@@ -1486,45 +1486,45 @@
       "label": "상승 갭(돌파형)",
       "dir": 1,
       "1": {
-        "n": 32082,
+        "n": 32088,
         "up_rate": 46.6,
         "avg_ret": -0.23,
         "median_ret": -0.04,
         "edge": -1.4
       },
       "3": {
-        "n": 31978,
+        "n": 31984,
         "up_rate": 47.9,
         "avg_ret": -0.23,
         "median_ret": -0.1,
         "edge": -1.4
       },
       "5": {
-        "n": 31922,
+        "n": 31930,
         "up_rate": 47.1,
-        "avg_ret": -0.51,
+        "avg_ret": -0.52,
         "median_ret": -0.36,
         "edge": -1.8
       },
       "10": {
-        "n": 31552,
+        "n": 31564,
         "up_rate": 47.1,
         "avg_ret": -0.69,
         "median_ret": -0.53,
         "edge": -2.2
       },
       "20": {
-        "n": 31049,
+        "n": 31055,
         "up_rate": 48.3,
-        "avg_ret": 0.09,
+        "avg_ret": 0.08,
         "median_ret": -0.45,
         "edge": -0.6
       },
       "60": {
-        "n": 29620,
+        "n": 29627,
         "up_rate": 48.0,
-        "avg_ret": 1.6,
-        "median_ret": -1.01,
+        "avg_ret": 1.59,
+        "median_ret": -1.02,
         "edge": -1.1
       }
     },
@@ -1532,45 +1532,45 @@
       "label": "하락 갭(돌파형)",
       "dir": -1,
       "1": {
-        "n": 28609,
+        "n": 28621,
         "up_rate": 47.1,
         "avg_ret": -0.03,
         "median_ret": 0.0,
         "edge": -0.9
       },
       "3": {
-        "n": 28541,
+        "n": 28547,
         "up_rate": 47.9,
         "avg_ret": -0.06,
         "median_ret": -0.12,
         "edge": -1.4
       },
       "5": {
-        "n": 28392,
+        "n": 28399,
         "up_rate": 48.6,
         "avg_ret": 0.01,
         "median_ret": -0.04,
         "edge": -0.3
       },
       "10": {
-        "n": 28235,
+        "n": 28240,
         "up_rate": 49.2,
-        "avg_ret": 0.28,
+        "avg_ret": 0.27,
         "median_ret": -0.04,
         "edge": -0.1
       },
       "20": {
-        "n": 27914,
+        "n": 27922,
         "up_rate": 49.2,
-        "avg_ret": 0.31,
+        "avg_ret": 0.3,
         "median_ret": -0.17,
         "edge": 0.3
       },
       "60": {
-        "n": 26511,
+        "n": 26516,
         "up_rate": 49.4,
-        "avg_ret": 2.07,
-        "median_ret": -0.19,
+        "avg_ret": 2.06,
+        "median_ret": -0.2,
         "edge": 0.3
       }
     },
@@ -1578,44 +1578,44 @@
       "label": "상승 갭(소진형)",
       "dir": 1,
       "1": {
-        "n": 9868,
+        "n": 9871,
         "up_rate": 49.0,
         "avg_ret": 0.2,
         "median_ret": 0.0,
         "edge": 1.0
       },
       "3": {
-        "n": 9862,
+        "n": 9865,
         "up_rate": 49.1,
         "avg_ret": 0.39,
         "median_ret": -0.05,
         "edge": -0.2
       },
       "5": {
-        "n": 9848,
+        "n": 9851,
         "up_rate": 46.8,
-        "avg_ret": -0.14,
+        "avg_ret": -0.15,
         "median_ret": -0.55,
         "edge": -2.1
       },
       "10": {
-        "n": 9803,
+        "n": 9806,
         "up_rate": 45.8,
         "avg_ret": -0.11,
-        "median_ret": -1.2,
+        "median_ret": -1.21,
         "edge": -3.5
       },
       "20": {
-        "n": 9735,
+        "n": 9738,
         "up_rate": 46.6,
         "avg_ret": 0.71,
         "median_ret": -1.2,
         "edge": -2.3
       },
       "60": {
-        "n": 9298,
+        "n": 9301,
         "up_rate": 45.0,
-        "avg_ret": 1.05,
+        "avg_ret": 1.04,
         "median_ret": -3.87,
         "edge": -4.1
       }
@@ -1624,38 +1624,38 @@
       "label": "하락 갭(소진형)",
       "dir": -1,
       "1": {
-        "n": 12109,
+        "n": 12115,
         "up_rate": 44.1,
-        "avg_ret": -0.3,
+        "avg_ret": -0.32,
         "median_ret": -0.4,
         "edge": -3.9
       },
       "3": {
-        "n": 12055,
+        "n": 12062,
         "up_rate": 47.8,
-        "avg_ret": -0.01,
+        "avg_ret": -0.02,
         "median_ret": -0.23,
         "edge": -1.5
       },
       "5": {
-        "n": 11991,
-        "up_rate": 47.1,
-        "avg_ret": 0.03,
-        "median_ret": -0.54,
-        "edge": -1.8
+        "n": 11999,
+        "up_rate": 47.0,
+        "avg_ret": -0.0,
+        "median_ret": -0.55,
+        "edge": -1.9
       },
       "10": {
-        "n": 11824,
+        "n": 11833,
         "up_rate": 47.5,
-        "avg_ret": -0.54,
-        "median_ret": -0.72,
+        "avg_ret": -0.58,
+        "median_ret": -0.73,
         "edge": -1.8
       },
       "20": {
-        "n": 11225,
+        "n": 11232,
         "up_rate": 47.3,
-        "avg_ret": -0.59,
-        "median_ret": -1.35,
+        "avg_ret": -0.65,
+        "median_ret": -1.36,
         "edge": -1.6
       },
       "60": {
@@ -1670,42 +1670,42 @@
       "label": "아일랜드 반전",
       "dir": 1,
       "1": {
-        "n": 10132,
-        "up_rate": 46.6,
+        "n": 10136,
+        "up_rate": 46.5,
         "avg_ret": -0.06,
         "median_ret": -0.11,
-        "edge": -1.4
+        "edge": -1.5
       },
       "3": {
-        "n": 10122,
+        "n": 10125,
         "up_rate": 50.7,
-        "avg_ret": 0.43,
+        "avg_ret": 0.42,
         "median_ret": 0.11,
         "edge": 1.4
       },
       "5": {
-        "n": 10007,
+        "n": 10012,
         "up_rate": 51.1,
-        "avg_ret": 0.11,
+        "avg_ret": 0.1,
         "median_ret": 0.2,
         "edge": 2.2
       },
       "10": {
-        "n": 9859,
-        "up_rate": 52.9,
-        "avg_ret": 0.64,
+        "n": 9865,
+        "up_rate": 52.8,
+        "avg_ret": 0.62,
         "median_ret": 0.64,
-        "edge": 3.6
+        "edge": 3.5
       },
       "20": {
-        "n": 9663,
+        "n": 9667,
         "up_rate": 53.8,
-        "avg_ret": 1.74,
-        "median_ret": 1.3,
+        "avg_ret": 1.72,
+        "median_ret": 1.29,
         "edge": 4.9
       },
       "60": {
-        "n": 9139,
+        "n": 9140,
         "up_rate": 55.7,
         "avg_ret": 4.98,
         "median_ret": 3.12,
@@ -1716,91 +1716,91 @@
       "label": "갭 메우기 셋업",
       "dir": 1,
       "1": {
-        "n": 379194,
+        "n": 379231,
         "up_rate": 48.7,
         "avg_ret": -0.01,
         "median_ret": 0.0,
         "edge": 0.7
       },
       "3": {
-        "n": 379176,
+        "n": 379213,
         "up_rate": 50.2,
         "avg_ret": 0.03,
         "median_ret": 0.03,
         "edge": 0.9
       },
       "5": {
-        "n": 379143,
+        "n": 379179,
         "up_rate": 51.3,
         "avg_ret": 0.13,
         "median_ret": 0.1,
         "edge": 2.4
       },
       "10": {
-        "n": 378703,
+        "n": 378739,
         "up_rate": 51.9,
         "avg_ret": 0.29,
         "median_ret": 0.2,
         "edge": 2.6
       },
       "20": {
-        "n": 376327,
+        "n": 376361,
         "up_rate": 52.1,
         "avg_ret": 0.47,
         "median_ret": 0.32,
         "edge": 3.2
       },
       "60": {
-        "n": 360901,
-        "up_rate": 54.1,
+        "n": 360940,
+        "up_rate": 54.0,
         "avg_ret": 2.06,
         "median_ret": 1.11,
-        "edge": 5.0
+        "edge": 4.9
       }
     },
     "volume_climax_up": {
       "label": "거래량 클라이맥스(상승)",
       "dir": 1,
       "1": {
-        "n": 79238,
+        "n": 79287,
         "up_rate": 43.8,
         "avg_ret": -0.07,
         "median_ret": -0.49,
         "edge": -4.2
       },
       "3": {
-        "n": 79023,
+        "n": 79072,
         "up_rate": 44.0,
         "avg_ret": -0.22,
         "median_ret": -0.91,
         "edge": -5.3
       },
       "5": {
-        "n": 78863,
+        "n": 78912,
         "up_rate": 43.2,
         "avg_ret": -0.42,
         "median_ret": -1.36,
         "edge": -5.7
       },
       "10": {
-        "n": 78435,
+        "n": 78486,
         "up_rate": 43.2,
-        "avg_ret": -0.72,
+        "avg_ret": -0.73,
         "median_ret": -1.95,
         "edge": -6.1
       },
       "20": {
-        "n": 77702,
+        "n": 77751,
         "up_rate": 42.4,
-        "avg_ret": -0.76,
+        "avg_ret": -0.77,
         "median_ret": -3.04,
         "edge": -6.5
       },
       "60": {
-        "n": 74747,
+        "n": 74795,
         "up_rate": 40.2,
-        "avg_ret": -1.79,
-        "median_ret": -7.13,
+        "avg_ret": -1.81,
+        "median_ret": -7.14,
         "edge": -8.9
       }
     },
@@ -1808,45 +1808,45 @@
       "label": "거래량 클라이맥스(하락)",
       "dir": -1,
       "1": {
-        "n": 64705,
+        "n": 64742,
         "up_rate": 48.0,
         "avg_ret": 0.14,
         "median_ret": 0.0,
         "edge": 0.0
       },
       "3": {
-        "n": 64510,
-        "up_rate": 48.3,
-        "avg_ret": 0.15,
+        "n": 64545,
+        "up_rate": 48.2,
+        "avg_ret": 0.14,
         "median_ret": -0.05,
-        "edge": -1.0
+        "edge": -1.1
       },
       "5": {
-        "n": 64384,
+        "n": 64421,
         "up_rate": 47.9,
-        "avg_ret": 0.19,
+        "avg_ret": 0.18,
         "median_ret": -0.22,
         "edge": -1.0
       },
       "10": {
-        "n": 64033,
+        "n": 64069,
         "up_rate": 47.5,
-        "avg_ret": 0.17,
-        "median_ret": -0.51,
+        "avg_ret": 0.16,
+        "median_ret": -0.52,
         "edge": -1.8
       },
       "20": {
-        "n": 63106,
-        "up_rate": 47.3,
-        "avg_ret": 0.26,
-        "median_ret": -0.9,
-        "edge": -1.6
+        "n": 63140,
+        "up_rate": 47.2,
+        "avg_ret": 0.25,
+        "median_ret": -0.91,
+        "edge": -1.7
       },
       "60": {
-        "n": 59917,
+        "n": 59947,
         "up_rate": 46.1,
-        "avg_ret": 1.43,
-        "median_ret": -2.3,
+        "avg_ret": 1.41,
+        "median_ret": -2.31,
         "edge": -3.0
       }
     },
@@ -1854,42 +1854,42 @@
       "label": "NR4 상향 돌파",
       "dir": 1,
       "1": {
-        "n": 447265,
+        "n": 447336,
         "up_rate": 47.5,
         "avg_ret": -0.03,
         "median_ret": -0.05,
         "edge": -0.5
       },
       "3": {
-        "n": 446568,
+        "n": 446638,
         "up_rate": 48.2,
         "avg_ret": -0.02,
         "median_ret": -0.09,
         "edge": -1.1
       },
       "5": {
-        "n": 445996,
+        "n": 446065,
         "up_rate": 48.7,
-        "avg_ret": -0.02,
+        "avg_ret": -0.03,
         "median_ret": -0.08,
         "edge": -0.2
       },
       "10": {
-        "n": 442720,
+        "n": 442791,
         "up_rate": 48.8,
-        "avg_ret": 0.0,
+        "avg_ret": -0.0,
         "median_ret": -0.14,
         "edge": -0.5
       },
       "20": {
-        "n": 439876,
+        "n": 439947,
         "up_rate": 48.4,
         "avg_ret": 0.14,
         "median_ret": -0.33,
         "edge": -0.5
       },
       "60": {
-        "n": 424671,
+        "n": 424740,
         "up_rate": 49.1,
         "avg_ret": 1.12,
         "median_ret": -0.35,
@@ -1900,45 +1900,45 @@
       "label": "NR4 하향 이탈",
       "dir": -1,
       "1": {
-        "n": 466759,
+        "n": 466885,
         "up_rate": 49.2,
         "avg_ret": 0.02,
         "median_ret": 0.0,
         "edge": 1.2
       },
       "3": {
-        "n": 465692,
+        "n": 465820,
         "up_rate": 50.1,
         "avg_ret": 0.11,
         "median_ret": 0.02,
         "edge": 0.8
       },
       "5": {
-        "n": 464764,
+        "n": 464893,
         "up_rate": 50.1,
         "avg_ret": 0.19,
         "median_ret": 0.02,
         "edge": 1.2
       },
       "10": {
-        "n": 462395,
+        "n": 462521,
         "up_rate": 49.4,
-        "avg_ret": 0.24,
+        "avg_ret": 0.23,
         "median_ret": 0.0,
         "edge": 0.1
       },
       "20": {
-        "n": 456955,
+        "n": 457087,
         "up_rate": 48.4,
         "avg_ret": 0.16,
         "median_ret": -0.37,
         "edge": -0.5
       },
       "60": {
-        "n": 438583,
+        "n": 438707,
         "up_rate": 48.4,
-        "avg_ret": 1.05,
-        "median_ret": -0.66,
+        "avg_ret": 1.04,
+        "median_ret": -0.67,
         "edge": -0.7
       }
     },
@@ -1946,44 +1946,44 @@
       "label": "인사이드바 상향 돌파",
       "dir": 1,
       "1": {
-        "n": 281278,
+        "n": 281316,
         "up_rate": 46.0,
         "avg_ret": -0.04,
         "median_ret": -0.03,
         "edge": -2.0
       },
       "3": {
-        "n": 280908,
+        "n": 280945,
         "up_rate": 46.8,
         "avg_ret": -0.06,
         "median_ret": -0.1,
         "edge": -2.5
       },
       "5": {
-        "n": 280572,
+        "n": 280609,
         "up_rate": 47.4,
         "avg_ret": -0.09,
         "median_ret": -0.12,
         "edge": -1.5
       },
       "10": {
-        "n": 279221,
+        "n": 279262,
         "up_rate": 48.2,
         "avg_ret": 0.0,
         "median_ret": -0.14,
         "edge": -1.1
       },
       "20": {
-        "n": 277470,
+        "n": 277510,
         "up_rate": 48.5,
         "avg_ret": 0.25,
         "median_ret": -0.23,
         "edge": -0.4
       },
       "60": {
-        "n": 267556,
+        "n": 267597,
         "up_rate": 49.2,
-        "avg_ret": 1.3,
+        "avg_ret": 1.29,
         "median_ret": -0.26,
         "edge": 0.1
       }
@@ -1992,44 +1992,44 @@
       "label": "인사이드바 하향 이탈",
       "dir": -1,
       "1": {
-        "n": 301672,
+        "n": 301761,
         "up_rate": 48.3,
         "avg_ret": 0.07,
         "median_ret": 0.0,
         "edge": 0.3
       },
       "3": {
-        "n": 300934,
+        "n": 301024,
         "up_rate": 49.2,
         "avg_ret": 0.16,
         "median_ret": 0.0,
         "edge": -0.1
       },
       "5": {
-        "n": 300367,
+        "n": 300457,
         "up_rate": 49.2,
         "avg_ret": 0.2,
         "median_ret": 0.0,
         "edge": 0.3
       },
       "10": {
-        "n": 299417,
+        "n": 299506,
         "up_rate": 48.4,
-        "avg_ret": 0.22,
+        "avg_ret": 0.21,
         "median_ret": -0.13,
         "edge": -0.9
       },
       "20": {
-        "n": 295946,
+        "n": 296043,
         "up_rate": 47.5,
-        "avg_ret": 0.1,
+        "avg_ret": 0.09,
         "median_ret": -0.56,
         "edge": -1.4
       },
       "60": {
-        "n": 283357,
+        "n": 283442,
         "up_rate": 46.9,
-        "avg_ret": 0.76,
+        "avg_ret": 0.75,
         "median_ret": -1.43,
         "edge": -2.2
       }
@@ -2038,42 +2038,42 @@
       "label": "하모닉 AB=CD(상승)",
       "dir": 1,
       "1": {
-        "n": 5516,
+        "n": 5517,
         "up_rate": 46.3,
         "avg_ret": -0.09,
         "median_ret": -0.08,
         "edge": -1.7
       },
       "3": {
-        "n": 5512,
+        "n": 5513,
         "up_rate": 48.8,
         "avg_ret": 0.08,
         "median_ret": 0.0,
         "edge": -0.5
       },
       "5": {
-        "n": 5508,
+        "n": 5509,
         "up_rate": 49.3,
         "avg_ret": 0.17,
         "median_ret": 0.0,
         "edge": 0.4
       },
       "10": {
-        "n": 5504,
+        "n": 5505,
         "up_rate": 48.2,
         "avg_ret": -0.27,
         "median_ret": -0.2,
         "edge": -1.1
       },
       "20": {
-        "n": 5479,
+        "n": 5480,
         "up_rate": 46.2,
-        "avg_ret": -0.24,
+        "avg_ret": -0.23,
         "median_ret": -0.72,
         "edge": -2.7
       },
       "60": {
-        "n": 5330,
+        "n": 5331,
         "up_rate": 48.6,
         "avg_ret": 0.85,
         "median_ret": -0.49,
@@ -2084,45 +2084,45 @@
       "label": "하모닉 AB=CD(하락)",
       "dir": -1,
       "1": {
-        "n": 5601,
+        "n": 5602,
         "up_rate": 51.1,
         "avg_ret": 0.35,
         "median_ret": 0.07,
         "edge": 3.1
       },
       "3": {
-        "n": 5593,
+        "n": 5594,
         "up_rate": 51.0,
         "avg_ret": 0.66,
         "median_ret": 0.13,
         "edge": 1.7
       },
       "5": {
-        "n": 5584,
+        "n": 5585,
         "up_rate": 52.2,
         "avg_ret": 0.91,
         "median_ret": 0.32,
         "edge": 3.3
       },
       "10": {
-        "n": 5511,
+        "n": 5512,
         "up_rate": 53.1,
         "avg_ret": 1.08,
         "median_ret": 0.63,
         "edge": 3.8
       },
       "20": {
-        "n": 5475,
-        "up_rate": 52.5,
-        "avg_ret": 1.13,
+        "n": 5476,
+        "up_rate": 52.6,
+        "avg_ret": 1.14,
         "median_ret": 0.65,
-        "edge": 3.6
+        "edge": 3.7
       },
       "60": {
-        "n": 5186,
+        "n": 5187,
         "up_rate": 55.2,
         "avg_ret": 4.15,
-        "median_ret": 1.96,
+        "median_ret": 1.97,
         "edge": 6.1
       }
     },
@@ -2130,42 +2130,42 @@
       "label": "상승 장악형",
       "dir": 1,
       "1": {
-        "n": 202004,
+        "n": 202040,
         "up_rate": 46.6,
         "avg_ret": -0.09,
         "median_ret": -0.09,
         "edge": -1.4
       },
       "3": {
-        "n": 201509,
+        "n": 201545,
         "up_rate": 47.6,
         "avg_ret": -0.08,
         "median_ret": -0.14,
         "edge": -1.7
       },
       "5": {
-        "n": 201250,
+        "n": 201287,
         "up_rate": 47.8,
         "avg_ret": -0.06,
         "median_ret": -0.19,
         "edge": -1.1
       },
       "10": {
-        "n": 200287,
+        "n": 200324,
         "up_rate": 48.1,
         "avg_ret": -0.06,
         "median_ret": -0.27,
         "edge": -1.2
       },
       "20": {
-        "n": 198729,
+        "n": 198769,
         "up_rate": 47.6,
-        "avg_ret": -0.01,
+        "avg_ret": -0.02,
         "median_ret": -0.55,
         "edge": -1.3
       },
       "60": {
-        "n": 191930,
+        "n": 191965,
         "up_rate": 48.1,
         "avg_ret": 1.09,
         "median_ret": -0.78,
@@ -2176,42 +2176,42 @@
       "label": "하락 장악형",
       "dir": -1,
       "1": {
-        "n": 222144,
+        "n": 222197,
         "up_rate": 49.3,
         "avg_ret": 0.1,
         "median_ret": 0.0,
         "edge": 1.3
       },
       "3": {
-        "n": 221797,
+        "n": 221849,
         "up_rate": 50.7,
         "avg_ret": 0.26,
         "median_ret": 0.1,
         "edge": 1.4
       },
       "5": {
-        "n": 221300,
+        "n": 221353,
         "up_rate": 50.2,
         "avg_ret": 0.34,
         "median_ret": 0.05,
         "edge": 1.3
       },
       "10": {
-        "n": 220402,
+        "n": 220456,
         "up_rate": 49.6,
         "avg_ret": 0.42,
         "median_ret": 0.0,
         "edge": 0.3
       },
       "20": {
-        "n": 218599,
+        "n": 218653,
         "up_rate": 48.3,
         "avg_ret": 0.4,
         "median_ret": -0.39,
         "edge": -0.6
       },
       "60": {
-        "n": 210180,
+        "n": 210235,
         "up_rate": 47.9,
         "avg_ret": 1.16,
         "median_ret": -0.86,
@@ -2222,42 +2222,42 @@
       "label": "망치형",
       "dir": 1,
       "1": {
-        "n": 113654,
+        "n": 113682,
         "up_rate": 47.7,
         "avg_ret": -0.13,
         "median_ret": -0.03,
         "edge": -0.3
       },
       "3": {
-        "n": 113435,
+        "n": 113463,
         "up_rate": 48.5,
         "avg_ret": -0.11,
         "median_ret": -0.07,
         "edge": -0.8
       },
       "5": {
-        "n": 113095,
+        "n": 113122,
         "up_rate": 49.3,
-        "avg_ret": -0.05,
+        "avg_ret": -0.06,
         "median_ret": 0.0,
         "edge": 0.4
       },
       "10": {
-        "n": 112667,
+        "n": 112694,
         "up_rate": 49.1,
         "avg_ret": -0.04,
         "median_ret": -0.09,
         "edge": -0.2
       },
       "20": {
-        "n": 111595,
+        "n": 111622,
         "up_rate": 48.8,
-        "avg_ret": 0.16,
+        "avg_ret": 0.15,
         "median_ret": -0.27,
         "edge": -0.1
       },
       "60": {
-        "n": 107493,
+        "n": 107514,
         "up_rate": 48.9,
         "avg_ret": 0.72,
         "median_ret": -0.42,
@@ -2268,42 +2268,42 @@
       "label": "유성형",
       "dir": -1,
       "1": {
-        "n": 114308,
+        "n": 114332,
         "up_rate": 48.8,
         "avg_ret": 0.08,
         "median_ret": 0.0,
         "edge": 0.8
       },
       "3": {
-        "n": 114175,
+        "n": 114199,
         "up_rate": 49.5,
-        "avg_ret": 0.09,
+        "avg_ret": 0.1,
         "median_ret": 0.0,
         "edge": 0.2
       },
       "5": {
-        "n": 113972,
+        "n": 113997,
         "up_rate": 48.3,
         "avg_ret": -0.02,
         "median_ret": -0.13,
         "edge": -0.6
       },
       "10": {
-        "n": 113223,
+        "n": 113248,
         "up_rate": 48.4,
         "avg_ret": 0.06,
         "median_ret": -0.2,
         "edge": -0.9
       },
       "20": {
-        "n": 112479,
+        "n": 112504,
         "up_rate": 48.4,
         "avg_ret": 0.22,
         "median_ret": -0.37,
         "edge": -0.5
       },
       "60": {
-        "n": 108829,
+        "n": 108854,
         "up_rate": 48.3,
         "avg_ret": 0.86,
         "median_ret": -0.73,
@@ -2314,42 +2314,42 @@
       "label": "도지",
       "dir": 0,
       "1": {
-        "n": 631780,
+        "n": 631882,
         "up_rate": 45.9,
         "avg_ret": -0.0,
         "median_ret": 0.0,
         "edge": -2.1
       },
       "3": {
-        "n": 630744,
+        "n": 630849,
         "up_rate": 47.8,
         "avg_ret": 0.03,
         "median_ret": 0.0,
         "edge": -1.5
       },
       "5": {
-        "n": 629579,
+        "n": 629685,
         "up_rate": 48.8,
         "avg_ret": 0.05,
         "median_ret": 0.0,
         "edge": -0.1
       },
       "10": {
-        "n": 626612,
+        "n": 626713,
         "up_rate": 49.6,
         "avg_ret": 0.15,
         "median_ret": 0.0,
         "edge": 0.3
       },
       "20": {
-        "n": 621211,
+        "n": 621310,
         "up_rate": 50.0,
         "avg_ret": 0.33,
         "median_ret": 0.02,
         "edge": 1.1
       },
       "60": {
-        "n": 598012,
+        "n": 598118,
         "up_rate": 50.9,
         "avg_ret": 1.85,
         "median_ret": 0.3,
@@ -2360,44 +2360,44 @@
       "label": "샛별형(모닝스타)",
       "dir": 1,
       "1": {
-        "n": 202536,
+        "n": 202572,
         "up_rate": 47.6,
         "avg_ret": 0.0,
         "median_ret": -0.04,
         "edge": -0.4
       },
       "3": {
-        "n": 202136,
+        "n": 202173,
         "up_rate": 47.8,
         "avg_ret": -0.04,
         "median_ret": -0.12,
         "edge": -1.5
       },
       "5": {
-        "n": 201860,
+        "n": 201897,
         "up_rate": 48.3,
         "avg_ret": -0.03,
         "median_ret": -0.12,
         "edge": -0.6
       },
       "10": {
-        "n": 200922,
+        "n": 200958,
         "up_rate": 48.6,
         "avg_ret": 0.02,
         "median_ret": -0.17,
         "edge": -0.7
       },
       "20": {
-        "n": 199162,
+        "n": 199197,
         "up_rate": 48.3,
-        "avg_ret": 0.17,
+        "avg_ret": 0.16,
         "median_ret": -0.34,
         "edge": -0.6
       },
       "60": {
-        "n": 191856,
+        "n": 191891,
         "up_rate": 48.6,
-        "avg_ret": 0.75,
+        "avg_ret": 0.74,
         "median_ret": -0.55,
         "edge": -0.5
       }
@@ -2406,45 +2406,45 @@
       "label": "석별형(이브닝스타)",
       "dir": -1,
       "1": {
-        "n": 203305,
+        "n": 203350,
         "up_rate": 49.1,
-        "avg_ret": 0.03,
+        "avg_ret": 0.02,
         "median_ret": 0.0,
         "edge": 1.1
       },
       "3": {
-        "n": 202773,
+        "n": 202817,
         "up_rate": 49.9,
         "avg_ret": 0.07,
         "median_ret": 0.0,
         "edge": 0.6
       },
       "5": {
-        "n": 202220,
+        "n": 202265,
         "up_rate": 49.7,
         "avg_ret": 0.11,
         "median_ret": 0.0,
         "edge": 0.8
       },
       "10": {
-        "n": 201348,
+        "n": 201391,
         "up_rate": 49.5,
         "avg_ret": 0.16,
         "median_ret": 0.0,
         "edge": 0.2
       },
       "20": {
-        "n": 199790,
+        "n": 199833,
         "up_rate": 48.3,
         "avg_ret": -0.01,
         "median_ret": -0.38,
         "edge": -0.6
       },
       "60": {
-        "n": 192089,
+        "n": 192131,
         "up_rate": 48.4,
         "avg_ret": 0.86,
-        "median_ret": -0.64,
+        "median_ret": -0.65,
         "edge": -0.7
       }
     },
@@ -2452,91 +2452,91 @@
       "label": "적삼병",
       "dir": 1,
       "1": {
-        "n": 385979,
+        "n": 386024,
         "up_rate": 47.5,
         "avg_ret": -0.07,
         "median_ret": -0.06,
         "edge": -0.5
       },
       "3": {
-        "n": 385612,
+        "n": 385658,
         "up_rate": 47.7,
         "avg_ret": -0.16,
         "median_ret": -0.15,
         "edge": -1.6
       },
       "5": {
-        "n": 385156,
+        "n": 385203,
         "up_rate": 48.3,
         "avg_ret": -0.17,
         "median_ret": -0.14,
         "edge": -0.6
       },
       "10": {
-        "n": 381919,
+        "n": 381963,
         "up_rate": 48.8,
         "avg_ret": -0.1,
         "median_ret": -0.15,
         "edge": -0.5
       },
       "20": {
-        "n": 379175,
+        "n": 379220,
         "up_rate": 48.1,
         "avg_ret": -0.05,
         "median_ret": -0.41,
         "edge": -0.8
       },
       "60": {
-        "n": 367578,
-        "up_rate": 48.3,
+        "n": 367621,
+        "up_rate": 48.2,
         "avg_ret": 0.71,
         "median_ret": -0.7,
-        "edge": -0.8
+        "edge": -0.9
       }
     },
     "three_black_crows": {
       "label": "흑삼병",
       "dir": -1,
       "1": {
-        "n": 436299,
+        "n": 436419,
         "up_rate": 49.1,
         "avg_ret": 0.09,
         "median_ret": 0.0,
         "edge": 1.1
       },
       "3": {
-        "n": 435301,
+        "n": 435420,
         "up_rate": 49.4,
         "avg_ret": 0.18,
         "median_ret": 0.0,
         "edge": 0.1
       },
       "5": {
-        "n": 434236,
+        "n": 434354,
         "up_rate": 49.8,
         "avg_ret": 0.27,
         "median_ret": 0.0,
         "edge": 0.9
       },
       "10": {
-        "n": 433130,
+        "n": 433251,
         "up_rate": 49.4,
         "avg_ret": 0.33,
         "median_ret": 0.0,
         "edge": 0.1
       },
       "20": {
-        "n": 424899,
+        "n": 425022,
         "up_rate": 48.7,
         "avg_ret": 0.39,
         "median_ret": -0.29,
         "edge": -0.2
       },
       "60": {
-        "n": 407978,
+        "n": 408096,
         "up_rate": 48.4,
-        "avg_ret": 0.83,
-        "median_ret": -0.69,
+        "avg_ret": 0.82,
+        "median_ret": -0.7,
         "edge": -0.7
       }
     },
@@ -2544,44 +2544,44 @@
       "label": "관통형",
       "dir": 1,
       "1": {
-        "n": 237083,
+        "n": 237123,
         "up_rate": 47.2,
         "avg_ret": -0.08,
         "median_ret": -0.08,
         "edge": -0.8
       },
       "3": {
-        "n": 236540,
+        "n": 236581,
         "up_rate": 48.4,
         "avg_ret": -0.05,
         "median_ret": -0.08,
         "edge": -0.9
       },
       "5": {
-        "n": 236231,
+        "n": 236272,
         "up_rate": 48.3,
         "avg_ret": -0.05,
         "median_ret": -0.14,
         "edge": -0.6
       },
       "10": {
-        "n": 235216,
+        "n": 235255,
         "up_rate": 48.6,
-        "avg_ret": -0.05,
+        "avg_ret": -0.06,
         "median_ret": -0.18,
         "edge": -0.7
       },
       "20": {
-        "n": 233321,
+        "n": 233362,
         "up_rate": 48.1,
         "avg_ret": -0.07,
         "median_ret": -0.45,
         "edge": -0.8
       },
       "60": {
-        "n": 225273,
+        "n": 225312,
         "up_rate": 48.6,
-        "avg_ret": 0.97,
+        "avg_ret": 0.96,
         "median_ret": -0.59,
         "edge": -0.5
       }
@@ -2590,44 +2590,44 @@
       "label": "먹구름형",
       "dir": -1,
       "1": {
-        "n": 263657,
+        "n": 263720,
         "up_rate": 49.8,
         "avg_ret": 0.13,
         "median_ret": 0.0,
         "edge": 1.8
       },
       "3": {
-        "n": 263299,
+        "n": 263361,
         "up_rate": 51.3,
         "avg_ret": 0.28,
         "median_ret": 0.14,
         "edge": 2.0
       },
       "5": {
-        "n": 262758,
+        "n": 262821,
         "up_rate": 50.8,
         "avg_ret": 0.37,
         "median_ret": 0.12,
         "edge": 1.9
       },
       "10": {
-        "n": 261725,
+        "n": 261788,
         "up_rate": 50.1,
         "avg_ret": 0.43,
         "median_ret": 0.03,
         "edge": 0.8
       },
       "20": {
-        "n": 259775,
-        "up_rate": 49.0,
+        "n": 259838,
+        "up_rate": 48.9,
         "avg_ret": 0.49,
         "median_ret": -0.22,
-        "edge": 0.1
+        "edge": 0.0
       },
       "60": {
-        "n": 249967,
+        "n": 250033,
         "up_rate": 48.5,
-        "avg_ret": 1.21,
+        "avg_ret": 1.2,
         "median_ret": -0.63,
         "edge": -0.6
       }
@@ -2636,44 +2636,44 @@
       "label": "저항선 돌파",
       "dir": 1,
       "1": {
-        "n": 49690,
+        "n": 49693,
         "up_rate": 47.6,
         "avg_ret": -0.04,
         "median_ret": -0.04,
         "edge": -0.4
       },
       "3": {
-        "n": 49644,
+        "n": 49647,
         "up_rate": 48.8,
         "avg_ret": 0.02,
         "median_ret": -0.03,
         "edge": -0.5
       },
       "5": {
-        "n": 49592,
+        "n": 49595,
         "up_rate": 49.5,
         "avg_ret": 0.02,
         "median_ret": 0.0,
         "edge": 0.6
       },
       "10": {
-        "n": 49440,
+        "n": 49443,
         "up_rate": 49.8,
         "avg_ret": 0.13,
         "median_ret": 0.0,
         "edge": 0.5
       },
       "20": {
-        "n": 49189,
+        "n": 49192,
         "up_rate": 50.8,
         "avg_ret": 0.47,
         "median_ret": 0.16,
         "edge": 1.9
       },
       "60": {
-        "n": 47735,
+        "n": 47738,
         "up_rate": 52.1,
-        "avg_ret": 1.95,
+        "avg_ret": 1.94,
         "median_ret": 0.67,
         "edge": 3.0
       }
@@ -2682,45 +2682,45 @@
       "label": "지지선 이탈",
       "dir": -1,
       "1": {
-        "n": 52465,
+        "n": 52485,
         "up_rate": 47.1,
         "avg_ret": -0.06,
         "median_ret": 0.0,
         "edge": -0.9
       },
       "3": {
-        "n": 52259,
+        "n": 52278,
         "up_rate": 47.7,
         "avg_ret": -0.18,
         "median_ret": -0.13,
         "edge": -1.6
       },
       "5": {
-        "n": 52104,
+        "n": 52122,
         "up_rate": 48.5,
-        "avg_ret": -0.01,
+        "avg_ret": -0.02,
         "median_ret": -0.08,
         "edge": -0.4
       },
       "10": {
-        "n": 51809,
+        "n": 51827,
         "up_rate": 50.0,
         "avg_ret": 0.1,
         "median_ret": 0.0,
         "edge": 0.7
       },
       "20": {
-        "n": 50210,
+        "n": 50230,
         "up_rate": 50.0,
-        "avg_ret": 0.45,
+        "avg_ret": 0.44,
         "median_ret": 0.01,
         "edge": 1.1
       },
       "60": {
-        "n": 46511,
+        "n": 46530,
         "up_rate": 52.4,
-        "avg_ret": 2.47,
-        "median_ret": 1.27,
+        "avg_ret": 2.46,
+        "median_ret": 1.26,
         "edge": 3.3
       }
     }
@@ -2729,39 +2729,39 @@
     "above200": {
       "baseline": {
         "1": {
-          "n": 383780,
+          "n": 383841,
           "up_rate": 48.1,
-          "avg_ret": 0.02,
+          "avg_ret": 0.01,
           "median_ret": 0.0
         },
         "3": {
-          "n": 383738,
+          "n": 383800,
           "up_rate": 48.6,
           "avg_ret": 0.05,
           "median_ret": 0.0
         },
         "5": {
-          "n": 382809,
+          "n": 382871,
           "up_rate": 48.3,
           "avg_ret": 0.02,
           "median_ret": -0.08
         },
         "10": {
-          "n": 382447,
+          "n": 382508,
           "up_rate": 48.5,
           "avg_ret": 0.06,
           "median_ret": -0.15
         },
         "20": {
-          "n": 381104,
+          "n": 381168,
           "up_rate": 48.4,
           "avg_ret": 0.03,
           "median_ret": -0.31
         },
         "60": {
-          "n": 361577,
+          "n": 361641,
           "up_rate": 49.5,
-          "avg_ret": 1.25,
+          "avg_ret": 1.24,
           "median_ret": -0.17
         }
       },
@@ -2770,45 +2770,45 @@
           "label": "쌍천장(이중 천장)",
           "dir": -1,
           "1": {
-            "n": 39441,
+            "n": 39446,
             "up_rate": 50.4,
             "avg_ret": 0.09,
             "median_ret": 0.03,
             "edge": 2.3
           },
           "3": {
-            "n": 39438,
+            "n": 39443,
             "up_rate": 51.3,
             "avg_ret": 0.21,
             "median_ret": 0.12,
             "edge": 2.7
           },
           "5": {
-            "n": 39429,
+            "n": 39434,
             "up_rate": 51.2,
             "avg_ret": 0.3,
             "median_ret": 0.15,
             "edge": 2.9
           },
           "10": {
-            "n": 39386,
+            "n": 39390,
             "up_rate": 51.3,
             "avg_ret": 0.45,
             "median_ret": 0.23,
             "edge": 2.8
           },
           "20": {
-            "n": 39199,
+            "n": 39203,
             "up_rate": 51.8,
             "avg_ret": 0.76,
             "median_ret": 0.39,
             "edge": 3.4
           },
           "60": {
-            "n": 37245,
+            "n": 37250,
             "up_rate": 54.0,
-            "avg_ret": 2.75,
-            "median_ret": 1.46,
+            "avg_ret": 2.74,
+            "median_ret": 1.45,
             "edge": 4.5
           }
         },
@@ -2816,42 +2816,42 @@
           "label": "쌍바닥(이중 바닥)",
           "dir": 1,
           "1": {
-            "n": 42070,
+            "n": 42075,
             "up_rate": 48.0,
-            "avg_ret": -0.0,
+            "avg_ret": 0.0,
             "median_ret": -0.03,
             "edge": -0.1
           },
           "3": {
-            "n": 42063,
+            "n": 42068,
             "up_rate": 49.4,
             "avg_ret": 0.09,
             "median_ret": 0.0,
             "edge": 0.8
           },
           "5": {
-            "n": 42051,
+            "n": 42056,
             "up_rate": 49.5,
             "avg_ret": 0.06,
             "median_ret": 0.0,
             "edge": 1.2
           },
           "10": {
-            "n": 41895,
+            "n": 41900,
             "up_rate": 50.7,
             "avg_ret": 0.31,
             "median_ret": 0.1,
             "edge": 2.2
           },
           "20": {
-            "n": 41818,
+            "n": 41823,
             "up_rate": 50.9,
             "avg_ret": 0.62,
             "median_ret": 0.21,
             "edge": 2.5
           },
           "60": {
-            "n": 40072,
+            "n": 40078,
             "up_rate": 52.1,
             "avg_ret": 2.13,
             "median_ret": 0.72,
@@ -2862,44 +2862,44 @@
           "label": "헤드앤숄더(천장)",
           "dir": -1,
           "1": {
-            "n": 13308,
+            "n": 13309,
             "up_rate": 49.8,
             "avg_ret": 0.05,
             "median_ret": 0.0,
             "edge": 1.7
           },
           "3": {
-            "n": 13306,
+            "n": 13307,
             "up_rate": 50.7,
             "avg_ret": 0.26,
             "median_ret": 0.09,
             "edge": 2.1
           },
           "5": {
-            "n": 13303,
+            "n": 13304,
             "up_rate": 51.1,
             "avg_ret": 0.45,
             "median_ret": 0.14,
             "edge": 2.8
           },
           "10": {
-            "n": 13288,
-            "up_rate": 50.2,
-            "avg_ret": 0.34,
+            "n": 13289,
+            "up_rate": 50.1,
+            "avg_ret": 0.33,
             "median_ret": 0.05,
-            "edge": 1.7
+            "edge": 1.6
           },
           "20": {
-            "n": 13257,
+            "n": 13258,
             "up_rate": 48.7,
-            "avg_ret": 0.3,
+            "avg_ret": 0.29,
             "median_ret": -0.23,
             "edge": 0.3
           },
           "60": {
-            "n": 12523,
+            "n": 12524,
             "up_rate": 52.1,
-            "avg_ret": 2.29,
+            "avg_ret": 2.28,
             "median_ret": 0.9,
             "edge": 2.6
           }
@@ -2908,45 +2908,45 @@
           "label": "역헤드앤숄더(바닥)",
           "dir": 1,
           "1": {
-            "n": 14298,
+            "n": 14301,
             "up_rate": 48.9,
             "avg_ret": 0.04,
             "median_ret": 0.0,
             "edge": 0.8
           },
           "3": {
-            "n": 14297,
+            "n": 14300,
             "up_rate": 49.2,
             "avg_ret": 0.09,
             "median_ret": 0.0,
             "edge": 0.6
           },
           "5": {
-            "n": 14292,
+            "n": 14295,
             "up_rate": 49.7,
-            "avg_ret": 0.12,
+            "avg_ret": 0.11,
             "median_ret": 0.0,
             "edge": 1.4
           },
           "10": {
-            "n": 14248,
+            "n": 14251,
             "up_rate": 50.1,
             "avg_ret": 0.33,
             "median_ret": 0.03,
             "edge": 1.6
           },
           "20": {
-            "n": 14230,
+            "n": 14233,
             "up_rate": 50.9,
             "avg_ret": 0.89,
             "median_ret": 0.19,
             "edge": 2.5
           },
           "60": {
-            "n": 13713,
+            "n": 13717,
             "up_rate": 51.6,
-            "avg_ret": 1.9,
-            "median_ret": 0.57,
+            "avg_ret": 1.89,
+            "median_ret": 0.56,
             "edge": 2.1
           }
         },
@@ -3016,21 +3016,21 @@
           "5": {
             "n": 9677,
             "up_rate": 50.9,
-            "avg_ret": 0.19,
+            "avg_ret": 0.2,
             "median_ret": 0.11,
             "edge": 2.6
           },
           "10": {
             "n": 9666,
             "up_rate": 50.0,
-            "avg_ret": 0.29,
+            "avg_ret": 0.28,
             "median_ret": 0.01,
             "edge": 1.5
           },
           "20": {
-            "n": 9615,
+            "n": 9616,
             "up_rate": 49.0,
-            "avg_ret": 0.2,
+            "avg_ret": 0.19,
             "median_ret": -0.07,
             "edge": 0.6
           },
@@ -3046,42 +3046,42 @@
           "label": "대칭 삼각수렴",
           "dir": 1,
           "1": {
-            "n": 27779,
+            "n": 27783,
             "up_rate": 48.3,
             "avg_ret": 0.06,
             "median_ret": 0.0,
             "edge": 0.2
           },
           "3": {
-            "n": 27776,
+            "n": 27780,
             "up_rate": 48.5,
             "avg_ret": 0.21,
             "median_ret": 0.0,
             "edge": -0.1
           },
           "5": {
-            "n": 27767,
+            "n": 27771,
             "up_rate": 47.9,
             "avg_ret": 0.28,
             "median_ret": -0.14,
             "edge": -0.4
           },
           "10": {
-            "n": 27712,
+            "n": 27716,
             "up_rate": 47.2,
             "avg_ret": 0.26,
             "median_ret": -0.49,
             "edge": -1.3
           },
           "20": {
-            "n": 27628,
+            "n": 27632,
             "up_rate": 46.8,
             "avg_ret": 0.32,
             "median_ret": -0.81,
             "edge": -1.6
           },
           "60": {
-            "n": 26187,
+            "n": 26192,
             "up_rate": 47.5,
             "avg_ret": 2.12,
             "median_ret": -1.17,
@@ -3092,88 +3092,88 @@
           "label": "하락 쐐기형",
           "dir": 1,
           "1": {
-            "n": 22913,
+            "n": 22919,
             "up_rate": 45.8,
             "avg_ret": -0.13,
             "median_ret": -0.16,
             "edge": -2.3
           },
           "3": {
-            "n": 22898,
+            "n": 22904,
             "up_rate": 46.1,
-            "avg_ret": -0.17,
+            "avg_ret": -0.18,
             "median_ret": -0.34,
             "edge": -2.5
           },
           "5": {
-            "n": 22885,
+            "n": 22891,
             "up_rate": 45.8,
-            "avg_ret": -0.34,
+            "avg_ret": -0.35,
             "median_ret": -0.54,
             "edge": -2.5
           },
           "10": {
-            "n": 22780,
+            "n": 22786,
             "up_rate": 46.2,
-            "avg_ret": -0.35,
+            "avg_ret": -0.36,
             "median_ret": -0.73,
             "edge": -2.3
           },
           "20": {
-            "n": 22681,
+            "n": 22687,
             "up_rate": 46.5,
             "avg_ret": -0.08,
-            "median_ret": -1.0,
+            "median_ret": -1.01,
             "edge": -1.9
           },
           "60": {
-            "n": 21245,
-            "up_rate": 45.4,
-            "avg_ret": 0.72,
-            "median_ret": -2.54,
-            "edge": -4.1
+            "n": 21252,
+            "up_rate": 45.3,
+            "avg_ret": 0.71,
+            "median_ret": -2.55,
+            "edge": -4.2
           }
         },
         "rising_wedge": {
           "label": "상승 쐐기형",
           "dir": -1,
           "1": {
-            "n": 25625,
+            "n": 25627,
             "up_rate": 50.2,
             "avg_ret": 0.11,
             "median_ret": 0.02,
             "edge": 2.1
           },
           "3": {
-            "n": 25624,
+            "n": 25626,
             "up_rate": 50.4,
             "avg_ret": 0.23,
             "median_ret": 0.06,
             "edge": 1.8
           },
           "5": {
-            "n": 25621,
+            "n": 25623,
             "up_rate": 50.5,
             "avg_ret": 0.32,
             "median_ret": 0.07,
             "edge": 2.2
           },
           "10": {
-            "n": 25585,
+            "n": 25587,
             "up_rate": 49.5,
             "avg_ret": 0.31,
             "median_ret": 0.0,
             "edge": 1.0
           },
           "20": {
-            "n": 25503,
+            "n": 25505,
             "up_rate": 50.6,
             "avg_ret": 0.83,
             "median_ret": 0.16,
             "edge": 2.2
           },
           "60": {
-            "n": 24210,
+            "n": 24212,
             "up_rate": 50.0,
             "avg_ret": 2.78,
             "median_ret": 0.0,
@@ -3276,90 +3276,90 @@
           "label": "상승 깃발형",
           "dir": 1,
           "1": {
-            "n": 20336,
+            "n": 20340,
             "up_rate": 46.6,
             "avg_ret": -0.02,
             "median_ret": -0.15,
             "edge": -1.5
           },
           "3": {
-            "n": 20332,
+            "n": 20336,
             "up_rate": 47.4,
             "avg_ret": 0.1,
             "median_ret": -0.21,
             "edge": -1.2
           },
           "5": {
-            "n": 20321,
+            "n": 20325,
             "up_rate": 47.0,
             "avg_ret": 0.1,
             "median_ret": -0.36,
             "edge": -1.3
           },
           "10": {
-            "n": 20257,
+            "n": 20261,
             "up_rate": 48.3,
             "avg_ret": 0.34,
             "median_ret": -0.31,
             "edge": -0.2
           },
           "20": {
-            "n": 20205,
+            "n": 20209,
             "up_rate": 47.4,
-            "avg_ret": 0.83,
+            "avg_ret": 0.82,
             "median_ret": -0.74,
             "edge": -1.0
           },
           "60": {
-            "n": 19388,
-            "up_rate": 46.0,
-            "avg_ret": 1.54,
-            "median_ret": -2.14,
-            "edge": -3.5
+            "n": 19393,
+            "up_rate": 45.9,
+            "avg_ret": 1.53,
+            "median_ret": -2.15,
+            "edge": -3.6
           }
         },
         "bear_flag": {
           "label": "하락 깃발형",
           "dir": -1,
           "1": {
-            "n": 18635,
+            "n": 18640,
             "up_rate": 48.8,
             "avg_ret": 0.03,
             "median_ret": 0.0,
             "edge": 0.7
           },
           "3": {
-            "n": 18623,
+            "n": 18628,
             "up_rate": 48.4,
             "avg_ret": -0.02,
             "median_ret": 0.0,
             "edge": -0.2
           },
           "5": {
-            "n": 18616,
+            "n": 18621,
             "up_rate": 47.7,
             "avg_ret": -0.04,
             "median_ret": -0.22,
             "edge": -0.6
           },
           "10": {
-            "n": 18579,
+            "n": 18584,
             "up_rate": 46.4,
-            "avg_ret": -0.31,
+            "avg_ret": -0.32,
             "median_ret": -0.78,
             "edge": -2.1
           },
           "20": {
-            "n": 18441,
-            "up_rate": 45.1,
+            "n": 18447,
+            "up_rate": 45.0,
             "avg_ret": -0.7,
             "median_ret": -1.61,
-            "edge": -3.3
+            "edge": -3.4
           },
           "60": {
-            "n": 16947,
+            "n": 16952,
             "up_rate": 45.9,
-            "avg_ret": 1.15,
+            "avg_ret": 1.16,
             "median_ret": -2.46,
             "edge": -3.6
           }
@@ -3552,44 +3552,44 @@
           "label": "확산형 삼각수렴",
           "dir": -1,
           "1": {
-            "n": 13066,
+            "n": 13070,
             "up_rate": 47.0,
             "avg_ret": -0.01,
             "median_ret": -0.02,
             "edge": -1.1
           },
           "3": {
-            "n": 13061,
+            "n": 13065,
             "up_rate": 46.7,
             "avg_ret": -0.07,
             "median_ret": -0.28,
             "edge": -1.9
           },
           "5": {
-            "n": 13055,
-            "up_rate": 46.9,
+            "n": 13059,
+            "up_rate": 46.8,
             "avg_ret": -0.1,
-            "median_ret": -0.41,
-            "edge": -1.4
+            "median_ret": -0.42,
+            "edge": -1.5
           },
           "10": {
-            "n": 13004,
+            "n": 13008,
             "up_rate": 46.1,
-            "avg_ret": -0.56,
+            "avg_ret": -0.57,
             "median_ret": -0.79,
             "edge": -2.4
           },
           "20": {
-            "n": 12907,
+            "n": 12911,
             "up_rate": 45.2,
-            "avg_ret": -0.86,
+            "avg_ret": -0.87,
             "median_ret": -1.53,
             "edge": -3.2
           },
           "60": {
-            "n": 12075,
+            "n": 12079,
             "up_rate": 45.0,
-            "avg_ret": -0.21,
+            "avg_ret": -0.22,
             "median_ret": -2.87,
             "edge": -4.5
           }
@@ -3598,44 +3598,44 @@
           "label": "다이아몬드 상방 돌파",
           "dir": 1,
           "1": {
-            "n": 42393,
+            "n": 42397,
             "up_rate": 47.9,
             "avg_ret": 0.03,
             "median_ret": 0.0,
             "edge": -0.2
           },
           "3": {
-            "n": 42384,
+            "n": 42388,
             "up_rate": 49.2,
             "avg_ret": 0.15,
             "median_ret": 0.0,
             "edge": 0.6
           },
           "5": {
-            "n": 42361,
+            "n": 42365,
             "up_rate": 49.6,
             "avg_ret": 0.18,
             "median_ret": 0.0,
             "edge": 1.3
           },
           "10": {
-            "n": 42200,
+            "n": 42204,
             "up_rate": 49.8,
             "avg_ret": 0.4,
             "median_ret": 0.0,
             "edge": 1.3
           },
           "20": {
-            "n": 42121,
+            "n": 42125,
             "up_rate": 50.7,
-            "avg_ret": 0.78,
+            "avg_ret": 0.77,
             "median_ret": 0.16,
             "edge": 2.3
           },
           "60": {
-            "n": 40638,
+            "n": 40643,
             "up_rate": 51.6,
-            "avg_ret": 2.29,
+            "avg_ret": 2.28,
             "median_ret": 0.6,
             "edge": 2.1
           }
@@ -3644,90 +3644,90 @@
           "label": "다이아몬드 하방 이탈",
           "dir": -1,
           "1": {
-            "n": 42079,
+            "n": 42089,
             "up_rate": 48.9,
             "avg_ret": 0.05,
             "median_ret": 0.0,
             "edge": 0.8
           },
           "3": {
-            "n": 42067,
+            "n": 42077,
             "up_rate": 48.9,
             "avg_ret": 0.06,
             "median_ret": 0.0,
             "edge": 0.3
           },
           "5": {
-            "n": 42052,
+            "n": 42062,
             "up_rate": 49.0,
-            "avg_ret": 0.05,
+            "avg_ret": 0.04,
             "median_ret": 0.0,
             "edge": 0.7
           },
           "10": {
-            "n": 41968,
+            "n": 41977,
             "up_rate": 48.0,
             "avg_ret": -0.22,
-            "median_ret": -0.24,
+            "median_ret": -0.25,
             "edge": -0.5
           },
           "20": {
-            "n": 41724,
+            "n": 41734,
             "up_rate": 48.2,
             "avg_ret": -0.17,
-            "median_ret": -0.36,
+            "median_ret": -0.37,
             "edge": -0.2
           },
           "60": {
-            "n": 39281,
-            "up_rate": 49.3,
+            "n": 39290,
+            "up_rate": 49.2,
             "avg_ret": 1.13,
             "median_ret": -0.25,
-            "edge": -0.2
+            "edge": -0.3
           }
         },
         "rounding_bottom": {
           "label": "라운딩 바닥형(U자형)",
           "dir": 1,
           "1": {
-            "n": 77206,
+            "n": 77226,
             "up_rate": 47.1,
             "avg_ret": 0.03,
             "median_ret": -0.07,
             "edge": -1.0
           },
           "3": {
-            "n": 77185,
+            "n": 77205,
             "up_rate": 46.8,
             "avg_ret": 0.01,
             "median_ret": -0.23,
             "edge": -1.8
           },
           "5": {
-            "n": 77114,
+            "n": 77134,
             "up_rate": 48.3,
             "avg_ret": 0.16,
             "median_ret": -0.14,
             "edge": 0.0
           },
           "10": {
-            "n": 77004,
+            "n": 77024,
             "up_rate": 48.6,
             "avg_ret": 0.37,
             "median_ret": -0.18,
             "edge": 0.1
           },
           "20": {
-            "n": 76581,
+            "n": 76599,
             "up_rate": 48.5,
             "avg_ret": 0.81,
             "median_ret": -0.35,
             "edge": 0.1
           },
           "60": {
-            "n": 72976,
+            "n": 72996,
             "up_rate": 48.5,
-            "avg_ret": 1.47,
+            "avg_ret": 1.46,
             "median_ret": -0.71,
             "edge": -1.0
           }
@@ -3736,44 +3736,44 @@
           "label": "복합 헤드앤숄더",
           "dir": -1,
           "1": {
-            "n": 37985,
+            "n": 37990,
             "up_rate": 48.3,
             "avg_ret": 0.06,
             "median_ret": 0.0,
             "edge": 0.2
           },
           "3": {
-            "n": 37977,
+            "n": 37982,
             "up_rate": 49.0,
             "avg_ret": 0.07,
             "median_ret": 0.0,
             "edge": 0.4
           },
           "5": {
-            "n": 37962,
+            "n": 37967,
             "up_rate": 49.3,
             "avg_ret": 0.09,
             "median_ret": 0.0,
             "edge": 1.0
           },
           "10": {
-            "n": 37882,
+            "n": 37887,
             "up_rate": 49.5,
             "avg_ret": 0.16,
             "median_ret": 0.0,
             "edge": 1.0
           },
           "20": {
-            "n": 37646,
+            "n": 37651,
             "up_rate": 49.2,
-            "avg_ret": 0.25,
+            "avg_ret": 0.24,
             "median_ret": -0.12,
             "edge": 0.8
           },
           "60": {
-            "n": 35640,
+            "n": 35647,
             "up_rate": 50.9,
-            "avg_ret": 1.86,
+            "avg_ret": 1.84,
             "median_ret": 0.4,
             "edge": 1.4
           }
@@ -3782,42 +3782,42 @@
           "label": "컵 앤 핸들",
           "dir": 1,
           "1": {
-            "n": 13032,
+            "n": 13034,
             "up_rate": 47.2,
             "avg_ret": 0.0,
             "median_ret": -0.07,
             "edge": -0.9
           },
           "3": {
-            "n": 13031,
+            "n": 13033,
             "up_rate": 48.6,
             "avg_ret": 0.11,
             "median_ret": -0.07,
             "edge": 0.0
           },
           "5": {
-            "n": 13024,
+            "n": 13026,
             "up_rate": 47.9,
             "avg_ret": 0.07,
             "median_ret": -0.18,
             "edge": -0.4
           },
           "10": {
-            "n": 12973,
+            "n": 12975,
             "up_rate": 48.4,
             "avg_ret": 0.31,
             "median_ret": -0.19,
             "edge": -0.1
           },
           "20": {
-            "n": 12949,
+            "n": 12951,
             "up_rate": 49.5,
-            "avg_ret": 0.83,
+            "avg_ret": 0.84,
             "median_ret": -0.1,
             "edge": 1.1
           },
           "60": {
-            "n": 12400,
+            "n": 12402,
             "up_rate": 49.5,
             "avg_ret": 2.02,
             "median_ret": -0.11,
@@ -3828,44 +3828,44 @@
           "label": "상승 채널 돌파",
           "dir": 1,
           "1": {
-            "n": 34854,
+            "n": 34856,
             "up_rate": 48.0,
             "avg_ret": 0.02,
             "median_ret": -0.04,
             "edge": -0.1
           },
           "3": {
-            "n": 34850,
+            "n": 34852,
             "up_rate": 49.5,
             "avg_ret": 0.15,
             "median_ret": 0.0,
             "edge": 0.9
           },
           "5": {
-            "n": 34840,
+            "n": 34842,
             "up_rate": 50.6,
             "avg_ret": 0.17,
             "median_ret": 0.07,
             "edge": 2.3
           },
           "10": {
-            "n": 34759,
+            "n": 34761,
             "up_rate": 50.8,
             "avg_ret": 0.36,
             "median_ret": 0.12,
             "edge": 2.3
           },
           "20": {
-            "n": 34707,
+            "n": 34709,
             "up_rate": 50.6,
             "avg_ret": 0.68,
             "median_ret": 0.17,
             "edge": 2.2
           },
           "60": {
-            "n": 33720,
+            "n": 33722,
             "up_rate": 51.3,
-            "avg_ret": 2.19,
+            "avg_ret": 2.18,
             "median_ret": 0.48,
             "edge": 1.8
           }
@@ -3874,44 +3874,44 @@
           "label": "하락 채널 이탈",
           "dir": -1,
           "1": {
-            "n": 29752,
+            "n": 29755,
             "up_rate": 50.6,
             "avg_ret": 0.09,
             "median_ret": 0.04,
             "edge": 2.5
           },
           "3": {
-            "n": 29748,
+            "n": 29751,
             "up_rate": 50.6,
             "avg_ret": 0.2,
             "median_ret": 0.07,
             "edge": 2.0
           },
           "5": {
-            "n": 29745,
+            "n": 29748,
             "up_rate": 50.7,
             "avg_ret": 0.26,
             "median_ret": 0.08,
             "edge": 2.4
           },
           "10": {
-            "n": 29705,
+            "n": 29708,
             "up_rate": 50.0,
             "avg_ret": 0.3,
             "median_ret": 0.01,
             "edge": 1.5
           },
           "20": {
-            "n": 29618,
+            "n": 29621,
             "up_rate": 50.9,
             "avg_ret": 0.67,
             "median_ret": 0.2,
             "edge": 2.5
           },
           "60": {
-            "n": 28126,
+            "n": 28129,
             "up_rate": 51.5,
-            "avg_ret": 2.43,
+            "avg_ret": 2.42,
             "median_ret": 0.61,
             "edge": 2.0
           }
@@ -3920,44 +3920,44 @@
           "label": "1-2-3 반전(상승)",
           "dir": 1,
           "1": {
-            "n": 68097,
+            "n": 68103,
             "up_rate": 47.6,
-            "avg_ret": 0.0,
+            "avg_ret": 0.01,
             "median_ret": -0.02,
             "edge": -0.5
           },
           "3": {
-            "n": 68087,
+            "n": 68093,
             "up_rate": 48.7,
             "avg_ret": 0.09,
             "median_ret": -0.02,
             "edge": 0.1
           },
           "5": {
-            "n": 68060,
+            "n": 68066,
             "up_rate": 49.0,
             "avg_ret": 0.12,
             "median_ret": -0.02,
             "edge": 0.7
           },
           "10": {
-            "n": 67851,
+            "n": 67857,
             "up_rate": 49.5,
             "avg_ret": 0.28,
             "median_ret": 0.0,
             "edge": 1.0
           },
           "20": {
-            "n": 67718,
+            "n": 67724,
             "up_rate": 50.4,
             "avg_ret": 0.63,
             "median_ret": 0.09,
             "edge": 2.0
           },
           "60": {
-            "n": 65511,
+            "n": 65519,
             "up_rate": 51.0,
-            "avg_ret": 1.86,
+            "avg_ret": 1.85,
             "median_ret": 0.35,
             "edge": 1.5
           }
@@ -3966,45 +3966,45 @@
           "label": "1-2-3 반전(하락)",
           "dir": -1,
           "1": {
-            "n": 63890,
+            "n": 63903,
             "up_rate": 48.8,
             "avg_ret": 0.04,
             "median_ret": 0.0,
             "edge": 0.7
           },
           "3": {
-            "n": 63875,
+            "n": 63888,
             "up_rate": 49.1,
             "avg_ret": 0.1,
             "median_ret": 0.0,
             "edge": 0.5
           },
           "5": {
-            "n": 63854,
+            "n": 63867,
             "up_rate": 49.2,
             "avg_ret": 0.12,
             "median_ret": 0.0,
             "edge": 0.9
           },
           "10": {
-            "n": 63761,
+            "n": 63773,
             "up_rate": 48.2,
             "avg_ret": -0.14,
             "median_ret": -0.22,
             "edge": -0.3
           },
           "20": {
-            "n": 63249,
+            "n": 63263,
             "up_rate": 47.9,
             "avg_ret": -0.18,
             "median_ret": -0.46,
             "edge": -0.5
           },
           "60": {
-            "n": 58978,
+            "n": 58991,
             "up_rate": 49.1,
-            "avg_ret": 0.97,
-            "median_ret": -0.36,
+            "avg_ret": 0.96,
+            "median_ret": -0.37,
             "edge": -0.4
           }
         },
@@ -4012,44 +4012,44 @@
           "label": "2B 바닥",
           "dir": 1,
           "1": {
-            "n": 16234,
+            "n": 16236,
             "up_rate": 47.7,
-            "avg_ret": 0.01,
+            "avg_ret": 0.02,
             "median_ret": -0.04,
             "edge": -0.4
           },
           "3": {
-            "n": 16230,
+            "n": 16232,
             "up_rate": 48.5,
-            "avg_ret": 0.05,
+            "avg_ret": 0.06,
             "median_ret": -0.05,
             "edge": -0.1
           },
           "5": {
-            "n": 16228,
+            "n": 16230,
             "up_rate": 49.3,
             "avg_ret": 0.05,
             "median_ret": 0.0,
             "edge": 1.0
           },
           "10": {
-            "n": 16157,
+            "n": 16159,
             "up_rate": 50.9,
             "avg_ret": 0.24,
             "median_ret": 0.12,
             "edge": 2.4
           },
           "20": {
-            "n": 16122,
+            "n": 16124,
             "up_rate": 51.2,
-            "avg_ret": 0.59,
+            "avg_ret": 0.58,
             "median_ret": 0.26,
             "edge": 2.8
           },
           "60": {
-            "n": 15347,
+            "n": 15349,
             "up_rate": 52.3,
-            "avg_ret": 1.84,
+            "avg_ret": 1.83,
             "median_ret": 0.77,
             "edge": 2.8
           }
@@ -4058,88 +4058,88 @@
           "label": "2B 천장",
           "dir": -1,
           "1": {
-            "n": 16158,
+            "n": 16160,
             "up_rate": 50.8,
             "avg_ret": 0.08,
             "median_ret": 0.05,
             "edge": 2.7
           },
           "3": {
-            "n": 16156,
+            "n": 16158,
             "up_rate": 51.7,
             "avg_ret": 0.2,
             "median_ret": 0.15,
             "edge": 3.1
           },
           "5": {
-            "n": 16152,
-            "up_rate": 51.8,
+            "n": 16154,
+            "up_rate": 51.9,
             "avg_ret": 0.31,
             "median_ret": 0.19,
-            "edge": 3.5
+            "edge": 3.6
           },
           "10": {
-            "n": 16128,
+            "n": 16130,
             "up_rate": 51.7,
-            "avg_ret": 0.39,
+            "avg_ret": 0.38,
             "median_ret": 0.25,
             "edge": 3.2
           },
           "20": {
-            "n": 16051,
+            "n": 16053,
             "up_rate": 52.7,
             "avg_ret": 0.65,
             "median_ret": 0.53,
             "edge": 4.3
           },
           "60": {
-            "n": 15290,
-            "up_rate": 54.5,
+            "n": 15292,
+            "up_rate": 54.4,
             "avg_ret": 2.51,
-            "median_ret": 1.53,
-            "edge": 5.0
+            "median_ret": 1.52,
+            "edge": 4.9
           }
         },
         "bull_trap": {
           "label": "불 트랩(가짜 돌파)",
           "dir": -1,
           "1": {
-            "n": 59690,
+            "n": 59691,
             "up_rate": 52.0,
             "avg_ret": 0.13,
             "median_ret": 0.09,
             "edge": 3.9
           },
           "3": {
-            "n": 59690,
+            "n": 59691,
             "up_rate": 52.5,
             "avg_ret": 0.27,
             "median_ret": 0.18,
             "edge": 3.9
           },
           "5": {
-            "n": 59689,
+            "n": 59690,
             "up_rate": 53.0,
             "avg_ret": 0.44,
             "median_ret": 0.26,
             "edge": 4.7
           },
           "10": {
-            "n": 59668,
+            "n": 59669,
             "up_rate": 53.0,
             "avg_ret": 0.71,
             "median_ret": 0.37,
             "edge": 4.5
           },
           "20": {
-            "n": 59516,
+            "n": 59517,
             "up_rate": 52.8,
             "avg_ret": 0.87,
             "median_ret": 0.54,
             "edge": 4.4
           },
           "60": {
-            "n": 57744,
+            "n": 57745,
             "up_rate": 54.1,
             "avg_ret": 2.65,
             "median_ret": 1.31,
@@ -4150,44 +4150,44 @@
           "label": "베어 트랩(가짜 이탈)",
           "dir": 1,
           "1": {
-            "n": 44217,
+            "n": 44238,
             "up_rate": 46.3,
-            "avg_ret": -0.06,
+            "avg_ret": -0.07,
             "median_ret": -0.11,
             "edge": -1.8
           },
           "3": {
-            "n": 44215,
+            "n": 44236,
             "up_rate": 45.8,
-            "avg_ret": -0.27,
+            "avg_ret": -0.28,
             "median_ret": -0.36,
             "edge": -2.8
           },
           "5": {
-            "n": 44190,
+            "n": 44211,
             "up_rate": 45.3,
             "avg_ret": -0.53,
-            "median_ret": -0.58,
+            "median_ret": -0.59,
             "edge": -3.0
           },
           "10": {
-            "n": 43794,
+            "n": 43817,
             "up_rate": 45.0,
             "avg_ret": -0.99,
             "median_ret": -0.95,
             "edge": -3.5
           },
           "20": {
-            "n": 43527,
+            "n": 43552,
             "up_rate": 44.7,
-            "avg_ret": -1.73,
+            "avg_ret": -1.74,
             "median_ret": -1.49,
             "edge": -3.7
           },
           "60": {
-            "n": 38639,
+            "n": 38660,
             "up_rate": 47.1,
-            "avg_ret": -0.89,
+            "avg_ret": -0.9,
             "median_ret": -1.43,
             "edge": -2.4
           }
@@ -4196,90 +4196,90 @@
           "label": "상승 갭(돌파형)",
           "dir": 1,
           "1": {
-            "n": 23903,
+            "n": 23906,
             "up_rate": 45.4,
             "avg_ret": -0.39,
             "median_ret": -0.15,
             "edge": -2.7
           },
           "3": {
-            "n": 23897,
-            "up_rate": 46.9,
+            "n": 23900,
+            "up_rate": 47.0,
             "avg_ret": -0.47,
             "median_ret": -0.23,
-            "edge": -1.7
+            "edge": -1.6
           },
           "5": {
-            "n": 23879,
+            "n": 23883,
             "up_rate": 45.7,
-            "avg_ret": -0.86,
-            "median_ret": -0.57,
+            "avg_ret": -0.87,
+            "median_ret": -0.58,
             "edge": -2.6
           },
           "10": {
-            "n": 23696,
+            "n": 23699,
             "up_rate": 45.6,
             "avg_ret": -1.27,
             "median_ret": -0.85,
             "edge": -2.9
           },
           "20": {
-            "n": 23602,
+            "n": 23606,
             "up_rate": 46.7,
-            "avg_ret": -0.79,
+            "avg_ret": -0.8,
             "median_ret": -0.98,
             "edge": -1.7
           },
           "60": {
-            "n": 22180,
-            "up_rate": 46.9,
-            "avg_ret": 0.18,
+            "n": 22185,
+            "up_rate": 46.8,
+            "avg_ret": 0.16,
             "median_ret": -1.72,
-            "edge": -2.6
+            "edge": -2.7
           }
         },
         "breakaway_gap_down": {
           "label": "하락 갭(돌파형)",
           "dir": -1,
           "1": {
-            "n": 20779,
+            "n": 20782,
             "up_rate": 48.8,
             "avg_ret": 0.13,
             "median_ret": 0.0,
             "edge": 0.7
           },
           "3": {
-            "n": 20774,
+            "n": 20777,
             "up_rate": 48.1,
             "avg_ret": -0.05,
             "median_ret": -0.1,
             "edge": -0.5
           },
           "5": {
-            "n": 20769,
+            "n": 20772,
             "up_rate": 48.3,
             "avg_ret": -0.11,
             "median_ret": -0.1,
             "edge": 0.0
           },
           "10": {
-            "n": 20690,
+            "n": 20693,
             "up_rate": 48.0,
             "avg_ret": -0.02,
             "median_ret": -0.31,
             "edge": -0.5
           },
           "20": {
-            "n": 20554,
+            "n": 20560,
             "up_rate": 47.2,
-            "avg_ret": -0.43,
+            "avg_ret": -0.44,
             "median_ret": -0.86,
             "edge": -1.2
           },
           "60": {
-            "n": 19157,
+            "n": 19160,
             "up_rate": 46.8,
-            "avg_ret": 0.79,
+            "avg_ret": 0.78,
             "median_ret": -1.67,
             "edge": -2.7
           }
@@ -4288,84 +4288,84 @@
           "label": "상승 갭(소진형)",
           "dir": 1,
           "1": {
-            "n": 8110,
+            "n": 8113,
             "up_rate": 48.2,
             "avg_ret": 0.15,
             "median_ret": -0.05,
             "edge": 0.1
           },
           "3": {
-            "n": 8110,
+            "n": 8113,
             "up_rate": 48.3,
             "avg_ret": 0.32,
             "median_ret": -0.2,
             "edge": -0.3
           },
           "5": {
-            "n": 8109,
+            "n": 8112,
             "up_rate": 46.3,
-            "avg_ret": -0.17,
+            "avg_ret": -0.18,
             "median_ret": -0.61,
             "edge": -2.0
           },
           "10": {
-            "n": 8073,
+            "n": 8076,
             "up_rate": 45.4,
-            "avg_ret": -0.08,
+            "avg_ret": -0.09,
             "median_ret": -1.3,
             "edge": -3.1
           },
           "20": {
-            "n": 8051,
+            "n": 8054,
             "up_rate": 46.9,
-            "avg_ret": 1.13,
-            "median_ret": -1.12,
+            "avg_ret": 1.12,
+            "median_ret": -1.13,
             "edge": -1.5
           },
           "60": {
-            "n": 7614,
-            "up_rate": 45.0,
-            "avg_ret": 0.97,
-            "median_ret": -4.03,
-            "edge": -4.5
+            "n": 7617,
+            "up_rate": 44.9,
+            "avg_ret": 0.96,
+            "median_ret": -4.04,
+            "edge": -4.6
           }
         },
         "exhaustion_gap_down": {
           "label": "하락 갭(소진형)",
           "dir": -1,
           "1": {
-            "n": 7815,
+            "n": 7820,
             "up_rate": 43.5,
-            "avg_ret": -0.52,
+            "avg_ret": -0.56,
             "median_ret": -0.5,
             "edge": -4.6
           },
           "3": {
-            "n": 7810,
+            "n": 7816,
             "up_rate": 43.8,
-            "avg_ret": -1.04,
-            "median_ret": -1.1,
+            "avg_ret": -1.06,
+            "median_ret": -1.11,
             "edge": -4.8
           },
           "5": {
-            "n": 7800,
-            "up_rate": 42.5,
-            "avg_ret": -1.6,
-            "median_ret": -1.76,
-            "edge": -5.8
+            "n": 7807,
+            "up_rate": 42.4,
+            "avg_ret": -1.65,
+            "median_ret": -1.78,
+            "edge": -5.9
           },
           "10": {
-            "n": 7696,
+            "n": 7704,
             "up_rate": 41.5,
-            "avg_ret": -2.84,
-            "median_ret": -2.96,
+            "avg_ret": -2.9,
+            "median_ret": -3.0,
             "edge": -7.0
           },
           "20": {
-            "n": 7463,
+            "n": 7470,
             "up_rate": 38.8,
-            "avg_ret": -5.05,
-            "median_ret": -5.54,
+            "avg_ret": -5.12,
+            "median_ret": -5.58,
             "edge": -9.6
           },
           "60": {
@@ -4380,44 +4380,44 @@
           "label": "아일랜드 반전",
           "dir": 1,
           "1": {
-            "n": 6544,
+            "n": 6546,
             "up_rate": 48.2,
             "avg_ret": -0.04,
             "median_ret": 0.0,
             "edge": 0.1
           },
           "3": {
-            "n": 6544,
+            "n": 6546,
             "up_rate": 48.4,
-            "avg_ret": -0.16,
+            "avg_ret": -0.17,
             "median_ret": -0.12,
             "edge": -0.2
           },
           "5": {
-            "n": 6540,
+            "n": 6544,
             "up_rate": 49.1,
-            "avg_ret": -0.39,
+            "avg_ret": -0.41,
             "median_ret": -0.04,
             "edge": 0.8
           },
           "10": {
-            "n": 6477,
+            "n": 6480,
             "up_rate": 50.0,
-            "avg_ret": 0.12,
-            "median_ret": 0.02,
+            "avg_ret": 0.1,
+            "median_ret": 0.01,
             "edge": 1.5
           },
           "20": {
-            "n": 6350,
-            "up_rate": 49.7,
-            "avg_ret": 0.01,
-            "median_ret": -0.05,
-            "edge": 1.3
+            "n": 6354,
+            "up_rate": 49.6,
+            "avg_ret": -0.03,
+            "median_ret": -0.07,
+            "edge": 1.2
           },
           "60": {
-            "n": 5827,
+            "n": 5828,
             "up_rate": 50.2,
-            "avg_ret": 1.25,
+            "avg_ret": 1.24,
             "median_ret": 0.18,
             "edge": 0.7
           }
@@ -4426,42 +4426,42 @@
           "label": "갭 메우기 셋업",
           "dir": 1,
           "1": {
-            "n": 277105,
+            "n": 277124,
             "up_rate": 49.3,
             "avg_ret": 0.02,
             "median_ret": 0.0,
             "edge": 1.2
           },
           "3": {
-            "n": 277104,
+            "n": 277123,
             "up_rate": 50.1,
             "avg_ret": 0.01,
             "median_ret": 0.02,
             "edge": 1.5
           },
           "5": {
-            "n": 277094,
+            "n": 277113,
             "up_rate": 50.8,
             "avg_ret": 0.06,
             "median_ret": 0.08,
             "edge": 2.5
           },
           "10": {
-            "n": 276794,
+            "n": 276812,
             "up_rate": 51.3,
             "avg_ret": 0.14,
             "median_ret": 0.16,
             "edge": 2.8
           },
           "20": {
-            "n": 275534,
+            "n": 275559,
             "up_rate": 51.9,
             "avg_ret": 0.22,
             "median_ret": 0.3,
             "edge": 3.5
           },
           "60": {
-            "n": 260145,
+            "n": 260175,
             "up_rate": 54.4,
             "avg_ret": 1.82,
             "median_ret": 1.23,
@@ -4472,45 +4472,45 @@
           "label": "거래량 클라이맥스(상승)",
           "dir": 1,
           "1": {
-            "n": 61801,
+            "n": 61831,
             "up_rate": 43.9,
             "avg_ret": 0.01,
             "median_ret": -0.47,
             "edge": -4.2
           },
           "3": {
-            "n": 61756,
+            "n": 61786,
             "up_rate": 43.7,
             "avg_ret": -0.22,
-            "median_ret": -0.94,
+            "median_ret": -0.95,
             "edge": -4.9
           },
           "5": {
-            "n": 61670,
-            "up_rate": 42.8,
+            "n": 61701,
+            "up_rate": 42.7,
             "avg_ret": -0.49,
-            "median_ret": -1.45,
-            "edge": -5.5
+            "median_ret": -1.46,
+            "edge": -5.6
           },
           "10": {
-            "n": 61418,
+            "n": 61451,
             "up_rate": 42.6,
-            "avg_ret": -0.85,
-            "median_ret": -2.1,
+            "avg_ret": -0.86,
+            "median_ret": -2.11,
             "edge": -5.9
           },
           "20": {
-            "n": 61047,
+            "n": 61080,
             "up_rate": 41.3,
-            "avg_ret": -1.12,
+            "avg_ret": -1.14,
             "median_ret": -3.45,
             "edge": -7.1
           },
           "60": {
-            "n": 58133,
+            "n": 58165,
             "up_rate": 39.6,
-            "avg_ret": -2.18,
-            "median_ret": -7.55,
+            "avg_ret": -2.2,
+            "median_ret": -7.56,
             "edge": -9.9
           }
         },
@@ -4518,45 +4518,45 @@
           "label": "거래량 클라이맥스(하락)",
           "dir": -1,
           "1": {
-            "n": 46983,
-            "up_rate": 47.9,
+            "n": 47013,
+            "up_rate": 47.8,
             "avg_ret": 0.11,
             "median_ret": 0.0,
-            "edge": -0.2
+            "edge": -0.3
           },
           "3": {
-            "n": 46944,
+            "n": 46974,
             "up_rate": 47.4,
-            "avg_ret": -0.03,
-            "median_ret": -0.2,
+            "avg_ret": -0.04,
+            "median_ret": -0.21,
             "edge": -1.2
           },
           "5": {
-            "n": 46896,
+            "n": 46927,
             "up_rate": 46.8,
-            "avg_ret": -0.08,
+            "avg_ret": -0.09,
             "median_ret": -0.43,
             "edge": -1.5
           },
           "10": {
-            "n": 46692,
+            "n": 46723,
             "up_rate": 45.9,
-            "avg_ret": -0.39,
-            "median_ret": -0.93,
+            "avg_ret": -0.4,
+            "median_ret": -0.94,
             "edge": -2.6
           },
           "20": {
-            "n": 46276,
+            "n": 46305,
             "up_rate": 45.0,
-            "avg_ret": -0.75,
+            "avg_ret": -0.76,
             "median_ret": -1.67,
             "edge": -3.4
           },
           "60": {
-            "n": 43124,
+            "n": 43149,
             "up_rate": 43.9,
-            "avg_ret": -0.28,
-            "median_ret": -3.69,
+            "avg_ret": -0.3,
+            "median_ret": -3.7,
             "edge": -5.6
           }
         },
@@ -4564,42 +4564,42 @@
           "label": "NR4 상향 돌파",
           "dir": 1,
           "1": {
-            "n": 328959,
+            "n": 329004,
             "up_rate": 47.1,
             "avg_ret": -0.03,
             "median_ret": -0.06,
             "edge": -1.0
           },
           "3": {
-            "n": 328898,
+            "n": 328943,
             "up_rate": 47.7,
             "avg_ret": -0.03,
             "median_ret": -0.12,
             "edge": -0.9
           },
           "5": {
-            "n": 328648,
+            "n": 328693,
             "up_rate": 48.1,
             "avg_ret": -0.01,
             "median_ret": -0.14,
             "edge": -0.2
           },
           "10": {
-            "n": 326994,
+            "n": 327039,
             "up_rate": 48.4,
             "avg_ret": -0.01,
             "median_ret": -0.19,
             "edge": -0.1
           },
           "20": {
-            "n": 325855,
+            "n": 325903,
             "up_rate": 48.8,
-            "avg_ret": 0.17,
+            "avg_ret": 0.16,
             "median_ret": -0.22,
             "edge": 0.4
           },
           "60": {
-            "n": 310700,
+            "n": 310746,
             "up_rate": 50.0,
             "avg_ret": 1.3,
             "median_ret": 0.02,
@@ -4610,44 +4610,44 @@
           "label": "NR4 하향 이탈",
           "dir": -1,
           "1": {
-            "n": 341982,
+            "n": 342063,
             "up_rate": 49.4,
-            "avg_ret": 0.04,
+            "avg_ret": 0.03,
             "median_ret": 0.0,
             "edge": 1.3
           },
           "3": {
-            "n": 341895,
+            "n": 341977,
             "up_rate": 49.5,
             "avg_ret": 0.05,
             "median_ret": 0.0,
             "edge": 0.9
           },
           "5": {
-            "n": 341695,
+            "n": 341778,
             "up_rate": 49.2,
             "avg_ret": 0.07,
             "median_ret": 0.0,
             "edge": 0.9
           },
           "10": {
-            "n": 340632,
+            "n": 340714,
             "up_rate": 48.3,
             "avg_ret": -0.01,
             "median_ret": -0.2,
             "edge": -0.2
           },
           "20": {
-            "n": 337381,
+            "n": 337471,
             "up_rate": 47.9,
             "avg_ret": -0.13,
             "median_ret": -0.46,
             "edge": -0.5
           },
           "60": {
-            "n": 319075,
+            "n": 319157,
             "up_rate": 48.4,
-            "avg_ret": 0.71,
+            "avg_ret": 0.7,
             "median_ret": -0.65,
             "edge": -1.1
           }
@@ -4656,42 +4656,42 @@
           "label": "인사이드바 상향 돌파",
           "dir": 1,
           "1": {
-            "n": 211864,
+            "n": 211890,
             "up_rate": 46.1,
             "avg_ret": -0.01,
             "median_ret": -0.04,
             "edge": -2.0
           },
           "3": {
-            "n": 211803,
+            "n": 211829,
             "up_rate": 46.4,
             "avg_ret": -0.09,
             "median_ret": -0.16,
             "edge": -2.2
           },
           "5": {
-            "n": 211644,
+            "n": 211670,
             "up_rate": 46.9,
             "avg_ret": -0.11,
             "median_ret": -0.2,
             "edge": -1.4
           },
           "10": {
-            "n": 210951,
+            "n": 210978,
             "up_rate": 47.5,
             "avg_ret": -0.07,
             "median_ret": -0.27,
             "edge": -1.0
           },
           "20": {
-            "n": 210256,
+            "n": 210285,
             "up_rate": 48.0,
-            "avg_ret": 0.08,
+            "avg_ret": 0.07,
             "median_ret": -0.37,
             "edge": -0.4
           },
           "60": {
-            "n": 200390,
+            "n": 200420,
             "up_rate": 49.4,
             "avg_ret": 1.4,
             "median_ret": -0.16,
@@ -4702,90 +4702,90 @@
           "label": "인사이드바 하향 이탈",
           "dir": -1,
           "1": {
-            "n": 226641,
+            "n": 226695,
             "up_rate": 48.7,
             "avg_ret": 0.09,
             "median_ret": 0.0,
             "edge": 0.6
           },
           "3": {
-            "n": 226570,
+            "n": 226625,
             "up_rate": 48.9,
-            "avg_ret": 0.12,
+            "avg_ret": 0.11,
             "median_ret": 0.0,
             "edge": 0.3
           },
           "5": {
-            "n": 226429,
+            "n": 226484,
             "up_rate": 48.8,
             "avg_ret": 0.14,
             "median_ret": 0.0,
             "edge": 0.5
           },
           "10": {
-            "n": 225910,
+            "n": 225967,
             "up_rate": 47.7,
             "avg_ret": 0.04,
             "median_ret": -0.27,
             "edge": -0.8
           },
           "20": {
-            "n": 223953,
+            "n": 224019,
             "up_rate": 46.9,
-            "avg_ret": -0.19,
+            "avg_ret": -0.2,
             "median_ret": -0.7,
             "edge": -1.5
           },
           "60": {
-            "n": 211438,
-            "up_rate": 46.6,
-            "avg_ret": 0.34,
+            "n": 211492,
+            "up_rate": 46.5,
+            "avg_ret": 0.33,
             "median_ret": -1.59,
-            "edge": -2.9
+            "edge": -3.0
           }
         },
         "harmonic_abcd_bull": {
           "label": "하모닉 AB=CD(상승)",
           "dir": 1,
           "1": {
-            "n": 4455,
+            "n": 4456,
             "up_rate": 46.3,
             "avg_ret": -0.04,
             "median_ret": -0.09,
             "edge": -1.8
           },
           "3": {
-            "n": 4455,
+            "n": 4456,
             "up_rate": 48.9,
             "avg_ret": 0.15,
             "median_ret": 0.0,
             "edge": 0.3
           },
           "5": {
-            "n": 4455,
-            "up_rate": 49.5,
-            "avg_ret": 0.23,
+            "n": 4456,
+            "up_rate": 49.4,
+            "avg_ret": 0.22,
             "median_ret": 0.0,
-            "edge": 1.2
+            "edge": 1.1
           },
           "10": {
-            "n": 4453,
+            "n": 4454,
             "up_rate": 48.6,
             "avg_ret": -0.16,
             "median_ret": -0.16,
             "edge": 0.1
           },
           "20": {
-            "n": 4440,
+            "n": 4441,
             "up_rate": 47.7,
-            "avg_ret": 0.2,
+            "avg_ret": 0.21,
             "median_ret": -0.42,
             "edge": -0.7
           },
           "60": {
-            "n": 4292,
+            "n": 4293,
             "up_rate": 49.6,
-            "avg_ret": 1.52,
+            "avg_ret": 1.51,
             "median_ret": -0.14,
             "edge": 0.1
           }
@@ -4794,44 +4794,44 @@
           "label": "하모닉 AB=CD(하락)",
           "dir": -1,
           "1": {
-            "n": 3729,
+            "n": 3730,
             "up_rate": 49.8,
             "avg_ret": 0.17,
             "median_ret": 0.0,
             "edge": 1.7
           },
           "3": {
-            "n": 3728,
+            "n": 3729,
             "up_rate": 49.2,
             "avg_ret": 0.23,
             "median_ret": 0.0,
             "edge": 0.6
           },
           "5": {
-            "n": 3721,
+            "n": 3722,
             "up_rate": 49.8,
             "avg_ret": 0.21,
             "median_ret": 0.0,
             "edge": 1.5
           },
           "10": {
-            "n": 3687,
+            "n": 3688,
             "up_rate": 49.8,
             "avg_ret": 0.21,
             "median_ret": 0.0,
             "edge": 1.3
           },
           "20": {
-            "n": 3659,
+            "n": 3660,
             "up_rate": 49.1,
-            "avg_ret": -0.42,
+            "avg_ret": -0.4,
             "median_ret": -0.08,
             "edge": 0.7
           },
           "60": {
-            "n": 3371,
+            "n": 3372,
             "up_rate": 52.7,
-            "avg_ret": 2.35,
+            "avg_ret": 2.36,
             "median_ret": 0.91,
             "edge": 3.2
           }
@@ -4840,45 +4840,45 @@
           "label": "상승 장악형",
           "dir": 1,
           "1": {
-            "n": 147691,
+            "n": 147715,
             "up_rate": 47.1,
             "avg_ret": -0.01,
             "median_ret": -0.06,
             "edge": -1.0
           },
           "3": {
-            "n": 147636,
+            "n": 147660,
             "up_rate": 47.3,
             "avg_ret": -0.04,
             "median_ret": -0.15,
             "edge": -1.3
           },
           "5": {
-            "n": 147530,
+            "n": 147555,
             "up_rate": 48.1,
             "avg_ret": 0.1,
             "median_ret": -0.14,
             "edge": -0.2
           },
           "10": {
-            "n": 146977,
+            "n": 147002,
             "up_rate": 47.8,
-            "avg_ret": 0.03,
+            "avg_ret": 0.02,
             "median_ret": -0.3,
             "edge": -0.7
           },
           "20": {
-            "n": 146540,
+            "n": 146567,
             "up_rate": 47.5,
-            "avg_ret": -0.04,
+            "avg_ret": -0.05,
             "median_ret": -0.57,
             "edge": -0.9
           },
           "60": {
-            "n": 139774,
+            "n": 139796,
             "up_rate": 48.3,
             "avg_ret": 1.01,
-            "median_ret": -0.68,
+            "median_ret": -0.69,
             "edge": -1.2
           }
         },
@@ -4886,44 +4886,44 @@
           "label": "하락 장악형",
           "dir": -1,
           "1": {
-            "n": 166793,
+            "n": 166823,
             "up_rate": 49.6,
             "avg_ret": 0.08,
             "median_ret": 0.0,
             "edge": 1.5
           },
           "3": {
-            "n": 166767,
+            "n": 166797,
             "up_rate": 50.1,
-            "avg_ret": 0.22,
+            "avg_ret": 0.21,
             "median_ret": 0.02,
             "edge": 1.5
           },
           "5": {
-            "n": 166675,
+            "n": 166706,
             "up_rate": 49.4,
             "avg_ret": 0.23,
             "median_ret": 0.0,
             "edge": 1.1
           },
           "10": {
-            "n": 166373,
+            "n": 166405,
             "up_rate": 48.6,
-            "avg_ret": 0.21,
+            "avg_ret": 0.2,
             "median_ret": -0.17,
             "edge": 0.1
           },
           "20": {
-            "n": 165432,
+            "n": 165465,
             "up_rate": 48.2,
             "avg_ret": 0.34,
             "median_ret": -0.38,
             "edge": -0.2
           },
           "60": {
-            "n": 157038,
+            "n": 157072,
             "up_rate": 48.8,
-            "avg_ret": 1.37,
+            "avg_ret": 1.36,
             "median_ret": -0.46,
             "edge": -0.7
           }
@@ -4932,88 +4932,88 @@
           "label": "망치형",
           "dir": 1,
           "1": {
-            "n": 83306,
+            "n": 83323,
             "up_rate": 47.3,
             "avg_ret": -0.16,
             "median_ret": -0.05,
             "edge": -0.8
           },
           "3": {
-            "n": 83281,
+            "n": 83298,
             "up_rate": 47.6,
             "avg_ret": -0.2,
             "median_ret": -0.15,
             "edge": -1.0
           },
           "5": {
-            "n": 83242,
+            "n": 83259,
             "up_rate": 49.1,
-            "avg_ret": -0.12,
+            "avg_ret": -0.13,
             "median_ret": -0.03,
             "edge": 0.8
           },
           "10": {
-            "n": 83017,
-            "up_rate": 49.0,
-            "avg_ret": -0.12,
+            "n": 83033,
+            "up_rate": 48.9,
+            "avg_ret": -0.13,
             "median_ret": -0.11,
-            "edge": 0.5
+            "edge": 0.4
           },
           "20": {
-            "n": 82303,
+            "n": 82320,
             "up_rate": 49.1,
-            "avg_ret": -0.02,
+            "avg_ret": -0.03,
             "median_ret": -0.17,
             "edge": 0.7
           },
           "60": {
-            "n": 78220,
-            "up_rate": 49.7,
-            "avg_ret": 0.49,
+            "n": 78231,
+            "up_rate": 49.6,
+            "avg_ret": 0.48,
             "median_ret": -0.1,
-            "edge": 0.2
+            "edge": 0.1
           }
         },
         "shooting_star": {
           "label": "유성형",
           "dir": -1,
           "1": {
-            "n": 86240,
+            "n": 86254,
             "up_rate": 48.2,
             "avg_ret": 0.06,
             "median_ret": 0.0,
             "edge": 0.1
           },
           "3": {
-            "n": 86225,
+            "n": 86239,
             "up_rate": 48.2,
             "avg_ret": -0.02,
             "median_ret": -0.08,
             "edge": -0.4
           },
           "5": {
-            "n": 86152,
+            "n": 86167,
             "up_rate": 47.1,
-            "avg_ret": -0.11,
+            "avg_ret": -0.12,
             "median_ret": -0.26,
             "edge": -1.2
           },
           "10": {
-            "n": 85748,
+            "n": 85762,
             "up_rate": 47.6,
             "avg_ret": -0.03,
             "median_ret": -0.31,
             "edge": -0.9
           },
           "20": {
-            "n": 85456,
+            "n": 85471,
             "up_rate": 48.1,
             "avg_ret": 0.11,
             "median_ret": -0.42,
             "edge": -0.3
           },
           "60": {
-            "n": 81820,
+            "n": 81835,
             "up_rate": 48.7,
             "avg_ret": 0.98,
             "median_ret": -0.55,
@@ -5024,88 +5024,88 @@
           "label": "도지",
           "dir": 0,
           "1": {
-            "n": 461557,
+            "n": 461623,
             "up_rate": 46.1,
             "avg_ret": -0.0,
             "median_ret": 0.0,
             "edge": -2.0
           },
           "3": {
-            "n": 461431,
+            "n": 461499,
             "up_rate": 47.4,
             "avg_ret": -0.01,
             "median_ret": 0.0,
             "edge": -1.2
           },
           "5": {
-            "n": 461099,
+            "n": 461169,
             "up_rate": 48.1,
-            "avg_ret": -0.0,
+            "avg_ret": -0.01,
             "median_ret": 0.0,
             "edge": -0.2
           },
           "10": {
-            "n": 459600,
+            "n": 459667,
             "up_rate": 48.8,
             "avg_ret": 0.07,
             "median_ret": 0.0,
             "edge": 0.3
           },
           "20": {
-            "n": 457057,
+            "n": 457131,
             "up_rate": 49.4,
             "avg_ret": 0.22,
             "median_ret": 0.0,
             "edge": 1.0
           },
           "60": {
-            "n": 433995,
-            "up_rate": 50.7,
+            "n": 434076,
+            "up_rate": 50.6,
             "avg_ret": 2.0,
             "median_ret": 0.27,
-            "edge": 1.2
+            "edge": 1.1
           }
         },
         "morning_star": {
           "label": "샛별형(모닝스타)",
           "dir": 1,
           "1": {
-            "n": 150686,
+            "n": 150710,
             "up_rate": 47.3,
             "avg_ret": 0.01,
             "median_ret": -0.05,
             "edge": -0.8
           },
           "3": {
-            "n": 150655,
+            "n": 150679,
             "up_rate": 47.4,
             "avg_ret": -0.05,
             "median_ret": -0.14,
             "edge": -1.2
           },
           "5": {
-            "n": 150554,
+            "n": 150578,
             "up_rate": 47.7,
             "avg_ret": -0.06,
             "median_ret": -0.19,
             "edge": -0.6
           },
           "10": {
-            "n": 149997,
+            "n": 150022,
             "up_rate": 48.1,
             "avg_ret": -0.01,
             "median_ret": -0.23,
             "edge": -0.4
           },
           "20": {
-            "n": 149525,
+            "n": 149550,
             "up_rate": 48.4,
             "avg_ret": 0.16,
             "median_ret": -0.32,
             "edge": 0.0
           },
           "60": {
-            "n": 142237,
+            "n": 142262,
             "up_rate": 49.6,
             "avg_ret": 1.01,
             "median_ret": -0.11,
@@ -5116,44 +5116,44 @@
           "label": "석별형(이브닝스타)",
           "dir": -1,
           "1": {
-            "n": 148763,
+            "n": 148795,
             "up_rate": 49.3,
             "avg_ret": 0.04,
             "median_ret": 0.0,
             "edge": 1.2
           },
           "3": {
-            "n": 148732,
+            "n": 148764,
             "up_rate": 49.2,
             "avg_ret": 0.03,
             "median_ret": 0.0,
             "edge": 0.6
           },
           "5": {
-            "n": 148637,
+            "n": 148669,
             "up_rate": 49.2,
             "avg_ret": 0.08,
             "median_ret": 0.0,
             "edge": 0.9
           },
           "10": {
-            "n": 148266,
+            "n": 148298,
             "up_rate": 48.7,
-            "avg_ret": 0.05,
+            "avg_ret": 0.04,
             "median_ret": -0.13,
             "edge": 0.2
           },
           "20": {
-            "n": 147271,
+            "n": 147304,
             "up_rate": 48.2,
-            "avg_ret": -0.08,
+            "avg_ret": -0.09,
             "median_ret": -0.37,
             "edge": -0.2
           },
           "60": {
-            "n": 139602,
+            "n": 139634,
             "up_rate": 49.0,
-            "avg_ret": 1.03,
+            "avg_ret": 1.02,
             "median_ret": -0.35,
             "edge": -0.5
           }
@@ -5162,42 +5162,42 @@
           "label": "적삼병",
           "dir": 1,
           "1": {
-            "n": 284501,
+            "n": 284534,
             "up_rate": 47.5,
             "avg_ret": -0.03,
             "median_ret": -0.06,
             "edge": -0.6
           },
           "3": {
-            "n": 284432,
+            "n": 284465,
             "up_rate": 47.8,
             "avg_ret": -0.07,
             "median_ret": -0.13,
             "edge": -0.8
           },
           "5": {
-            "n": 284194,
+            "n": 284227,
             "up_rate": 48.1,
             "avg_ret": -0.1,
             "median_ret": -0.16,
             "edge": -0.2
           },
           "10": {
-            "n": 282600,
+            "n": 282631,
             "up_rate": 49.0,
             "avg_ret": 0.02,
             "median_ret": -0.12,
             "edge": 0.5
           },
           "20": {
-            "n": 281841,
+            "n": 281874,
             "up_rate": 49.0,
             "avg_ret": 0.18,
             "median_ret": -0.19,
             "edge": 0.6
           },
           "60": {
-            "n": 270285,
+            "n": 270316,
             "up_rate": 50.3,
             "avg_ret": 1.56,
             "median_ret": 0.12,
@@ -5208,42 +5208,42 @@
           "label": "흑삼병",
           "dir": -1,
           "1": {
-            "n": 310096,
+            "n": 310175,
             "up_rate": 49.4,
             "avg_ret": 0.08,
             "median_ret": 0.0,
             "edge": 1.3
           },
           "3": {
-            "n": 310027,
+            "n": 310106,
             "up_rate": 48.9,
             "avg_ret": 0.07,
             "median_ret": 0.0,
             "edge": 0.3
           },
           "5": {
-            "n": 309882,
+            "n": 309961,
             "up_rate": 49.5,
             "avg_ret": 0.16,
             "median_ret": 0.0,
             "edge": 1.2
           },
           "10": {
-            "n": 309164,
+            "n": 309243,
             "up_rate": 48.5,
             "avg_ret": 0.03,
             "median_ret": -0.21,
             "edge": 0.0
           },
           "20": {
-            "n": 305612,
+            "n": 305695,
             "up_rate": 47.9,
-            "avg_ret": -0.02,
+            "avg_ret": -0.03,
             "median_ret": -0.49,
             "edge": -0.5
           },
           "60": {
-            "n": 288748,
+            "n": 288826,
             "up_rate": 47.8,
             "avg_ret": 0.33,
             "median_ret": -0.96,
@@ -5254,45 +5254,45 @@
           "label": "관통형",
           "dir": 1,
           "1": {
-            "n": 170328,
+            "n": 170352,
             "up_rate": 47.6,
             "avg_ret": -0.0,
             "median_ret": -0.05,
             "edge": -0.5
           },
           "3": {
-            "n": 170266,
+            "n": 170290,
             "up_rate": 48.1,
             "avg_ret": -0.01,
             "median_ret": -0.1,
             "edge": -0.5
           },
           "5": {
-            "n": 170157,
+            "n": 170182,
             "up_rate": 48.6,
             "avg_ret": 0.11,
             "median_ret": -0.09,
             "edge": 0.3
           },
           "10": {
-            "n": 169569,
+            "n": 169592,
             "up_rate": 48.3,
             "avg_ret": 0.01,
             "median_ret": -0.23,
             "edge": -0.2
           },
           "20": {
-            "n": 169069,
+            "n": 169095,
             "up_rate": 47.9,
             "avg_ret": -0.15,
             "median_ret": -0.48,
             "edge": -0.5
           },
           "60": {
-            "n": 161063,
+            "n": 161087,
             "up_rate": 48.7,
             "avg_ret": 0.79,
-            "median_ret": -0.5,
+            "median_ret": -0.51,
             "edge": -0.8
           }
         },
@@ -5300,44 +5300,44 @@
           "label": "먹구름형",
           "dir": -1,
           "1": {
-            "n": 197201,
+            "n": 197241,
             "up_rate": 49.8,
             "avg_ret": 0.07,
             "median_ret": 0.0,
             "edge": 1.7
           },
           "3": {
-            "n": 197173,
+            "n": 197213,
             "up_rate": 50.4,
             "avg_ret": 0.21,
             "median_ret": 0.05,
             "edge": 1.8
           },
           "5": {
-            "n": 197086,
+            "n": 197127,
             "up_rate": 49.6,
             "avg_ret": 0.2,
             "median_ret": 0.0,
             "edge": 1.3
           },
           "10": {
-            "n": 196718,
+            "n": 196759,
             "up_rate": 48.7,
             "avg_ret": 0.17,
             "median_ret": -0.15,
             "edge": 0.2
           },
           "20": {
-            "n": 195697,
+            "n": 195739,
             "up_rate": 48.7,
             "avg_ret": 0.36,
             "median_ret": -0.26,
             "edge": 0.3
           },
           "60": {
-            "n": 185922,
+            "n": 185967,
             "up_rate": 49.3,
-            "avg_ret": 1.36,
+            "avg_ret": 1.35,
             "median_ret": -0.25,
             "edge": -0.2
           }
@@ -5346,42 +5346,42 @@
           "label": "저항선 돌파",
           "dir": 1,
           "1": {
-            "n": 44795,
+            "n": 44798,
             "up_rate": 47.7,
             "avg_ret": -0.03,
             "median_ret": -0.04,
             "edge": -0.4
           },
           "3": {
-            "n": 44789,
+            "n": 44792,
             "up_rate": 48.9,
             "avg_ret": 0.03,
             "median_ret": -0.03,
             "edge": 0.3
           },
           "5": {
-            "n": 44771,
+            "n": 44774,
             "up_rate": 49.6,
-            "avg_ret": 0.04,
+            "avg_ret": 0.03,
             "median_ret": 0.0,
             "edge": 1.3
           },
           "10": {
-            "n": 44682,
+            "n": 44685,
             "up_rate": 49.8,
             "avg_ret": 0.17,
             "median_ret": 0.0,
             "edge": 1.3
           },
           "20": {
-            "n": 44604,
+            "n": 44607,
             "up_rate": 50.8,
             "avg_ret": 0.53,
             "median_ret": 0.17,
             "edge": 2.4
           },
           "60": {
-            "n": 43155,
+            "n": 43158,
             "up_rate": 52.3,
             "avg_ret": 2.04,
             "median_ret": 0.75,
@@ -5392,45 +5392,45 @@
           "label": "지지선 이탈",
           "dir": -1,
           "1": {
-            "n": 36423,
+            "n": 36435,
             "up_rate": 47.8,
             "avg_ret": -0.07,
             "median_ret": 0.0,
             "edge": -0.3
           },
           "3": {
-            "n": 36403,
+            "n": 36415,
             "up_rate": 47.1,
             "avg_ret": -0.29,
             "median_ret": -0.19,
             "edge": -1.5
           },
           "5": {
-            "n": 36372,
-            "up_rate": 46.8,
+            "n": 36384,
+            "up_rate": 46.9,
             "avg_ret": -0.36,
             "median_ret": -0.32,
-            "edge": -1.5
+            "edge": -1.4
           },
           "10": {
-            "n": 36215,
+            "n": 36227,
             "up_rate": 46.8,
             "avg_ret": -0.68,
             "median_ret": -0.53,
             "edge": -1.7
           },
           "20": {
-            "n": 35560,
+            "n": 35575,
             "up_rate": 45.9,
             "avg_ret": -1.23,
             "median_ret": -1.11,
             "edge": -2.5
           },
           "60": {
-            "n": 31881,
+            "n": 31895,
             "up_rate": 46.6,
-            "avg_ret": -1.15,
-            "median_ret": -1.65,
+            "avg_ret": -1.16,
+            "median_ret": -1.66,
             "edge": -2.9
           }
         }
@@ -5439,37 +5439,37 @@
     "below200": {
       "baseline": {
         "1": {
-          "n": 70899,
+          "n": 70922,
           "up_rate": 48.8,
           "avg_ret": 0.09,
           "median_ret": 0.0
         },
         "3": {
-          "n": 70692,
+          "n": 70711,
           "up_rate": 60.7,
           "avg_ret": 1.32,
           "median_ret": 1.02
         },
         "5": {
-          "n": 67846,
+          "n": 67865,
           "up_rate": 56.9,
           "avg_ret": 1.41,
           "median_ret": 0.81
         },
         "10": {
-          "n": 67483,
-          "up_rate": 59.7,
+          "n": 67502,
+          "up_rate": 59.8,
           "avg_ret": 2.34,
           "median_ret": 1.79
         },
         "20": {
-          "n": 63924,
+          "n": 63940,
           "up_rate": 62.6,
           "avg_ret": 5.08,
-          "median_ret": 3.49
+          "median_ret": 3.5
         },
         "60": {
-          "n": 63843,
+          "n": 63859,
           "up_rate": 63.0,
           "avg_ret": 10.47,
           "median_ret": 5.26
@@ -5480,42 +5480,42 @@
           "label": "쌍천장(이중 천장)",
           "dir": -1,
           "1": {
-            "n": 7553,
+            "n": 7554,
             "up_rate": 46.9,
             "avg_ret": -0.16,
             "median_ret": -0.11,
             "edge": -1.9
           },
           "3": {
-            "n": 7458,
+            "n": 7459,
             "up_rate": 53.3,
             "avg_ret": 0.14,
             "median_ret": 0.32,
             "edge": -7.4
           },
           "5": {
-            "n": 7410,
+            "n": 7411,
             "up_rate": 50.6,
             "avg_ret": 0.26,
             "median_ret": 0.09,
             "edge": -6.3
           },
           "10": {
-            "n": 7383,
+            "n": 7384,
             "up_rate": 59.7,
             "avg_ret": 1.84,
             "median_ret": 1.52,
-            "edge": 0.0
+            "edge": -0.1
           },
           "20": {
-            "n": 6969,
+            "n": 6970,
             "up_rate": 67.0,
-            "avg_ret": 4.79,
+            "avg_ret": 4.78,
             "median_ret": 3.92,
             "edge": 4.4
           },
           "60": {
-            "n": 6968,
+            "n": 6969,
             "up_rate": 67.9,
             "avg_ret": 9.01,
             "median_ret": 5.87,
@@ -5551,7 +5551,7 @@
             "up_rate": 62.1,
             "avg_ret": 2.2,
             "median_ret": 1.94,
-            "edge": 2.4
+            "edge": 2.3
           },
           "20": {
             "n": 4398,
@@ -5597,7 +5597,7 @@
             "up_rate": 59.7,
             "avg_ret": 1.74,
             "median_ret": 1.48,
-            "edge": 0.0
+            "edge": -0.1
           },
           "20": {
             "n": 2615,
@@ -5643,7 +5643,7 @@
             "up_rate": 59.9,
             "avg_ret": 1.76,
             "median_ret": 1.76,
-            "edge": 0.2
+            "edge": 0.1
           },
           "20": {
             "n": 1741,
@@ -5689,7 +5689,7 @@
             "up_rate": 57.0,
             "avg_ret": 1.39,
             "median_ret": 0.92,
-            "edge": -2.7
+            "edge": -2.8
           },
           "20": {
             "n": 929,
@@ -5710,23 +5710,23 @@
           "label": "하락 삼각수렴",
           "dir": -1,
           "1": {
-            "n": 1791,
-            "up_rate": 43.7,
-            "avg_ret": -0.4,
+            "n": 1792,
+            "up_rate": 43.6,
+            "avg_ret": -0.41,
             "median_ret": -0.31,
-            "edge": -5.1
+            "edge": -5.2
           },
           "3": {
             "n": 1758,
-            "up_rate": 51.1,
-            "avg_ret": -0.18,
+            "up_rate": 51.0,
+            "avg_ret": -0.19,
             "median_ret": 0.19,
-            "edge": -9.6
+            "edge": -9.7
           },
           "5": {
             "n": 1748,
             "up_rate": 51.7,
-            "avg_ret": 0.0,
+            "avg_ret": -0.0,
             "median_ret": 0.18,
             "edge": -5.2
           },
@@ -5735,65 +5735,65 @@
             "up_rate": 59.7,
             "avg_ret": 1.81,
             "median_ret": 1.75,
-            "edge": 0.0
+            "edge": -0.1
           },
           "20": {
             "n": 1655,
-            "up_rate": 66.3,
-            "avg_ret": 4.92,
-            "median_ret": 3.91,
-            "edge": 3.7
+            "up_rate": 66.4,
+            "avg_ret": 4.98,
+            "median_ret": 3.92,
+            "edge": 3.8
           },
           "60": {
             "n": 1653,
-            "up_rate": 69.1,
-            "avg_ret": 10.08,
+            "up_rate": 69.2,
+            "avg_ret": 10.12,
             "median_ret": 6.8,
-            "edge": 6.1
+            "edge": 6.2
           }
         },
         "symmetrical_triangle": {
           "label": "대칭 삼각수렴",
           "dir": 1,
           "1": {
-            "n": 4088,
+            "n": 4089,
             "up_rate": 47.9,
             "avg_ret": -0.17,
             "median_ret": 0.0,
             "edge": -0.9
           },
           "3": {
-            "n": 4057,
+            "n": 4058,
             "up_rate": 50.1,
             "avg_ret": 0.03,
             "median_ret": 0.04,
             "edge": -10.6
           },
           "5": {
-            "n": 4045,
+            "n": 4046,
             "up_rate": 49.4,
             "avg_ret": 0.14,
             "median_ret": 0.0,
             "edge": -7.5
           },
           "10": {
-            "n": 4010,
+            "n": 4011,
             "up_rate": 55.3,
             "avg_ret": 1.58,
             "median_ret": 1.2,
-            "edge": -4.4
+            "edge": -4.5
           },
           "20": {
-            "n": 3921,
+            "n": 3922,
             "up_rate": 57.8,
             "avg_ret": 3.98,
-            "median_ret": 2.16,
+            "median_ret": 2.15,
             "edge": -4.8
           },
           "60": {
-            "n": 3915,
+            "n": 3916,
             "up_rate": 58.5,
-            "avg_ret": 8.1,
+            "avg_ret": 8.11,
             "median_ret": 3.7,
             "edge": -4.5
           }
@@ -5802,45 +5802,45 @@
           "label": "하락 쐐기형",
           "dir": 1,
           "1": {
-            "n": 4428,
+            "n": 4429,
             "up_rate": 51.3,
             "avg_ret": 0.21,
             "median_ret": 0.14,
             "edge": 2.5
           },
           "3": {
-            "n": 4390,
+            "n": 4391,
             "up_rate": 56.2,
             "avg_ret": 0.88,
             "median_ret": 0.73,
             "edge": -4.5
           },
           "5": {
-            "n": 4375,
-            "up_rate": 55.7,
+            "n": 4376,
+            "up_rate": 55.8,
             "avg_ret": 1.17,
             "median_ret": 0.94,
-            "edge": -1.2
+            "edge": -1.1
           },
           "10": {
-            "n": 4316,
-            "up_rate": 60.5,
-            "avg_ret": 2.75,
-            "median_ret": 2.29,
+            "n": 4317,
+            "up_rate": 60.6,
+            "avg_ret": 2.76,
+            "median_ret": 2.3,
             "edge": 0.8
           },
           "20": {
-            "n": 4251,
+            "n": 4252,
             "up_rate": 62.0,
             "avg_ret": 5.44,
-            "median_ret": 3.67,
+            "median_ret": 3.68,
             "edge": -0.6
           },
           "60": {
-            "n": 4244,
+            "n": 4245,
             "up_rate": 64.0,
-            "avg_ret": 12.03,
-            "median_ret": 6.71,
+            "avg_ret": 12.01,
+            "median_ret": 6.7,
             "edge": 1.0
           }
         },
@@ -5848,45 +5848,45 @@
           "label": "상승 쐐기형",
           "dir": -1,
           "1": {
-            "n": 4719,
+            "n": 4720,
             "up_rate": 46.8,
             "avg_ret": -0.17,
             "median_ret": -0.16,
             "edge": -2.0
           },
           "3": {
-            "n": 4668,
+            "n": 4669,
             "up_rate": 51.1,
             "avg_ret": -0.01,
             "median_ret": 0.12,
             "edge": -9.6
           },
           "5": {
-            "n": 4646,
-            "up_rate": 47.7,
+            "n": 4647,
+            "up_rate": 47.8,
             "avg_ret": -0.05,
             "median_ret": -0.21,
-            "edge": -9.2
+            "edge": -9.1
           },
           "10": {
-            "n": 4637,
+            "n": 4638,
             "up_rate": 54.8,
             "avg_ret": 1.52,
             "median_ret": 0.77,
-            "edge": -4.9
+            "edge": -5.0
           },
           "20": {
-            "n": 4520,
+            "n": 4521,
             "up_rate": 63.5,
-            "avg_ret": 4.04,
-            "median_ret": 3.16,
+            "avg_ret": 4.03,
+            "median_ret": 3.15,
             "edge": 0.9
           },
           "60": {
-            "n": 4517,
+            "n": 4518,
             "up_rate": 61.5,
-            "avg_ret": 7.09,
-            "median_ret": 3.43,
+            "avg_ret": 7.1,
+            "median_ret": 3.44,
             "edge": -1.5
           }
         },
@@ -5894,7 +5894,7 @@
           "label": "박스권 상향 돌파",
           "dir": 1,
           "1": {
-            "n": 1375,
+            "n": 1376,
             "up_rate": 39.8,
             "avg_ret": 0.15,
             "median_ret": 0.0,
@@ -5919,7 +5919,7 @@
             "up_rate": 68.2,
             "avg_ret": 1.61,
             "median_ret": 0.29,
-            "edge": 8.5
+            "edge": 8.4
           },
           "20": {
             "n": 1326,
@@ -5965,7 +5965,7 @@
             "up_rate": 66.6,
             "avg_ret": 1.72,
             "median_ret": 1.29,
-            "edge": 6.9
+            "edge": 6.8
           },
           "20": {
             "n": 1161,
@@ -5986,91 +5986,91 @@
           "label": "상승 깃발형",
           "dir": 1,
           "1": {
-            "n": 2523,
+            "n": 2524,
             "up_rate": 50.3,
-            "avg_ret": 0.01,
-            "median_ret": 0.04,
+            "avg_ret": 0.02,
+            "median_ret": 0.05,
             "edge": 1.5
           },
           "3": {
-            "n": 2498,
+            "n": 2499,
             "up_rate": 51.1,
-            "avg_ret": 0.2,
+            "avg_ret": 0.21,
             "median_ret": 0.21,
             "edge": -9.6
           },
           "5": {
-            "n": 2478,
-            "up_rate": 50.8,
-            "avg_ret": 0.43,
-            "median_ret": 0.15,
-            "edge": -6.1
+            "n": 2479,
+            "up_rate": 50.9,
+            "avg_ret": 0.44,
+            "median_ret": 0.16,
+            "edge": -6.0
           },
           "10": {
-            "n": 2444,
+            "n": 2445,
             "up_rate": 56.4,
-            "avg_ret": 1.38,
-            "median_ret": 1.4,
-            "edge": -3.3
+            "avg_ret": 1.39,
+            "median_ret": 1.42,
+            "edge": -3.4
           },
           "20": {
-            "n": 2406,
+            "n": 2407,
             "up_rate": 58.1,
             "avg_ret": 3.88,
-            "median_ret": 2.26,
+            "median_ret": 2.28,
             "edge": -4.5
           },
           "60": {
-            "n": 2400,
-            "up_rate": 56.0,
-            "avg_ret": 8.62,
+            "n": 2401,
+            "up_rate": 55.9,
+            "avg_ret": 8.61,
             "median_ret": 3.35,
-            "edge": -7.0
+            "edge": -7.1
           }
         },
         "bear_flag": {
           "label": "하락 깃발형",
           "dir": -1,
           "1": {
-            "n": 4120,
-            "up_rate": 46.4,
+            "n": 4121,
+            "up_rate": 46.3,
             "avg_ret": 0.09,
-            "median_ret": -0.15,
-            "edge": -2.4
+            "median_ret": -0.16,
+            "edge": -2.5
           },
           "3": {
-            "n": 4078,
+            "n": 4079,
             "up_rate": 51.7,
             "avg_ret": 0.7,
-            "median_ret": 0.35,
+            "median_ret": 0.34,
             "edge": -9.0
           },
           "5": {
-            "n": 4054,
+            "n": 4055,
             "up_rate": 52.1,
             "avg_ret": 0.79,
-            "median_ret": 0.52,
+            "median_ret": 0.51,
             "edge": -4.8
           },
           "10": {
-            "n": 4030,
+            "n": 4031,
             "up_rate": 57.5,
-            "avg_ret": 3.05,
+            "avg_ret": 3.04,
             "median_ret": 2.18,
-            "edge": -2.2
+            "edge": -2.3
           },
           "20": {
-            "n": 3844,
+            "n": 3845,
             "up_rate": 59.7,
-            "avg_ret": 6.01,
+            "avg_ret": 6.04,
             "median_ret": 4.01,
             "edge": -2.9
           },
           "60": {
-            "n": 3836,
+            "n": 3837,
             "up_rate": 60.9,
             "avg_ret": 10.8,
-            "median_ret": 6.23,
+            "median_ret": 6.22,
             "edge": -2.1
           }
         },
@@ -6103,7 +6103,7 @@
             "up_rate": 40.0,
             "avg_ret": -0.35,
             "median_ret": -0.69,
-            "edge": -19.7
+            "edge": -19.8
           },
           "20": {
             "n": 28,
@@ -6126,7 +6126,7 @@
           "1": {
             "n": 51,
             "up_rate": 47.1,
-            "avg_ret": 0.01,
+            "avg_ret": 0.02,
             "median_ret": -0.06,
             "edge": -1.7
           },
@@ -6149,7 +6149,7 @@
             "up_rate": 91.8,
             "avg_ret": 3.58,
             "median_ret": 2.86,
-            "edge": 32.1
+            "edge": 32.0
           },
           "20": {
             "n": 34,
@@ -6195,7 +6195,7 @@
             "up_rate": 60.2,
             "avg_ret": 1.95,
             "median_ret": 1.68,
-            "edge": 0.5
+            "edge": 0.4
           },
           "20": {
             "n": 742,
@@ -6241,7 +6241,7 @@
             "up_rate": 60.1,
             "avg_ret": 5.39,
             "median_ret": 1.64,
-            "edge": 0.4
+            "edge": 0.3
           },
           "20": {
             "n": 285,
@@ -6287,7 +6287,7 @@
             "up_rate": 55.4,
             "avg_ret": 2.02,
             "median_ret": 1.35,
-            "edge": -4.3
+            "edge": -4.4
           },
           "20": {
             "n": 2598,
@@ -6333,7 +6333,7 @@
             "up_rate": 59.9,
             "avg_ret": 2.06,
             "median_ret": 1.36,
-            "edge": 0.2
+            "edge": 0.1
           },
           "20": {
             "n": 4742,
@@ -6354,45 +6354,45 @@
           "label": "다이아몬드 하방 이탈",
           "dir": -1,
           "1": {
-            "n": 8424,
+            "n": 8427,
             "up_rate": 45.6,
             "avg_ret": -0.12,
             "median_ret": -0.16,
             "edge": -3.2
           },
           "3": {
-            "n": 8264,
+            "n": 8267,
             "up_rate": 48.9,
             "avg_ret": -0.14,
             "median_ret": 0.0,
             "edge": -11.8
           },
           "5": {
-            "n": 8160,
+            "n": 8163,
             "up_rate": 50.6,
             "avg_ret": 0.22,
-            "median_ret": 0.12,
+            "median_ret": 0.11,
             "edge": -6.3
           },
           "10": {
-            "n": 8086,
+            "n": 8089,
             "up_rate": 56.6,
             "avg_ret": 2.02,
             "median_ret": 1.32,
-            "edge": -3.1
+            "edge": -3.2
           },
           "20": {
-            "n": 7663,
+            "n": 7666,
             "up_rate": 62.9,
-            "avg_ret": 5.11,
+            "avg_ret": 5.1,
             "median_ret": 3.85,
             "edge": 0.3
           },
           "60": {
-            "n": 7642,
+            "n": 7645,
             "up_rate": 63.6,
-            "avg_ret": 10.97,
-            "median_ret": 6.2,
+            "avg_ret": 10.96,
+            "median_ret": 6.21,
             "edge": 0.6
           }
         },
@@ -6400,91 +6400,91 @@
           "label": "라운딩 바닥형(U자형)",
           "dir": 1,
           "1": {
-            "n": 10645,
-            "up_rate": 52.9,
-            "avg_ret": 0.27,
+            "n": 10647,
+            "up_rate": 52.8,
+            "avg_ret": 0.28,
             "median_ret": 0.21,
-            "edge": 4.1
+            "edge": 4.0
           },
           "3": {
-            "n": 10589,
+            "n": 10591,
             "up_rate": 56.6,
-            "avg_ret": 0.73,
-            "median_ret": 0.7,
+            "avg_ret": 0.74,
+            "median_ret": 0.71,
             "edge": -4.1
           },
           "5": {
-            "n": 10495,
+            "n": 10497,
             "up_rate": 57.5,
             "avg_ret": 1.21,
             "median_ret": 1.04,
             "edge": 0.6
           },
           "10": {
-            "n": 10356,
+            "n": 10359,
             "up_rate": 60.3,
             "avg_ret": 2.26,
             "median_ret": 1.99,
-            "edge": 0.6
+            "edge": 0.5
           },
           "20": {
-            "n": 10117,
+            "n": 10120,
             "up_rate": 58.3,
             "avg_ret": 3.38,
-            "median_ret": 2.21,
+            "median_ret": 2.2,
             "edge": -4.3
           },
           "60": {
-            "n": 10109,
-            "up_rate": 61.3,
-            "avg_ret": 9.1,
-            "median_ret": 4.93,
-            "edge": -1.7
+            "n": 10112,
+            "up_rate": 61.2,
+            "avg_ret": 9.09,
+            "median_ret": 4.91,
+            "edge": -1.8
           }
         },
         "complex_hns": {
           "label": "복합 헤드앤숄더",
           "dir": -1,
           "1": {
-            "n": 6809,
+            "n": 6812,
             "up_rate": 47.4,
             "avg_ret": -0.03,
             "median_ret": -0.02,
             "edge": -1.4
           },
           "3": {
-            "n": 6730,
+            "n": 6733,
             "up_rate": 52.4,
-            "avg_ret": 0.22,
-            "median_ret": 0.26,
+            "avg_ret": 0.23,
+            "median_ret": 0.27,
             "edge": -8.3
           },
           "5": {
-            "n": 6682,
+            "n": 6685,
             "up_rate": 54.4,
             "avg_ret": 0.72,
             "median_ret": 0.62,
             "edge": -2.5
           },
           "10": {
-            "n": 6618,
+            "n": 6621,
             "up_rate": 59.9,
             "avg_ret": 2.43,
             "median_ret": 1.9,
-            "edge": 0.2
+            "edge": 0.1
           },
           "20": {
-            "n": 6225,
+            "n": 6228,
             "up_rate": 63.3,
             "avg_ret": 4.96,
             "median_ret": 3.67,
             "edge": 0.7
           },
           "60": {
-            "n": 6213,
+            "n": 6216,
             "up_rate": 65.4,
             "avg_ret": 10.75,
-            "median_ret": 6.16,
+            "median_ret": 6.18,
             "edge": 2.4
           }
         },
@@ -6517,7 +6517,7 @@
             "up_rate": 62.8,
             "avg_ret": 3.13,
             "median_ret": 2.47,
-            "edge": 3.1
+            "edge": 3.0
           },
           "20": {
             "n": 1806,
@@ -6563,7 +6563,7 @@
             "up_rate": 57.0,
             "avg_ret": 1.1,
             "median_ret": 1.0,
-            "edge": -2.7
+            "edge": -2.8
           },
           "20": {
             "n": 2795,
@@ -6584,44 +6584,44 @@
           "label": "하락 채널 이탈",
           "dir": -1,
           "1": {
-            "n": 5732,
+            "n": 5733,
             "up_rate": 45.2,
             "avg_ret": -0.26,
             "median_ret": -0.26,
             "edge": -3.6
           },
           "3": {
-            "n": 5664,
+            "n": 5665,
             "up_rate": 52.2,
             "avg_ret": 0.07,
             "median_ret": 0.26,
             "edge": -8.5
           },
           "5": {
-            "n": 5629,
-            "up_rate": 50.3,
+            "n": 5630,
+            "up_rate": 50.4,
             "avg_ret": 0.15,
-            "median_ret": 0.05,
-            "edge": -6.6
+            "median_ret": 0.06,
+            "edge": -6.5
           },
           "10": {
-            "n": 5615,
+            "n": 5616,
             "up_rate": 57.8,
             "avg_ret": 1.72,
             "median_ret": 1.17,
-            "edge": -1.9
+            "edge": -2.0
           },
           "20": {
-            "n": 5417,
+            "n": 5418,
             "up_rate": 63.7,
             "avg_ret": 3.76,
             "median_ret": 3.09,
             "edge": 1.1
           },
           "60": {
-            "n": 5414,
+            "n": 5415,
             "up_rate": 63.3,
-            "avg_ret": 6.92,
+            "avg_ret": 6.93,
             "median_ret": 3.87,
             "edge": 0.3
           }
@@ -6655,7 +6655,7 @@
             "up_rate": 57.8,
             "avg_ret": 1.67,
             "median_ret": 0.81,
-            "edge": -1.9
+            "edge": -2.0
           },
           "20": {
             "n": 6972,
@@ -6676,42 +6676,42 @@
           "label": "1-2-3 반전(하락)",
           "dir": -1,
           "1": {
-            "n": 14943,
+            "n": 14948,
             "up_rate": 45.1,
             "avg_ret": -0.18,
             "median_ret": -0.23,
             "edge": -3.7
           },
           "3": {
-            "n": 14680,
+            "n": 14685,
             "up_rate": 48.6,
             "avg_ret": -0.16,
             "median_ret": 0.0,
             "edge": -12.1
           },
           "5": {
-            "n": 14530,
+            "n": 14535,
             "up_rate": 50.0,
             "avg_ret": 0.34,
             "median_ret": 0.02,
             "edge": -6.9
           },
           "10": {
-            "n": 14430,
+            "n": 14436,
             "up_rate": 57.9,
             "avg_ret": 2.23,
             "median_ret": 1.58,
-            "edge": -1.8
+            "edge": -1.9
           },
           "20": {
-            "n": 13529,
+            "n": 13534,
             "up_rate": 64.0,
             "avg_ret": 5.7,
             "median_ret": 4.27,
             "edge": 1.4
           },
           "60": {
-            "n": 13504,
+            "n": 13509,
             "up_rate": 66.2,
             "avg_ret": 12.76,
             "median_ret": 7.49,
@@ -6747,7 +6747,7 @@
             "up_rate": 63.4,
             "avg_ret": 2.41,
             "median_ret": 1.98,
-            "edge": 3.7
+            "edge": 3.6
           },
           "20": {
             "n": 1886,
@@ -6776,24 +6776,24 @@
           },
           "3": {
             "n": 2901,
-            "up_rate": 55.8,
+            "up_rate": 55.7,
             "avg_ret": 0.41,
             "median_ret": 0.5,
-            "edge": -4.9
+            "edge": -5.0
           },
           "5": {
             "n": 2890,
             "up_rate": 51.8,
-            "avg_ret": 0.57,
+            "avg_ret": 0.58,
             "median_ret": 0.25,
             "edge": -5.1
           },
           "10": {
             "n": 2885,
             "up_rate": 60.9,
-            "avg_ret": 2.1,
+            "avg_ret": 2.12,
             "median_ret": 1.52,
-            "edge": 1.2
+            "edge": 1.1
           },
           "20": {
             "n": 2700,
@@ -6804,10 +6804,10 @@
           },
           "60": {
             "n": 2700,
-            "up_rate": 67.2,
-            "avg_ret": 8.46,
-            "median_ret": 5.1,
-            "edge": 4.2
+            "up_rate": 67.3,
+            "avg_ret": 8.5,
+            "median_ret": 5.12,
+            "edge": 4.3
           }
         },
         "bull_trap": {
@@ -6835,11 +6835,11 @@
             "edge": -0.2
           },
           "10": {
-            "n": 4143,
+            "n": 4144,
             "up_rate": 54.5,
             "avg_ret": 0.96,
-            "median_ret": 0.49,
-            "edge": -5.2
+            "median_ret": 0.5,
+            "edge": -5.3
           },
           "20": {
             "n": 3979,
@@ -6860,42 +6860,42 @@
           "label": "베어 트랩(가짜 이탈)",
           "dir": 1,
           "1": {
-            "n": 15954,
-            "up_rate": 43.5,
+            "n": 15961,
+            "up_rate": 43.6,
             "avg_ret": -0.46,
             "median_ret": -0.46,
-            "edge": -5.3
+            "edge": -5.2
           },
           "3": {
-            "n": 15953,
+            "n": 15960,
             "up_rate": 53.2,
             "avg_ret": 0.76,
             "median_ret": 0.43,
             "edge": -7.5
           },
           "5": {
-            "n": 15944,
+            "n": 15951,
             "up_rate": 53.7,
-            "avg_ret": 1.33,
+            "avg_ret": 1.34,
             "median_ret": 0.61,
             "edge": -3.2
           },
           "10": {
-            "n": 15464,
-            "up_rate": 57.5,
-            "avg_ret": 2.9,
-            "median_ret": 1.32,
-            "edge": -2.2
+            "n": 15477,
+            "up_rate": 57.4,
+            "avg_ret": 2.92,
+            "median_ret": 1.31,
+            "edge": -2.4
           },
           "20": {
-            "n": 13810,
+            "n": 13817,
             "up_rate": 65.6,
-            "avg_ret": 6.21,
+            "avg_ret": 6.23,
             "median_ret": 4.81,
             "edge": 3.0
           },
           "60": {
-            "n": 13786,
+            "n": 13793,
             "up_rate": 69.6,
             "avg_ret": 13.12,
             "median_ret": 9.3,
@@ -6906,67 +6906,67 @@
           "label": "상승 갭(돌파형)",
           "dir": 1,
           "1": {
-            "n": 4981,
+            "n": 4983,
             "up_rate": 53.4,
             "avg_ret": 0.57,
             "median_ret": 0.37,
             "edge": 4.6
           },
           "3": {
-            "n": 4883,
+            "n": 4885,
             "up_rate": 56.2,
             "avg_ret": 1.35,
             "median_ret": 0.97,
             "edge": -4.5
           },
           "5": {
-            "n": 4845,
-            "up_rate": 56.3,
+            "n": 4848,
+            "up_rate": 56.2,
             "avg_ret": 1.55,
             "median_ret": 1.38,
-            "edge": -0.6
+            "edge": -0.7
           },
           "10": {
-            "n": 4658,
-            "up_rate": 57.9,
-            "avg_ret": 2.93,
-            "median_ret": 1.76,
-            "edge": -1.8
+            "n": 4666,
+            "up_rate": 57.8,
+            "avg_ret": 2.92,
+            "median_ret": 1.73,
+            "edge": -2.0
           },
           "20": {
-            "n": 4249,
+            "n": 4250,
             "up_rate": 63.4,
-            "avg_ret": 6.98,
+            "avg_ret": 6.99,
             "median_ret": 4.65,
             "edge": 0.8
           },
           "60": {
-            "n": 4242,
-            "up_rate": 66.2,
-            "avg_ret": 16.38,
-            "median_ret": 9.12,
-            "edge": 3.2
+            "n": 4243,
+            "up_rate": 66.3,
+            "avg_ret": 16.39,
+            "median_ret": 9.13,
+            "edge": 3.3
           }
         },
         "breakaway_gap_down": {
           "label": "하락 갭(돌파형)",
           "dir": -1,
           "1": {
-            "n": 4323,
+            "n": 4330,
             "up_rate": 40.7,
-            "avg_ret": -0.67,
-            "median_ret": -0.61,
+            "avg_ret": -0.66,
+            "median_ret": -0.6,
             "edge": -8.1
           },
           "3": {
-            "n": 4260,
-            "up_rate": 53.2,
+            "n": 4261,
+            "up_rate": 53.3,
             "avg_ret": 0.3,
             "median_ret": 0.54,
-            "edge": -7.5
+            "edge": -7.4
           },
           "5": {
-            "n": 4116,
+            "n": 4118,
             "up_rate": 53.8,
             "avg_ret": 0.68,
             "median_ret": 0.68,
@@ -6977,7 +6977,7 @@
             "up_rate": 59.8,
             "avg_ret": 2.32,
             "median_ret": 1.85,
-            "edge": 0.1
+            "edge": 0.0
           },
           "20": {
             "n": 3853,
@@ -7023,7 +7023,7 @@
             "up_rate": 53.4,
             "avg_ret": 0.85,
             "median_ret": 1.05,
-            "edge": -6.3
+            "edge": -6.4
           },
           "20": {
             "n": 954,
@@ -7044,29 +7044,29 @@
           "label": "하락 갭(소진형)",
           "dir": -1,
           "1": {
-            "n": 2913,
+            "n": 2914,
             "up_rate": 43.9,
-            "avg_ret": 0.1,
+            "avg_ret": 0.11,
             "median_ret": -0.62,
             "edge": -4.9
           },
           "3": {
-            "n": 2864,
+            "n": 2865,
             "up_rate": 60.6,
             "avg_ret": 2.65,
             "median_ret": 2.25,
             "edge": -0.1
           },
           "5": {
-            "n": 2810,
+            "n": 2811,
             "up_rate": 57.9,
-            "avg_ret": 3.81,
-            "median_ret": 2.23,
+            "avg_ret": 3.8,
+            "median_ret": 2.22,
             "edge": 1.0
           },
           "10": {
-            "n": 2747,
-            "up_rate": 63.3,
+            "n": 2748,
+            "up_rate": 63.4,
             "avg_ret": 5.06,
             "median_ret": 3.93,
             "edge": 3.6
@@ -7090,32 +7090,32 @@
           "label": "아일랜드 반전",
           "dir": 1,
           "1": {
-            "n": 2242,
-            "up_rate": 43.8,
+            "n": 2244,
+            "up_rate": 43.9,
             "avg_ret": -0.0,
             "median_ret": -0.3,
-            "edge": -5.0
+            "edge": -4.9
           },
           "3": {
-            "n": 2232,
+            "n": 2233,
             "up_rate": 67.4,
             "avg_ret": 3.24,
-            "median_ret": 2.92,
+            "median_ret": 2.91,
             "edge": 6.7
           },
           "5": {
-            "n": 2121,
+            "n": 2122,
             "up_rate": 61.4,
-            "avg_ret": 2.04,
-            "median_ret": 2.0,
+            "avg_ret": 2.03,
+            "median_ret": 1.99,
             "edge": 4.5
           },
           "10": {
-            "n": 2036,
-            "up_rate": 65.0,
-            "avg_ret": 2.79,
-            "median_ret": 2.38,
-            "edge": 5.3
+            "n": 2039,
+            "up_rate": 64.9,
+            "avg_ret": 2.78,
+            "median_ret": 2.37,
+            "edge": 5.1
           },
           "20": {
             "n": 1967,
@@ -7136,42 +7136,42 @@
           "label": "갭 메우기 셋업",
           "dir": 1,
           "1": {
-            "n": 49080,
+            "n": 49093,
             "up_rate": 49.6,
             "avg_ret": 0.05,
             "median_ret": 0.0,
             "edge": 0.8
           },
           "3": {
-            "n": 49063,
+            "n": 49076,
             "up_rate": 55.8,
             "avg_ret": 0.48,
             "median_ret": 0.46,
             "edge": -4.9
           },
           "5": {
-            "n": 49040,
+            "n": 49052,
             "up_rate": 59.9,
             "avg_ret": 1.19,
             "median_ret": 0.97,
             "edge": 3.0
           },
           "10": {
-            "n": 48900,
+            "n": 48913,
             "up_rate": 63.3,
             "avg_ret": 2.55,
-            "median_ret": 1.98,
-            "edge": 3.6
+            "median_ret": 1.97,
+            "edge": 3.5
           },
           "20": {
-            "n": 47784,
+            "n": 47788,
             "up_rate": 66.4,
             "avg_ret": 4.9,
             "median_ret": 3.66,
             "edge": 3.8
           },
           "60": {
-            "n": 47747,
+            "n": 47751,
             "up_rate": 69.0,
             "avg_ret": 10.5,
             "median_ret": 6.22,
@@ -7182,44 +7182,44 @@
           "label": "거래량 클라이맥스(상승)",
           "dir": 1,
           "1": {
-            "n": 9038,
+            "n": 9049,
             "up_rate": 43.5,
-            "avg_ret": -0.2,
+            "avg_ret": -0.19,
             "median_ret": -0.59,
             "edge": -5.3
           },
           "3": {
-            "n": 8868,
-            "up_rate": 46.9,
-            "avg_ret": 0.47,
+            "n": 8879,
+            "up_rate": 47.0,
+            "avg_ret": 0.48,
             "median_ret": -0.33,
-            "edge": -13.8
+            "edge": -13.7
           },
           "5": {
-            "n": 8794,
+            "n": 8804,
             "up_rate": 48.0,
-            "avg_ret": 1.02,
+            "avg_ret": 1.04,
             "median_ret": -0.27,
             "edge": -8.9
           },
           "10": {
-            "n": 8618,
+            "n": 8628,
             "up_rate": 50.6,
-            "avg_ret": 1.93,
+            "avg_ret": 1.95,
             "median_ret": 0.2,
-            "edge": -9.1
+            "edge": -9.2
           },
           "20": {
-            "n": 8256,
+            "n": 8264,
             "up_rate": 54.1,
-            "avg_ret": 5.3,
-            "median_ret": 1.81,
+            "avg_ret": 5.31,
+            "median_ret": 1.82,
             "edge": -8.5
           },
           "60": {
-            "n": 8215,
+            "n": 8223,
             "up_rate": 54.1,
-            "avg_ret": 10.64,
+            "avg_ret": 10.63,
             "median_ret": 3.01,
             "edge": -8.9
           }
@@ -7228,42 +7228,42 @@
           "label": "거래량 클라이맥스(하락)",
           "dir": -1,
           "1": {
-            "n": 10057,
+            "n": 10061,
             "up_rate": 49.0,
             "avg_ret": 0.4,
             "median_ret": 0.0,
             "edge": 0.2
           },
           "3": {
-            "n": 9901,
+            "n": 9903,
             "up_rate": 55.1,
-            "avg_ret": 1.33,
+            "avg_ret": 1.32,
             "median_ret": 0.93,
             "edge": -5.6
           },
           "5": {
-            "n": 9823,
+            "n": 9826,
             "up_rate": 54.7,
             "avg_ret": 1.69,
             "median_ret": 0.97,
             "edge": -2.2
           },
           "10": {
-            "n": 9676,
+            "n": 9678,
             "up_rate": 58.4,
             "avg_ret": 3.35,
             "median_ret": 2.25,
-            "edge": -1.3
+            "edge": -1.4
           },
           "20": {
-            "n": 9165,
+            "n": 9167,
             "up_rate": 62.4,
-            "avg_ret": 6.78,
+            "avg_ret": 6.77,
             "median_ret": 5.0,
             "edge": -0.2
           },
           "60": {
-            "n": 9128,
+            "n": 9130,
             "up_rate": 63.0,
             "avg_ret": 15.13,
             "median_ret": 7.69,
@@ -7274,42 +7274,42 @@
           "label": "NR4 상향 돌파",
           "dir": 1,
           "1": {
-            "n": 56628,
+            "n": 56640,
             "up_rate": 49.6,
             "avg_ret": 0.11,
             "median_ret": 0.0,
             "edge": 0.8
           },
           "3": {
-            "n": 55992,
+            "n": 56003,
             "up_rate": 55.6,
             "avg_ret": 0.83,
             "median_ret": 0.53,
             "edge": -5.1
           },
           "5": {
-            "n": 55670,
+            "n": 55680,
             "up_rate": 56.8,
             "avg_ret": 1.17,
             "median_ret": 0.77,
             "edge": -0.1
           },
           "10": {
-            "n": 54048,
+            "n": 54060,
             "up_rate": 60.0,
             "avg_ret": 2.37,
             "median_ret": 1.74,
-            "edge": 0.3
+            "edge": 0.2
           },
           "20": {
-            "n": 52343,
+            "n": 52352,
             "up_rate": 60.4,
             "avg_ret": 4.28,
             "median_ret": 2.86,
             "edge": -2.2
           },
           "60": {
-            "n": 52294,
+            "n": 52303,
             "up_rate": 62.6,
             "avg_ret": 9.53,
             "median_ret": 5.11,
@@ -7320,45 +7320,45 @@
           "label": "NR4 하향 이탈",
           "dir": -1,
           "1": {
-            "n": 61384,
+            "n": 61404,
             "up_rate": 50.7,
             "avg_ret": 0.13,
             "median_ret": 0.07,
             "edge": 1.9
           },
           "3": {
-            "n": 60404,
+            "n": 60425,
             "up_rate": 56.3,
             "avg_ret": 0.84,
             "median_ret": 0.73,
             "edge": -4.4
           },
           "5": {
-            "n": 59676,
+            "n": 59697,
             "up_rate": 58.2,
             "avg_ret": 1.46,
             "median_ret": 1.13,
             "edge": 1.3
           },
           "10": {
-            "n": 58370,
+            "n": 58389,
             "up_rate": 61.6,
             "avg_ret": 2.99,
             "median_ret": 2.4,
-            "edge": 1.9
+            "edge": 1.8
           },
           "20": {
-            "n": 56181,
+            "n": 56198,
             "up_rate": 60.5,
             "avg_ret": 4.92,
             "median_ret": 3.37,
             "edge": -2.1
           },
           "60": {
-            "n": 56116,
+            "n": 56133,
             "up_rate": 63.6,
             "avg_ret": 11.17,
-            "median_ret": 6.0,
+            "median_ret": 6.01,
             "edge": 0.6
           }
         },
@@ -7366,45 +7366,45 @@
           "label": "인사이드바 상향 돌파",
           "dir": 1,
           "1": {
-            "n": 35734,
+            "n": 35740,
             "up_rate": 46.0,
             "avg_ret": -0.08,
             "median_ret": 0.0,
             "edge": -2.8
           },
           "3": {
-            "n": 35425,
+            "n": 35430,
             "up_rate": 53.4,
             "avg_ret": 0.63,
             "median_ret": 0.27,
             "edge": -7.3
           },
           "5": {
-            "n": 35248,
+            "n": 35253,
             "up_rate": 55.7,
-            "avg_ret": 1.08,
+            "avg_ret": 1.09,
             "median_ret": 0.54,
             "edge": -1.2
           },
           "10": {
-            "n": 34590,
+            "n": 34598,
             "up_rate": 59.7,
-            "avg_ret": 2.31,
+            "avg_ret": 2.32,
             "median_ret": 1.41,
-            "edge": 0.0
+            "edge": -0.1
           },
           "20": {
-            "n": 33534,
+            "n": 33539,
             "up_rate": 62.2,
-            "avg_ret": 4.88,
+            "avg_ret": 4.89,
             "median_ret": 2.78,
             "edge": -0.4
           },
           "60": {
-            "n": 33486,
+            "n": 33491,
             "up_rate": 62.4,
             "avg_ret": 9.47,
-            "median_ret": 4.14,
+            "median_ret": 4.15,
             "edge": -0.6
           }
         },
@@ -7412,44 +7412,44 @@
           "label": "인사이드바 하향 이탈",
           "dir": -1,
           "1": {
-            "n": 37432,
+            "n": 37448,
             "up_rate": 48.5,
             "avg_ret": 0.16,
             "median_ret": 0.0,
             "edge": -0.3
           },
           "3": {
-            "n": 36765,
+            "n": 36781,
             "up_rate": 53.7,
             "avg_ret": 0.79,
             "median_ret": 0.48,
             "edge": -7.0
           },
           "5": {
-            "n": 36339,
+            "n": 36355,
             "up_rate": 55.2,
             "avg_ret": 1.26,
             "median_ret": 0.75,
             "edge": -1.7
           },
           "10": {
-            "n": 35908,
+            "n": 35921,
             "up_rate": 57.8,
             "avg_ret": 2.6,
             "median_ret": 1.7,
-            "edge": -1.9
+            "edge": -2.0
           },
           "20": {
-            "n": 34394,
+            "n": 34406,
             "up_rate": 58.6,
-            "avg_ret": 4.92,
+            "avg_ret": 4.93,
             "median_ret": 2.77,
             "edge": -4.0
           },
           "60": {
-            "n": 34321,
+            "n": 34333,
             "up_rate": 60.8,
-            "avg_ret": 11.37,
+            "avg_ret": 11.38,
             "median_ret": 4.95,
             "edge": -2.2
           }
@@ -7483,7 +7483,7 @@
             "up_rate": 53.4,
             "avg_ret": 1.14,
             "median_ret": 0.3,
-            "edge": -6.3
+            "edge": -6.4
           },
           "20": {
             "n": 417,
@@ -7529,7 +7529,7 @@
             "up_rate": 64.6,
             "avg_ret": 4.07,
             "median_ret": 2.85,
-            "edge": 4.9
+            "edge": 4.8
           },
           "20": {
             "n": 1186,
@@ -7550,45 +7550,45 @@
           "label": "상승 장악형",
           "dir": 1,
           "1": {
-            "n": 25848,
+            "n": 25852,
             "up_rate": 44.0,
             "avg_ret": -0.6,
             "median_ret": -0.3,
             "edge": -4.8
           },
           "3": {
-            "n": 25408,
+            "n": 25412,
             "up_rate": 52.9,
             "avg_ret": 0.27,
             "median_ret": 0.32,
             "edge": -7.8
           },
           "5": {
-            "n": 25255,
+            "n": 25259,
             "up_rate": 50.8,
             "avg_ret": 0.39,
             "median_ret": 0.13,
             "edge": -6.1
           },
           "10": {
-            "n": 24845,
+            "n": 24849,
             "up_rate": 59.2,
-            "avg_ret": 2.1,
+            "avg_ret": 2.09,
             "median_ret": 1.81,
-            "edge": -0.5
+            "edge": -0.6
           },
           "20": {
-            "n": 23724,
-            "up_rate": 62.2,
-            "avg_ret": 4.65,
-            "median_ret": 3.59,
-            "edge": -0.4
+            "n": 23729,
+            "up_rate": 62.1,
+            "avg_ret": 4.64,
+            "median_ret": 3.58,
+            "edge": -0.5
           },
           "60": {
-            "n": 23691,
+            "n": 23696,
             "up_rate": 62.9,
             "avg_ret": 11.06,
-            "median_ret": 6.23,
+            "median_ret": 6.24,
             "edge": -0.1
           }
         },
@@ -7596,44 +7596,44 @@
           "label": "하락 장악형",
           "dir": -1,
           "1": {
-            "n": 25039,
+            "n": 25052,
             "up_rate": 53.6,
             "avg_ret": 0.74,
             "median_ret": 0.31,
             "edge": 4.8
           },
           "3": {
-            "n": 24718,
+            "n": 24730,
             "up_rate": 57.1,
             "avg_ret": 1.01,
-            "median_ret": 0.77,
+            "median_ret": 0.78,
             "edge": -3.6
           },
           "5": {
-            "n": 24313,
+            "n": 24325,
             "up_rate": 58.7,
             "avg_ret": 1.72,
             "median_ret": 1.26,
             "edge": 1.8
           },
           "10": {
-            "n": 23717,
+            "n": 23729,
             "up_rate": 61.4,
             "avg_ret": 3.32,
             "median_ret": 2.46,
-            "edge": 1.7
+            "edge": 1.6
           },
           "20": {
-            "n": 22855,
+            "n": 22866,
             "up_rate": 62.3,
             "avg_ret": 5.58,
             "median_ret": 3.87,
             "edge": -0.3
           },
           "60": {
-            "n": 22830,
+            "n": 22841,
             "up_rate": 60.6,
-            "avg_ret": 10.73,
+            "avg_ret": 10.74,
             "median_ret": 4.88,
             "edge": -2.4
           }
@@ -7642,44 +7642,44 @@
           "label": "망치형",
           "dir": 1,
           "1": {
-            "n": 12833,
+            "n": 12837,
             "up_rate": 51.5,
-            "avg_ret": 0.17,
+            "avg_ret": 0.18,
             "median_ret": 0.13,
             "edge": 2.7
           },
           "3": {
-            "n": 12639,
-            "up_rate": 54.2,
+            "n": 12643,
+            "up_rate": 54.3,
             "avg_ret": 0.6,
             "median_ret": 0.47,
-            "edge": -6.5
+            "edge": -6.4
           },
           "5": {
-            "n": 12338,
+            "n": 12341,
             "up_rate": 53.3,
             "avg_ret": 0.7,
             "median_ret": 0.47,
             "edge": -3.6
           },
           "10": {
-            "n": 12135,
+            "n": 12139,
             "up_rate": 57.7,
             "avg_ret": 2.13,
             "median_ret": 1.52,
-            "edge": -2.0
+            "edge": -2.1
           },
           "20": {
-            "n": 11777,
+            "n": 11780,
             "up_rate": 58.8,
             "avg_ret": 4.51,
             "median_ret": 2.58,
             "edge": -3.8
           },
           "60": {
-            "n": 11758,
+            "n": 11761,
             "up_rate": 60.5,
-            "avg_ret": 10.71,
+            "avg_ret": 10.7,
             "median_ret": 4.77,
             "edge": -2.5
           }
@@ -7688,45 +7688,45 @@
           "label": "유성형",
           "dir": -1,
           "1": {
-            "n": 13631,
+            "n": 13637,
             "up_rate": 51.3,
             "avg_ret": 0.26,
             "median_ret": 0.1,
             "edge": 2.5
           },
           "3": {
-            "n": 13513,
+            "n": 13519,
             "up_rate": 56.9,
-            "avg_ret": 0.84,
+            "avg_ret": 0.85,
             "median_ret": 0.65,
             "edge": -3.8
           },
           "5": {
-            "n": 13383,
+            "n": 13389,
             "up_rate": 57.8,
             "avg_ret": 1.38,
             "median_ret": 0.89,
             "edge": 0.9
           },
           "10": {
-            "n": 13038,
+            "n": 13045,
             "up_rate": 58.5,
             "avg_ret": 2.13,
-            "median_ret": 1.66,
-            "edge": -1.2
+            "median_ret": 1.65,
+            "edge": -1.3
           },
           "20": {
-            "n": 12586,
+            "n": 12592,
             "up_rate": 61.9,
             "avg_ret": 4.46,
-            "median_ret": 3.22,
+            "median_ret": 3.23,
             "edge": -0.7
           },
           "60": {
-            "n": 12572,
+            "n": 12578,
             "up_rate": 62.9,
-            "avg_ret": 9.5,
-            "median_ret": 5.29,
+            "avg_ret": 9.51,
+            "median_ret": 5.3,
             "edge": -0.1
           }
         },
@@ -7734,44 +7734,44 @@
           "label": "도지",
           "dir": 0,
           "1": {
-            "n": 79930,
+            "n": 79954,
             "up_rate": 47.9,
             "avg_ret": 0.1,
             "median_ret": 0.0,
             "edge": -0.9
           },
           "3": {
-            "n": 79020,
+            "n": 79045,
             "up_rate": 53.6,
-            "avg_ret": 0.62,
+            "avg_ret": 0.61,
             "median_ret": 0.2,
             "edge": -7.1
           },
           "5": {
-            "n": 78187,
+            "n": 78211,
             "up_rate": 56.7,
             "avg_ret": 1.06,
             "median_ret": 0.47,
             "edge": -0.2
           },
           "10": {
-            "n": 76719,
-            "up_rate": 59.7,
+            "n": 76741,
+            "up_rate": 59.6,
             "avg_ret": 2.15,
             "median_ret": 0.97,
-            "edge": 0.0
+            "edge": -0.2
           },
           "20": {
-            "n": 73861,
+            "n": 73874,
             "up_rate": 62.2,
             "avg_ret": 4.2,
             "median_ret": 1.92,
             "edge": -0.4
           },
           "60": {
-            "n": 73725,
+            "n": 73738,
             "up_rate": 63.7,
-            "avg_ret": 9.9,
+            "avg_ret": 9.91,
             "median_ret": 3.58,
             "edge": 0.7
           }
@@ -7780,44 +7780,44 @@
           "label": "샛별형(모닝스타)",
           "dir": 1,
           "1": {
-            "n": 23970,
+            "n": 23975,
             "up_rate": 49.9,
             "avg_ret": 0.09,
             "median_ret": 0.0,
             "edge": 1.1
           },
           "3": {
-            "n": 23601,
+            "n": 23607,
             "up_rate": 55.3,
             "avg_ret": 0.75,
             "median_ret": 0.54,
             "edge": -5.4
           },
           "5": {
-            "n": 23426,
+            "n": 23432,
             "up_rate": 58.6,
             "avg_ret": 1.44,
             "median_ret": 1.1,
             "edge": 1.7
           },
           "10": {
-            "n": 23045,
+            "n": 23049,
             "up_rate": 59.0,
             "avg_ret": 2.28,
             "median_ret": 1.7,
-            "edge": -0.7
+            "edge": -0.8
           },
           "20": {
-            "n": 21757,
+            "n": 21760,
             "up_rate": 61.2,
             "avg_ret": 4.38,
             "median_ret": 3.15,
             "edge": -1.4
           },
           "60": {
-            "n": 21739,
+            "n": 21742,
             "up_rate": 61.0,
-            "avg_ret": 8.9,
+            "avg_ret": 8.89,
             "median_ret": 4.59,
             "edge": -2.0
           }
@@ -7826,45 +7826,45 @@
           "label": "석별형(이브닝스타)",
           "dir": -1,
           "1": {
-            "n": 25071,
+            "n": 25078,
             "up_rate": 51.2,
             "avg_ret": 0.29,
             "median_ret": 0.1,
             "edge": 2.4
           },
           "3": {
-            "n": 24570,
+            "n": 24576,
             "up_rate": 56.6,
             "avg_ret": 0.81,
             "median_ret": 0.73,
             "edge": -4.1
           },
           "5": {
-            "n": 24112,
-            "up_rate": 57.7,
+            "n": 24119,
+            "up_rate": 57.8,
             "avg_ret": 1.2,
             "median_ret": 1.01,
-            "edge": 0.8
+            "edge": 0.9
           },
           "10": {
-            "n": 23611,
+            "n": 23616,
             "up_rate": 60.8,
             "avg_ret": 2.44,
             "median_ret": 2.13,
-            "edge": 1.1
+            "edge": 1.0
           },
           "20": {
-            "n": 23048,
+            "n": 23052,
             "up_rate": 59.6,
-            "avg_ret": 3.96,
+            "avg_ret": 3.95,
             "median_ret": 2.95,
             "edge": -3.0
           },
           "60": {
-            "n": 23016,
+            "n": 23020,
             "up_rate": 62.2,
             "avg_ret": 9.45,
-            "median_ret": 4.99,
+            "median_ret": 5.0,
             "edge": -0.8
           }
         },
@@ -7872,42 +7872,42 @@
           "label": "적삼병",
           "dir": 1,
           "1": {
-            "n": 42062,
+            "n": 42069,
             "up_rate": 50.6,
-            "avg_ret": 0.0,
+            "avg_ret": 0.01,
             "median_ret": 0.05,
             "edge": 1.8
           },
           "3": {
-            "n": 41764,
+            "n": 41772,
             "up_rate": 54.3,
-            "avg_ret": 0.42,
+            "avg_ret": 0.43,
             "median_ret": 0.45,
             "edge": -6.4
           },
           "5": {
-            "n": 41546,
+            "n": 41555,
             "up_rate": 55.3,
-            "avg_ret": 0.83,
+            "avg_ret": 0.84,
             "median_ret": 0.64,
             "edge": -1.6
           },
           "10": {
-            "n": 39903,
+            "n": 39911,
             "up_rate": 57.6,
-            "avg_ret": 1.88,
+            "avg_ret": 1.9,
             "median_ret": 1.41,
-            "edge": -2.1
+            "edge": -2.2
           },
           "20": {
-            "n": 37918,
+            "n": 37925,
             "up_rate": 60.0,
-            "avg_ret": 3.87,
+            "avg_ret": 3.88,
             "median_ret": 2.66,
             "edge": -2.6
           },
           "60": {
-            "n": 37877,
+            "n": 37884,
             "up_rate": 61.0,
             "avg_ret": 8.39,
             "median_ret": 4.41,
@@ -7918,42 +7918,42 @@
           "label": "흑삼병",
           "dir": -1,
           "1": {
-            "n": 60108,
+            "n": 60120,
             "up_rate": 48.6,
             "avg_ret": 0.18,
             "median_ret": 0.0,
             "edge": -0.2
           },
           "3": {
-            "n": 59179,
+            "n": 59190,
             "up_rate": 54.0,
             "avg_ret": 0.76,
             "median_ret": 0.51,
             "edge": -6.7
           },
           "5": {
-            "n": 58259,
+            "n": 58269,
             "up_rate": 55.4,
             "avg_ret": 1.25,
             "median_ret": 0.88,
             "edge": -1.5
           },
           "10": {
-            "n": 57871,
+            "n": 57884,
             "up_rate": 59.7,
             "avg_ret": 2.86,
             "median_ret": 2.07,
-            "edge": 0.0
+            "edge": -0.1
           },
           "20": {
-            "n": 53192,
+            "n": 53203,
             "up_rate": 61.3,
             "avg_ret": 5.16,
             "median_ret": 3.54,
             "edge": -1.3
           },
           "60": {
-            "n": 53135,
+            "n": 53146,
             "up_rate": 63.6,
             "avg_ret": 10.45,
             "median_ret": 6.23,
@@ -7964,45 +7964,45 @@
           "label": "관통형",
           "dir": 1,
           "1": {
-            "n": 31233,
+            "n": 31239,
             "up_rate": 44.8,
             "avg_ret": -0.59,
             "median_ret": -0.26,
             "edge": -4.0
           },
           "3": {
-            "n": 30752,
+            "n": 30759,
             "up_rate": 53.4,
             "avg_ret": 0.24,
             "median_ret": 0.36,
             "edge": -7.3
           },
           "5": {
-            "n": 30552,
+            "n": 30558,
             "up_rate": 50.9,
             "avg_ret": 0.28,
             "median_ret": 0.14,
             "edge": -6.0
           },
           "10": {
-            "n": 30125,
+            "n": 30131,
             "up_rate": 59.8,
             "avg_ret": 2.03,
             "median_ret": 1.88,
-            "edge": 0.1
+            "edge": 0.0
           },
           "20": {
-            "n": 28730,
+            "n": 28735,
             "up_rate": 62.7,
             "avg_ret": 4.58,
-            "median_ret": 3.67,
+            "median_ret": 3.66,
             "edge": 0.1
           },
           "60": {
-            "n": 28688,
+            "n": 28693,
             "up_rate": 63.6,
-            "avg_ret": 10.89,
-            "median_ret": 6.28,
+            "avg_ret": 10.9,
+            "median_ret": 6.29,
             "edge": 0.6
           }
         },
@@ -8010,46 +8010,46 @@
           "label": "먹구름형",
           "dir": -1,
           "1": {
-            "n": 30131,
+            "n": 30143,
             "up_rate": 55.9,
             "avg_ret": 0.97,
             "median_ret": 0.47,
             "edge": 7.1
           },
           "3": {
-            "n": 29801,
+            "n": 29812,
             "up_rate": 58.6,
             "avg_ret": 1.19,
             "median_ret": 0.92,
             "edge": -2.1
           },
           "5": {
-            "n": 29347,
+            "n": 29358,
             "up_rate": 60.8,
             "avg_ret": 1.99,
             "median_ret": 1.56,
             "edge": 3.9
           },
           "10": {
-            "n": 28682,
+            "n": 28693,
             "up_rate": 63.7,
             "avg_ret": 3.77,
-            "median_ret": 2.94,
-            "edge": 4.0
+            "median_ret": 2.95,
+            "edge": 3.9
           },
           "20": {
-            "n": 27753,
+            "n": 27763,
             "up_rate": 64.2,
-            "avg_ret": 6.1,
+            "avg_ret": 6.11,
             "median_ret": 4.54,
             "edge": 1.6
           },
           "60": {
-            "n": 27720,
-            "up_rate": 61.7,
+            "n": 27730,
+            "up_rate": 61.8,
             "avg_ret": 10.78,
-            "median_ret": 5.48,
-            "edge": -1.3
+            "median_ret": 5.49,
+            "edge": -1.2
           }
         },
         "resistance_breakout": {
@@ -8081,7 +8081,7 @@
             "up_rate": 54.9,
             "avg_ret": 0.82,
             "median_ret": 0.38,
-            "edge": -4.8
+            "edge": -4.9
           },
           "20": {
             "n": 3309,
@@ -8102,42 +8102,42 @@
           "label": "지지선 이탈",
           "dir": -1,
           "1": {
-            "n": 12035,
+            "n": 12043,
             "up_rate": 44.6,
             "avg_ret": -0.04,
             "median_ret": -0.34,
             "edge": -4.2
           },
           "3": {
-            "n": 11849,
+            "n": 11856,
             "up_rate": 51.5,
-            "avg_ret": 0.3,
+            "avg_ret": 0.29,
             "median_ret": 0.21,
             "edge": -9.2
           },
           "5": {
-            "n": 11725,
+            "n": 11731,
             "up_rate": 53.2,
-            "avg_ret": 1.0,
+            "avg_ret": 0.99,
             "median_ret": 0.6,
             "edge": -3.7
           },
           "10": {
-            "n": 11587,
+            "n": 11593,
             "up_rate": 59.4,
             "avg_ret": 2.49,
-            "median_ret": 1.91,
-            "edge": -0.3
+            "median_ret": 1.9,
+            "edge": -0.4
           },
           "20": {
-            "n": 10643,
+            "n": 10648,
             "up_rate": 63.9,
-            "avg_ret": 6.09,
+            "avg_ret": 6.1,
             "median_ret": 4.84,
             "edge": 1.3
           },
           "60": {
-            "n": 10623,
+            "n": 10628,
             "up_rate": 69.8,
             "avg_ret": 14.44,
             "median_ret": 10.23,

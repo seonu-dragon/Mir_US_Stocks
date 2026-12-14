@@ -1,9 +1,9 @@
 {
   "source": "Quiver Quant (최신) + House/Senate PTR 공시 미러",
-  "updatedAtKst": "2026-12-14 06:37:58 KST",
+  "updatedAtKst": "2026-12-14 13:43:06 KST",
   "lookbackYears": 5,
   "note": "의회 PTR(Periodic Transaction Report) 공시 기반입니다. 실제 체결 후 최대 45일 지연될 수 있으며, 수익률은 최근 매수 거래의 추정값입니다.",
-  "tradeCount": 11034,
+  "tradeCount": 11026,
   "politicianCount": 197,
   "rankings": [
     {
@@ -169,9 +169,9 @@
       "chamber": "Senate",
       "party": "R",
       "estReturnPct": 11.01,
-      "buyCount": 37,
-      "sellCount": 161,
-      "tradeCount": 198,
+      "buyCount": 36,
+      "sellCount": 160,
+      "tradeCount": 196,
       "committees": []
     },
     {
@@ -219,9 +219,9 @@
       "chamber": "House",
       "party": "R",
       "estReturnPct": 6.63,
-      "buyCount": 112,
+      "buyCount": 111,
       "sellCount": 118,
-      "tradeCount": 239,
+      "tradeCount": 238,
       "committees": []
     },
     {
@@ -231,9 +231,9 @@
       "chamber": "House",
       "party": "D",
       "estReturnPct": 6.43,
-      "buyCount": 401,
+      "buyCount": 399,
       "sellCount": 139,
-      "tradeCount": 540,
+      "tradeCount": 538,
       "committees": [
         "Financial Services"
       ]
@@ -582,8 +582,8 @@
       "party": "R",
       "committees": [],
       "district": "",
-      "tradeCount": 849,
-      "buyCount": 335,
+      "tradeCount": 848,
+      "buyCount": 334,
       "sellCount": 514,
       "recentTrades": [
         {
@@ -1646,8 +1646,8 @@
         "Financial Services"
       ],
       "district": "NJ05",
-      "tradeCount": 540,
-      "buyCount": 401,
+      "tradeCount": 538,
+      "buyCount": 399,
       "sellCount": 139,
       "recentTrades": [
         {
@@ -4838,8 +4838,8 @@
       "party": "R",
       "committees": [],
       "district": "OK01",
-      "tradeCount": 239,
-      "buyCount": 112,
+      "tradeCount": 238,
+      "buyCount": 111,
       "sellCount": 118,
       "recentTrades": [
         {
@@ -5902,9 +5902,9 @@
       "party": "R",
       "committees": [],
       "district": "",
-      "tradeCount": 198,
-      "buyCount": 37,
-      "sellCount": 161,
+      "tradeCount": 196,
+      "buyCount": 36,
+      "sellCount": 160,
       "recentTrades": [
         {
           "politician": "Shelley M Capito",
@@ -21461,9 +21461,9 @@
       "party": "D",
       "committees": [],
       "district": "CA47",
-      "tradeCount": 35,
+      "tradeCount": 33,
       "buyCount": 19,
-      "sellCount": 16,
+      "sellCount": 14,
       "recentTrades": [
         {
           "politician": "Alan S. Lowenthal",
@@ -59676,7 +59676,7 @@
     },
     "AMGN": {
       "ticker": "AMGN",
-      "netBuys": 17,
+      "netBuys": 16,
       "netSells": 18,
       "politicianCount": 20,
       "trades": [
@@ -80978,7 +80978,7 @@
     },
     "NEE": {
       "ticker": "NEE",
-      "netBuys": 21,
+      "netBuys": 20,
       "netSells": 23,
       "politicianCount": 23,
       "trades": [
@@ -92372,8 +92372,8 @@
     "NVS": {
       "ticker": "NVS",
       "netBuys": 7,
-      "netSells": 5,
-      "politicianCount": 8,
+      "netSells": 4,
+      "politicianCount": 7,
       "trades": [
         {
           "politician": "Kevin Hern",
@@ -92561,23 +92561,6 @@
           "district": "NY10",
           "source": "house_ptr",
           "party": "D"
-        },
-        {
-          "politician": "Shelley M Capito",
-          "chamber": "Senate",
-          "ticker": "NVS",
-          "asset": "Novartis AG Common Stock",
-          "side": "sell",
-          "type": "Sale (Full)",
-          "amount": "$1,001 - $15,000",
-          "amountMid": 8000,
-          "transactionDate": "2021-12-15",
-          "disclosureDate": "2022-01-21",
-          "owner": "Spouse",
-          "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/bfd4faf3-88b4-445a-8559-11ee5269ba7b/",
-          "district": "",
-          "source": "senate_efd",
-          "party": "R"
         }
       ]
     },
@@ -93660,7 +93643,7 @@
     },
     "PHR": {
       "ticker": "PHR",
-      "netBuys": 1,
+      "netBuys": 0,
       "netSells": 2,
       "politicianCount": 2,
       "trades": [
@@ -93694,23 +93677,6 @@
           "disclosureDate": "04/07/2026",
           "owner": "Joint",
           "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034305.pdf",
-          "district": "NJ05",
-          "source": "house_ptr",
-          "party": "D"
-        },
-        {
-          "politician": "Josh Gottheimer",
-          "chamber": "House",
-          "ticker": "PHR",
-          "asset": "Phreesia, Inc.",
-          "side": "buy",
-          "type": "Purchase",
-          "amount": "$1,001 - $15,000",
-          "amountMid": 8000,
-          "transactionDate": "2021-12-15",
-          "disclosureDate": "01/04/2022",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020154.pdf",
           "district": "NJ05",
           "source": "house_ptr",
           "party": "D"
@@ -107672,7 +107638,7 @@
     },
     "BABA": {
       "ticker": "BABA",
-      "netBuys": 12,
+      "netBuys": 11,
       "netSells": 9,
       "politicianCount": 8,
       "trades": [
@@ -108009,23 +107975,6 @@
           "amount": "$15,001 - $50,000",
           "amountMid": 32500,
           "transactionDate": "2021-12-21",
-          "disclosureDate": "2022-01-12",
-          "owner": "Joint",
-          "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0985f3bb-3c7d-4c95-984e-5acfa9541f94/",
-          "district": "",
-          "source": "senate_efd",
-          "party": "R"
-        },
-        {
-          "politician": "Thomas H Tuberville",
-          "chamber": "Senate",
-          "ticker": "BABA",
-          "asset": "Alibaba Group Holding Limited American Depositary",
-          "side": "buy",
-          "type": "Purchase",
-          "amount": "$50,001 - $100,000",
-          "amountMid": 75000,
-          "transactionDate": "2021-12-15",
           "disclosureDate": "2022-01-12",
           "owner": "Joint",
           "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0985f3bb-3c7d-4c95-984e-5acfa9541f94/",
@@ -110776,9 +110725,9 @@
     },
     "MTX": {
       "ticker": "MTX",
-      "netBuys": 2,
+      "netBuys": 1,
       "netSells": 0,
-      "politicianCount": 2,
+      "politicianCount": 1,
       "trades": [
         {
           "politician": "Gilbert Cisneros",
@@ -110794,23 +110743,6 @@
           "owner": "Self",
           "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf",
           "district": "CA31",
-          "source": "house_ptr",
-          "party": "D"
-        },
-        {
-          "politician": "Josh Gottheimer",
-          "chamber": "House",
-          "ticker": "MTX",
-          "asset": "Minerals Technologies Inc.",
-          "side": "buy",
-          "type": "Purchase",
-          "amount": "$1,001 - $15,000",
-          "amountMid": 8000,
-          "transactionDate": "2021-12-15",
-          "disclosureDate": "01/04/2022",
-          "owner": "Joint",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020154.pdf",
-          "district": "NJ05",
           "source": "house_ptr",
           "party": "D"
         }
@@ -110988,8 +110920,8 @@
     "ADBE": {
       "ticker": "ADBE",
       "netBuys": 26,
-      "netSells": 18,
-      "politicianCount": 21,
+      "netSells": 17,
+      "politicianCount": 20,
       "trades": [
         {
           "politician": "Dan Newhouse",
@@ -120040,8 +119972,8 @@
     "BKNG": {
       "ticker": "BKNG",
       "netBuys": 8,
-      "netSells": 8,
-      "politicianCount": 9,
+      "netSells": 7,
+      "politicianCount": 8,
       "trades": [
         {
           "politician": "Josh Gottheimer",
@@ -120297,23 +120229,6 @@
           "district": "",
           "source": "senate_efd",
           "party": "R"
-        },
-        {
-          "politician": "Alan S. Lowenthal",
-          "chamber": "House",
-          "ticker": "BKNG",
-          "asset": "Booking Holdings Inc.",
-          "side": "sell",
-          "type": "Sale",
-          "amount": "$1,001 - $15,000",
-          "amountMid": 8000,
-          "transactionDate": "2021-12-15",
-          "disclosureDate": "12/25/2021",
-          "owner": "Spouse",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20020099.pdf",
-          "district": "CA47",
-          "source": "house_ptr",
-          "party": "D"
         }
       ]
     },
@@ -213059,7 +212974,7 @@
     "horizonDays": 365,
     "minTrades": 10,
     "asOf": "2026-12-11",
-    "measuredTrades": 6895,
+    "measuredTrades": 6863,
     "members": [
       {
         "name": "Debbie Wasserman Schultz",
@@ -213074,26 +212989,6 @@
         "id": "house-debbie-wasserman-schultz",
         "chamber": "House",
         "party": "D"
-      },
-      {
-        "name": "Jerry Moran,",
-        "tx": {
-          "n": 26,
-          "avgExcess": 16.8,
-          "medianExcess": 14.38,
-          "winRate": 69.2
-        },
-        "disc": {
-          "n": 26,
-          "avgExcess": 15.95,
-          "medianExcess": 13.88,
-          "winRate": 69.2
-        },
-        "buyAvgExcess": 40.12,
-        "lagDays": 34,
-        "id": "senate-jerry-moran",
-        "chamber": "Senate",
-        "party": "R"
       },
       {
         "name": "Tim Walberg",
@@ -213252,18 +213147,18 @@
       {
         "name": "Thomas H Tuberville",
         "tx": {
-          "n": 266,
-          "avgExcess": 5.86,
-          "medianExcess": 6.25,
-          "winRate": 57.1
+          "n": 265,
+          "avgExcess": 5.97,
+          "medianExcess": 6.3,
+          "winRate": 57.4
         },
         "disc": {
-          "n": 266,
-          "avgExcess": -0.7,
-          "medianExcess": -3.3,
-          "winRate": 45.1
+          "n": 265,
+          "avgExcess": -0.65,
+          "medianExcess": -3.29,
+          "winRate": 45.3
         },
-        "buyAvgExcess": -18.06,
+        "buyAvgExcess": -17.99,
         "lagDays": 231,
         "id": "senate-thomas-h-tuberville",
         "chamber": "Senate",
@@ -213403,6 +213298,26 @@
         "party": "R"
       },
       {
+        "name": "Michael C. Burgess",
+        "tx": {
+          "n": 13,
+          "avgExcess": 3.05,
+          "medianExcess": -0.3,
+          "winRate": 46.2
+        },
+        "disc": {
+          "n": 13,
+          "avgExcess": 2.39,
+          "medianExcess": -0.52,
+          "winRate": 46.2
+        },
+        "buyAvgExcess": -25.17,
+        "lagDays": 2,
+        "id": "house-michael-c-burgess",
+        "chamber": "House",
+        "party": "R"
+      },
+      {
         "name": "Nancy Pelosi",
         "tx": {
           "n": 11,
@@ -213516,6 +213431,26 @@
         "party": "R"
       },
       {
+        "name": "Lloyd Doggett",
+        "tx": {
+          "n": 41,
+          "avgExcess": 1.04,
+          "medianExcess": 4.79,
+          "winRate": 56.1
+        },
+        "disc": {
+          "n": 41,
+          "avgExcess": 0.71,
+          "medianExcess": 4.24,
+          "winRate": 53.7
+        },
+        "buyAvgExcess": 1.04,
+        "lagDays": 24,
+        "id": "house-lloyd-doggett",
+        "chamber": "House",
+        "party": "D"
+      },
+      {
         "name": "Markwayne Mullin",
         "tx": {
           "n": 225,
@@ -213533,46 +213468,6 @@
         "lagDays": 26,
         "id": "senate-markwayne-mullin",
         "chamber": "Senate",
-        "party": "R"
-      },
-      {
-        "name": "Lloyd Doggett",
-        "tx": {
-          "n": 42,
-          "avgExcess": 0.82,
-          "medianExcess": 4.5,
-          "winRate": 54.8
-        },
-        "disc": {
-          "n": 42,
-          "avgExcess": 0.4,
-          "medianExcess": 3.47,
-          "winRate": 52.4
-        },
-        "buyAvgExcess": 0.82,
-        "lagDays": 24,
-        "id": "house-lloyd-doggett",
-        "chamber": "House",
-        "party": "D"
-      },
-      {
-        "name": "Thomas H. Kean",
-        "tx": {
-          "n": 51,
-          "avgExcess": 0.8,
-          "medianExcess": 1.15,
-          "winRate": 51.0
-        },
-        "disc": {
-          "n": 51,
-          "avgExcess": 1.66,
-          "medianExcess": -2.92,
-          "winRate": 43.1
-        },
-        "buyAvgExcess": 0.34,
-        "lagDays": 18,
-        "id": "house-thomas-h-kean",
-        "chamber": "House",
         "party": "R"
       },
       {
@@ -213670,6 +213565,26 @@
         "party": ""
       },
       {
+        "name": "Thomas H. Kean",
+        "tx": {
+          "n": 50,
+          "avgExcess": -0.09,
+          "medianExcess": 0.3,
+          "winRate": 50.0
+        },
+        "disc": {
+          "n": 50,
+          "avgExcess": 0.98,
+          "medianExcess": -3.36,
+          "winRate": 42.0
+        },
+        "buyAvgExcess": -0.88,
+        "lagDays": 16,
+        "id": "house-thomas-h-kean",
+        "chamber": "House",
+        "party": "R"
+      },
+      {
         "name": "David J. Taylor",
         "tx": {
           "n": 138,
@@ -213726,26 +213641,6 @@
         "buyAvgExcess": 10.09,
         "lagDays": 13,
         "id": "house-richard-dean-mccormick",
-        "chamber": "House",
-        "party": "R"
-      },
-      {
-        "name": "Michael C. Burgess",
-        "tx": {
-          "n": 14,
-          "avgExcess": -0.5,
-          "medianExcess": -0.34,
-          "winRate": 42.9
-        },
-        "disc": {
-          "n": 14,
-          "avgExcess": -1.15,
-          "medianExcess": -0.79,
-          "winRate": 42.9
-        },
-        "buyAvgExcess": -29.46,
-        "lagDays": 2,
-        "id": "house-michael-c-burgess",
         "chamber": "House",
         "party": "R"
       },
@@ -213924,6 +213819,26 @@
         "party": "D"
       },
       {
+        "name": "Sheldon Whitehouse",
+        "tx": {
+          "n": 83,
+          "avgExcess": -2.88,
+          "medianExcess": 1.93,
+          "winRate": 51.8
+        },
+        "disc": {
+          "n": 83,
+          "avgExcess": -0.18,
+          "medianExcess": 2.63,
+          "winRate": 59.0
+        },
+        "buyAvgExcess": -1.34,
+        "lagDays": 22,
+        "id": "senate-sheldon-whitehouse",
+        "chamber": "Senate",
+        "party": "D"
+      },
+      {
         "name": "Earl Blumenauer",
         "tx": {
           "n": 13,
@@ -213941,26 +213856,6 @@
         "lagDays": 18,
         "id": "house-earl-blumenauer",
         "chamber": "House",
-        "party": "D"
-      },
-      {
-        "name": "Sheldon Whitehouse",
-        "tx": {
-          "n": 85,
-          "avgExcess": -3.25,
-          "medianExcess": 1.93,
-          "winRate": 51.8
-        },
-        "disc": {
-          "n": 85,
-          "avgExcess": -0.71,
-          "medianExcess": 1.46,
-          "winRate": 57.6
-        },
-        "buyAvgExcess": -4.02,
-        "lagDays": 23,
-        "id": "senate-sheldon-whitehouse",
-        "chamber": "Senate",
         "party": "D"
       },
       {
@@ -214081,26 +213976,6 @@
         "lagDays": 2,
         "id": "house-rick-larsen",
         "chamber": "House",
-        "party": "D"
-      },
-      {
-        "name": "Thomas R Carper",
-        "tx": {
-          "n": 47,
-          "avgExcess": -5.56,
-          "medianExcess": -5.82,
-          "winRate": 40.4
-        },
-        "disc": {
-          "n": 47,
-          "avgExcess": -6.4,
-          "medianExcess": -3.45,
-          "winRate": 40.4
-        },
-        "buyAvgExcess": -12.69,
-        "lagDays": 18,
-        "id": "senate-thomas-r-carper",
-        "chamber": "Senate",
         "party": "D"
       },
       {
@@ -214234,20 +214109,40 @@
         "party": "R"
       },
       {
-        "name": "Kevin Hern",
+        "name": "Thomas R Carper",
         "tx": {
-          "n": 109,
-          "avgExcess": -8.16,
-          "medianExcess": -8.26,
-          "winRate": 25.7
+          "n": 45,
+          "avgExcess": -7.67,
+          "medianExcess": -7.09,
+          "winRate": 37.8
         },
         "disc": {
-          "n": 99,
-          "avgExcess": -8.85,
-          "medianExcess": -7.79,
-          "winRate": 26.3
+          "n": 45,
+          "avgExcess": -8.37,
+          "medianExcess": -4.48,
+          "winRate": 37.8
         },
-        "buyAvgExcess": -1.74,
+        "buyAvgExcess": -12.69,
+        "lagDays": 17,
+        "id": "senate-thomas-r-carper",
+        "chamber": "Senate",
+        "party": "D"
+      },
+      {
+        "name": "Kevin Hern",
+        "tx": {
+          "n": 107,
+          "avgExcess": -8.4,
+          "medianExcess": -8.26,
+          "winRate": 25.2
+        },
+        "disc": {
+          "n": 97,
+          "avgExcess": -9.14,
+          "medianExcess": -7.79,
+          "winRate": 25.8
+        },
+        "buyAvgExcess": -2.18,
         "lagDays": 9,
         "id": "house-kevin-hern",
         "chamber": "House",
@@ -214383,7 +214278,7 @@
         "Real Estate",
         "Technology"
       ],
-      "buyCount": 416,
+      "buyCount": 414,
       "sellCount": 143,
       "topTickers": [
         {
@@ -214422,7 +214317,7 @@
       "topPoliticians": [
         {
           "name": "Josh Gottheimer",
-          "count": 401
+          "count": 399
         },
         {
           "name": "Nancy Pelosi",

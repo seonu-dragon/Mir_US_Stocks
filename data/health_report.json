@@ -1,21 +1,49 @@
 {
- "updatedAtKst": "2026-12-17 08:31 KST",
+ "updatedAtKst": "2026-12-18 08:31 KST",
  "status": "problem",
- "count": 6,
+ "count": 9,
  "checks": 501,
  "counts": {
-  "freshness": 0,
+  "freshness": 4,
   "structure": 0,
   "values": 0,
-  "workflow": 6,
+  "workflow": 5,
   "deploy": 0
  },
  "problems": [
   {
-   "id": "workflow:hidden:Daily Korea market snapshot",
+   "id": "freshness:data/us_estimate_revisions.js",
+   "category": "freshness",
+   "label": "EPS 추정치 변화 (data/us_estimate_revisions.js)",
+   "value": "98h / 허용 96h",
+   "severity": "error"
+  },
+  {
+   "id": "freshness:data/korea/etf_holdings.js",
+   "category": "freshness",
+   "label": "ETF 구성 종목 (data/korea/etf_holdings.js)",
+   "value": "310h / 허용 288h",
+   "severity": "error"
+  },
+  {
+   "id": "freshness:data/us_rating_changes.js",
+   "category": "freshness",
+   "label": "애널리스트 의견 변경 (data/us_rating_changes.js)",
+   "value": "98h / 허용 96h",
+   "severity": "error"
+  },
+  {
+   "id": "freshness:data/broker_scorecard.js",
+   "category": "freshness",
+   "label": "증권사 사후 성적표 (data/broker_scorecard.js)",
+   "value": "98h / 허용 96h",
+   "severity": "error"
+  },
+  {
+   "id": "workflow:cancelled:Daily Korea market snapshot",
    "category": "workflow",
-   "label": "Daily Korea market snapshot 가려진 스텝 실패(continue-on-error)",
-   "value": "1건 · python scripts/build_kr_market_funds.py --push · 2026-12-16 13:00 UTC",
+   "label": "Daily Korea market snapshot 중도 취소(타임아웃 등)",
+   "value": "Update Korea market snapshot · 2026-12-17 13:00 UTC",
    "severity": "error"
   },
   {
@@ -29,28 +57,21 @@
    "id": "workflow:failed:Daily earnings calendar",
    "category": "workflow",
    "label": "Daily earnings calendar 실패",
-   "value": "US analyst revisions (Yahoo) · 2026-12-16 21:30 UTC · 기간 내 3회",
-   "severity": "error"
-  },
-  {
-   "id": "workflow:hidden:Deploy Pages",
-   "category": "workflow",
-   "label": "Deploy Pages 가려진 스텝 실패(continue-on-error)",
-   "value": "3건 · deploy · 2026-12-16 22:31 UTC",
-   "severity": "error"
-  },
-  {
-   "id": "workflow:hidden:KR DART disclosures + ownership",
-   "category": "workflow",
-   "label": "KR DART disclosures + ownership 가려진 스텝 실패(continue-on-error)",
-   "value": "1건 · python -u scripts/build_kr_ksd_actions.py --push · 2026-12-16 06:30 UTC",
+   "value": "US analyst revisions (Yahoo) · 2026-12-17 21:30 UTC · 기간 내 3회",
    "severity": "error"
   },
   {
    "id": "workflow:cancelled:Korea close briefing",
    "category": "workflow",
    "label": "Korea close briefing 중도 취소(타임아웃 등)",
-   "value": "Update Korea market snapshot · 2026-12-16 06:42 UTC",
+   "value": "Update Korea market snapshot · 2026-12-17 06:42 UTC · 기간 내 2회",
+   "severity": "error"
+  },
+  {
+   "id": "workflow:hidden:Market calendar + ETF holdings",
+   "category": "workflow",
+   "label": "Market calendar + ETF holdings 가려진 스텝 실패(continue-on-error)",
+   "value": "1건 · python scripts/build_us_splits.py --push · 2026-12-17 21:40 UTC",
    "severity": "error"
   }
  ],
@@ -61,8 +82,8 @@
    "market": "us",
    "maxHours": 168.0,
    "status": "ok",
-   "stamp": "2026-12-16 13:29 KST",
-   "repoStamp": "2026-12-16 13:29 KST",
+   "stamp": "2026-12-17 13:29 KST",
+   "repoStamp": "2026-12-17 13:29 KST",
    "rows": 4000,
    "ageHours": 19.0,
    "excusedHours": 0.0,
@@ -78,9 +99,9 @@
    "stamp": "2026-12-17 06:38 KST",
    "repoStamp": "2026-12-17 06:38 KST",
    "rows": 208,
-   "ageHours": 1.9,
+   "ageHours": 25.9,
    "excusedHours": 0.0,
-   "effectiveHours": 1.9,
+   "effectiveHours": 25.9,
    "stale": false
   },
   {
@@ -88,14 +109,14 @@
    "name": "증권사 사후 성적표",
    "market": "us",
    "maxHours": 96.0,
-   "status": "ok",
+   "status": "problem",
    "stamp": "2026-12-13 06:36 KST",
    "repoStamp": "2026-12-13 06:36 KST",
    "rows": 147,
-   "ageHours": 97.9,
+   "ageHours": 121.9,
    "excusedHours": 24.0,
-   "effectiveHours": 73.9,
-   "stale": false
+   "effectiveHours": 97.9,
+   "stale": true
   },
   {
    "path": "data/company_kpis.js",
@@ -103,8 +124,8 @@
    "market": "us",
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-16 13:25 KST",
-   "repoStamp": "2026-12-16 13:25 KST",
+   "stamp": "2026-12-17 13:24 KST",
+   "repoStamp": "2026-12-17 13:24 KST",
    "rows": 93,
    "ageHours": 19.1,
    "excusedHours": 0.0,
@@ -120,9 +141,9 @@
    "stamp": "2026-12-16 10:26 KST",
    "repoStamp": "2026-12-16 10:26 KST",
    "rows": 5211,
-   "ageHours": 22.1,
+   "ageHours": 46.1,
    "excusedHours": 0.0,
-   "effectiveHours": 22.1,
+   "effectiveHours": 46.1,
    "stale": false
   },
   {
@@ -131,9 +152,9 @@
    "market": "us",
    "maxHours": 336.0,
    "status": "ok",
-   "stamp": "2026-12-17 06:39:10 KST",
-   "repoStamp": "2026-12-17 06:39:10 KST",
-   "rows": 11013,
+   "stamp": "2026-12-18 06:38:42 KST",
+   "repoStamp": "2026-12-18 06:38:42 KST",
+   "rows": 7857,
    "ageHours": 1.9,
    "excusedHours": 0.0,
    "effectiveHours": 1.9,
@@ -148,9 +169,9 @@
    "stamp": "2026-12-17 06:30 KST",
    "repoStamp": "2026-12-17 06:30 KST",
    "rows": 11,
-   "ageHours": 2.0,
+   "ageHours": 26.0,
    "excusedHours": 0.0,
-   "effectiveHours": 2.0,
+   "effectiveHours": 26.0,
    "stale": false
   },
   {
@@ -162,9 +183,9 @@
    "stamp": "2026-12-01 11:24 KST",
    "repoStamp": "2026-12-01 11:24 KST",
    "rows": 364,
-   "ageHours": 381.1,
+   "ageHours": 405.1,
    "excusedHours": 0.0,
-   "effectiveHours": 381.1,
+   "effectiveHours": 405.1,
    "stale": false
   },
   {
@@ -176,9 +197,9 @@
    "stamp": "2026-12-17 07:12 KST",
    "repoStamp": "2026-12-17 07:12 KST",
    "rows": 106,
-   "ageHours": 1.3,
+   "ageHours": 25.3,
    "excusedHours": 0.0,
-   "effectiveHours": 1.3,
+   "effectiveHours": 25.3,
    "stale": false
   },
   {
@@ -190,9 +211,9 @@
    "stamp": "2026-12-13 03:06 KST",
    "repoStamp": "2026-12-13 03:06 KST",
    "rows": 1463,
-   "ageHours": 101.4,
+   "ageHours": 125.4,
    "excusedHours": 0.0,
-   "effectiveHours": 101.4,
+   "effectiveHours": 125.4,
    "stale": false
   },
   {
@@ -204,9 +225,9 @@
    "stamp": "2026-12-16 10:22 KST",
    "repoStamp": "2026-12-16 10:22 KST",
    "rows": 671,
-   "ageHours": 22.2,
+   "ageHours": 46.2,
    "excusedHours": 0.0,
-   "effectiveHours": 22.2,
+   "effectiveHours": 46.2,
    "stale": false
   },
   {
@@ -215,8 +236,8 @@
    "market": "us",
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-17 06:31 KST",
-   "repoStamp": "2026-12-17 06:31 KST",
+   "stamp": "2026-12-18 06:31 KST",
+   "repoStamp": "2026-12-18 06:31 KST",
    "rows": 2,
    "ageHours": 2.0,
    "excusedHours": 0.0,
@@ -229,8 +250,8 @@
    "market": "us",
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-16 13:25 KST",
-   "repoStamp": "2026-12-16 13:25 KST",
+   "stamp": "2026-12-17 13:24 KST",
+   "repoStamp": "2026-12-17 13:24 KST",
    "rows": 231,
    "ageHours": 19.1,
    "excusedHours": 0.0,
@@ -246,9 +267,9 @@
    "stamp": "2026-12-17 06:24 KST",
    "repoStamp": "2026-12-17 06:24 KST",
    "rows": 52,
-   "ageHours": 2.1,
+   "ageHours": 26.1,
    "excusedHours": 0.0,
-   "effectiveHours": 2.1,
+   "effectiveHours": 26.1,
    "stale": false
   },
   {
@@ -260,9 +281,9 @@
    "stamp": "2026-12-03 07:39 KST",
    "repoStamp": "2026-12-03 07:39 KST",
    "rows": 300,
-   "ageHours": 336.9,
+   "ageHours": 360.9,
    "excusedHours": 0.0,
-   "effectiveHours": 336.9,
+   "effectiveHours": 360.9,
    "stale": false
   },
   {
@@ -274,9 +295,9 @@
    "stamp": "2026-12-12 14:31 KST",
    "repoStamp": "2026-12-12 14:31 KST",
    "rows": 88197,
-   "ageHours": 114.0,
+   "ageHours": 138.0,
    "excusedHours": 0.0,
-   "effectiveHours": 114.0,
+   "effectiveHours": 138.0,
    "stale": false
   },
   {
@@ -288,9 +309,9 @@
    "stamp": "2026-12-13 03:06 KST",
    "repoStamp": "2026-12-13 03:06 KST",
    "rows": 28,
-   "ageHours": 101.4,
+   "ageHours": 125.4,
    "excusedHours": 0.0,
-   "effectiveHours": 101.4,
+   "effectiveHours": 125.4,
    "stale": false
   },
   {
@@ -302,9 +323,9 @@
    "stamp": "2026-12-17 06:30 KST",
    "repoStamp": "2026-12-17 06:30 KST",
    "rows": 39,
-   "ageHours": 2.0,
+   "ageHours": 26.0,
    "excusedHours": 0.0,
-   "effectiveHours": 2.0,
+   "effectiveHours": 26.0,
    "stale": false
   },
   {
@@ -316,9 +337,9 @@
    "stamp": "2026-12-13 03:04 KST",
    "repoStamp": "2026-12-13 03:04 KST",
    "rows": 1094,
-   "ageHours": 101.5,
+   "ageHours": 125.5,
    "excusedHours": 0.0,
-   "effectiveHours": 101.5,
+   "effectiveHours": 125.5,
    "stale": false
   },
   {
@@ -330,9 +351,9 @@
    "stamp": "2026-12-15 15:15 KST",
    "repoStamp": "2026-12-15 15:15 KST",
    "rows": 5325,
-   "ageHours": 41.3,
+   "ageHours": 65.3,
    "excusedHours": 0.0,
-   "effectiveHours": 41.3,
+   "effectiveHours": 65.3,
    "stale": false
   },
   {
@@ -344,9 +365,9 @@
    "stamp": "2026-12-17 06:24 KST",
    "repoStamp": "2026-12-17 06:24 KST",
    "rows": 5755,
-   "ageHours": 2.1,
+   "ageHours": 26.1,
    "excusedHours": 0.0,
-   "effectiveHours": 2.1,
+   "effectiveHours": 26.1,
    "stale": false
   },
   {
@@ -355,9 +376,9 @@
    "market": "us",
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-16 13:20 KST",
-   "repoStamp": "2026-12-16 13:20 KST",
-   "rows": 1580,
+   "stamp": "2026-12-17 13:20 KST",
+   "repoStamp": "2026-12-17 13:20 KST",
+   "rows": 1629,
    "ageHours": 19.2,
    "excusedHours": 0.0,
    "effectiveHours": 19.2,
@@ -379,8 +400,8 @@
    "market": null,
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-17 06:29 KST",
-   "repoStamp": "2026-12-17 06:29 KST",
+   "stamp": "2026-12-18 06:33 KST",
+   "repoStamp": "2026-12-18 06:33 KST",
    "rows": 268,
    "ageHours": 2.0,
    "excusedHours": 0.0,
@@ -393,9 +414,9 @@
    "market": null,
    "maxHours": null,
    "status": "ok",
-   "stamp": "2026-12-17 06:29 KST",
-   "repoStamp": "2026-12-17 06:29 KST",
-   "rows": 29
+   "stamp": "2026-12-18 06:33 KST",
+   "repoStamp": "2026-12-18 06:33 KST",
+   "rows": 27
   },
   {
    "path": "data/industry_indicators.js",
@@ -403,8 +424,8 @@
    "market": null,
    "maxHours": 48.0,
    "status": "ok",
-   "stamp": "2026-12-17 06:29 KST",
-   "repoStamp": "2026-12-17 06:29 KST",
+   "stamp": "2026-12-18 06:33 KST",
+   "repoStamp": "2026-12-18 06:33 KST",
    "rows": 198,
    "ageHours": 2.0,
    "excusedHours": 0.0,
@@ -417,8 +438,8 @@
    "market": null,
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-17 06:29 KST",
-   "repoStamp": "2026-12-17 06:29 KST",
+   "stamp": "2026-12-18 06:33 KST",
+   "repoStamp": "2026-12-18 06:33 KST",
    "rows": 13,
    "ageHours": 2.0,
    "excusedHours": 0.0,
@@ -431,9 +452,9 @@
    "market": "us",
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-16 13:19 KST",
-   "repoStamp": "2026-12-16 13:19 KST",
-   "rows": 11365,
+   "stamp": "2026-12-17 13:20 KST",
+   "repoStamp": "2026-12-17 13:20 KST",
+   "rows": 12086,
    "ageHours": 19.2,
    "excusedHours": 0.0,
    "effectiveHours": 19.2,
@@ -448,9 +469,9 @@
    "stamp": "2026-12-05 15:06 KST",
    "repoStamp": "2026-12-05 15:06 KST",
    "rows": 153,
-   "ageHours": 281.4,
+   "ageHours": 305.4,
    "excusedHours": 0.0,
-   "effectiveHours": 281.4,
+   "effectiveHours": 305.4,
    "stale": false
   },
   {
@@ -462,9 +483,9 @@
    "stamp": "2026-10-23 10:41 KST",
    "repoStamp": "2026-10-23 10:41 KST",
    "rows": 5682,
-   "ageHours": 1317.8,
+   "ageHours": 1341.8,
    "excusedHours": 0.0,
-   "effectiveHours": 1317.8,
+   "effectiveHours": 1341.8,
    "stale": false
   },
   {
@@ -473,9 +494,9 @@
    "market": "us",
    "maxHours": 168.0,
    "status": "ok",
-   "stamp": "2026-12-16 13:34 KST",
-   "repoStamp": "2026-12-16 13:34 KST",
-   "rows": 464,
+   "stamp": "2026-12-17 13:34 KST",
+   "repoStamp": "2026-12-17 13:34 KST",
+   "rows": 460,
    "ageHours": 19.0,
    "excusedHours": 0.0,
    "effectiveHours": 19.0,
@@ -490,9 +511,9 @@
    "stamp": "2026-12-13 04:24 KST",
    "repoStamp": "2026-12-13 04:24 KST",
    "rows": 2490,
-   "ageHours": 100.1,
+   "ageHours": 124.1,
    "excusedHours": 0.0,
-   "effectiveHours": 100.1,
+   "effectiveHours": 124.1,
    "stale": false
   },
   {
@@ -504,9 +525,9 @@
    "stamp": "2026-12-15 17:50 KST",
    "repoStamp": "2026-12-15 17:50 KST",
    "rows": 16,
-   "ageHours": 38.7,
+   "ageHours": 62.7,
    "excusedHours": 0.0,
-   "effectiveHours": 38.7,
+   "effectiveHours": 62.7,
    "stale": false
   },
   {
@@ -515,12 +536,12 @@
    "market": "kr",
    "maxHours": 120.0,
    "status": "ok",
-   "stamp": "2026-12-16 15:50 KST",
-   "repoStamp": "2026-12-16 15:50 KST",
+   "stamp": "2026-12-17 15:53 KST",
+   "repoStamp": "2026-12-17 15:53 KST",
    "rows": 495,
-   "ageHours": 16.7,
+   "ageHours": 16.6,
    "excusedHours": 0.0,
-   "effectiveHours": 16.7,
+   "effectiveHours": 16.6,
    "stale": false
   },
   {
@@ -532,9 +553,9 @@
    "stamp": "2026-12-16 23:05 KST",
    "repoStamp": "2026-12-16 23:05 KST",
    "rows": 516,
-   "ageHours": 9.4,
+   "ageHours": 33.4,
    "excusedHours": 0.0,
-   "effectiveHours": 9.4,
+   "effectiveHours": 33.4,
    "stale": false
   },
   {
@@ -546,9 +567,9 @@
    "stamp": "2026-12-16 22:51 KST",
    "repoStamp": "2026-12-16 22:51 KST",
    "rows": 824,
-   "ageHours": 9.7,
+   "ageHours": 33.7,
    "excusedHours": 0.0,
-   "effectiveHours": 9.7,
+   "effectiveHours": 33.7,
    "stale": false
   },
   {
@@ -560,9 +581,9 @@
    "stamp": "2026-12-13 03:09 KST",
    "repoStamp": "2026-12-13 03:09 KST",
    "rows": 366,
-   "ageHours": 101.4,
+   "ageHours": 125.4,
    "excusedHours": 0.0,
-   "effectiveHours": 101.4,
+   "effectiveHours": 125.4,
    "stale": false
   },
   {
@@ -584,9 +605,9 @@
    "stamp": "2026-12-16 10:22 KST",
    "repoStamp": "2026-12-16 10:22 KST",
    "rows": 1240,
-   "ageHours": 22.2,
+   "ageHours": 46.2,
    "excusedHours": 0.0,
-   "effectiveHours": 22.2,
+   "effectiveHours": 46.2,
    "stale": false
   },
   {
@@ -598,9 +619,9 @@
    "stamp": "2026-12-16 22:51 KST",
    "repoStamp": "2026-12-16 22:51 KST",
    "rows": 128,
-   "ageHours": 9.7,
+   "ageHours": 33.7,
    "excusedHours": 0.0,
-   "effectiveHours": 9.7,
+   "effectiveHours": 33.7,
    "stale": false
   },
   {
@@ -612,9 +633,9 @@
    "stamp": "2026-12-16 22:48 KST",
    "repoStamp": "2026-12-16 22:48 KST",
    "rows": 623,
-   "ageHours": 9.7,
+   "ageHours": 33.7,
    "excusedHours": 0.0,
-   "effectiveHours": 9.7,
+   "effectiveHours": 33.7,
    "stale": false
   },
   {
@@ -626,9 +647,9 @@
    "stamp": "2026-12-16 22:01 KST",
    "repoStamp": "2026-12-16 22:01 KST",
    "rows": 7,
-   "ageHours": 10.5,
+   "ageHours": 34.5,
    "excusedHours": 0.0,
-   "effectiveHours": 10.5,
+   "effectiveHours": 34.5,
    "stale": false
   },
   {
@@ -636,14 +657,14 @@
    "name": "ETF 구성 종목",
    "market": "kr",
    "maxHours": 288.0,
-   "status": "ok",
+   "status": "problem",
    "stamp": "2026-12-05 10:24 KST",
    "repoStamp": "2026-12-05 10:24 KST",
    "rows": 109,
-   "ageHours": 286.1,
+   "ageHours": 310.1,
    "excusedHours": 0.0,
-   "effectiveHours": 286.1,
-   "stale": false
+   "effectiveHours": 310.1,
+   "stale": true
   },
   {
    "path": "data/korea/fin_safety.js",
@@ -654,9 +675,9 @@
    "stamp": "2026-12-12 10:23 KST",
    "repoStamp": "2026-12-12 10:23 KST",
    "rows": 597,
-   "ageHours": 118.1,
+   "ageHours": 142.1,
    "excusedHours": 0.0,
-   "effectiveHours": 118.1,
+   "effectiveHours": 142.1,
    "stale": false
   },
   {
@@ -668,9 +689,9 @@
    "stamp": "2026-12-13 03:04 KST",
    "repoStamp": "2026-12-13 03:04 KST",
    "rows": 1086,
-   "ageHours": 101.5,
+   "ageHours": 125.5,
    "excusedHours": 0.0,
-   "effectiveHours": 101.5,
+   "effectiveHours": 125.5,
    "stale": false
   },
   {
@@ -682,9 +703,9 @@
    "stamp": "2026-12-16 22:13 KST",
    "repoStamp": "2026-12-16 22:13 KST",
    "rows": 300,
-   "ageHours": 10.3,
+   "ageHours": 34.3,
    "excusedHours": 0.0,
-   "effectiveHours": 10.3,
+   "effectiveHours": 34.3,
    "stale": false
   },
   {
@@ -696,9 +717,9 @@
    "stamp": "2026-12-16 23:30 KST",
    "repoStamp": "2026-12-16 23:30 KST",
    "rows": 2587,
-   "ageHours": 9.0,
+   "ageHours": 33.0,
    "excusedHours": 0.0,
-   "effectiveHours": 9.0,
+   "effectiveHours": 33.0,
    "stale": false
   },
   {
@@ -710,9 +731,9 @@
    "stamp": "2026-12-16 22:46 KST",
    "repoStamp": "2026-12-16 22:46 KST",
    "rows": 30,
-   "ageHours": 9.8,
+   "ageHours": 33.8,
    "excusedHours": 0.0,
-   "effectiveHours": 9.8,
+   "effectiveHours": 33.8,
    "stale": false
   },
   {
@@ -721,9 +742,9 @@
    "market": "kr",
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-17 06:43 KST",
-   "repoStamp": "2026-12-17 06:43 KST",
-   "rows": 54,
+   "stamp": "2026-12-18 06:44 KST",
+   "repoStamp": "2026-12-18 06:44 KST",
+   "rows": 47,
    "ageHours": 1.8,
    "excusedHours": 0.0,
    "effectiveHours": 1.8,
@@ -735,8 +756,8 @@
    "market": "kr",
    "maxHours": 96.0,
    "status": "ok",
-   "stamp": "2026-12-17 06:44 KST",
-   "repoStamp": "2026-12-17 06:44 KST",
+   "stamp": "2026-12-18 06:45 KST",
+   "repoStamp": "2026-12-18 06:45 KST",
    "rows": 231,
    "ageHours": 1.8,
    "excusedHours": 0.0,
@@ -749,12 +770,12 @@
    "market": "kr",
    "maxHours": 120.0,
    "status": "ok",
-   "stamp": "2026-12-16 15:51 KST",
-   "repoStamp": "2026-12-16 15:51 KST",
+   "stamp": "2026-12-17 15:54 KST",
+   "repoStamp": "2026-12-17 15:54 KST",
    "rows": 160,
-   "ageHours": 16.7,
+   "ageHours": 16.6,
    "excusedHours": 0.0,
-   "effectiveHours": 16.7,
+   "effectiveHours": 16.6,
    "stale": false
   },
   {
@@ -766,9 +787,9 @@
    "stamp": "2026-12-16 22:48 KST",
    "repoStamp": "2026-12-16 22:48 KST",
    "rows": 549,
-   "ageHours": 9.7,
+   "ageHours": 33.7,
    "excusedHours": 0.0,
-   "effectiveHours": 9.7,
+   "effectiveHours": 33.7,
    "stale": false
   },
   {
@@ -780,9 +801,9 @@
    "stamp": "2026-12-16 23:30 KST",
    "repoStamp": "2026-12-16 23:30 KST",
    "rows": 252,
-   "ageHours": 9.0,
+   "ageHours": 33.0,
    "excusedHours": 0.0,
-   "effectiveHours": 9.0,
+   "effectiveHours": 33.0,
    "stale": false
   },
   {
@@ -794,9 +815,9 @@
    "stamp": "2026-12-16 23:30 KST",
    "repoStamp": "2026-12-16 23:30 KST",
    "rows": 287,
-   "ageHours": 9.0,
+   "ageHours": 33.0,
    "excusedHours": 0.0,
-   "effectiveHours": 9.0,
+   "effectiveHours": 33.0,
    "stale": false
   },
   {
@@ -808,9 +829,9 @@
    "stamp": "2026-12-15 17:49 KST",
    "repoStamp": "2026-12-15 17:49 KST",
    "rows": 3,
-   "ageHours": 38.7,
+   "ageHours": 62.7,
    "excusedHours": 0.0,
-   "effectiveHours": 38.7,
+   "effectiveHours": 62.7,
    "stale": false
   },
   {
@@ -822,9 +843,9 @@
    "stamp": "2026-12-16 22:42 KST",
    "repoStamp": "2026-12-16 22:42 KST",
    "rows": 3807,
-   "ageHours": 9.8,
+   "ageHours": 33.8,
    "excusedHours": 0.0,
-   "effectiveHours": 9.8,
+   "effectiveHours": 33.8,
    "stale": false
   },
   {
@@ -836,9 +857,9 @@
    "stamp": "2026-12-15 17:49 KST",
    "repoStamp": "2026-12-15 17:49 KST",
    "rows": 67,
-   "ageHours": 38.7,
+   "ageHours": 62.7,
    "excusedHours": 0.0,
-   "effectiveHours": 38.7,
+   "effectiveHours": 62.7,
    "stale": false
   },
   {
@@ -850,9 +871,9 @@
    "stamp": "2026-12-13 05:41 KST",
    "repoStamp": "2026-12-13 05:41 KST",
    "rows": 10,
-   "ageHours": 98.8,
+   "ageHours": 122.8,
    "excusedHours": 0.0,
-   "effectiveHours": 98.8,
+   "effectiveHours": 122.8,
    "stale": false
   },
   {
@@ -864,9 +885,9 @@
    "stamp": "2026-12-13 03:06 KST",
    "repoStamp": "2026-12-13 03:06 KST",
    "rows": 1118,
-   "ageHours": 101.4,
+   "ageHours": 125.4,
    "excusedHours": 0.0,
-   "effectiveHours": 101.4,
+   "effectiveHours": 125.4,
    "stale": false
   },
   {
@@ -878,9 +899,9 @@
    "stamp": "2026-12-13 07:21 KST",
    "repoStamp": "2026-12-13 07:21 KST",
    "rows": 2558,
-   "ageHours": 97.2,
+   "ageHours": 121.2,
    "excusedHours": 0.0,
-   "effectiveHours": 97.2,
+   "effectiveHours": 121.2,
    "stale": false
   },
   {
@@ -892,9 +913,9 @@
    "stamp": "2026-12-13 03:06 KST",
    "repoStamp": "2026-12-13 03:06 KST",
    "rows": 1078,
-   "ageHours": 101.4,
+   "ageHours": 125.4,
    "excusedHours": 0.0,
-   "effectiveHours": 101.4,
+   "effectiveHours": 125.4,
    "stale": false
   },
   {
@@ -906,9 +927,9 @@
    "stamp": "2026-12-13 05:41 KST",
    "repoStamp": "2026-12-13 05:41 KST",
    "rows": 2546,
-   "ageHours": 98.8,
+   "ageHours": 122.8,
    "excusedHours": 0.0,
-   "effectiveHours": 98.8,
+   "effectiveHours": 122.8,
    "stale": false
   },
   {
@@ -920,9 +941,9 @@
    "stamp": "2026-12-16 22:47 KST",
    "repoStamp": "2026-12-16 22:47 KST",
    "rows": 2587,
-   "ageHours": 9.7,
+   "ageHours": 33.7,
    "excusedHours": 0.0,
-   "effectiveHours": 9.7,
+   "effectiveHours": 33.7,
    "stale": false
   },
   {
@@ -934,9 +955,9 @@
    "stamp": "2026-12-16 22:48 KST",
    "repoStamp": "2026-12-16 22:48 KST",
    "rows": 500,
-   "ageHours": 9.7,
+   "ageHours": 33.7,
    "excusedHours": 0.0,
-   "effectiveHours": 9.7,
+   "effectiveHours": 33.7,
    "stale": false
   },
   {
@@ -945,12 +966,12 @@
    "market": "kr",
    "maxHours": 120.0,
    "status": "ok",
-   "stamp": "2026-12-16 15:52 KST",
-   "repoStamp": "2026-12-16 15:52 KST",
-   "rows": 170,
-   "ageHours": 16.7,
+   "stamp": "2026-12-17 15:54 KST",
+   "repoStamp": "2026-12-17 15:54 KST",
+   "rows": 169,
+   "ageHours": 16.6,
    "excusedHours": 0.0,
-   "effectiveHours": 16.7,
+   "effectiveHours": 16.6,
    "stale": false
   },
   {
@@ -962,9 +983,9 @@
    "stamp": "2026-12-15 17:50 KST",
    "repoStamp": "2026-12-15 17:50 KST",
    "rows": 197,
-   "ageHours": 38.7,
+   "ageHours": 62.7,
    "excusedHours": 0.0,
-   "effectiveHours": 38.7,
+   "effectiveHours": 62.7,
    "stale": false
   },
   {
@@ -976,9 +997,9 @@
    "stamp": "2026-12-16 23:30 KST",
    "repoStamp": "2026-12-16 23:30 KST",
    "rows": 2573,
-   "ageHours": 9.0,
+   "ageHours": 33.0,
    "excusedHours": 0.0,
-   "effectiveHours": 9.0,
+   "effectiveHours": 33.0,
    "stale": false
   },
   {
@@ -990,9 +1011,9 @@
    "stamp": "2026-12-12 10:20 KST",
    "repoStamp": "2026-12-12 10:20 KST",
    "rows": 4500,
-   "ageHours": 118.2,
+   "ageHours": 142.2,
    "excusedHours": 0.0,
-   "effectiveHours": 118.2,
+   "effectiveHours": 142.2,
    "stale": false
   },
   {
@@ -1004,9 +1025,9 @@
    "stamp": "2026-12-16 22:16 KST",
    "repoStamp": "2026-12-16 22:16 KST",
    "rows": 8,
-   "ageHours": 10.3,
+   "ageHours": 34.3,
    "excusedHours": 0.0,
-   "effectiveHours": 10.3,
+   "effectiveHours": 34.3,
    "stale": false
   },
   {
@@ -1018,9 +1039,9 @@
    "stamp": "2026-12-12 10:18 KST",
    "repoStamp": "2026-12-12 10:18 KST",
    "rows": 2725,
-   "ageHours": 118.2,
+   "ageHours": 142.2,
    "excusedHours": 0.0,
-   "effectiveHours": 118.2,
+   "effectiveHours": 142.2,
    "stale": false
   },
   {
@@ -1032,9 +1053,9 @@
    "stamp": "2026-12-16 22:55 KST",
    "repoStamp": "2026-12-16 22:55 KST",
    "rows": 2987,
-   "ageHours": 9.6,
+   "ageHours": 33.6,
    "excusedHours": 0.0,
-   "effectiveHours": 9.6,
+   "effectiveHours": 33.6,
    "stale": false
   },
   {
@@ -1043,9 +1064,9 @@
    "market": "kr",
    "maxHours": 48.0,
    "status": "ok",
-   "stamp": "2026-12-16 15:33 KST",
-   "repoStamp": "2026-12-16 15:33 KST",
-   "rows": 4489,
+   "stamp": "2026-12-17 15:34 KST",
+   "repoStamp": "2026-12-17 15:34 KST",
+   "rows": 4819,
    "ageHours": 17.0,
    "excusedHours": 0.0,
    "effectiveHours": 17.0,
@@ -1057,9 +1078,9 @@
    "market": "kr",
    "maxHours": 120.0,
    "status": "ok",
-   "stamp": "2026-12-16 15:50 KST",
-   "repoStamp": "2026-12-16 15:50 KST",
-   "rows": 58,
+   "stamp": "2026-12-17 15:52 KST",
+   "repoStamp": "2026-12-17 15:52 KST",
+   "rows": 56,
    "ageHours": 16.7,
    "excusedHours": 0.0,
    "effectiveHours": 16.7,
@@ -1071,9 +1092,9 @@
    "market": "kr",
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-16 15:48 KST",
-   "repoStamp": "2026-12-16 15:48 KST",
-   "rows": 239,
+   "stamp": "2026-12-17 15:51 KST",
+   "repoStamp": "2026-12-17 15:51 KST",
+   "rows": 241,
    "ageHours": 16.7,
    "excusedHours": 0.0,
    "effectiveHours": 16.7,
@@ -1098,9 +1119,9 @@
    "stamp": "2026-12-16 10:20 KST",
    "repoStamp": "2026-12-16 10:20 KST",
    "rows": 1555,
-   "ageHours": 22.2,
+   "ageHours": 46.2,
    "excusedHours": 0.0,
-   "effectiveHours": 22.2,
+   "effectiveHours": 46.2,
    "stale": false
   },
   {
@@ -1112,9 +1133,9 @@
    "stamp": "2026-12-17 06:24 KST",
    "repoStamp": "2026-12-17 06:24 KST",
    "rows": 9,
-   "ageHours": 2.1,
+   "ageHours": 26.1,
    "excusedHours": 0.0,
-   "effectiveHours": 2.1,
+   "effectiveHours": 26.1,
    "stale": false
   },
   {
@@ -1123,9 +1144,9 @@
    "market": null,
    "maxHours": 36.0,
    "status": "ok",
-   "stamp": "2026-12-17 06:39 KST",
-   "repoStamp": "2026-12-17 06:39 KST",
-   "rows": 7,
+   "stamp": "2026-12-18 06:39 KST",
+   "repoStamp": "2026-12-18 06:39 KST",
+   "rows": 8,
    "ageHours": 1.9,
    "excusedHours": 0.0,
    "effectiveHours": 1.9,
@@ -1140,9 +1161,9 @@
    "stamp": "2026-12-17 07:12 KST",
    "repoStamp": "2026-12-17 07:12 KST",
    "rows": 252,
-   "ageHours": 1.3,
+   "ageHours": 25.3,
    "excusedHours": 0.0,
-   "effectiveHours": 1.3,
+   "effectiveHours": 25.3,
    "stale": false
   },
   {
@@ -1151,9 +1172,9 @@
    "market": null,
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-17 06:41 KST",
-   "repoStamp": "2026-12-17 06:41 KST",
-   "rows": 19,
+   "stamp": "2026-12-18 06:41 KST",
+   "repoStamp": "2026-12-18 06:41 KST",
+   "rows": 20,
    "ageHours": 1.8,
    "excusedHours": 0.0,
    "effectiveHours": 1.8,
@@ -1165,8 +1186,8 @@
    "market": null,
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-17 07:31 KST",
-   "repoStamp": "2026-12-17 07:31 KST",
+   "stamp": "2026-12-18 07:31 KST",
+   "repoStamp": "2026-12-18 07:31 KST",
    "rows": 47,
    "ageHours": 1.0,
    "excusedHours": 0.0,
@@ -1182,9 +1203,9 @@
    "stamp": "2026-12-17 07:12 KST",
    "repoStamp": "2026-12-17 07:12 KST",
    "rows": 6,
-   "ageHours": 1.3,
+   "ageHours": 25.3,
    "excusedHours": 0.0,
-   "effectiveHours": 1.3,
+   "effectiveHours": 25.3,
    "stale": false
   },
   {
@@ -1196,9 +1217,9 @@
    "stamp": "2026-12-17 07:03 KST",
    "repoStamp": "2026-12-17 07:03 KST",
    "rows": 6344,
-   "ageHours": 1.5,
+   "ageHours": 25.5,
    "excusedHours": 0.0,
-   "effectiveHours": 1.5,
+   "effectiveHours": 25.5,
    "stale": false
   },
   {
@@ -1207,9 +1228,9 @@
    "market": "us",
    "maxHours": 72.0,
    "status": "ok",
-   "stamp": "2026-12-16 13:25 KST",
-   "repoStamp": "2026-12-16 13:25 KST",
-   "rows": 912,
+   "stamp": "2026-12-17 13:24 KST",
+   "repoStamp": "2026-12-17 13:24 KST",
+   "rows": 952,
    "ageHours": 19.1,
    "excusedHours": 0.0,
    "effectiveHours": 19.1,
@@ -1221,8 +1242,8 @@
    "market": "us",
    "maxHours": 96.0,
    "status": "ok",
-   "stamp": "2026-12-16 13:25 KST",
-   "repoStamp": "2026-12-16 13:25 KST",
+   "stamp": "2026-12-17 13:24 KST",
+   "repoStamp": "2026-12-17 13:24 KST",
    "rows": 39,
    "ageHours": 19.1,
    "excusedHours": 0.0,
@@ -1238,9 +1259,9 @@
    "stamp": "2026-12-17 07:12 KST",
    "repoStamp": "2026-12-17 07:12 KST",
    "rows": 79,
-   "ageHours": 1.3,
+   "ageHours": 25.3,
    "excusedHours": 0.0,
-   "effectiveHours": 1.3,
+   "effectiveHours": 25.3,
    "stale": false
   },
   {
@@ -1252,9 +1273,9 @@
    "stamp": "2026-12-13 05:41 KST",
    "repoStamp": "2026-12-13 05:41 KST",
    "rows": 9,
-   "ageHours": 98.8,
+   "ageHours": 122.8,
    "excusedHours": 0.0,
-   "effectiveHours": 98.8,
+   "effectiveHours": 122.8,
    "stale": false
   },
   {
@@ -1266,9 +1287,9 @@
    "stamp": "2026-12-17 07:16 KST",
    "repoStamp": "2026-12-17 07:16 KST",
    "rows": 79,
-   "ageHours": 1.3,
+   "ageHours": 25.3,
    "excusedHours": 0.0,
-   "effectiveHours": 1.3,
+   "effectiveHours": 25.3,
    "stale": false
   },
   {
@@ -1280,9 +1301,9 @@
    "stamp": "2026-12-17 06:25 KST",
    "repoStamp": "2026-12-17 06:25 KST",
    "rows": 79,
-   "ageHours": 2.1,
+   "ageHours": 26.1,
    "excusedHours": 0.0,
-   "effectiveHours": 2.1,
+   "effectiveHours": 26.1,
    "stale": false
   },
   {
@@ -1294,9 +1315,9 @@
    "stamp": "2026-12-13 03:06 KST",
    "repoStamp": "2026-12-13 03:06 KST",
    "rows": 1052,
-   "ageHours": 101.4,
+   "ageHours": 125.4,
    "excusedHours": 0.0,
-   "effectiveHours": 101.4,
+   "effectiveHours": 125.4,
    "stale": false
   },
   {
@@ -1308,9 +1329,9 @@
    "stamp": "2026-12-13 03:03 KST",
    "repoStamp": "2026-12-13 03:03 KST",
    "rows": 486,
-   "ageHours": 101.5,
+   "ageHours": 125.5,
    "excusedHours": 0.0,
-   "effectiveHours": 101.5,
+   "effectiveHours": 125.5,
    "stale": false
   },
   {
@@ -1322,9 +1343,9 @@
    "stamp": "2026-12-13 05:41 KST",
    "repoStamp": "2026-12-13 05:41 KST",
    "rows": 3827,
-   "ageHours": 98.8,
+   "ageHours": 122.8,
    "excusedHours": 0.0,
-   "effectiveHours": 98.8,
+   "effectiveHours": 122.8,
    "stale": false
   },
   {
@@ -1336,9 +1357,9 @@
    "stamp": "2026-12-17 06:30 KST",
    "repoStamp": "2026-12-17 06:30 KST",
    "rows": 40,
-   "ageHours": 2.0,
+   "ageHours": 26.0,
    "excusedHours": 0.0,
-   "effectiveHours": 2.0,
+   "effectiveHours": 26.0,
    "stale": false
   },
   {
@@ -1350,9 +1371,9 @@
    "stamp": "2026-12-13 03:03 KST",
    "repoStamp": "2026-12-13 03:03 KST",
    "rows": 836,
-   "ageHours": 101.5,
+   "ageHours": 125.5,
    "excusedHours": 0.0,
-   "effectiveHours": 101.5,
+   "effectiveHours": 125.5,
    "stale": false
   },
   {
@@ -1364,9 +1385,9 @@
    "stamp": "2026-12-17 06:30 KST",
    "repoStamp": "2026-12-17 06:30 KST",
    "rows": 3,
-   "ageHours": 2.0,
+   "ageHours": 26.0,
    "excusedHours": 0.0,
-   "effectiveHours": 2.0,
+   "effectiveHours": 26.0,
    "stale": false
   },
   {
@@ -1378,9 +1399,9 @@
    "stamp": "2026-12-15 06:40 KST",
    "repoStamp": "2026-12-15 06:40 KST",
    "rows": 350,
-   "ageHours": 49.9,
+   "ageHours": 73.9,
    "excusedHours": 0.0,
-   "effectiveHours": 49.9,
+   "effectiveHours": 73.9,
    "stale": false
   },
   {
@@ -1392,9 +1413,9 @@
    "stamp": "2026-12-15 15:14 KST",
    "repoStamp": "2026-12-15 15:14 KST",
    "rows": 241,
-   "ageHours": 41.3,
+   "ageHours": 65.3,
    "excusedHours": 0.0,
-   "effectiveHours": 41.3,
+   "effectiveHours": 65.3,
    "stale": false
   },
   {
@@ -1406,9 +1427,9 @@
    "stamp": "2026-12-17 06:24 KST",
    "repoStamp": "2026-12-17 06:24 KST",
    "rows": 312,
-   "ageHours": 2.1,
+   "ageHours": 26.1,
    "excusedHours": 0.0,
-   "effectiveHours": 2.1,
+   "effectiveHours": 26.1,
    "stale": false
   },
   {
@@ -1420,9 +1441,9 @@
    "stamp": "2026-12-17 07:12 KST",
    "repoStamp": "2026-12-17 07:12 KST",
    "rows": 26,
-   "ageHours": 1.3,
+   "ageHours": 25.3,
    "excusedHours": 0.0,
-   "effectiveHours": 1.3,
+   "effectiveHours": 25.3,
    "stale": false
   },
   {
@@ -1434,9 +1455,9 @@
    "stamp": "2026-12-17 07:12 KST",
    "repoStamp": "2026-12-17 07:12 KST",
    "rows": 3933,
-   "ageHours": 1.3,
+   "ageHours": 25.3,
    "excusedHours": 0.0,
-   "effectiveHours": 1.3,
+   "effectiveHours": 25.3,
    "stale": false
   },
   {
@@ -1458,9 +1479,9 @@
    "stamp": "2026-12-17 06:30 KST",
    "repoStamp": "2026-12-17 06:30 KST",
    "rows": 12,
-   "ageHours": 2.0,
+   "ageHours": 26.0,
    "excusedHours": 0.0,
-   "effectiveHours": 2.0,
+   "effectiveHours": 26.0,
    "stale": false
   },
   {
@@ -1472,9 +1493,9 @@
    "stamp": "2026-12-17 06:26 KST",
    "repoStamp": "2026-12-17 06:26 KST",
    "rows": 200,
-   "ageHours": 2.1,
+   "ageHours": 26.1,
    "excusedHours": 0.0,
-   "effectiveHours": 2.1,
+   "effectiveHours": 26.1,
    "stale": false
   },
   {
@@ -1483,9 +1504,9 @@
    "market": "us",
    "maxHours": 120.0,
    "status": "ok",
-   "stamp": "2026-12-16 13:34 KST",
-   "repoStamp": "2026-12-16 13:34 KST",
-   "rows": 702,
+   "stamp": "2026-12-17 13:34 KST",
+   "repoStamp": "2026-12-17 13:34 KST",
+   "rows": 703,
    "ageHours": 19.0,
    "excusedHours": 0.0,
    "effectiveHours": 19.0,
@@ -1496,14 +1517,14 @@
    "name": "EPS 추정치 변화",
    "market": "us",
    "maxHours": 96.0,
-   "status": "ok",
+   "status": "problem",
    "stamp": "2026-12-13 06:36 KST",
    "repoStamp": "2026-12-13 06:36 KST",
    "rows": 575,
-   "ageHours": 97.9,
+   "ageHours": 121.9,
    "excusedHours": 24.0,
-   "effectiveHours": 73.9,
-   "stale": false
+   "effectiveHours": 97.9,
+   "stale": true
   },
   {
    "path": "data/us_price_targets/index.js",
@@ -1514,9 +1535,9 @@
    "stamp": "2026-12-16 11:01 KST",
    "repoStamp": "2026-12-16 11:01 KST",
    "rows": 699,
-   "ageHours": 21.5,
+   "ageHours": 45.5,
    "excusedHours": 0.0,
-   "effectiveHours": 21.5,
+   "effectiveHours": 45.5,
    "stale": false
   },
   {
@@ -1524,14 +1545,14 @@
    "name": "애널리스트 의견 변경",
    "market": "us",
    "maxHours": 96.0,
-   "status": "ok",
+   "status": "problem",
    "stamp": "2026-12-13 06:36 KST",
    "repoStamp": "2026-12-13 06:36 KST",
    "rows": 73,
-   "ageHours": 97.9,
+   "ageHours": 121.9,
    "excusedHours": 24.0,
-   "effectiveHours": 73.9,
-   "stale": false
+   "effectiveHours": 97.9,
+   "stale": true
   },
   {
    "path": "data/us_splits.js",
@@ -1542,9 +1563,9 @@
    "stamp": "2026-12-17 06:44 KST",
    "repoStamp": "2026-12-17 06:44 KST",
    "rows": 262,
-   "ageHours": 1.8,
+   "ageHours": 25.8,
    "excusedHours": 0.0,
-   "effectiveHours": 1.8,
+   "effectiveHours": 25.8,
    "stale": false
   },
   {
@@ -1556,9 +1577,9 @@
    "stamp": "2026-12-03 07:39 KST",
    "repoStamp": "2026-12-03 07:39 KST",
    "rows": 1134,
-   "ageHours": 336.9,
+   "ageHours": 360.9,
    "excusedHours": 0.0,
-   "effectiveHours": 336.9,
+   "effectiveHours": 360.9,
    "stale": false
   },
   {
@@ -1570,9 +1591,9 @@
    "stamp": "2026-12-13 03:04 KST",
    "repoStamp": "2026-12-13 03:04 KST",
    "rows": 661,
-   "ageHours": 101.5,
+   "ageHours": 125.5,
    "excusedHours": 0.0,
-   "effectiveHours": 101.5,
+   "effectiveHours": 125.5,
    "stale": false
   },
   {
@@ -1581,9 +1602,9 @@
    "market": null,
    "maxHours": 96.0,
    "status": "ok",
-   "stamp": "2026-12-17 07:31 KST",
-   "repoStamp": "2026-12-17 07:31 KST",
-   "rows": 15,
+   "stamp": "2026-12-18 07:31 KST",
+   "repoStamp": "2026-12-18 07:31 KST",
+   "rows": 14,
    "ageHours": 1.0,
    "excusedHours": 0.0,
    "effectiveHours": 1.0,
@@ -1595,9 +1616,9 @@
    "market": "us",
    "maxHours": 48.0,
    "status": "ok",
-   "stamp": "2026-12-17 06:01:13 KST",
-   "repoStamp": "2026-12-17 06:01:13 KST",
-   "rows": 28,
+   "stamp": "2026-12-18 06:01:18 KST",
+   "repoStamp": "2026-12-18 06:01:18 KST",
+   "rows": 21,
    "ageHours": 2.5,
    "excusedHours": 0.0,
    "effectiveHours": 2.5,
@@ -1612,9 +1633,9 @@
    "stamp": "2026-12-17 06:30 KST",
    "repoStamp": "2026-12-17 06:30 KST",
    "rows": 6,
-   "ageHours": 2.0,
+   "ageHours": 26.0,
    "excusedHours": 0.0,
-   "effectiveHours": 2.0,
+   "effectiveHours": 26.0,
    "stale": false
   },
   {
@@ -1626,9 +1647,9 @@
    "stamp": "2026-12-17 06:30 KST",
    "repoStamp": "2026-12-17 06:30 KST",
    "rows": 30,
-   "ageHours": 2.0,
+   "ageHours": 26.0,
    "excusedHours": 0.0,
-   "effectiveHours": 2.0,
+   "effectiveHours": 26.0,
    "stale": false
   },
   {
@@ -1640,9 +1661,9 @@
    "stamp": "2026-12-17 06:24 KST",
    "repoStamp": "2026-12-17 06:24 KST",
    "rows": 252,
-   "ageHours": 2.1,
+   "ageHours": 26.1,
    "excusedHours": 0.0,
-   "effectiveHours": 2.1,
+   "effectiveHours": 26.1,
    "stale": false
   }
  ],
@@ -1764,7 +1785,7 @@
  },
  "workflows": {
   "workflows": 27,
-  "runs": 164,
+  "runs": 168,
   "badRuns": 8,
   "days": 3
  }

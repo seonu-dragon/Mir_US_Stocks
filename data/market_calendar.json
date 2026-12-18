@@ -1,7 +1,7 @@
 {
- "updatedAtKst": "2026-12-18 06:41 KST",
- "from": "2026-12-18",
- "to": "2027-03-18",
+ "updatedAtKst": "2026-12-19 06:41 KST",
+ "from": "2026-12-19",
+ "to": "2027-03-19",
  "horizonDays": 90,
  "source": "exchange_calendars 4.13.2 (XKRX·XNYS) · 만기는 거래소 규칙으로 계산 · FOMC 는 연준 공개 일정표",
  "coverage": {
@@ -14,16 +14,8 @@
    "lastSession": "2027-12-17"
   }
  },
- "count": 20,
+ "count": 19,
  "events": [
-  {
-   "date": "2026-12-18",
-   "market": "us",
-   "kind": "expiry",
-   "quarterly": true,
-   "title": "미국 분기 만기(주식·지수 옵션·선물 동시)",
-   "detail": "매월 셋째 금요일"
-  },
   {
    "date": "2026-12-24",
    "market": "us",
@@ -153,20 +145,20 @@
   },
   {
    "date": "2027-03-18",
-   "market": "us",
-   "kind": "expiry",
-   "quarterly": true,
-   "title": "미국 분기 만기(주식·지수 옵션·선물 동시)",
-   "detail": "매월 셋째 금요일, 휴장이라 직전 거래일로 당김"
-  },
-  {
-   "date": "2027-03-18",
    "time": "03:00",
    "market": "us",
    "kind": "fomc",
    "title": "FOMC 기준금리 결정",
    "detail": "미 동부 3/17 14:00 발표(회의 3/16~3/17) · 경제전망(점도표) 포함",
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "date": "2027-03-19",
+   "market": "us",
+   "kind": "expiry",
+   "quarterly": true,
+   "title": "미국 분기 만기(주식·지수 옵션·선물 동시)",
+   "detail": "매월 셋째 금요일"
   }
  ]
 }

@@ -1,11 +1,135 @@
 {
-  "updatedAtKst": "2026-12-17 13:34 KST",
-  "lastFileDate": "2026-12-16",
+  "updatedAtKst": "2026-12-18 13:34 KST",
+  "lastFileDate": "2026-12-17",
   "partialFetch": false,
-  "count": 460,
+  "count": 472,
   "source": "SEC EDGAR S-1 / 424B4",
   "note": "424B4=가격확정(상장 임박/직후), S-1=등록 신청. 티커는 prospectus에 표기된 경우만. offerPrice(공모가 USD)는 424B4 원문에서 단일 값으로 확정된 경우만 채운다. offerPriceKind='unit'이면 주당이 아니라 유닛당 가격(SPAC 등). offerPriceNone=true는 공모가가 존재하지 않는 공시(리세일/직상장/ATM/채권/보충서, 사유는 offerPriceNoneReason). 둘 다 없으면 '아직 모름'이다.",
   "ipos": [
+    {
+      "company": "Nexalin Technology, Inc.",
+      "ticker": "NXL",
+      "stage": "priced",
+      "stageLabel": "상장(가격확정)",
+      "form": "424B4",
+      "fileDate": "2026-12-17",
+      "accession": "0001829126-26-013539:424B4",
+      "link": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013539/nexalintech_424b4.htm",
+      "offerPrice": 1.51,
+      "offerPriceChecked": 2
+    },
+    {
+      "company": "MINERALRITE Corp",
+      "ticker": "RITE",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-17",
+      "accession": "0001539497-26-003359:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1096296/000153949726003359/n4863_x33-s1.htm"
+    },
+    {
+      "company": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-17",
+      "accession": "0001493152-26-057180:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226057180/forms-1a.htm"
+    },
+    {
+      "company": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-17",
+      "accession": "0001493152-26-057180:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226057180/forms-1a.htm"
+    },
+    {
+      "company": "LIS Technologies Inc",
+      "ticker": "LIS",
+      "stage": "priced",
+      "stageLabel": "상장(가격확정)",
+      "form": "424B4",
+      "fileDate": "2026-12-17",
+      "accession": "0001493152-26-057152:424B4",
+      "link": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm",
+      "offerPrice": 6.0,
+      "offerPriceChecked": 2
+    },
+    {
+      "company": "ConsumerDirect, Inc",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-17",
+      "accession": "0001493152-26-057132:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/forms-1.htm"
+    },
+    {
+      "company": "Laris Growth Acquisition Corp.",
+      "ticker": "LARS",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-17",
+      "accession": "0001213900-26-130236:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026130236/ea0294724-06.htm"
+    },
+    {
+      "company": "Laris Growth Acquisition Corp.",
+      "ticker": "LARS",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-17",
+      "accession": "0001213900-26-130236:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026130236/ea0294724-06.htm"
+    },
+    {
+      "company": "Aupenheim Holdings Inc.",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-17",
+      "accession": "0001185185-26-006122:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526006122/aupens1a1121626.htm"
+    },
+    {
+      "company": "Aupenheim Holdings Inc.",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-17",
+      "accession": "0001185185-26-006122:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526006122/aupens1a1121626.htm"
+    },
+    {
+      "company": "MNBS Acquisition Corp.",
+      "ticker": "MNBS",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-17",
+      "accession": "0001185185-26-006098:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2116517/000118518526006098/mnbsacqs1a1121126.htm"
+    },
+    {
+      "company": "MNBS Acquisition Corp.",
+      "ticker": "MNBS",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-17",
+      "accession": "0001185185-26-006098:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2116517/000118518526006098/mnbsacqs1a1121126.htm"
+    },
     {
       "company": "AUDDIA INC.",
       "ticker": "AUUD",

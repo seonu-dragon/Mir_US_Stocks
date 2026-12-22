@@ -1,88 +1,47 @@
 {
   "market": "kr",
-  "tradeDate": "2026-12-21",
-  "updatedAtKst": "2026-12-21 17:19 KST",
+  "tradeDate": "2026-12-22",
+  "updatedAtKst": "2026-12-22 17:12 KST",
   "status": "ok",
   "attempt": 1,
-  "count": 65,
+  "count": 68,
   "criteria": "시총 2,000억 원 이상 · 거래대금 50억 원 이상 · ETF·스팩 제외 · 등락률 ±3% 이상 · 방향별 최대 10종목",
   "source": "DART · 네이버 뉴스/Google News · 시장 스냅샷",
   "note": "공시·뉴스 헤드라인·업종 평균만을 근거로 한 자동 요약이라 틀릴 수 있다. 근거가 없으면 '뚜렷한 재료 확인 안 됨', 요약이 검증을 통과하지 못하면 '요약 실패'. 매매 신호가 아니다.",
   "llm": {
     "llmCalls": 2,
-    "llmStocks": 56,
+    "llmStocks": 55,
     "reused": 0,
-    "asked": 56,
+    "asked": 55,
     "models": [
       "gemini-2.5-flash-lite"
     ],
     "errors": [],
-    "callDate": "2026-12-21",
+    "callDate": "2026-12-22",
     "callsToday": 2
   },
   "indexMoves": [
     {
       "name": "코스피",
-      "changePct": 2.72
+      "changePct": -2.21
     },
     {
       "name": "코스닥",
-      "changePct": 1.64
+      "changePct": -1.97
     }
   ],
   "up": [
     {
-      "ticker": "340450",
-      "company": "지씨지놈",
-      "sector": "헬스케어",
-      "industry": "바이오/제약",
-      "changePct": 29.96,
-      "close": 15140.0,
-      "tradingValue": 90195111700,
-      "priceSource": "naver",
-      "marketCapB": 0.358,
-      "reason": "일본·미국 시장 진출 기대감",
-      "reasonStatus": "ok",
-      "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +9.6%)",
-      "tags": [
-        "섹터동조",
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "지씨지놈 주가 26% 급등…일본 산전검사·미국 췌장암 검사 진출 기대",
-          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305948",
-          "source": "topstarnews.net",
-          "date": "2026-12-21"
-        },
-        {
-          "type": "news",
-          "title": "“ 지씨지놈 , 산전검사 日 진출 기대…美 췌장암 검사도 주목” [Why 바이...",
-          "link": "https://n.news.naver.com/mnews/article/011/0004694894?sid=103",
-          "source": "sedaily.com",
-          "date": "2026-12-21"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "바이오/제약",
-        "avgPct": 9.61,
-        "n": 23,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "058970",
-      "company": "엠로",
+      "ticker": "211270",
+      "company": "AP위성",
       "sector": "기술",
-      "industry": "소프트웨어",
-      "changePct": 29.99,
-      "close": 17990.0,
-      "tradingValue": 33728245670,
+      "industry": "통신장비",
+      "changePct": 29.97,
+      "close": 13530.0,
+      "tradingValue": 154498961760,
       "priceSource": "naver",
-      "marketCapB": 0.222,
-      "reason": "AI 에이전트 사업 확대 및 실적 개선 기대",
+      "marketCapB": 0.204,
+      "reason": "초고해상도 위성 데이터 처리장치 개발 계약",
       "reasonStatus": "ok",
       "sectorNote": "",
       "tags": [
@@ -91,229 +50,38 @@
       "evidence": [
         {
           "type": "news",
-          "title": "[특징주] 엠로 , AI 에이전트 사업 확대에 上",
-          "link": "https://www.cstimes.com/news/articleView.html?idxno=732729",
-          "source": "cstimes.com",
-          "date": "2026-12-21"
+          "title": "[특징주] AP위성 , 초고해상도 위성 데이터 처리장치 개발 계약에 상한가",
+          "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9915",
+          "source": "moneystorm.kr",
+          "date": "2026-12-22"
         },
         {
           "type": "news",
-          "title": "[특징주] 엠로 , AI 에이전트 사업 확대·실적 개선 기대에 상한가",
-          "link": "https://www.viva100.com/article/20261221500211",
-          "source": "viva100.com",
-          "date": "2026-12-21"
+          "title": "AP위성 , 항공우주연구원과 초고속 인터페이스 유닛 개발 계약",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897308",
+          "source": "hansbiz.co.kr",
+          "date": "2026-12-22"
         }
       ],
       "sectorMove": {
         "level": "업종",
-        "name": "소프트웨어",
-        "avgPct": 3.2,
-        "n": 33,
+        "name": "통신장비",
+        "avgPct": -1.8,
+        "n": 32,
         "weighting": "시총가중"
       }
     },
     {
-      "ticker": "038290",
-      "company": "마크로젠",
-      "sector": "헬스케어",
-      "industry": "바이오/제약",
-      "changePct": 29.98,
-      "close": 18990.0,
-      "tradingValue": 28363103190,
-      "priceSource": "naver",
-      "marketCapB": 0.206,
-      "reason": "비대면 진료 제도화 기대감",
-      "reasonStatus": "ok",
-      "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +10.0%)",
-      "tags": [
-        "섹터동조",
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "[특징주] 마크로젠 , 비대면진료 제도화 기대에 '上'",
-          "link": "https://www.ajunews.com/view/20261221143615341",
-          "source": "ajunews.com",
-          "date": "2026-12-21"
-        },
-        {
-          "type": "news",
-          "title": "[ET특징주] 24일부터 '비대면 진료' 정식 시행… 마크로젠 등 급등",
-          "link": "https://n.news.naver.com/mnews/article/030/0003499137?sid=101",
-          "source": "etnews.com",
-          "date": "2026-12-21"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "바이오/제약",
-        "avgPct": 9.97,
-        "n": 23,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "494120",
-      "company": "큐리오시스",
-      "sector": "헬스케어",
-      "industry": "바이오/제약",
-      "changePct": 29.95,
-      "close": 26250.0,
-      "tradingValue": 48494328750,
-      "priceSource": "naver",
-      "marketCapB": 0.401,
-      "reason": "3분기 누적 매출 29% 증가",
-      "reasonStatus": "ok",
-      "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +9.5%)",
-      "tags": [
-        "섹터동조",
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "큐리오시스 2만6250원 상한가…3분기 누적 매출 29% 증가",
-          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246851",
-          "source": "job-post.co.kr",
-          "date": "2026-12-21"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "바이오/제약",
-        "avgPct": 9.51,
-        "n": 23,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "445680",
-      "company": "큐리옥스바이오시스템즈",
-      "sector": "헬스케어",
-      "industry": "바이오/제약",
-      "changePct": 29.92,
-      "close": 55800.0,
-      "tradingValue": 54588861000,
-      "priceSource": "naver",
-      "marketCapB": 0.961,
-      "reason": "바이오/제약 업종 동반 상승(지씨지놈·마크로젠 등)",
-      "reasonStatus": "sector",
-      "sectorNote": "바이오/제약 업종 동반 상승(지씨지놈·마크로젠 등)",
-      "tags": [
-        "섹터동조"
-      ],
-      "evidence": [],
-      "sectorMove": {
-        "level": "업종",
-        "name": "바이오/제약",
-        "avgPct": 8.08,
-        "n": 23,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "475960",
-      "company": "토모큐브",
-      "sector": "헬스케어",
-      "industry": "바이오/제약",
-      "changePct": 29.84,
-      "close": 41550.0,
-      "tradingValue": 40112910150,
-      "priceSource": "naver",
-      "marketCapB": 0.557,
-      "reason": "바이오/제약 업종 동반 상승(시총가중 평균 +9.2%)",
-      "reasonStatus": "sector",
-      "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +9.2%)",
-      "tags": [
-        "섹터동조"
-      ],
-      "evidence": [],
-      "sectorMove": {
-        "level": "업종",
-        "name": "바이오/제약",
-        "avgPct": 9.17,
-        "n": 23,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "394800",
-      "company": "쓰리빌리언",
-      "sector": "헬스케어",
-      "industry": "의료 IT",
-      "changePct": 21.0,
-      "close": 13250.0,
-      "tradingValue": 80850042500,
-      "priceSource": "naver",
-      "marketCapB": 0.421,
-      "reason": "희귀질환 검사 매출 증가",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "쓰리빌리언 20.09% 뛰어 1만3150원…희귀질환 검사 매출 증가",
-          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246818",
-          "source": "job-post.co.kr",
-          "date": "2026-12-21"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "의료 IT",
-        "avgPct": 4.55,
-        "n": 11,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "376270",
-      "company": "HEM파마",
-      "sector": "헬스케어",
-      "industry": "의료서비스",
-      "changePct": 20.12,
-      "close": 31050.0,
-      "tradingValue": 5131416150,
-      "priceSource": "naver",
-      "marketCapB": 0.226,
-      "reason": "AI 헬스케어주 강세",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "AI 헬스케어주 강세에 HEM파마 20% 급등…장중 상한가 터치",
-          "link": "https://n.news.naver.com/mnews/article/015/0005368026?sid=105",
-          "source": "hankyung.com",
-          "date": "2026-12-21"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "의료서비스",
-        "avgPct": 5.47,
-        "n": 13,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "468530",
-      "company": "프로티나",
+      "ticker": "493410",
+      "company": "넥스아이",
       "sector": "헬스케어",
       "industry": "바이오",
-      "changePct": 18.63,
-      "close": 98700.0,
-      "tradingValue": 195331248000,
+      "changePct": 15.23,
+      "close": 6130.0,
+      "tradingValue": 83679673720,
       "priceSource": "naver",
-      "marketCapB": 1.095,
-      "reason": "항체 공동개발 본계약 체결",
+      "marketCapB": 0.283,
+      "reason": "면역항암제 불응암 후보 개발",
       "reasonStatus": "ok",
       "sectorNote": "",
       "tags": [
@@ -322,209 +90,17 @@
       "evidence": [
         {
           "type": "news",
-          "title": "프로티나 18.63% 올라 9만8700원…항체 공동개발 본계약에 주목",
-          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246744",
+          "title": "넥스아이 6420원, 장중 20% 넘게 상승…면역항암제 불응암 후보 개발",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247076",
           "source": "job-post.co.kr",
-          "date": "2026-12-21"
+          "date": "2026-12-22"
         }
       ],
       "sectorMove": {
         "level": "업종",
         "name": "바이오",
-        "avgPct": -0.86,
+        "avgPct": 1.99,
         "n": 44,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "493280",
-      "company": "아이엠바이오로직스",
-      "sector": "헬스케어",
-      "industry": "제약",
-      "changePct": 16.16,
-      "close": 18260.0,
-      "tradingValue": 28168241200,
-      "priceSource": "naver",
-      "marketCapB": 0.273,
-      "reason": "일라이릴리 AI 신약개발 플랫폼 참여",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "아이엠바이오로직스 , 일라이릴리 AI 신약개발 플랫폼 공식 참여",
-          "link": "https://n.news.naver.com/mnews/article/015/0005367939?sid=105",
-          "source": "hankyung.com",
-          "date": "2026-12-21"
-        },
-        {
-          "type": "news",
-          "title": "아이엠바이오로직스 , 릴리 AI 신약개발 플랫폼 합류…항체 개발 가속",
-          "link": "https://n.news.naver.com/mnews/article/018/0006428488?sid=105",
-          "source": "edaily.co.kr",
-          "date": "2026-12-21"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "제약",
-        "avgPct": -0.27,
-        "n": 117,
-        "weighting": "시총가중"
-      }
-    }
-  ],
-  "down": [
-    {
-      "ticker": "336370",
-      "company": "솔루스첨단소재",
-      "sector": "기술",
-      "industry": "전자장비",
-      "changePct": -11.76,
-      "close": 5850.0,
-      "tradingValue": 7093318050,
-      "priceSource": "naver",
-      "marketCapB": 0.412,
-      "reason": "뚜렷한 재료 확인 안 됨",
-      "reasonStatus": "none",
-      "sectorNote": "",
-      "tags": [
-        "불명"
-      ],
-      "evidence": [],
-      "sectorMove": {
-        "level": "업종",
-        "name": "전자장비",
-        "avgPct": 1.23,
-        "n": 52,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "476830",
-      "company": "알지노믹스",
-      "sector": "헬스케어",
-      "industry": "바이오",
-      "changePct": -10.46,
-      "close": 32100.0,
-      "tradingValue": 61006338900,
-      "priceSource": "naver",
-      "marketCapB": 0.909,
-      "reason": "바이오 업종 동반 하락(넥스아이·지아이이노베이션 등)",
-      "reasonStatus": "sector",
-      "sectorNote": "바이오 업종 동반 하락(넥스아이·지아이이노베이션 등)",
-      "tags": [
-        "섹터동조"
-      ],
-      "evidence": [],
-      "sectorMove": {
-        "level": "업종",
-        "name": "바이오",
-        "avgPct": -0.68,
-        "n": 44,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "052400",
-      "company": "코나아이",
-      "sector": "기술",
-      "industry": "IT 서비스",
-      "changePct": -8.74,
-      "close": 31850.0,
-      "tradingValue": 37011005850,
-      "priceSource": "naver",
-      "marketCapB": 0.678,
-      "reason": "뚜렷한 재료 확인 안 됨",
-      "reasonStatus": "none",
-      "sectorNote": "",
-      "tags": [
-        "불명"
-      ],
-      "evidence": [],
-      "sectorMove": {
-        "level": "업종",
-        "name": "IT 서비스",
-        "avgPct": 3.68,
-        "n": 64,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "092790",
-      "company": "넥스틸",
-      "sector": "소재",
-      "industry": "철강",
-      "changePct": -8.41,
-      "close": 8390.0,
-      "tradingValue": 5505601900,
-      "priceSource": "naver",
-      "marketCapB": 0.217,
-      "reason": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-      "reasonStatus": "sector",
-      "sectorNote": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-      "tags": [
-        "섹터동조"
-      ],
-      "evidence": [],
-      "sectorMove": {
-        "level": "업종",
-        "name": "철강",
-        "avgPct": -0.1,
-        "n": 33,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "002710",
-      "company": "TCC스틸",
-      "sector": "소재",
-      "industry": "철강",
-      "changePct": -8.0,
-      "close": 10010.0,
-      "tradingValue": 5112427320,
-      "priceSource": "naver",
-      "marketCapB": 0.262,
-      "reason": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-      "reasonStatus": "sector",
-      "sectorNote": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-      "tags": [
-        "섹터동조"
-      ],
-      "evidence": [],
-      "sectorMove": {
-        "level": "업종",
-        "name": "철강",
-        "avgPct": -0.09,
-        "n": 33,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "272450",
-      "company": "진에어",
-      "sector": "산업재",
-      "industry": "항공",
-      "changePct": -7.38,
-      "close": 7530.0,
-      "tradingValue": 7371290190,
-      "priceSource": "naver",
-      "marketCapB": 0.39,
-      "reason": "뚜렷한 재료 확인 안 됨",
-      "reasonStatus": "none",
-      "sectorNote": "",
-      "tags": [
-        "불명"
-      ],
-      "evidence": [],
-      "sectorMove": {
-        "level": "업종",
-        "name": "항공",
-        "avgPct": -0.04,
-        "n": 5,
         "weighting": "시총가중"
       }
     },
@@ -533,86 +109,471 @@
       "company": "하이젠알앤엠",
       "sector": "산업재",
       "industry": "기계",
-      "changePct": -8.18,
-      "close": 28050.0,
-      "tradingValue": 14975474250,
+      "changePct": 10.66,
+      "close": 31150.0,
+      "tradingValue": 23885539650,
       "priceSource": "naver",
-      "marketCapB": 0.869,
-      "reason": "뚜렷한 재료 확인 안 됨",
-      "reasonStatus": "none",
+      "marketCapB": 0.97,
+      "reason": "CES 2027 공개 모바일 매니퓰레이터용 액추에이터 공급",
+      "reasonStatus": "ok",
       "sectorNote": "",
       "tags": [
-        "불명"
+        "뉴스"
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "하이젠알앤엠 , 'CES 2027' 공개 모바일 매니퓰레이터에 일체형 액추에이...",
+          "link": "https://www.the-stock.kr/news/articleView.html?idxno=34153",
+          "source": "the-stock.kr",
+          "date": "2026-12-22"
+        },
+        {
+          "type": "news",
+          "title": "하이젠알앤엠 , 글로벌 로보틱스 기업에 모바일 매니퓰레이터용 액추에...",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306766",
+          "source": "widedaily.com",
+          "date": "2026-12-22"
+        },
+        {
+          "type": "news",
+          "title": "하이젠알앤엠 , 글로벌 로보틱스 기업 'CES 2027' 출품 제품에 액추에이터...",
+          "link": "http://www.newsprime.co.kr/news/article.html?no=760220",
+          "source": "newsprime.co.kr",
+          "date": "2026-12-22"
+        }
+      ],
       "sectorMove": {
         "level": "업종",
         "name": "기계",
-        "avgPct": 2.74,
-        "n": 60,
+        "avgPct": -0.02,
+        "n": 59,
         "weighting": "시총가중"
       }
     },
     {
-      "ticker": "042510",
-      "company": "라온시큐어",
-      "sector": "기술",
-      "industry": "소프트웨어",
-      "changePct": -7.19,
-      "close": 25800.0,
-      "tradingValue": 102760006800,
+      "ticker": "087010",
+      "company": "펩트론",
+      "sector": "헬스케어",
+      "industry": "바이오",
+      "changePct": 10.39,
+      "close": 102000.0,
+      "tradingValue": 60494364000,
       "priceSource": "naver",
-      "marketCapB": 0.284,
-      "reason": "뚜렷한 재료 확인 안 됨",
-      "reasonStatus": "none",
+      "marketCapB": 2.39,
+      "reason": "비만치료제 기술이전 및 임상 기대감",
+      "reasonStatus": "ok",
       "sectorNote": "",
       "tags": [
-        "불명"
+        "뉴스"
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "[특징주] 펩트론 , 비만치료제 기술이전·임상 기대감에 강세 지속...10%대...",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=306781",
+          "source": "widedaily.com",
+          "date": "2026-12-22"
+        },
+        {
+          "type": "news",
+          "title": "펩트론 10만원선 돌파…월 1회 세마글루타이드 후보 1상에 초점",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247063",
+          "source": "job-post.co.kr",
+          "date": "2026-12-22"
+        },
+        {
+          "type": "news",
+          "title": "펩트론 주가 10% 급등…저점 대비 71% 반등, 공매도 잔고 107만주 주목",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306857",
+          "source": "topstarnews.net",
+          "date": "2026-12-22"
+        }
+      ],
       "sectorMove": {
         "level": "업종",
-        "name": "소프트웨어",
-        "avgPct": 4.16,
-        "n": 33,
+        "name": "바이오",
+        "avgPct": 1.89,
+        "n": 44,
         "weighting": "시총가중"
       }
     },
     {
-      "ticker": "009420",
-      "company": "한올바이오파마",
-      "sector": "헬스케어",
-      "industry": "제약",
-      "changePct": -6.3,
-      "close": 58000.0,
-      "tradingValue": 29649542000,
+      "ticker": "007700",
+      "company": "F&F홀딩스",
+      "sector": "산업재",
+      "industry": "지주회사",
+      "changePct": 9.49,
+      "close": 20200.0,
+      "tradingValue": 7196492400,
       "priceSource": "naver",
-      "marketCapB": 3.025,
-      "reason": "제약 업종 동반 하락(한미사이언스·DK센텔리안 등)",
+      "marketCapB": 0.79,
+      "reason": "지주회사 업종 동반 상승(세아제강지주·코오롱 등)",
       "reasonStatus": "sector",
-      "sectorNote": "제약 업종 동반 하락(한미사이언스·DK센텔리안 등)",
+      "sectorNote": "지주회사 업종 동반 상승(세아제강지주·코오롱 등)",
       "tags": [
         "섹터동조"
       ],
       "evidence": [],
       "sectorMove": {
         "level": "업종",
-        "name": "제약",
-        "avgPct": 0.11,
-        "n": 117,
+        "name": "지주회사",
+        "avgPct": -2.13,
+        "n": 84,
         "weighting": "시총가중"
       }
     },
     {
-      "ticker": "025770",
-      "company": "한국정보통신",
-      "sector": "기술",
-      "industry": "IT 서비스",
-      "changePct": -6.18,
-      "close": 10470.0,
-      "tradingValue": 14489401590,
+      "ticker": "003030",
+      "company": "세아제강지주",
+      "sector": "산업재",
+      "industry": "지주회사",
+      "changePct": 8.38,
+      "close": 124100.0,
+      "tradingValue": 6072461200,
       "priceSource": "naver",
-      "marketCapB": 0.391,
+      "marketCapB": 0.517,
+      "reason": "지주회사 업종 동반 상승(F&F홀딩스·코오롱 등)",
+      "reasonStatus": "sector",
+      "sectorNote": "지주회사 업종 동반 상승(F&F홀딩스·코오롱 등)",
+      "tags": [
+        "섹터동조"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "업종",
+        "name": "지주회사",
+        "avgPct": -2.12,
+        "n": 84,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "006040",
+      "company": "동원산업",
+      "sector": "필수소비재",
+      "industry": "식품",
+      "changePct": 7.53,
+      "close": 37850.0,
+      "tradingValue": 7623709150,
+      "priceSource": "naver",
+      "marketCapB": 1.675,
+      "reason": "한파철 방역 경보에 수산 가공품 대체 수요",
+      "reasonStatus": "ok",
+      "sectorNote": "",
+      "tags": [
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "한파철 방역 경보에 수산 가공품 대체 수요… 동원산업 ·CJ씨푸드 시선 집...",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516666",
+          "source": "pinpointnews.co.kr",
+          "date": "2026-12-22"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "식품",
+        "avgPct": 0.88,
+        "n": 46,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "083650",
+      "company": "비에이치아이",
+      "sector": "소재",
+      "industry": "에너지소재",
+      "changePct": 7.65,
+      "close": 44350.0,
+      "tradingValue": 66644390200,
+      "priceSource": "naver",
+      "marketCapB": 1.374,
+      "reason": "지역난방공사 발전공사 2529억원대로 정정",
+      "reasonStatus": "ok",
+      "sectorNote": "",
+      "tags": [
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "비에이치아이 4만3950원…지역난방공사 발전공사 2529억원대로 정정",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247096",
+          "source": "job-post.co.kr",
+          "date": "2026-12-22"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "에너지소재",
+        "avgPct": -1.38,
+        "n": 20,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "011170",
+      "company": "롯데케미칼",
+      "sector": "소재",
+      "industry": "화학",
+      "changePct": 6.9,
+      "close": 55800.0,
+      "tradingValue": 13516992000,
+      "priceSource": "naver",
+      "marketCapB": 2.404,
+      "reason": "5년 만의 흑자 전환 기대",
+      "reasonStatus": "ok",
+      "sectorNote": "",
+      "tags": [
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "고려아연, 美 핵심광물 공급망 대안 부상… 롯데케미칼 , 5년 만의 흑자 전...",
+          "link": "https://n.news.naver.com/mnews/article/014/0005622930?sid=101",
+          "source": "fnnews.com",
+          "date": "2026-12-22"
+        },
+        {
+          "type": "news",
+          "title": "신한證 \" 롯데케미칼 목표가 23% 상향…내년 5년 만에 흑자전환\"",
+          "link": "https://n.news.naver.com/mnews/article/421/0009358227?sid=101",
+          "source": "news1.kr",
+          "date": "2026-12-22"
+        },
+        {
+          "type": "news",
+          "title": "신한證 \" 롯데케미칼 , NCC 구조조정·스프레드 개선 기대…목표가 9만원...",
+          "link": "https://www.ajunews.com/view/20261222090338888",
+          "source": "ajunews.com",
+          "date": "2026-12-22"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "화학",
+        "avgPct": -0.21,
+        "n": 70,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "100790",
+      "company": "미래에셋벤처투자",
+      "sector": "금융",
+      "industry": "벤처캐피탈",
+      "changePct": 7.6,
+      "close": 21950.0,
+      "tradingValue": 50674230950,
+      "priceSource": "naver",
+      "marketCapB": 1.166,
+      "reason": "컬리 흑자 전환 효과",
+      "reasonStatus": "ok",
+      "sectorNote": "",
+      "tags": [
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "컬리 흑자 전환 효과 어디까지… 미래에셋벤처투자 ·지어소프트 관심 가...",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516729",
+          "source": "pinpointnews.co.kr",
+          "date": "2026-12-22"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "벤처캐피탈",
+        "avgPct": -0.07,
+        "n": 10,
+        "weighting": "시총가중"
+      }
+    }
+  ],
+  "down": [
+    {
+      "ticker": "365340",
+      "company": "성일하이텍",
+      "sector": "산업재",
+      "industry": "전기제품",
+      "changePct": -12.95,
+      "close": 18760.0,
+      "tradingValue": 5035165240,
+      "priceSource": "naver",
+      "marketCapB": 0.242,
+      "reason": "군산 3공장 가동률 100% 공개",
+      "reasonStatus": "ok",
+      "sectorNote": "",
+      "tags": [
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "성일하이텍 1만8810원으로 하락…군산 3공장 가동률 100% 공개",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247188",
+          "source": "job-post.co.kr",
+          "date": "2026-12-22"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "전기제품",
+        "avgPct": -1.99,
+        "n": 38,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "064290",
+      "company": "인텍플러스",
+      "sector": "기술",
+      "industry": "반도체",
+      "changePct": -13.01,
+      "close": 39800.0,
+      "tradingValue": 11117732000,
+      "priceSource": "naver",
+      "marketCapB": 0.523,
+      "reason": "반도체 검사장비 계약 196억원으로 정정",
+      "reasonStatus": "ok",
+      "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+      "tags": [
+        "섹터동조",
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "인텍플러스 4만원 밑으로…반도체 검사장비 계약 196억원으로 정정",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247187",
+          "source": "job-post.co.kr",
+          "date": "2026-12-22"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "반도체",
+        "avgPct": -4.36,
+        "n": 143,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "394800",
+      "company": "쓰리빌리언",
+      "sector": "헬스케어",
+      "industry": "의료 IT",
+      "changePct": -11.65,
+      "close": 11680.0,
+      "tradingValue": 29180751360,
+      "priceSource": "naver",
+      "marketCapB": 0.371,
+      "reason": "희귀질환 진단 누적 매출 45.1% 증가",
+      "reasonStatus": "ok",
+      "sectorNote": "의료 IT 업종 동반 하락(시총가중 평균 -4.2%)",
+      "tags": [
+        "섹터동조",
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "쓰리빌리언 1만1560원 마감…희귀질환 진단 누적 매출 45.1% 증가",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247189",
+          "source": "job-post.co.kr",
+          "date": "2026-12-22"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "의료 IT",
+        "avgPct": -4.23,
+        "n": 11,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "131290",
+      "company": "티에스이",
+      "sector": "기술",
+      "industry": "반도체",
+      "changePct": -10.4,
+      "close": 167100.0,
+      "tradingValue": 8099504100,
+      "priceSource": "naver",
+      "marketCapB": 1.848,
+      "reason": "3분기 영업익 527억원",
+      "reasonStatus": "ok",
+      "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
+      "tags": [
+        "섹터동조",
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "티에스이 16만7100원으로 10.40% 하락…3분기 영업익 527억원",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247193",
+          "source": "job-post.co.kr",
+          "date": "2026-12-22"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "반도체",
+        "avgPct": -4.35,
+        "n": 143,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "091580",
+      "company": "상신이디피",
+      "sector": "산업재",
+      "industry": "전기제품",
+      "changePct": -9.27,
+      "close": 19870.0,
+      "tradingValue": 6557000650,
+      "priceSource": "naver",
+      "marketCapB": 0.264,
+      "reason": "배터리 부품사 누적 매출 2539억원",
+      "reasonStatus": "ok",
+      "sectorNote": "",
+      "tags": [
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "상신이디피 2만원 아래 마감…배터리 부품사 누적 매출 2539억원",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247200",
+          "source": "job-post.co.kr",
+          "date": "2026-12-22"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "전기제품",
+        "avgPct": -2.04,
+        "n": 38,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "174900",
+      "company": "앱클론",
+      "sector": "헬스케어",
+      "industry": "바이오",
+      "changePct": -9.62,
+      "close": 24900.0,
+      "tradingValue": 6822898800,
+      "priceSource": "naver",
+      "marketCapB": 0.5,
       "reason": "뚜렷한 재료 확인 안 됨",
       "reasonStatus": "none",
       "sectorNote": "",
@@ -622,9 +583,109 @@
       "evidence": [],
       "sectorMove": {
         "level": "업종",
-        "name": "IT 서비스",
-        "avgPct": 3.61,
-        "n": 64,
+        "name": "바이오",
+        "avgPct": 2.05,
+        "n": 44,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "036930",
+      "company": "주성엔지니어링",
+      "sector": "기술",
+      "industry": "반도체",
+      "changePct": -8.23,
+      "close": 143900.0,
+      "tradingValue": 155724550800,
+      "priceSource": "naver",
+      "marketCapB": 6.67,
+      "reason": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
+      "reasonStatus": "sector",
+      "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
+      "tags": [
+        "섹터동조"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "업종",
+        "name": "반도체",
+        "avgPct": -4.34,
+        "n": 143,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "319660",
+      "company": "피에스케이",
+      "sector": "기술",
+      "industry": "반도체 장비",
+      "changePct": -9.01,
+      "close": 87900.0,
+      "tradingValue": 27823514400,
+      "priceSource": "naver",
+      "marketCapB": 2.561,
+      "reason": "기술 섹터 동반 하락(시총가중 평균 -4.0%)",
+      "reasonStatus": "sector",
+      "sectorNote": "기술 섹터 동반 하락(시총가중 평균 -4.0%)",
+      "tags": [
+        "섹터동조"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "섹터",
+        "name": "기술",
+        "avgPct": -4.02,
+        "n": 462,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "144960",
+      "company": "뉴파워프라즈마",
+      "sector": "기술",
+      "industry": "반도체",
+      "changePct": -8.33,
+      "close": 9470.0,
+      "tradingValue": 8250737500,
+      "priceSource": "naver",
+      "marketCapB": 0.413,
+      "reason": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+      "reasonStatus": "sector",
+      "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+      "tags": [
+        "섹터동조"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "업종",
+        "name": "반도체",
+        "avgPct": -4.36,
+        "n": 143,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "095610",
+      "company": "테스",
+      "sector": "기술",
+      "industry": "반도체",
+      "changePct": -8.39,
+      "close": 102600.0,
+      "tradingValue": 34580919600,
+      "priceSource": "naver",
+      "marketCapB": 1.972,
+      "reason": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
+      "reasonStatus": "sector",
+      "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
+      "tags": [
+        "섹터동조"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "업종",
+        "name": "반도체",
+        "avgPct": -4.35,
+        "n": 143,
         "weighting": "시총가중"
       }
     }
@@ -634,57 +695,16 @@
       "criteria": "시총 2,000억 원 이상 · 거래대금 50억 원 이상 · ETF·스팩 제외 · 등락률 ±3% 이상 · 방향별 최대 20종목",
       "up": [
         {
-          "ticker": "340450",
-          "company": "지씨지놈",
-          "sector": "헬스케어",
-          "industry": "바이오/제약",
-          "changePct": 29.96,
-          "close": 15140.0,
-          "tradingValue": 90195111700,
-          "priceSource": "naver",
-          "marketCapB": 0.358,
-          "reason": "일본·미국 시장 진출 기대감",
-          "reasonStatus": "ok",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +9.6%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "지씨지놈 주가 26% 급등…일본 산전검사·미국 췌장암 검사 진출 기대",
-              "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305948",
-              "source": "topstarnews.net",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "“ 지씨지놈 , 산전검사 日 진출 기대…美 췌장암 검사도 주목” [Why 바이...",
-              "link": "https://n.news.naver.com/mnews/article/011/0004694894?sid=103",
-              "source": "sedaily.com",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 9.61,
-            "n": 23,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "058970",
-          "company": "엠로",
+          "ticker": "211270",
+          "company": "AP위성",
           "sector": "기술",
-          "industry": "소프트웨어",
-          "changePct": 29.99,
-          "close": 17990.0,
-          "tradingValue": 33728245670,
+          "industry": "통신장비",
+          "changePct": 29.97,
+          "close": 13530.0,
+          "tradingValue": 154498961760,
           "priceSource": "naver",
-          "marketCapB": 0.222,
-          "reason": "AI 에이전트 사업 확대 및 실적 개선 기대",
+          "marketCapB": 0.204,
+          "reason": "초고해상도 위성 데이터 처리장치 개발 계약",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -693,997 +713,24 @@
           "evidence": [
             {
               "type": "news",
-              "title": "[특징주] 엠로 , AI 에이전트 사업 확대에 上",
-              "link": "https://www.cstimes.com/news/articleView.html?idxno=732729",
-              "source": "cstimes.com",
-              "date": "2026-12-21"
+              "title": "[특징주] AP위성 , 초고해상도 위성 데이터 처리장치 개발 계약에 상한가",
+              "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9915",
+              "source": "moneystorm.kr",
+              "date": "2026-12-22"
             },
             {
               "type": "news",
-              "title": "[특징주] 엠로 , AI 에이전트 사업 확대·실적 개선 기대에 상한가",
-              "link": "https://www.viva100.com/article/20261221500211",
-              "source": "viva100.com",
-              "date": "2026-12-21"
+              "title": "AP위성 , 항공우주연구원과 초고속 인터페이스 유닛 개발 계약",
+              "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897308",
+              "source": "hansbiz.co.kr",
+              "date": "2026-12-22"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "소프트웨어",
-            "avgPct": 3.2,
-            "n": 33,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "038290",
-          "company": "마크로젠",
-          "sector": "헬스케어",
-          "industry": "바이오/제약",
-          "changePct": 29.98,
-          "close": 18990.0,
-          "tradingValue": 28363103190,
-          "priceSource": "naver",
-          "marketCapB": 0.206,
-          "reason": "비대면 진료 제도화 기대감",
-          "reasonStatus": "ok",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +10.0%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "[특징주] 마크로젠 , 비대면진료 제도화 기대에 '上'",
-              "link": "https://www.ajunews.com/view/20261221143615341",
-              "source": "ajunews.com",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "[ET특징주] 24일부터 '비대면 진료' 정식 시행… 마크로젠 등 급등",
-              "link": "https://n.news.naver.com/mnews/article/030/0003499137?sid=101",
-              "source": "etnews.com",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 9.97,
-            "n": 23,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "494120",
-          "company": "큐리오시스",
-          "sector": "헬스케어",
-          "industry": "바이오/제약",
-          "changePct": 29.95,
-          "close": 26250.0,
-          "tradingValue": 48494328750,
-          "priceSource": "naver",
-          "marketCapB": 0.401,
-          "reason": "3분기 누적 매출 29% 증가",
-          "reasonStatus": "ok",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +9.5%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "큐리오시스 2만6250원 상한가…3분기 누적 매출 29% 증가",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246851",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 9.51,
-            "n": 23,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "445680",
-          "company": "큐리옥스바이오시스템즈",
-          "sector": "헬스케어",
-          "industry": "바이오/제약",
-          "changePct": 29.92,
-          "close": 55800.0,
-          "tradingValue": 54588861000,
-          "priceSource": "naver",
-          "marketCapB": 0.961,
-          "reason": "바이오/제약 업종 동반 상승(지씨지놈·마크로젠 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "바이오/제약 업종 동반 상승(지씨지놈·마크로젠 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 8.08,
-            "n": 23,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "475960",
-          "company": "토모큐브",
-          "sector": "헬스케어",
-          "industry": "바이오/제약",
-          "changePct": 29.84,
-          "close": 41550.0,
-          "tradingValue": 40112910150,
-          "priceSource": "naver",
-          "marketCapB": 0.557,
-          "reason": "바이오/제약 업종 동반 상승(시총가중 평균 +9.2%)",
-          "reasonStatus": "sector",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +9.2%)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 9.17,
-            "n": 23,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "394800",
-          "company": "쓰리빌리언",
-          "sector": "헬스케어",
-          "industry": "의료 IT",
-          "changePct": 21.0,
-          "close": 13250.0,
-          "tradingValue": 80850042500,
-          "priceSource": "naver",
-          "marketCapB": 0.421,
-          "reason": "희귀질환 검사 매출 증가",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "쓰리빌리언 20.09% 뛰어 1만3150원…희귀질환 검사 매출 증가",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246818",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "의료 IT",
-            "avgPct": 4.55,
-            "n": 11,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "376270",
-          "company": "HEM파마",
-          "sector": "헬스케어",
-          "industry": "의료서비스",
-          "changePct": 20.12,
-          "close": 31050.0,
-          "tradingValue": 5131416150,
-          "priceSource": "naver",
-          "marketCapB": 0.226,
-          "reason": "AI 헬스케어주 강세",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "AI 헬스케어주 강세에 HEM파마 20% 급등…장중 상한가 터치",
-              "link": "https://n.news.naver.com/mnews/article/015/0005368026?sid=105",
-              "source": "hankyung.com",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "의료서비스",
-            "avgPct": 5.47,
-            "n": 13,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "468530",
-          "company": "프로티나",
-          "sector": "헬스케어",
-          "industry": "바이오",
-          "changePct": 18.63,
-          "close": 98700.0,
-          "tradingValue": 195331248000,
-          "priceSource": "naver",
-          "marketCapB": 1.095,
-          "reason": "항체 공동개발 본계약 체결",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "프로티나 18.63% 올라 9만8700원…항체 공동개발 본계약에 주목",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246744",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오",
-            "avgPct": -0.86,
-            "n": 44,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "493280",
-          "company": "아이엠바이오로직스",
-          "sector": "헬스케어",
-          "industry": "제약",
-          "changePct": 16.16,
-          "close": 18260.0,
-          "tradingValue": 28168241200,
-          "priceSource": "naver",
-          "marketCapB": 0.273,
-          "reason": "일라이릴리 AI 신약개발 플랫폼 참여",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "아이엠바이오로직스 , 일라이릴리 AI 신약개발 플랫폼 공식 참여",
-              "link": "https://n.news.naver.com/mnews/article/015/0005367939?sid=105",
-              "source": "hankyung.com",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "아이엠바이오로직스 , 릴리 AI 신약개발 플랫폼 합류…항체 개발 가속",
-              "link": "https://n.news.naver.com/mnews/article/018/0006428488?sid=105",
-              "source": "edaily.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "제약",
-            "avgPct": -0.27,
-            "n": 117,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "005380",
-          "company": "현대차",
-          "sector": "경기소비재",
-          "industry": "자동차",
-          "changePct": 15.78,
-          "close": 315500.0,
-          "tradingValue": 1141363211500,
-          "priceSource": "naver",
-          "marketCapB": 63.888,
-          "reason": "로보택시 파운드리 사업 기대",
-          "reasonStatus": "ok",
-          "sectorNote": "자동차 업종 동반 상승(시총가중 평균 +7.0%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "현대차 , CES 앞두고 15% 급등…목표가 낮춘 KB증권도 '로보택시 파운드리...",
-              "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638093",
-              "source": "cbci.co.kr",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "[오늘의 주목주] '로봇 기대' 현대차 주가 15%대 올라, 코스피 '기관 매...",
-              "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454985",
-              "source": "businesspost.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "자동차",
-            "avgPct": 7.03,
-            "n": 6,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "376900",
-          "company": "로킷헬스케어",
-          "sector": "헬스케어",
-          "industry": "의료기기",
-          "changePct": 15.23,
-          "close": 26100.0,
-          "tradingValue": 51565926600,
-          "priceSource": "naver",
-          "marketCapB": 0.453,
-          "reason": "삼성서울병원과 췌장암 예측 AI 공동연구",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "로킷헬스케어 , 삼성서울병원과 췌장암 발생·재발 예측 AI 개발 공동 연...",
-              "link": "https://www.rapportian.com/news/articleView.html?idxno=243895",
-              "source": "rapportian.com",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "로킷헬스케어 , 삼성서울병원과 췌장암 예측 AI 공동연구",
-              "link": "https://n.news.naver.com/mnews/article/011/0004694953?sid=101",
-              "source": "sedaily.com",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "로킷헬스케어 , 삼성서울병원과 췌장암 예측 AI 개발",
-              "link": "https://n.news.naver.com/mnews/article/421/0009355714?sid=103",
-              "source": "news1.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "의료기기",
-            "avgPct": 1.54,
-            "n": 58,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "458870",
-          "company": "씨어스",
-          "sector": "헬스케어",
-          "industry": "의료 IT",
-          "changePct": 13.33,
-          "close": 22950.0,
-          "tradingValue": 49897958850,
-          "priceSource": "naver",
-          "marketCapB": 0.884,
-          "reason": "부산지사 개소 및 동남권 지원 확대",
-          "reasonStatus": "ok",
-          "sectorNote": "의료 IT 업종 동반 상승(시총가중 평균 +4.1%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "씨어스 , 두 번째 지역 거점 '부산지사' 개소",
-              "link": "https://www.sentv.co.kr/article/view/sentv202612210165",
-              "source": "sentv.co.kr",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "씨어스 , 부산지사 개소…동남권 의료기관 지원 확대한다",
-              "link": "https://www.newspost.kr/news/articleView.html?idxno=228694",
-              "source": "newspost.kr",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "씨어스 , 광주 이어 부산에 지역 거점 구축…'씽크' 사업 경쟁력 강화",
-              "link": "https://n.news.naver.com/mnews/article/008/0005458216?sid=101",
-              "source": "mt.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "의료 IT",
-            "avgPct": 4.11,
-            "n": 11,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "092200",
-          "company": "디아이씨",
-          "sector": "경기소비재",
-          "industry": "자동차부품",
-          "changePct": 14.31,
-          "close": 6630.0,
-          "tradingValue": 10990464810,
-          "priceSource": "naver",
-          "marketCapB": 0.257,
-          "reason": "자동차부품 업종 동반 상승(시총가중 평균 +5.6%)",
-          "reasonStatus": "sector",
-          "sectorNote": "자동차부품 업종 동반 상승(시총가중 평균 +5.6%)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "자동차부품",
-            "avgPct": 5.61,
-            "n": 79,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "307950",
-          "company": "현대오토에버",
-          "sector": "기술",
-          "industry": "IT 서비스",
-          "changePct": 14.29,
-          "close": 476000.0,
-          "tradingValue": 288817284000,
-          "priceSource": "naver",
-          "marketCapB": 12.985,
-          "reason": "CES 2027 로봇 기대 및 피지컬 AI 수혜",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "현대오토에버 주가 13% 급등…CES 2027 로봇 기대, 피지컬 AI 수혜 어디까...",
-              "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306005",
-              "source": "topstarnews.net",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "IT 서비스",
-            "avgPct": 1.16,
-            "n": 64,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "009900",
-          "company": "명신산업",
-          "sector": "경기소비재",
-          "industry": "자동차부품",
-          "changePct": 14.06,
-          "close": 7790.0,
-          "tradingValue": 23312681180,
-          "priceSource": "naver",
-          "marketCapB": 0.406,
-          "reason": "자동차부품 업종 동반 상승(시총가중 평균 +5.6%)",
-          "reasonStatus": "sector",
-          "sectorNote": "자동차부품 업종 동반 상승(시총가중 평균 +5.6%)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "자동차부품",
-            "avgPct": 5.59,
-            "n": 79,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "031980",
-          "company": "피에스케이홀딩스",
-          "sector": "산업재",
-          "industry": "지주회사",
-          "changePct": 13.32,
-          "close": 165100.0,
-          "tradingValue": 71370583700,
-          "priceSource": "naver",
-          "marketCapB": 3.556,
-          "reason": "HBM 품귀에 따른 후공정 증설 기대",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "피에스케이홀딩스 까지 솟구쳤다…HBM 품귀가 건드린 후공정 증설 버튼",
-              "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516357",
-              "source": "pinpointnews.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "지주회사",
-            "avgPct": 3.17,
-            "n": 85,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "065350",
-          "company": "신성델타테크",
-          "sector": "필수소비재",
-          "industry": "가정용품",
-          "changePct": 12.59,
-          "close": 39350.0,
-          "tradingValue": 81113650300,
-          "priceSource": "naver",
-          "marketCapB": 1.084,
-          "reason": "초전도체 관련주 강세",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "초전도체 관련주 전반적 강세… 신성델타테크 9%대 껑충",
-              "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637985",
-              "source": "cbci.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "가정용품",
-            "avgPct": 0.92,
-            "n": 11,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "012450",
-          "company": "한화에어로스페이스",
-          "sector": "산업재",
-          "industry": "방산",
-          "changePct": 11.32,
-          "close": 698000.0,
-          "tradingValue": 169375284000,
-          "priceSource": "naver",
-          "marketCapB": 36.043,
-          "reason": "8612억 규모 대공포 '천호' 3차 양산 계약",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "한화에어로스페이스 , 8612억원 규모 대공포 ‘천호’ 3차 양산",
-              "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211646058530273",
-              "source": "dnews.co.kr",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "한화에어로스페이스 , 방사청과 8612억 차륜형 대공포 '천호' 양산계약",
-              "link": "https://www.livebiz.today/news/articleView.html?idxno=207893",
-              "source": "livebiz.today",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "한화에어로스페이스, 방위사업청과 8612억 규모 공급계약 체결",
-              "link": "https://n.news.naver.com/mnews/article/016/0002739845",
-              "source": "헤럴드경제",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "산업재",
-            "avgPct": 2.47,
-            "n": 386,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "085660",
-          "company": "차바이오텍",
-          "sector": "헬스케어",
-          "industry": "의료서비스",
-          "changePct": 11.7,
-          "close": 8880.0,
-          "tradingValue": 17934039120,
-          "priceSource": "naver",
-          "marketCapB": 0.824,
-          "reason": "의료서비스 업종 동반 상승(시총가중 평균 +4.6%)",
-          "reasonStatus": "sector",
-          "sectorNote": "의료서비스 업종 동반 상승(시총가중 평균 +4.6%)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "의료서비스",
-            "avgPct": 4.64,
-            "n": 13,
-            "weighting": "시총가중"
-          }
-        }
-      ],
-      "down": [
-        {
-          "ticker": "336370",
-          "company": "솔루스첨단소재",
-          "sector": "기술",
-          "industry": "전자장비",
-          "changePct": -11.76,
-          "close": 5850.0,
-          "tradingValue": 7093318050,
-          "priceSource": "naver",
-          "marketCapB": 0.412,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "전자장비",
-            "avgPct": 1.23,
-            "n": 52,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "476830",
-          "company": "알지노믹스",
-          "sector": "헬스케어",
-          "industry": "바이오",
-          "changePct": -10.46,
-          "close": 32100.0,
-          "tradingValue": 61006338900,
-          "priceSource": "naver",
-          "marketCapB": 0.909,
-          "reason": "바이오 업종 동반 하락(넥스아이·지아이이노베이션 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "바이오 업종 동반 하락(넥스아이·지아이이노베이션 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오",
-            "avgPct": -0.68,
-            "n": 44,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "052400",
-          "company": "코나아이",
-          "sector": "기술",
-          "industry": "IT 서비스",
-          "changePct": -8.74,
-          "close": 31850.0,
-          "tradingValue": 37011005850,
-          "priceSource": "naver",
-          "marketCapB": 0.678,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "IT 서비스",
-            "avgPct": 3.68,
-            "n": 64,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "092790",
-          "company": "넥스틸",
-          "sector": "소재",
-          "industry": "철강",
-          "changePct": -8.41,
-          "close": 8390.0,
-          "tradingValue": 5505601900,
-          "priceSource": "naver",
-          "marketCapB": 0.217,
-          "reason": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "철강",
-            "avgPct": -0.1,
-            "n": 33,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "002710",
-          "company": "TCC스틸",
-          "sector": "소재",
-          "industry": "철강",
-          "changePct": -8.0,
-          "close": 10010.0,
-          "tradingValue": 5112427320,
-          "priceSource": "naver",
-          "marketCapB": 0.262,
-          "reason": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "철강",
-            "avgPct": -0.09,
-            "n": 33,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "272450",
-          "company": "진에어",
-          "sector": "산업재",
-          "industry": "항공",
-          "changePct": -7.38,
-          "close": 7530.0,
-          "tradingValue": 7371290190,
-          "priceSource": "naver",
-          "marketCapB": 0.39,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "항공",
-            "avgPct": -0.04,
-            "n": 5,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "160190",
-          "company": "하이젠알앤엠",
-          "sector": "산업재",
-          "industry": "기계",
-          "changePct": -8.18,
-          "close": 28050.0,
-          "tradingValue": 14975474250,
-          "priceSource": "naver",
-          "marketCapB": 0.869,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "기계",
-            "avgPct": 2.74,
-            "n": 60,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "042510",
-          "company": "라온시큐어",
-          "sector": "기술",
-          "industry": "소프트웨어",
-          "changePct": -7.19,
-          "close": 25800.0,
-          "tradingValue": 102760006800,
-          "priceSource": "naver",
-          "marketCapB": 0.284,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "소프트웨어",
-            "avgPct": 4.16,
-            "n": 33,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "009420",
-          "company": "한올바이오파마",
-          "sector": "헬스케어",
-          "industry": "제약",
-          "changePct": -6.3,
-          "close": 58000.0,
-          "tradingValue": 29649542000,
-          "priceSource": "naver",
-          "marketCapB": 3.025,
-          "reason": "제약 업종 동반 하락(한미사이언스·DK센텔리안 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "제약 업종 동반 하락(한미사이언스·DK센텔리안 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "제약",
-            "avgPct": 0.11,
-            "n": 117,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "025770",
-          "company": "한국정보통신",
-          "sector": "기술",
-          "industry": "IT 서비스",
-          "changePct": -6.18,
-          "close": 10470.0,
-          "tradingValue": 14489401590,
-          "priceSource": "naver",
-          "marketCapB": 0.391,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "IT 서비스",
-            "avgPct": 3.61,
-            "n": 64,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "008930",
-          "company": "한미사이언스",
-          "sector": "헬스케어",
-          "industry": "제약",
-          "changePct": -5.92,
-          "close": 58800.0,
-          "tradingValue": 13876270800,
-          "priceSource": "naver",
-          "marketCapB": 3.981,
-          "reason": "제약 업종 동반 하락(한올바이오파마·DK센텔리안 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "제약 업종 동반 하락(한올바이오파마·DK센텔리안 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "제약",
-            "avgPct": 0.19,
-            "n": 117,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "448900",
-          "company": "한국피아이엠",
-          "sector": "경기소비재",
-          "industry": "자동차부품",
-          "changePct": -5.62,
-          "close": 83900.0,
-          "tradingValue": 32556220400,
-          "priceSource": "naver",
-          "marketCapB": 0.51,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "자동차부품",
-            "avgPct": 5.71,
-            "n": 79,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "086450",
-          "company": "DK센텔리안",
-          "sector": "헬스케어",
-          "industry": "제약",
-          "changePct": -4.68,
-          "close": 25450.0,
-          "tradingValue": 18742932450,
-          "priceSource": "naver",
-          "marketCapB": 1.149,
-          "reason": "제약 업종 동반 하락(한올바이오파마·한미사이언스 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "제약 업종 동반 하락(한올바이오파마·한미사이언스 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "제약",
-            "avgPct": -0.11,
-            "n": 117,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "077500",
-          "company": "유니퀘스트",
-          "sector": "기술",
-          "industry": "반도체",
-          "changePct": -4.67,
-          "close": 13280.0,
-          "tradingValue": 5349396480,
-          "priceSource": "naver",
-          "marketCapB": 0.287,
-          "reason": "반도체 업종 동반 하락(엑시콘·프로텍 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "반도체 업종 동반 하락(엑시콘·프로텍 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "반도체",
-            "avgPct": 3.05,
-            "n": 143,
+            "name": "통신장비",
+            "avgPct": -1.8,
+            "n": 32,
             "weighting": "시총가중"
           }
         },
@@ -1692,86 +739,523 @@
           "company": "넥스아이",
           "sector": "헬스케어",
           "industry": "바이오",
-          "changePct": -4.66,
-          "close": 5320.0,
-          "tradingValue": 11161610040,
+          "changePct": 15.23,
+          "close": 6130.0,
+          "tradingValue": 83679673720,
           "priceSource": "naver",
-          "marketCapB": 0.244,
-          "reason": "바이오 업종 동반 하락(알지노믹스·지아이이노베이션 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "바이오 업종 동반 하락(알지노믹스·지아이이노베이션 등)",
+          "marketCapB": 0.283,
+          "reason": "면역항암제 불응암 후보 개발",
+          "reasonStatus": "ok",
+          "sectorNote": "",
           "tags": [
-            "섹터동조"
+            "뉴스"
           ],
-          "evidence": [],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "넥스아이 6420원, 장중 20% 넘게 상승…면역항암제 불응암 후보 개발",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247076",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
           "sectorMove": {
             "level": "업종",
             "name": "바이오",
-            "avgPct": -0.73,
+            "avgPct": 1.99,
             "n": 44,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "092870",
-          "company": "엑시콘",
-          "sector": "기술",
-          "industry": "반도체",
-          "changePct": -4.62,
-          "close": 61900.0,
-          "tradingValue": 32298986700,
+          "ticker": "160190",
+          "company": "하이젠알앤엠",
+          "sector": "산업재",
+          "industry": "기계",
+          "changePct": 10.66,
+          "close": 31150.0,
+          "tradingValue": 23885539650,
           "priceSource": "naver",
-          "marketCapB": 0.808,
-          "reason": "반도체 업종 동반 하락(유니퀘스트·프로텍 등)",
+          "marketCapB": 0.97,
+          "reason": "CES 2027 공개 모바일 매니퓰레이터용 액추에이터 공급",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "하이젠알앤엠 , 'CES 2027' 공개 모바일 매니퓰레이터에 일체형 액추에이...",
+              "link": "https://www.the-stock.kr/news/articleView.html?idxno=34153",
+              "source": "the-stock.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "하이젠알앤엠 , 글로벌 로보틱스 기업에 모바일 매니퓰레이터용 액추에...",
+              "link": "https://www.widedaily.com/news/articleView.html?idxno=306766",
+              "source": "widedaily.com",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "하이젠알앤엠 , 글로벌 로보틱스 기업 'CES 2027' 출품 제품에 액추에이터...",
+              "link": "http://www.newsprime.co.kr/news/article.html?no=760220",
+              "source": "newsprime.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "기계",
+            "avgPct": -0.02,
+            "n": 59,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "087010",
+          "company": "펩트론",
+          "sector": "헬스케어",
+          "industry": "바이오",
+          "changePct": 10.39,
+          "close": 102000.0,
+          "tradingValue": 60494364000,
+          "priceSource": "naver",
+          "marketCapB": 2.39,
+          "reason": "비만치료제 기술이전 및 임상 기대감",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "[특징주] 펩트론 , 비만치료제 기술이전·임상 기대감에 강세 지속...10%대...",
+              "link": "https://www.widedaily.com/news/articleView.html?idxno=306781",
+              "source": "widedaily.com",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "펩트론 10만원선 돌파…월 1회 세마글루타이드 후보 1상에 초점",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247063",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "펩트론 주가 10% 급등…저점 대비 71% 반등, 공매도 잔고 107만주 주목",
+              "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306857",
+              "source": "topstarnews.net",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "바이오",
+            "avgPct": 1.89,
+            "n": 44,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "007700",
+          "company": "F&F홀딩스",
+          "sector": "산업재",
+          "industry": "지주회사",
+          "changePct": 9.49,
+          "close": 20200.0,
+          "tradingValue": 7196492400,
+          "priceSource": "naver",
+          "marketCapB": 0.79,
+          "reason": "지주회사 업종 동반 상승(세아제강지주·코오롱 등)",
           "reasonStatus": "sector",
-          "sectorNote": "반도체 업종 동반 하락(유니퀘스트·프로텍 등)",
+          "sectorNote": "지주회사 업종 동반 상승(세아제강지주·코오롱 등)",
           "tags": [
             "섹터동조"
           ],
           "evidence": [],
           "sectorMove": {
             "level": "업종",
-            "name": "반도체",
-            "avgPct": 3.05,
-            "n": 143,
+            "name": "지주회사",
+            "avgPct": -2.13,
+            "n": 84,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "263860",
-          "company": "지니언스",
-          "sector": "기술",
-          "industry": "소프트웨어",
-          "changePct": -4.62,
-          "close": 61900.0,
-          "tradingValue": 130986404300,
-          "priceSource": "naver",
-          "marketCapB": 0.562,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "소프트웨어",
-            "avgPct": 4.33,
-            "n": 33,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "089590",
-          "company": "제주항공",
+          "ticker": "003030",
+          "company": "세아제강지주",
           "sector": "산업재",
-          "industry": "항공",
-          "changePct": -3.7,
-          "close": 9900.0,
-          "tradingValue": 7512595200,
+          "industry": "지주회사",
+          "changePct": 8.38,
+          "close": 124100.0,
+          "tradingValue": 6072461200,
           "priceSource": "naver",
-          "marketCapB": 0.794,
+          "marketCapB": 0.517,
+          "reason": "지주회사 업종 동반 상승(F&F홀딩스·코오롱 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "지주회사 업종 동반 상승(F&F홀딩스·코오롱 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "지주회사",
+            "avgPct": -2.12,
+            "n": 84,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "006040",
+          "company": "동원산업",
+          "sector": "필수소비재",
+          "industry": "식품",
+          "changePct": 7.53,
+          "close": 37850.0,
+          "tradingValue": 7623709150,
+          "priceSource": "naver",
+          "marketCapB": 1.675,
+          "reason": "한파철 방역 경보에 수산 가공품 대체 수요",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "한파철 방역 경보에 수산 가공품 대체 수요… 동원산업 ·CJ씨푸드 시선 집...",
+              "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516666",
+              "source": "pinpointnews.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "식품",
+            "avgPct": 0.88,
+            "n": 46,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "083650",
+          "company": "비에이치아이",
+          "sector": "소재",
+          "industry": "에너지소재",
+          "changePct": 7.65,
+          "close": 44350.0,
+          "tradingValue": 66644390200,
+          "priceSource": "naver",
+          "marketCapB": 1.374,
+          "reason": "지역난방공사 발전공사 2529억원대로 정정",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "비에이치아이 4만3950원…지역난방공사 발전공사 2529억원대로 정정",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247096",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "에너지소재",
+            "avgPct": -1.38,
+            "n": 20,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "011170",
+          "company": "롯데케미칼",
+          "sector": "소재",
+          "industry": "화학",
+          "changePct": 6.9,
+          "close": 55800.0,
+          "tradingValue": 13516992000,
+          "priceSource": "naver",
+          "marketCapB": 2.404,
+          "reason": "5년 만의 흑자 전환 기대",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "고려아연, 美 핵심광물 공급망 대안 부상… 롯데케미칼 , 5년 만의 흑자 전...",
+              "link": "https://n.news.naver.com/mnews/article/014/0005622930?sid=101",
+              "source": "fnnews.com",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "신한證 \" 롯데케미칼 목표가 23% 상향…내년 5년 만에 흑자전환\"",
+              "link": "https://n.news.naver.com/mnews/article/421/0009358227?sid=101",
+              "source": "news1.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "신한證 \" 롯데케미칼 , NCC 구조조정·스프레드 개선 기대…목표가 9만원...",
+              "link": "https://www.ajunews.com/view/20261222090338888",
+              "source": "ajunews.com",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "화학",
+            "avgPct": -0.21,
+            "n": 70,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "100790",
+          "company": "미래에셋벤처투자",
+          "sector": "금융",
+          "industry": "벤처캐피탈",
+          "changePct": 7.6,
+          "close": 21950.0,
+          "tradingValue": 50674230950,
+          "priceSource": "naver",
+          "marketCapB": 1.166,
+          "reason": "컬리 흑자 전환 효과",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "컬리 흑자 전환 효과 어디까지… 미래에셋벤처투자 ·지어소프트 관심 가...",
+              "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516729",
+              "source": "pinpointnews.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "벤처캐피탈",
+            "avgPct": -0.07,
+            "n": 10,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "002020",
+          "company": "코오롱",
+          "sector": "산업재",
+          "industry": "지주회사",
+          "changePct": 7.14,
+          "close": 21750.0,
+          "tradingValue": 9859797000,
+          "priceSource": "naver",
+          "marketCapB": 0.281,
+          "reason": "오너 4세 이규호 회장 체제 출범",
+          "reasonStatus": "ok",
+          "sectorNote": "지주회사 업종 동반 상승(F&F홀딩스·세아제강지주 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "코오롱 '지분 0%' 회장 이규호의 절박한 경영 도전, 반도체 소재 키우고...",
+              "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455059",
+              "source": "businesspost.co.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "코오롱 그룹, 오너 4세 이규호 회장 체제 출범⋯\"새로운 여정에 동행\"",
+              "link": "https://n.news.naver.com/mnews/article/031/0001086259?sid=101",
+              "source": "inews24.com",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "닻 올린 ' 코오롱 이규호號'… 미래 먹거리·지분 승계 '두 과제'",
+              "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526857",
+              "source": "ilyoseoul.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "지주회사",
+            "avgPct": -2.11,
+            "n": 84,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "004990",
+          "company": "롯데지주",
+          "sector": "산업재",
+          "industry": "지주회사",
+          "changePct": 7.37,
+          "close": 26950.0,
+          "tradingValue": 17176932850,
+          "priceSource": "naver",
+          "marketCapB": 2.681,
+          "reason": "AI 관심도 급등 및 그룹 미래사업 긍정적",
+          "reasonStatus": "ok",
+          "sectorNote": "지주회사 업종 동반 상승(F&F홀딩스·세아제강지주 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "美 반도체 규제, 코스피 '뚝'...DL이앤씨 · 롯데지주 는 '껑충'",
+              "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174255",
+              "source": "choicenews.co.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "롯데지주 , 12월 'AI' 관심도 2.9배 급등...그룹 미래사업에 긍정 포스팅...",
+              "link": "https://www.thebigdata.co.kr/view.php?ud=202612221531106036d0a8833aad_23",
+              "source": "thebigdata.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "지주회사",
+            "avgPct": -2.18,
+            "n": 84,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "047810",
+          "company": "한국항공우주",
+          "sector": "산업재",
+          "industry": "방산",
+          "changePct": 6.22,
+          "close": 105800.0,
+          "tradingValue": 97611397400,
+          "priceSource": "naver",
+          "marketCapB": 10.381,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "산업재",
+            "avgPct": -0.72,
+            "n": 384,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "294570",
+          "company": "쿠콘",
+          "sector": "기술",
+          "industry": "IT 서비스",
+          "changePct": 6.93,
+          "close": 33950.0,
+          "tradingValue": 20479862200,
+          "priceSource": "naver",
+          "marketCapB": 0.343,
+          "reason": "데이터 중계·플랫폼 정산주 재편",
+          "reasonStatus": "ok",
+          "sectorNote": "IT 서비스 업종 동반 상승(코나아이·한국정보인증 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "데이터 중계·플랫폼 정산주 재편... 쿠콘 ·카페24 향하는 수급",
+              "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516755",
+              "source": "pinpointnews.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "IT 서비스",
+            "avgPct": 0.09,
+            "n": 65,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "052400",
+          "company": "코나아이",
+          "sector": "기술",
+          "industry": "IT 서비스",
+          "changePct": 6.6,
+          "close": 33900.0,
+          "tradingValue": 49651296000,
+          "priceSource": "naver",
+          "marketCapB": 0.724,
+          "reason": "삼척·영월·횡성 지역화폐 운영 재수주",
+          "reasonStatus": "ok",
+          "sectorNote": "IT 서비스 업종 동반 상승(쿠콘·한국정보인증 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "코나아이 3만4050원…삼척·영월·횡성 지역화폐 운영 재수주",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247127",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "코나아이, 삼척·영월·횡성 지역화폐 재수주…최장 5년 운영",
+              "link": "https://n.news.naver.com/mnews/article/018/0006428677",
+              "source": "이데일리",
+              "date": "2026-12-21"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "IT 서비스",
+            "avgPct": 0.06,
+            "n": 65,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "200880",
+          "company": "서연이화",
+          "sector": "경기소비재",
+          "industry": "자동차부품",
+          "changePct": 6.27,
+          "close": 11010.0,
+          "tradingValue": 42590346330,
+          "priceSource": "naver",
+          "marketCapB": 0.299,
           "reason": "뚜렷한 재료 확인 안 됨",
           "reasonStatus": "none",
           "sectorNote": "",
@@ -1781,25 +1265,366 @@
           "evidence": [],
           "sectorMove": {
             "level": "업종",
-            "name": "항공",
-            "avgPct": -0.03,
+            "name": "자동차부품",
+            "avgPct": 0.62,
+            "n": 79,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "053300",
+          "company": "한국정보인증",
+          "sector": "기술",
+          "industry": "IT 서비스",
+          "changePct": 6.68,
+          "close": 11020.0,
+          "tradingValue": 40067022920,
+          "priceSource": "naver",
+          "marketCapB": 0.436,
+          "reason": "비대면 계좌·결제 고도화",
+          "reasonStatus": "ok",
+          "sectorNote": "IT 서비스 업종 동반 상승(쿠콘·코나아이 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "비대면 계좌·결제 고도화 속 이글루· 한국정보인증 거래 활기",
+              "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516740",
+              "source": "pinpointnews.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "IT 서비스",
+            "avgPct": 0.08,
+            "n": 65,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "004170",
+          "company": "신세계",
+          "sector": "경기소비재",
+          "industry": "유통/레저",
+          "changePct": 6.35,
+          "close": 276500.0,
+          "tradingValue": 41279238000,
+          "priceSource": "naver",
+          "marketCapB": 2.616,
+          "reason": "AI 반려로봇 브랜드 팝업 운영",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "신세계 百, AI 반려로봇 브랜드 '더퓨처샵' 팝업 운영",
+              "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516745",
+              "source": "pinpointnews.co.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "신세계백화점, AI 반려로봇 '더퓨처샵' 팝업 선보여",
+              "link": "https://n.news.naver.com/mnews/article/629/0000564380",
+              "source": "더팩트",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "경기소비재",
+            "avgPct": 1.34,
+            "n": 170,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "280360",
+          "company": "롯데웰푸드",
+          "sector": "필수소비재",
+          "industry": "식품",
+          "changePct": 6.78,
+          "close": 146500.0,
+          "tradingValue": 6040488000,
+          "priceSource": "naver",
+          "marketCapB": 1.342,
+          "reason": "의성마늘햄 20주년 및 칸쵸 초코호빵 증산",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "'의성마늘햄' 20돌 맞아… 롯데웰푸드 , 2030까지 '햄복' 전파",
+              "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098287",
+              "source": "shinailbo.co.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "'내 이름' 찾는 칸쵸 초코호빵… 품절에 롯데웰푸드 증산 추진",
+              "link": "https://www.sisaweek.com/news/articleView.html?idxno=239677",
+              "source": "sisaweek.com",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "국민 햄에서 2030 입맛까지… 롯데웰푸드 '의성마늘햄'이 걸어온 20년",
+              "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597202571644",
+              "source": "megaeconomy.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "식품",
+            "avgPct": 1.02,
+            "n": 46,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "298020",
+          "company": "효성티앤씨",
+          "sector": "산업재",
+          "industry": "상사",
+          "changePct": 5.66,
+          "close": 280000.0,
+          "tradingValue": 10090360000,
+          "priceSource": "naver",
+          "marketCapB": 1.218,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "상사",
+            "avgPct": -0.37,
             "n": 5,
             "weighting": "시총가중"
           }
+        }
+      ],
+      "down": [
+        {
+          "ticker": "365340",
+          "company": "성일하이텍",
+          "sector": "산업재",
+          "industry": "전기제품",
+          "changePct": -12.95,
+          "close": 18760.0,
+          "tradingValue": 5035165240,
+          "priceSource": "naver",
+          "marketCapB": 0.242,
+          "reason": "군산 3공장 가동률 100% 공개",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "성일하이텍 1만8810원으로 하락…군산 3공장 가동률 100% 공개",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247188",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "전기제품",
+            "avgPct": -1.99,
+            "n": 38,
+            "weighting": "시총가중"
+          }
         },
         {
-          "ticker": "053610",
-          "company": "프로텍",
+          "ticker": "064290",
+          "company": "인텍플러스",
           "sector": "기술",
           "industry": "반도체",
-          "changePct": -4.66,
-          "close": 75700.0,
-          "tradingValue": 6179542400,
+          "changePct": -13.01,
+          "close": 39800.0,
+          "tradingValue": 11117732000,
           "priceSource": "naver",
-          "marketCapB": 0.685,
-          "reason": "반도체 업종 동반 하락(유니퀘스트·엑시콘 등)",
+          "marketCapB": 0.523,
+          "reason": "반도체 검사장비 계약 196억원으로 정정",
+          "reasonStatus": "ok",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "인텍플러스 4만원 밑으로…반도체 검사장비 계약 196억원으로 정정",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247187",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "반도체",
+            "avgPct": -4.36,
+            "n": 143,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "394800",
+          "company": "쓰리빌리언",
+          "sector": "헬스케어",
+          "industry": "의료 IT",
+          "changePct": -11.65,
+          "close": 11680.0,
+          "tradingValue": 29180751360,
+          "priceSource": "naver",
+          "marketCapB": 0.371,
+          "reason": "희귀질환 진단 누적 매출 45.1% 증가",
+          "reasonStatus": "ok",
+          "sectorNote": "의료 IT 업종 동반 하락(시총가중 평균 -4.2%)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "쓰리빌리언 1만1560원 마감…희귀질환 진단 누적 매출 45.1% 증가",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247189",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "의료 IT",
+            "avgPct": -4.23,
+            "n": 11,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "131290",
+          "company": "티에스이",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -10.4,
+          "close": 167100.0,
+          "tradingValue": 8099504100,
+          "priceSource": "naver",
+          "marketCapB": 1.848,
+          "reason": "3분기 영업익 527억원",
+          "reasonStatus": "ok",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "티에스이 16만7100원으로 10.40% 하락…3분기 영업익 527억원",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247193",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "반도체",
+            "avgPct": -4.35,
+            "n": 143,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "091580",
+          "company": "상신이디피",
+          "sector": "산업재",
+          "industry": "전기제품",
+          "changePct": -9.27,
+          "close": 19870.0,
+          "tradingValue": 6557000650,
+          "priceSource": "naver",
+          "marketCapB": 0.264,
+          "reason": "배터리 부품사 누적 매출 2539억원",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "상신이디피 2만원 아래 마감…배터리 부품사 누적 매출 2539억원",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247200",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "전기제품",
+            "avgPct": -2.04,
+            "n": 38,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "174900",
+          "company": "앱클론",
+          "sector": "헬스케어",
+          "industry": "바이오",
+          "changePct": -9.62,
+          "close": 24900.0,
+          "tradingValue": 6822898800,
+          "priceSource": "naver",
+          "marketCapB": 0.5,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "바이오",
+            "avgPct": 2.05,
+            "n": 44,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "036930",
+          "company": "주성엔지니어링",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -8.23,
+          "close": 143900.0,
+          "tradingValue": 155724550800,
+          "priceSource": "naver",
+          "marketCapB": 6.67,
+          "reason": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
           "reasonStatus": "sector",
-          "sectorNote": "반도체 업종 동반 하락(유니퀘스트·엑시콘 등)",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
           "tags": [
             "섹터동조"
           ],
@@ -1807,33 +1632,350 @@
           "sectorMove": {
             "level": "업종",
             "name": "반도체",
-            "avgPct": 3.05,
+            "avgPct": -4.34,
             "n": 143,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "358570",
-          "company": "지아이이노베이션",
-          "sector": "헬스케어",
-          "industry": "바이오",
-          "changePct": -3.69,
-          "close": 10190.0,
-          "tradingValue": 8154364080,
+          "ticker": "319660",
+          "company": "피에스케이",
+          "sector": "기술",
+          "industry": "반도체 장비",
+          "changePct": -9.01,
+          "close": 87900.0,
+          "tradingValue": 27823514400,
           "priceSource": "naver",
-          "marketCapB": 0.654,
-          "reason": "바이오 업종 동반 하락(알지노믹스·넥스아이 등)",
+          "marketCapB": 2.561,
+          "reason": "기술 섹터 동반 하락(시총가중 평균 -4.0%)",
           "reasonStatus": "sector",
-          "sectorNote": "바이오 업종 동반 하락(알지노믹스·넥스아이 등)",
+          "sectorNote": "기술 섹터 동반 하락(시총가중 평균 -4.0%)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "기술",
+            "avgPct": -4.02,
+            "n": 462,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "144960",
+          "company": "뉴파워프라즈마",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -8.33,
+          "close": 9470.0,
+          "tradingValue": 8250737500,
+          "priceSource": "naver",
+          "marketCapB": 0.413,
+          "reason": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "reasonStatus": "sector",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
           "tags": [
             "섹터동조"
           ],
           "evidence": [],
           "sectorMove": {
             "level": "업종",
-            "name": "바이오",
-            "avgPct": -0.72,
-            "n": 44,
+            "name": "반도체",
+            "avgPct": -4.36,
+            "n": 143,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "095610",
+          "company": "테스",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -8.39,
+          "close": 102600.0,
+          "tradingValue": 34580919600,
+          "priceSource": "naver",
+          "marketCapB": 1.972,
+          "reason": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
+          "reasonStatus": "sector",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "반도체",
+            "avgPct": -4.35,
+            "n": 143,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "098120",
+          "company": "마이크로컨텍솔",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -8.95,
+          "close": 34100.0,
+          "tradingValue": 5192168300,
+          "priceSource": "naver",
+          "marketCapB": 0.286,
+          "reason": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "reasonStatus": "sector",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "반도체",
+            "avgPct": -4.36,
+            "n": 143,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "020150",
+          "company": "롯데에너지머티리얼즈",
+          "sector": "기술",
+          "industry": "전자장비",
+          "changePct": -7.93,
+          "close": 44700.0,
+          "tradingValue": 26308810800,
+          "priceSource": "naver",
+          "marketCapB": 2.354,
+          "reason": "전자장비 업종 동반 하락(시총가중 평균 -3.6%)",
+          "reasonStatus": "sector",
+          "sectorNote": "전자장비 업종 동반 하락(시총가중 평균 -3.6%)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "전자장비",
+            "avgPct": -3.59,
+            "n": 53,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "080220",
+          "company": "제주반도체",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -7.35,
+          "close": 50400.0,
+          "tradingValue": 30987734400,
+          "priceSource": "naver",
+          "marketCapB": 1.736,
+          "reason": "3분기 영업익 1599억원",
+          "reasonStatus": "ok",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "제주반도체 5만원대 초반으로 후퇴…3분기 영업익 1599억원",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247121",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "반도체",
+            "avgPct": -4.36,
+            "n": 143,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "007810",
+          "company": "코리아써키트",
+          "sector": "기술",
+          "industry": "전자장비",
+          "changePct": -7.03,
+          "close": 70100.0,
+          "tradingValue": 31674685000,
+          "priceSource": "naver",
+          "marketCapB": 1.679,
+          "reason": "전자장비 업종 동반 하락(시총가중 평균 -3.7%)",
+          "reasonStatus": "sector",
+          "sectorNote": "전자장비 업종 동반 하락(시총가중 평균 -3.7%)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "전자장비",
+            "avgPct": -3.73,
+            "n": 53,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "170920",
+          "company": "엘티씨",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -7.43,
+          "close": 36150.0,
+          "tradingValue": 8284242450,
+          "priceSource": "naver",
+          "marketCapB": 0.383,
+          "reason": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "reasonStatus": "sector",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "반도체",
+            "avgPct": -4.36,
+            "n": 143,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "065350",
+          "company": "신성델타테크",
+          "sector": "필수소비재",
+          "industry": "가정용품",
+          "changePct": -7.1,
+          "close": 36650.0,
+          "tradingValue": 21802608550,
+          "priceSource": "naver",
+          "marketCapB": 1.009,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "가정용품",
+            "avgPct": 0.96,
+            "n": 11,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "354320",
+          "company": "알멕",
+          "sector": "경기소비재",
+          "industry": "자동차부품",
+          "changePct": -6.93,
+          "close": 47650.0,
+          "tradingValue": 9671139300,
+          "priceSource": "naver",
+          "marketCapB": 0.304,
+          "reason": "우주 부품 매출 시작 및 EV 회복",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "알멕 , 우주 부품 매출 시작에 '본격 턴어라운드'…\"EV 회복과 사업 다각...",
+              "link": "http://www.newsprime.co.kr/news/article.html?no=760179",
+              "source": "newsprime.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "자동차부품",
+            "avgPct": 0.67,
+            "n": 79,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "240810",
+          "company": "원익IPS",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -7.12,
+          "close": 71700.0,
+          "tradingValue": 33476156400,
+          "priceSource": "naver",
+          "marketCapB": 3.529,
+          "reason": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
+          "reasonStatus": "sector",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "반도체",
+            "avgPct": -4.35,
+            "n": 143,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "101490",
+          "company": "에스앤에스텍",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -6.61,
+          "close": 32500.0,
+          "tradingValue": 7862757500,
+          "priceSource": "naver",
+          "marketCapB": 0.692,
+          "reason": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "reasonStatus": "sector",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "반도체",
+            "avgPct": -4.36,
+            "n": 143,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "089890",
+          "company": "코세스",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -7.65,
+          "close": 27750.0,
+          "tradingValue": 9776380500,
+          "priceSource": "naver",
+          "marketCapB": 0.464,
+          "reason": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "reasonStatus": "sector",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "반도체",
+            "avgPct": -4.36,
+            "n": 143,
             "weighting": "시총가중"
           }
         }
@@ -1843,16 +1985,16 @@
       "criteria": "전체 시장(시총·거래대금 하한 없음) · ETF·스팩 제외 · 등락률 ±3% 이상 · 방향별 최대 20종목",
       "up": [
         {
-          "ticker": "480200",
-          "company": "인터엑스",
+          "ticker": "211270",
+          "company": "AP위성",
           "sector": "기술",
-          "industry": "소프트웨어",
-          "changePct": 59.13,
-          "close": 12730.0,
-          "tradingValue": 609225427610,
+          "industry": "통신장비",
+          "changePct": 29.97,
+          "close": 13530.0,
+          "tradingValue": 154498961760,
           "priceSource": "naver",
-          "marketCapB": 0.177,
-          "reason": "AI 자율제조 기업 코스닥 상장",
+          "marketCapB": 0.204,
+          "reason": "초고해상도 위성 데이터 처리장치 개발 계약",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -1861,160 +2003,85 @@
           "evidence": [
             {
               "type": "news",
-              "title": "UNIST 학생창업기업 첫 상장…제조 AI 기업 인터엑스 코스닥 입성",
-              "link": "https://www.viva100.com/article/20261221501117",
-              "source": "viva100.com",
-              "date": "2026-12-21"
+              "title": "[특징주] AP위성 , 초고해상도 위성 데이터 처리장치 개발 계약에 상한가",
+              "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9915",
+              "source": "moneystorm.kr",
+              "date": "2026-12-22"
             },
             {
               "type": "news",
-              "title": "UNIST 첫 학생창업 상장사 탄생…AI 자율제조 ‘ 인터엑스 ’ 코스닥 입성",
-              "link": "https://n.news.naver.com/mnews/article/021/0002841566?sid=102",
-              "source": "munhwa.com",
-              "date": "2026-12-21"
+              "title": "AP위성 , 항공우주연구원과 초고속 인터페이스 유닛 개발 계약",
+              "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897308",
+              "source": "hansbiz.co.kr",
+              "date": "2026-12-22"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "소프트웨어",
-            "avgPct": 2.8,
-            "n": 33,
+            "name": "통신장비",
+            "avgPct": -1.8,
+            "n": 32,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "340450",
-          "company": "지씨지놈",
-          "sector": "헬스케어",
-          "industry": "바이오/제약",
-          "changePct": 29.96,
-          "close": 15140.0,
-          "tradingValue": 90195111700,
-          "priceSource": "naver",
-          "marketCapB": 0.358,
-          "reason": "일본·미국 시장 진출 기대감",
-          "reasonStatus": "ok",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +9.6%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "지씨지놈 주가 26% 급등…일본 산전검사·미국 췌장암 검사 진출 기대",
-              "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305948",
-              "source": "topstarnews.net",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "“ 지씨지놈 , 산전검사 日 진출 기대…美 췌장암 검사도 주목” [Why 바이...",
-              "link": "https://n.news.naver.com/mnews/article/011/0004694894?sid=103",
-              "source": "sedaily.com",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 9.61,
-            "n": 23,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "058970",
-          "company": "엠로",
+          "ticker": "377030",
+          "company": "비트맥스",
           "sector": "기술",
-          "industry": "소프트웨어",
-          "changePct": 29.99,
-          "close": 17990.0,
-          "tradingValue": 33728245670,
-          "priceSource": "naver",
-          "marketCapB": 0.222,
-          "reason": "AI 에이전트 사업 확대 및 실적 개선 기대",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "[특징주] 엠로 , AI 에이전트 사업 확대에 上",
-              "link": "https://www.cstimes.com/news/articleView.html?idxno=732729",
-              "source": "cstimes.com",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "[특징주] 엠로 , AI 에이전트 사업 확대·실적 개선 기대에 상한가",
-              "link": "https://www.viva100.com/article/20261221500211",
-              "source": "viva100.com",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "소프트웨어",
-            "avgPct": 3.2,
-            "n": 33,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "038290",
-          "company": "마크로젠",
-          "sector": "헬스케어",
-          "industry": "바이오/제약",
+          "industry": "IT 서비스",
           "changePct": 29.98,
-          "close": 18990.0,
-          "tradingValue": 28363103190,
+          "close": 1214.0,
+          "tradingValue": 342599298,
           "priceSource": "naver",
-          "marketCapB": 0.206,
-          "reason": "비대면 진료 제도화 기대감",
+          "marketCapB": 0.017,
+          "reason": "비트코인 551.5개 양도 결정",
           "reasonStatus": "ok",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +10.0%)",
+          "sectorNote": "",
           "tags": [
-            "섹터동조",
             "뉴스"
           ],
           "evidence": [
             {
               "type": "news",
-              "title": "[특징주] 마크로젠 , 비대면진료 제도화 기대에 '上'",
-              "link": "https://www.ajunews.com/view/20261221143615341",
-              "source": "ajunews.com",
-              "date": "2026-12-21"
+              "title": "비트맥스 1214원 상한가…비트코인 551.5개 양도 결정",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247164",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
             },
             {
               "type": "news",
-              "title": "[ET특징주] 24일부터 '비대면 진료' 정식 시행… 마크로젠 등 급등",
-              "link": "https://n.news.naver.com/mnews/article/030/0003499137?sid=101",
-              "source": "etnews.com",
-              "date": "2026-12-21"
+              "title": "비트맥스 , 비트코인 551.5개 전량 매각…테더 전환 발표에 주가 상한가",
+              "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724527",
+              "source": "digitaltoday.co.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "[공시 Pick] 비트맥스 , 55억원 규모 CB 만기 전 취득 결정…장중 上",
+              "link": "https://www.news2day.co.kr/article/20261222500179",
+              "source": "news2day.co.kr",
+              "date": "2026-12-22"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 9.97,
-            "n": 23,
+            "name": "IT 서비스",
+            "avgPct": 0.13,
+            "n": 66,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "097800",
-          "company": "윈팩",
+          "ticker": "109740",
+          "company": "디에스케이",
           "sector": "기술",
-          "industry": "반도체",
-          "changePct": 30.0,
-          "close": 2340.0,
-          "tradingValue": 3239835300,
+          "industry": "전자장비",
+          "changePct": 29.87,
+          "close": 3500.0,
+          "tradingValue": 2804581500,
           "priceSource": "naver",
-          "marketCapB": 0.064,
-          "reason": "분기 영업이익 흑자 전환",
+          "marketCapB": 0.09,
+          "reason": "823억원 경영권 거래 해제",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -2023,65 +2090,31 @@
           "evidence": [
             {
               "type": "news",
-              "title": "윈팩 2340원 상한가…분기 영업이익 흑자 전환",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246845",
+              "title": "디에스케이 3500원 상한가…지난달 823억원 경영권 거래 해제",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247166",
               "source": "job-post.co.kr",
-              "date": "2026-12-21"
+              "date": "2026-12-22"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "반도체",
-            "avgPct": 3.05,
-            "n": 143,
+            "name": "전자장비",
+            "avgPct": -4.14,
+            "n": 53,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "494120",
-          "company": "큐리오시스",
-          "sector": "헬스케어",
-          "industry": "바이오/제약",
+          "ticker": "040350",
+          "company": "크레오에스지",
+          "sector": "기술",
+          "industry": "IT 서비스",
           "changePct": 29.95,
-          "close": 26250.0,
-          "tradingValue": 48494328750,
+          "close": 2590.0,
+          "tradingValue": 2515786140,
           "priceSource": "naver",
-          "marketCapB": 0.401,
-          "reason": "3분기 누적 매출 29% 증가",
-          "reasonStatus": "ok",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +9.5%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "큐리오시스 2만6250원 상한가…3분기 누적 매출 29% 증가",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246851",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 9.51,
-            "n": 23,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "389030",
-          "company": "지니너스",
-          "sector": "헬스케어",
-          "industry": "바이오",
-          "changePct": 29.86,
-          "close": 2805.0,
-          "tradingValue": 9745927620,
-          "priceSource": "naver",
-          "marketCapB": 0.11,
-          "reason": "AI 신약 개발 및 기술이전 기대감",
+          "marketCapB": 0.051,
+          "reason": "누적 매출 85억원, 영업손실 16억원",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -2090,17 +2123,116 @@
           "evidence": [
             {
               "type": "news",
-              "title": "[특징주] 지니너스 , AI 신약 개발·기술이전 기대감에 30%↑",
-              "link": "https://www.newspim.com/news/view/20261221000272",
-              "source": "newspim.com",
-              "date": "2026-12-21"
+              "title": "크레오에스지 2590원 상한가…누적 매출 85억원, 영업손실 16억원",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247165",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "바이오",
-            "avgPct": -0.75,
-            "n": 44,
+            "name": "IT 서비스",
+            "avgPct": 0.1,
+            "n": 65,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "070300",
+          "company": "퀀텀레일",
+          "sector": "기술",
+          "industry": "모바일 부품",
+          "changePct": 29.85,
+          "close": 348.0,
+          "tradingValue": 3832073340,
+          "priceSource": "naver",
+          "marketCapB": 0.012,
+          "reason": "대여금 20억7000만원 부동산으로 회수",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "퀀텀레일 348원 상한가…대여금 20억7000만원 부동산으로 회수",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247167",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "모바일 부품",
+            "avgPct": -0.36,
+            "n": 30,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "271160",
+          "company": "하나에어로",
+          "sector": "산업재",
+          "industry": "방산/우주항공",
+          "changePct": 23.01,
+          "close": 8660.0,
+          "tradingValue": 196527338080,
+          "priceSource": "naver",
+          "marketCapB": 0.154,
+          "reason": "스페이스X 스타십 1단 회수 성공",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "하나에어로 , 스페이스X 스타십 1단 회수 성공…완전 재사용 시대 앞두고...",
+              "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308092",
+              "source": "financialpost.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "방산/우주항공",
+            "avgPct": 0.99,
+            "n": 29,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "047400",
+          "company": "유니온머티리얼",
+          "sector": "경기소비재",
+          "industry": "자동차부품",
+          "changePct": 17.75,
+          "close": 3250.0,
+          "tradingValue": 3129460750,
+          "priceSource": "naver",
+          "marketCapB": 0.027,
+          "reason": "미국 대중 반도체 수출 통제 강화",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "[특징주] 美 대중 반도체 수출통제 강화에 희토류株 ' 유니온머티리얼 ·...",
+              "link": "https://www.newspim.com/news/view/20261222000386",
+              "source": "newspim.com",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "자동차부품",
+            "avgPct": 0.64,
+            "n": 80,
             "weighting": "시총가중"
           }
         },
@@ -2109,105 +2241,12 @@
           "company": "소마젠",
           "sector": "헬스케어",
           "industry": "바이오/제약",
-          "changePct": 29.85,
-          "close": 3415.0,
-          "tradingValue": 4490024925,
+          "changePct": 16.54,
+          "close": 3980.0,
+          "tradingValue": 14083576260,
           "priceSource": "naver",
-          "marketCapB": 0.066,
-          "reason": "바이오/제약 업종 동반 상승(시총가중 평균 +10.3%)",
-          "reasonStatus": "sector",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +10.3%)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 10.29,
-            "n": 23,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "382150",
-          "company": "온코크로스",
-          "sector": "헬스케어",
-          "industry": "바이오/제약",
-          "changePct": 29.95,
-          "close": 4795.0,
-          "tradingValue": 3499084120,
-          "priceSource": "naver",
-          "marketCapB": 0.063,
-          "reason": "후보물질 공동개발",
-          "reasonStatus": "ok",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +10.3%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "온코크로스 4795원 상한가…에이프릴바이오 등과 후보물질 공동개발",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246850",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 10.29,
-            "n": 23,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "461030",
-          "company": "아이엠비디엑스",
-          "sector": "헬스케어",
-          "industry": "바이오/제약",
-          "changePct": 29.93,
-          "close": 3560.0,
-          "tradingValue": 3824045200,
-          "priceSource": "naver",
-          "marketCapB": 0.051,
-          "reason": "CT 폐결절 위험도 가르는 혈액분석 기술",
-          "reasonStatus": "ok",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +10.3%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "[특징주] 아이엠비디엑스 , CT 폐결절 위험도 가르는 혈액분석 기술로 상...",
-              "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37100",
-              "source": "biotimes.co.kr",
-              "date": "2026-12-18"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 10.32,
-            "n": 23,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "005320",
-          "company": "온타이드",
-          "sector": "경기소비재",
-          "industry": "의류/패션",
-          "changePct": 29.95,
-          "close": 1215.0,
-          "tradingValue": 210023685,
-          "priceSource": "naver",
-          "marketCapB": 0.042,
-          "reason": "약진통상 거래계획 공시",
+          "marketCapB": 0.077,
+          "reason": "단일세포 분석 추가 수주",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -2216,17 +2255,83 @@
           "evidence": [
             {
               "type": "news",
-              "title": "온타이드 1215원으로 29.95% 상승…약진통상 거래계획 공시",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246849",
+              "title": "소마젠 4010원, 17.42% 상승…단일세포 분석 추가 수주",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247170",
               "source": "job-post.co.kr",
-              "date": "2026-12-21"
+              "date": "2026-12-22"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "의류/패션",
-            "avgPct": 1.29,
-            "n": 38,
+            "name": "바이오/제약",
+            "avgPct": 0.68,
+            "n": 23,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "493410",
+          "company": "넥스아이",
+          "sector": "헬스케어",
+          "industry": "바이오",
+          "changePct": 15.23,
+          "close": 6130.0,
+          "tradingValue": 83679673720,
+          "priceSource": "naver",
+          "marketCapB": 0.283,
+          "reason": "면역항암제 불응암 후보 개발",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "넥스아이 6420원, 장중 20% 넘게 상승…면역항암제 불응암 후보 개발",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247076",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "바이오",
+            "avgPct": 1.99,
+            "n": 44,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "000910",
+          "company": "유니온",
+          "sector": "소재",
+          "industry": "건축자재",
+          "changePct": 12.9,
+          "close": 2800.0,
+          "tradingValue": 4262392400,
+          "priceSource": "naver",
+          "marketCapB": 0.044,
+          "reason": "희토류 공급망 다변화 기대",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "희토류 공급망 다변화 기대… 유니온 ·노바텍 매수세 '후끈'",
+              "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516758",
+              "source": "pinpointnews.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "건축자재",
+            "avgPct": 0.64,
+            "n": 28,
             "weighting": "시총가중"
           }
         },
@@ -2235,96 +2340,187 @@
           "company": "엠비디",
           "sector": "헬스케어",
           "industry": "바이오/제약",
-          "changePct": 29.82,
-          "close": 6160.0,
-          "tradingValue": 4428023600,
+          "changePct": 12.34,
+          "close": 6920.0,
+          "tradingValue": 32678758880,
           "priceSource": "naver",
-          "marketCapB": 0.088,
-          "reason": "오가노이드 관련주 강세",
+          "marketCapB": 0.099,
+          "reason": "온코센시 자궁내막암 검사 추가",
           "reasonStatus": "ok",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +10.2%)",
+          "sectorNote": "",
           "tags": [
-            "섹터동조",
             "뉴스"
           ],
           "evidence": [
             {
               "type": "news",
-              "title": "[속보] 오가노이드 관련주 장초반 강세… 엠비디 상한가·오가노이드사이...",
-              "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637970",
-              "source": "cbci.co.kr",
+              "title": "엠비디 , '온코센시'에 자궁내막암 검사 추가…적용 암종 5개로 확대",
+              "link": "https://n.news.naver.com/mnews/article/008/0005458414?sid=101",
+              "source": "mt.co.kr",
+              "date": "2026-12-21"
+            },
+            {
+              "type": "news",
+              "title": "엠비디 , '온코센시' 대상 암종 자궁내막암 확대",
+              "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437702",
+              "source": "daily.hankooki.com",
               "date": "2026-12-21"
             }
           ],
           "sectorMove": {
             "level": "업종",
             "name": "바이오/제약",
-            "avgPct": 10.24,
+            "avgPct": 0.7,
             "n": 23,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "445680",
-          "company": "큐리옥스바이오시스템즈",
-          "sector": "헬스케어",
-          "industry": "바이오/제약",
-          "changePct": 29.92,
-          "close": 55800.0,
-          "tradingValue": 54588861000,
+          "ticker": "160190",
+          "company": "하이젠알앤엠",
+          "sector": "산업재",
+          "industry": "기계",
+          "changePct": 10.66,
+          "close": 31150.0,
+          "tradingValue": 23885539650,
           "priceSource": "naver",
-          "marketCapB": 0.961,
-          "reason": "바이오/제약 업종 동반 상승(지씨지놈·마크로젠 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "바이오/제약 업종 동반 상승(지씨지놈·마크로젠 등)",
+          "marketCapB": 0.97,
+          "reason": "CES 2027 공개 모바일 매니퓰레이터용 액추에이터 공급",
+          "reasonStatus": "ok",
+          "sectorNote": "",
           "tags": [
-            "섹터동조"
+            "뉴스"
           ],
-          "evidence": [],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "하이젠알앤엠 , 'CES 2027' 공개 모바일 매니퓰레이터에 일체형 액추에이...",
+              "link": "https://www.the-stock.kr/news/articleView.html?idxno=34153",
+              "source": "the-stock.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "하이젠알앤엠 , 글로벌 로보틱스 기업에 모바일 매니퓰레이터용 액추에...",
+              "link": "https://www.widedaily.com/news/articleView.html?idxno=306766",
+              "source": "widedaily.com",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "하이젠알앤엠 , 글로벌 로보틱스 기업 'CES 2027' 출품 제품에 액추에이터...",
+              "link": "http://www.newsprime.co.kr/news/article.html?no=760220",
+              "source": "newsprime.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
           "sectorMove": {
             "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 8.08,
-            "n": 23,
+            "name": "기계",
+            "avgPct": -0.02,
+            "n": 59,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "475960",
-          "company": "토모큐브",
+          "ticker": "087010",
+          "company": "펩트론",
           "sector": "헬스케어",
-          "industry": "바이오/제약",
-          "changePct": 29.84,
-          "close": 41550.0,
-          "tradingValue": 40112910150,
+          "industry": "바이오",
+          "changePct": 10.39,
+          "close": 102000.0,
+          "tradingValue": 60494364000,
           "priceSource": "naver",
-          "marketCapB": 0.557,
-          "reason": "바이오/제약 업종 동반 상승(시총가중 평균 +9.2%)",
-          "reasonStatus": "sector",
-          "sectorNote": "바이오/제약 업종 동반 상승(시총가중 평균 +9.2%)",
+          "marketCapB": 2.39,
+          "reason": "비만치료제 기술이전 및 임상 기대감",
+          "reasonStatus": "ok",
+          "sectorNote": "",
           "tags": [
-            "섹터동조"
+            "뉴스"
           ],
-          "evidence": [],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "[특징주] 펩트론 , 비만치료제 기술이전·임상 기대감에 강세 지속...10%대...",
+              "link": "https://www.widedaily.com/news/articleView.html?idxno=306781",
+              "source": "widedaily.com",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "펩트론 10만원선 돌파…월 1회 세마글루타이드 후보 1상에 초점",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247063",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "펩트론 주가 10% 급등…저점 대비 71% 반등, 공매도 잔고 107만주 주목",
+              "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306857",
+              "source": "topstarnews.net",
+              "date": "2026-12-22"
+            }
+          ],
           "sectorMove": {
             "level": "업종",
-            "name": "바이오/제약",
-            "avgPct": 9.17,
-            "n": 23,
+            "name": "바이오",
+            "avgPct": 1.89,
+            "n": 44,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "002870",
-          "company": "신풍",
+          "ticker": "001080",
+          "company": "MH머트리얼즈",
           "sector": "소재",
-          "industry": "포장재",
-          "changePct": 29.93,
-          "close": 1272.0,
-          "tradingValue": 6218028264,
+          "industry": "철강",
+          "changePct": 9.56,
+          "close": 5500.0,
+          "tradingValue": 2707595000,
           "priceSource": "naver",
-          "marketCapB": 0.044,
-          "reason": "최대주주 변경 제안 검토",
+          "marketCapB": 0.194,
+          "reason": "보통주 자기주식 소각 결정",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "공시",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "disclosure",
+              "title": "DART: 주식소각결정",
+              "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800318",
+              "source": "DART",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "MH머트리얼즈 , 보통주 자기주식 2027년 1월 소각 결정",
+              "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306883",
+              "source": "topstarnews.net",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "철강",
+            "avgPct": 0.57,
+            "n": 33,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "098070",
+          "company": "한텍",
+          "sector": "소재",
+          "industry": "에너지소재",
+          "changePct": 9.31,
+          "close": 16670.0,
+          "tradingValue": 28612754740,
+          "priceSource": "naver",
+          "marketCapB": 0.187,
+          "reason": "북미 열교환기 계약액 288억7200만원으로 정정",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -2333,129 +2529,63 @@
           "evidence": [
             {
               "type": "news",
-              "title": "신풍 29.01% 올라 1263원…최대주주 변경 제안은 검토 단계",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246857",
+              "title": "한텍 1만6770원 마감…북미 열교환기 계약액 288억7200만원으로 정정",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247179",
               "source": "job-post.co.kr",
-              "date": "2026-12-21"
+              "date": "2026-12-22"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "포장재",
-            "avgPct": -0.68,
-            "n": 16,
+            "name": "에너지소재",
+            "avgPct": -0.31,
+            "n": 20,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "439580",
-          "company": "블루엠텍",
-          "sector": "헬스케어",
-          "industry": "의료서비스",
-          "changePct": 24.3,
-          "close": 2210.0,
-          "tradingValue": 5047003520,
-          "priceSource": "naver",
-          "marketCapB": 0.074,
-          "reason": "3분기 잠정 매출 903억원",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "블루엠텍 25.14% 상승 마감…3분기 잠정 매출 903억원",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246859",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "의료서비스",
-            "avgPct": 6.2,
-            "n": 13,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "394800",
-          "company": "쓰리빌리언",
-          "sector": "헬스케어",
-          "industry": "의료 IT",
-          "changePct": 21.0,
-          "close": 13250.0,
-          "tradingValue": 80850042500,
-          "priceSource": "naver",
-          "marketCapB": 0.421,
-          "reason": "희귀질환 검사 매출 증가",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "쓰리빌리언 20.09% 뛰어 1만3150원…희귀질환 검사 매출 증가",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246818",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "의료 IT",
-            "avgPct": 4.55,
-            "n": 11,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "376270",
-          "company": "HEM파마",
-          "sector": "헬스케어",
-          "industry": "의료서비스",
-          "changePct": 20.12,
-          "close": 31050.0,
-          "tradingValue": 5131416150,
-          "priceSource": "naver",
-          "marketCapB": 0.226,
-          "reason": "AI 헬스케어주 강세",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "AI 헬스케어주 강세에 HEM파마 20% 급등…장중 상한가 터치",
-              "link": "https://n.news.naver.com/mnews/article/015/0005368026?sid=105",
-              "source": "hankyung.com",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "의료서비스",
-            "avgPct": 5.47,
-            "n": 13,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "230240",
-          "company": "에치에프알",
+          "ticker": "056360",
+          "company": "코위버",
           "sector": "기술",
           "industry": "통신장비",
-          "changePct": 19.15,
-          "close": 14810.0,
-          "tradingValue": 15358517970,
+          "changePct": 9.98,
+          "close": 9590.0,
+          "tradingValue": 20577119150,
           "priceSource": "naver",
-          "marketCapB": 0.197,
+          "marketCapB": 0.094,
+          "reason": "광전송 장비업체 누적 매출 411억원",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "코위버 9590원으로 9.98% 상승…광전송 장비업체 누적 매출 411억원",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247178",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "통신장비",
+            "avgPct": -1.41,
+            "n": 32,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "027410",
+          "company": "BGF",
+          "sector": "소재",
+          "industry": "화학",
+          "changePct": 9.51,
+          "close": 5240.0,
+          "tradingValue": 3466144720,
+          "priceSource": "naver",
+          "marketCapB": 0.502,
           "reason": "뚜렷한 재료 확인 안 됨",
           "reasonStatus": "none",
           "sectorNote": "",
@@ -2465,58 +2595,100 @@
           "evidence": [],
           "sectorMove": {
             "level": "업종",
-            "name": "통신장비",
-            "avgPct": 2.9,
-            "n": 32,
+            "name": "화학",
+            "avgPct": 0.14,
+            "n": 70,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "468530",
-          "company": "프로티나",
-          "sector": "헬스케어",
-          "industry": "바이오",
-          "changePct": 18.63,
-          "close": 98700.0,
-          "tradingValue": 195331248000,
+          "ticker": "007700",
+          "company": "F&F홀딩스",
+          "sector": "산업재",
+          "industry": "지주회사",
+          "changePct": 9.49,
+          "close": 20200.0,
+          "tradingValue": 7196492400,
           "priceSource": "naver",
-          "marketCapB": 1.095,
-          "reason": "항체 공동개발 본계약 체결",
-          "reasonStatus": "ok",
-          "sectorNote": "",
+          "marketCapB": 0.79,
+          "reason": "지주회사 업종 동반 상승(세아제강지주·코오롱 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "지주회사 업종 동반 상승(세아제강지주·코오롱 등)",
           "tags": [
-            "뉴스"
+            "섹터동조"
           ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "프로티나 18.63% 올라 9만8700원…항체 공동개발 본계약에 주목",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246744",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
+          "evidence": [],
           "sectorMove": {
             "level": "업종",
-            "name": "바이오",
-            "avgPct": -0.86,
-            "n": 44,
+            "name": "지주회사",
+            "avgPct": -2.13,
+            "n": 84,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "072710",
+          "company": "농심홀딩스",
+          "sector": "산업재",
+          "industry": "지주회사",
+          "changePct": 8.54,
+          "close": 99100.0,
+          "tradingValue": 4534320500,
+          "priceSource": "naver",
+          "marketCapB": 0.464,
+          "reason": "지주회사 업종 동반 상승(F&F홀딩스·세아제강지주 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "지주회사 업종 동반 상승(F&F홀딩스·세아제강지주 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "지주회사",
+            "avgPct": -2.12,
+            "n": 84,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "003030",
+          "company": "세아제강지주",
+          "sector": "산업재",
+          "industry": "지주회사",
+          "changePct": 8.38,
+          "close": 124100.0,
+          "tradingValue": 6072461200,
+          "priceSource": "naver",
+          "marketCapB": 0.517,
+          "reason": "지주회사 업종 동반 상승(F&F홀딩스·코오롱 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "지주회사 업종 동반 상승(F&F홀딩스·코오롱 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "지주회사",
+            "avgPct": -2.12,
+            "n": 84,
             "weighting": "시총가중"
           }
         }
       ],
       "down": [
         {
-          "ticker": "331740",
-          "company": "아우토크립트",
-          "sector": "기술",
-          "industry": "소프트웨어",
-          "changePct": -18.22,
-          "close": 8350.0,
-          "tradingValue": 3564681800,
+          "ticker": "383930",
+          "company": "디티앤씨알오",
+          "sector": "헬스케어",
+          "industry": "바이오/제약",
+          "changePct": -29.98,
+          "close": 1460.0,
+          "tradingValue": 4193864600,
           "priceSource": "naver",
-          "marketCapB": 0.081,
-          "reason": "고점 대비 하락 마감",
+          "marketCapB": 0.019,
+          "reason": "자산재평가 및 신주 상장 예정",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -2525,322 +2697,65 @@
           "evidence": [
             {
               "type": "news",
-              "title": "아우토크립트 , 1만510원 고점에서 8350원 마감…18.22% 하락",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246875",
+              "title": "디티앤씨알오 주가 하한가…24일 신주 233만주 상장·시가총액 200억원 ...",
+              "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307029",
+              "source": "topstarnews.net",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "디티앤씨알오 1460원 하한가…일반공모 신주 24일 상장 예정",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247181",
               "source": "job-post.co.kr",
-              "date": "2026-12-21"
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "바이오/제약",
+            "avgPct": 0.83,
+            "n": 24,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "480200",
+          "company": "인터엑스",
+          "sector": "기술",
+          "industry": "소프트웨어",
+          "changePct": -28.71,
+          "close": 9040.0,
+          "tradingValue": 93594247840,
+          "priceSource": "naver",
+          "marketCapB": 0.126,
+          "reason": "상장 둘째 날 공모가 대비 높은 가격 유지",
+          "reasonStatus": "ok",
+          "sectorNote": "소프트웨어 업종 동반 하락(지슨·아우토크립트 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "인터엑스 , 상장 둘째 날 1만원 밑돌아…공모가보다 24.5% 높아",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247084",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "인터엑스 주가 20% 급락…단일 기관 32만주 순매도, 개인 359만주 매수",
+              "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306901",
+              "source": "topstarnews.net",
+              "date": "2026-12-22"
             }
           ],
           "sectorMove": {
             "level": "업종",
             "name": "소프트웨어",
-            "avgPct": 3.99,
+            "avgPct": 1.8,
             "n": 33,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "021040",
-          "company": "대호특수강",
-          "sector": "소재",
-          "industry": "철강",
-          "changePct": -15.55,
-          "close": 2010.0,
-          "tradingValue": 1387460790,
-          "priceSource": "naver",
-          "marketCapB": 0.022,
-          "reason": "거래 재개 후 하락 마감",
-          "reasonStatus": "ok",
-          "sectorNote": "철강 업종 동반 하락(광진실업·KBI동양철관 등)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "대호특수강 2000원에 마감…거래 재개 뒤 15.97% 하락",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246876",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "대호특수강 우 3575원으로 18.56% 하락…단일가매매 지정 연장 공시",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246874",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "철강",
-            "avgPct": -0.16,
-            "n": 34,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "026910",
-          "company": "광진실업",
-          "sector": "소재",
-          "industry": "철강",
-          "changePct": -14.58,
-          "close": 914.0,
-          "tradingValue": 726697636,
-          "priceSource": "naver",
-          "marketCapB": 0.008,
-          "reason": "전환사채권 발행 결정",
-          "reasonStatus": "ok",
-          "sectorNote": "철강 업종 동반 하락(대호특수강·KBI동양철관 등)",
-          "tags": [
-            "섹터동조",
-            "공시"
-          ],
-          "evidence": [
-            {
-              "type": "disclosure",
-              "title": "DART: [기재정정]주요사항보고서(전환사채권발행결정)",
-              "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000298",
-              "source": "DART",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "철강",
-            "avgPct": -0.16,
-            "n": 34,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "336370",
-          "company": "솔루스첨단소재",
-          "sector": "기술",
-          "industry": "전자장비",
-          "changePct": -11.76,
-          "close": 5850.0,
-          "tradingValue": 7093318050,
-          "priceSource": "naver",
-          "marketCapB": 0.412,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "전자장비",
-            "avgPct": 1.23,
-            "n": 52,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "065690",
-          "company": "파커스",
-          "sector": "기술",
-          "industry": "IT 장비",
-          "changePct": -10.87,
-          "close": 2460.0,
-          "tradingValue": 214024920,
-          "priceSource": "naver",
-          "marketCapB": 0.03,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "IT 장비",
-            "avgPct": 2.88,
-            "n": 7,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "008970",
-          "company": "KBI동양철관",
-          "sector": "소재",
-          "industry": "철강",
-          "changePct": -10.04,
-          "close": 1317.0,
-          "tradingValue": 22943268669,
-          "priceSource": "naver",
-          "marketCapB": 0.136,
-          "reason": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "철강",
-            "avgPct": -0.11,
-            "n": 33,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "119830",
-          "company": "아이텍",
-          "sector": "기술",
-          "industry": "반도체",
-          "changePct": -10.28,
-          "close": 4845.0,
-          "tradingValue": 5940163800,
-          "priceSource": "naver",
-          "marketCapB": 0.13,
-          "reason": "900억원 규모 유상증자 결정",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "아이텍 , 900억원 유상증자 발표 다음 거래일 10.09% 하락",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246883",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "넥스플렉스 인수에 900억 증자 나선 아이텍 …주주 부담 커지는데 투자금...",
-              "link": "https://www.newspim.com/news/view/20261221000468",
-              "source": "newspim.com",
-              "date": "2026-12-21"
-            },
-            {
-              "type": "news",
-              "title": "[특징주] 아이텍 , 900억원 규모 유상증자 결정에 9%대 급락",
-              "link": "https://www.viva100.com/article/20261221500307",
-              "source": "viva100.com",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "반도체",
-            "avgPct": 3.05,
-            "n": 143,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "476830",
-          "company": "알지노믹스",
-          "sector": "헬스케어",
-          "industry": "바이오",
-          "changePct": -10.46,
-          "close": 32100.0,
-          "tradingValue": 61006338900,
-          "priceSource": "naver",
-          "marketCapB": 0.909,
-          "reason": "바이오 업종 동반 하락(넥스아이·지아이이노베이션 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "바이오 업종 동반 하락(넥스아이·지아이이노베이션 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오",
-            "avgPct": -0.68,
-            "n": 44,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "310200",
-          "company": "애니플러스",
-          "sector": "커뮤니케이션",
-          "industry": "엔터테인먼트",
-          "changePct": -9.62,
-          "close": 2350.0,
-          "tradingValue": 5528085950,
-          "priceSource": "naver",
-          "marketCapB": 0.122,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "엔터테인먼트",
-            "avgPct": 0.63,
-            "n": 25,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "027040",
-          "company": "서울전자통신",
-          "sector": "기술",
-          "industry": "전자장비",
-          "changePct": -9.37,
-          "close": 2805.0,
-          "tradingValue": 923142330,
-          "priceSource": "naver",
-          "marketCapB": 0.039,
-          "reason": "제3자배정 증자로 최대주주 변경",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "서울전자통신 9.37% 하락…제3자배정 증자로 최대주주 변경",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246887",
-              "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "전자장비",
-            "avgPct": 0.99,
-            "n": 53,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "014990",
-          "company": "인디에프",
-          "sector": "경기소비재",
-          "industry": "의류/패션",
-          "changePct": -8.67,
-          "close": 2790.0,
-          "tradingValue": 1246530150,
-          "priceSource": "naver",
-          "marketCapB": 0.042,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "의류/패션",
-            "avgPct": 1.29,
-            "n": 38,
             "weighting": "시총가중"
           }
         },
@@ -2849,189 +2764,80 @@
           "company": "엑시온그룹",
           "sector": "산업재",
           "industry": "건설",
-          "changePct": -9.34,
-          "close": 1010.0,
-          "tradingValue": 211422290,
+          "changePct": -18.22,
+          "close": 826.0,
+          "tradingValue": 508689622,
           "priceSource": "naver",
-          "marketCapB": 0.024,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
+          "marketCapB": 0.02,
+          "reason": "자기전환사채 잔금 수령일 변경",
+          "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
-            "불명"
+            "뉴스"
           ],
-          "evidence": [],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "엑시온그룹 826원으로 밀려…자기전환사채 잔금 수령 내년 2월로 변경",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247183",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
           "sectorMove": {
             "level": "업종",
             "name": "건설",
-            "avgPct": 2.16,
+            "avgPct": -0.24,
             "n": 51,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "052400",
-          "company": "코나아이",
+          "ticker": "446840",
+          "company": "지슨",
           "sector": "기술",
-          "industry": "IT 서비스",
-          "changePct": -8.74,
-          "close": 31850.0,
-          "tradingValue": 37011005850,
+          "industry": "소프트웨어",
+          "changePct": -18.11,
+          "close": 3075.0,
+          "tradingValue": 1371363900,
           "priceSource": "naver",
-          "marketCapB": 0.678,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "IT 서비스",
-            "avgPct": 3.68,
-            "n": 64,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "052020",
-          "company": "에스티큐브",
-          "sector": "헬스케어",
-          "industry": "바이오",
-          "changePct": -8.94,
-          "close": 7540.0,
-          "tradingValue": 1318821400,
-          "priceSource": "naver",
-          "marketCapB": 0.513,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "바이오",
-            "avgPct": -0.71,
-            "n": 44,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "092790",
-          "company": "넥스틸",
-          "sector": "소재",
-          "industry": "철강",
-          "changePct": -8.41,
-          "close": 8390.0,
-          "tradingValue": 5505601900,
-          "priceSource": "naver",
-          "marketCapB": 0.217,
-          "reason": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "철강",
-            "avgPct": -0.1,
-            "n": 33,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "192410",
-          "company": "오늘이엔엠",
-          "sector": "기술",
-          "industry": "통신장비",
-          "changePct": -7.72,
-          "close": 2450.0,
-          "tradingValue": 616547400,
-          "priceSource": "naver",
-          "marketCapB": 0.061,
-          "reason": "액면가 병합 추진",
+          "marketCapB": 0.034,
+          "reason": "운영자금 30억원 일반공모 유상증자 결정",
           "reasonStatus": "ok",
-          "sectorNote": "",
+          "sectorNote": "소프트웨어 업종 동반 하락(인터엑스·아우토크립트 등)",
           "tags": [
+            "섹터동조",
+            "공시",
             "뉴스"
           ],
           "evidence": [
             {
+              "type": "disclosure",
+              "title": "DART: 주요사항보고서(유상증자결정)",
+              "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000192",
+              "source": "DART",
+              "date": "2026-12-21"
+            },
+            {
               "type": "news",
-              "title": "오늘이엔엠 2430원 마감…액면가 200원에서 500원으로 병합 추진",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246894",
+              "title": "지슨 3160원으로 15.85% 하락…운영자금 30억원 일반공모",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247185",
               "source": "job-post.co.kr",
-              "date": "2026-12-21"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "통신장비",
-            "avgPct": 3.17,
-            "n": 32,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "002710",
-          "company": "TCC스틸",
-          "sector": "소재",
-          "industry": "철강",
-          "changePct": -8.0,
-          "close": 10010.0,
-          "tradingValue": 5112427320,
-          "priceSource": "naver",
-          "marketCapB": 0.262,
-          "reason": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-          "reasonStatus": "sector",
-          "sectorNote": "철강 업종 동반 하락(대호특수강·광진실업 등)",
-          "tags": [
-            "섹터동조"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "철강",
-            "avgPct": -0.09,
-            "n": 33,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "054920",
-          "company": "한컴위드",
-          "sector": "소재",
-          "industry": "비철금속",
-          "changePct": -8.14,
-          "close": 6430.0,
-          "tradingValue": 49560922520,
-          "priceSource": "naver",
-          "marketCapB": 0.181,
-          "reason": "개인정보 유출",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
+              "date": "2026-12-22"
+            },
             {
               "type": "news",
-              "title": "'위탁없이 자체관리'하던 보안기업 한컴위드 , 개인정보 유출 됐다",
-              "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248801",
-              "source": "safetimes.co.kr",
+              "title": "지슨 , 30억원 규모 일반공모 유상증자",
+              "link": "https://n.news.naver.com/mnews/article/018/0006428799?sid=101",
+              "source": "edaily.co.kr",
               "date": "2026-12-21"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "비철금속",
-            "avgPct": 0.17,
-            "n": 19,
+            "name": "소프트웨어",
+            "avgPct": 1.41,
+            "n": 34,
             "weighting": "시총가중"
           }
         },
@@ -3040,12 +2846,12 @@
           "company": "다보링크",
           "sector": "기술",
           "industry": "통신장비",
-          "changePct": -8.18,
-          "close": 202.0,
-          "tradingValue": 274500830,
+          "changePct": -16.83,
+          "close": 168.0,
+          "tradingValue": 741802656,
           "priceSource": "naver",
-          "marketCapB": 0.011,
-          "reason": "주식병합에 따른 거래정지 예고",
+          "marketCapB": 0.009,
+          "reason": "주식병합으로 인한 거래정지 예고",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -3071,21 +2877,155 @@
           "sectorMove": {
             "level": "업종",
             "name": "통신장비",
-            "avgPct": 3.12,
+            "avgPct": -1.34,
             "n": 33,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "272450",
-          "company": "진에어",
-          "sector": "산업재",
-          "industry": "항공",
-          "changePct": -7.38,
-          "close": 7530.0,
-          "tradingValue": 7371290190,
+          "ticker": "123840",
+          "company": "뉴온",
+          "sector": "헬스케어",
+          "industry": "의료서비스",
+          "changePct": -14.76,
+          "close": 1536.0,
+          "tradingValue": 584249856,
           "priceSource": "naver",
-          "marketCapB": 0.39,
+          "marketCapB": 0.024,
+          "reason": "건강기능식품·생활용품 사업 3분기 매출",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "뉴온 1536원 마감…건강기능식품·생활용품 사업 3분기 매출 137억원",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247186",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "의료서비스",
+            "avgPct": -1.81,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "365340",
+          "company": "성일하이텍",
+          "sector": "산업재",
+          "industry": "전기제품",
+          "changePct": -12.95,
+          "close": 18760.0,
+          "tradingValue": 5035165240,
+          "priceSource": "naver",
+          "marketCapB": 0.242,
+          "reason": "군산 3공장 가동률 100% 공개",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "성일하이텍 1만8810원으로 하락…군산 3공장 가동률 100% 공개",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247188",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "전기제품",
+            "avgPct": -1.99,
+            "n": 38,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "064290",
+          "company": "인텍플러스",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -13.01,
+          "close": 39800.0,
+          "tradingValue": 11117732000,
+          "priceSource": "naver",
+          "marketCapB": 0.523,
+          "reason": "반도체 검사장비 계약 196억원으로 정정",
+          "reasonStatus": "ok",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.4%)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "인텍플러스 4만원 밑으로…반도체 검사장비 계약 196억원으로 정정",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247187",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "반도체",
+            "avgPct": -4.36,
+            "n": 143,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "394800",
+          "company": "쓰리빌리언",
+          "sector": "헬스케어",
+          "industry": "의료 IT",
+          "changePct": -11.65,
+          "close": 11680.0,
+          "tradingValue": 29180751360,
+          "priceSource": "naver",
+          "marketCapB": 0.371,
+          "reason": "희귀질환 진단 누적 매출 45.1% 증가",
+          "reasonStatus": "ok",
+          "sectorNote": "의료 IT 업종 동반 하락(시총가중 평균 -4.2%)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "쓰리빌리언 1만1560원 마감…희귀질환 진단 누적 매출 45.1% 증가",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247189",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "의료 IT",
+            "avgPct": -4.23,
+            "n": 11,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "389020",
+          "company": "자람테크놀로지",
+          "sector": "기술",
+          "industry": "통신장비",
+          "changePct": -10.85,
+          "close": 13640.0,
+          "tradingValue": 1853471400,
+          "priceSource": "naver",
+          "marketCapB": 0.093,
           "reason": "뚜렷한 재료 확인 안 됨",
           "reasonStatus": "none",
           "sectorNote": "",
@@ -3095,9 +3035,355 @@
           "evidence": [],
           "sectorMove": {
             "level": "업종",
-            "name": "항공",
-            "avgPct": -0.04,
-            "n": 5,
+            "name": "통신장비",
+            "avgPct": -1.27,
+            "n": 32,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "059210",
+          "company": "메타바이오메드",
+          "sector": "헬스케어",
+          "industry": "의료기기",
+          "changePct": -10.18,
+          "close": 4545.0,
+          "tradingValue": 22425970815,
+          "priceSource": "naver",
+          "marketCapB": 0.123,
+          "reason": "경영권 분쟁 및 공개매수 개시",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "공시",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "disclosure",
+              "title": "DART: 공개매수설명서",
+              "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000004",
+              "source": "DART",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "disclosure",
+              "title": "DART: 공개매수신고서",
+              "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000003",
+              "source": "DART",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "메타바이오메드 4560원…주당 5500원 자사주 공개매수 개시",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247196",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "의료기기",
+            "avgPct": -0.47,
+            "n": 58,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "131290",
+          "company": "티에스이",
+          "sector": "기술",
+          "industry": "반도체",
+          "changePct": -10.4,
+          "close": 167100.0,
+          "tradingValue": 8099504100,
+          "priceSource": "naver",
+          "marketCapB": 1.848,
+          "reason": "3분기 영업익 527억원",
+          "reasonStatus": "ok",
+          "sectorNote": "반도체 업종 동반 하락(시총가중 평균 -4.3%)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "티에스이 16만7100원으로 10.40% 하락…3분기 영업익 527억원",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247193",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "반도체",
+            "avgPct": -4.35,
+            "n": 143,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "008830",
+          "company": "대동기어",
+          "sector": "산업재",
+          "industry": "기계",
+          "changePct": -10.36,
+          "close": 2595.0,
+          "tradingValue": 4775443560,
+          "priceSource": "naver",
+          "marketCapB": 0.05,
+          "reason": "회사채 원리금 미지급 발생",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "공시",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "disclosure",
+              "title": "DART: 사채원리금미지급발생",
+              "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900285",
+              "source": "DART",
+              "date": "2026-12-21"
+            },
+            {
+              "type": "news",
+              "title": "대동기어 2570원 마감…회사채 원리금 280억5775만원 미지급",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247194",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "기계",
+            "avgPct": 0.33,
+            "n": 59,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "091580",
+          "company": "상신이디피",
+          "sector": "산업재",
+          "industry": "전기제품",
+          "changePct": -9.27,
+          "close": 19870.0,
+          "tradingValue": 6557000650,
+          "priceSource": "naver",
+          "marketCapB": 0.264,
+          "reason": "배터리 부품사 누적 매출 2539억원",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "상신이디피 2만원 아래 마감…배터리 부품사 누적 매출 2539억원",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247200",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "전기제품",
+            "avgPct": -2.04,
+            "n": 38,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "424960",
+          "company": "스마트레이더시스템",
+          "sector": "경기소비재",
+          "industry": "자동차부품",
+          "changePct": -9.7,
+          "close": 3585.0,
+          "tradingValue": 726844410,
+          "priceSource": "naver",
+          "marketCapB": 0.059,
+          "reason": "누적 매출액 43억원",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "스마트레이더시스템 3585원 하락 마감…누적 매출 43억원",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247198",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "자동차부품",
+            "avgPct": 0.65,
+            "n": 79,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "174900",
+          "company": "앱클론",
+          "sector": "헬스케어",
+          "industry": "바이오",
+          "changePct": -9.62,
+          "close": 24900.0,
+          "tradingValue": 6822898800,
+          "priceSource": "naver",
+          "marketCapB": 0.5,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "바이오",
+            "avgPct": 2.05,
+            "n": 44,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "007570",
+          "company": "일양약품",
+          "sector": "헬스케어",
+          "industry": "제약",
+          "changePct": -10.5,
+          "close": 6990.0,
+          "tradingValue": 2371581180,
+          "priceSource": "naver",
+          "marketCapB": 0.135,
+          "reason": "놀텍 처방 범위 확대 기대감 소멸",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "[특징주] '놀텍' 처방 범위 확대 기대에도… 일양약품 , 차익실현에 9%↓",
+              "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907686",
+              "source": "newsworks.co.kr",
+              "date": "2026-12-22"
+            },
+            {
+              "type": "news",
+              "title": "[특징주] 일양약품 , '놀텍' 기대감 하루 만에 반락… 차익실현 매물",
+              "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364851",
+              "source": "biztribune.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "제약",
+            "avgPct": 0.14,
+            "n": 117,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "331740",
+          "company": "아우토크립트",
+          "sector": "기술",
+          "industry": "소프트웨어",
+          "changePct": -9.46,
+          "close": 7560.0,
+          "tradingValue": 1293485760,
+          "priceSource": "naver",
+          "marketCapB": 0.074,
+          "reason": "차량 보안업체 3분기 영업손실",
+          "reasonStatus": "ok",
+          "sectorNote": "소프트웨어 업종 동반 하락(인터엑스·지슨 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "아우토크립트 7560원…차량 보안업체 3분기 영업손실 33억원",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247201",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "소프트웨어",
+            "avgPct": 1.5,
+            "n": 33,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "453450",
+          "company": "그리드위즈",
+          "sector": "산업재",
+          "industry": "상업서비스",
+          "changePct": -8.96,
+          "close": 12300.0,
+          "tradingValue": 268066200,
+          "priceSource": "naver",
+          "marketCapB": 0.097,
+          "reason": "임직원 보상용 자사주 취득 추진",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "그리드위즈 1만2260원 하락 마감…임직원 보상용 자사주 취득 추진",
+              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247203",
+              "source": "job-post.co.kr",
+              "date": "2026-12-22"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "상업서비스",
+            "avgPct": 0.3,
+            "n": 21,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "088280",
+          "company": "쏘닉스",
+          "sector": "기술",
+          "industry": "모바일 부품",
+          "changePct": -8.46,
+          "close": 4275.0,
+          "tradingValue": 409493700,
+          "priceSource": "naver",
+          "marketCapB": 0.073,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "모바일 부품",
+            "avgPct": -0.26,
+            "n": 29,
             "weighting": "시총가중"
           }
         }

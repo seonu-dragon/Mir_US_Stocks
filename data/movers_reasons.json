@@ -1,66 +1,138 @@
 {
   "market": "us",
-  "tradeDate": "2026-12-22",
-  "updatedAtKst": "2026-12-23 08:47 KST",
+  "tradeDate": "2026-12-23",
+  "updatedAtKst": "2026-12-24 08:55 KST",
   "status": "partial",
   "attempt": 1,
-  "count": 24,
+  "count": 40,
   "criteria": "시총 20억 달러 이상 · 거래대금 2,500만 달러 이상 · ETF 제외 · 등락률 ±3% 이상 · 방향별 최대 10종목",
   "source": "SEC 8-K · Google News · Yahoo · 시장 스냅샷",
   "note": "공시·뉴스 헤드라인·업종 평균만을 근거로 한 자동 요약이라 틀릴 수 있다. 근거가 없으면 '뚜렷한 재료 확인 안 됨', 요약이 검증을 통과하지 못하면 '요약 실패'. 매매 신호가 아니다.",
   "llm": {
     "llmCalls": 1,
-    "llmStocks": 24,
+    "llmStocks": 40,
     "reused": 0,
-    "asked": 24,
+    "asked": 40,
     "models": [
       "gemini-2.5-flash-lite"
     ],
     "errors": [],
-    "callDate": "2026-12-23",
+    "callDate": "2026-12-24",
     "callsToday": 1
   },
   "indexMoves": [
     {
       "name": "S&P 500(SPY)",
-      "changePct": -0.4
+      "changePct": 0.4
     },
     {
       "name": "나스닥100(QQQ)",
-      "changePct": -1.3
+      "changePct": -0.1
     }
   ],
   "up": [
     {
-      "ticker": "EXE",
-      "company": "Expand Energy",
-      "sector": "ENERGY",
-      "industry": "Oil & Gas Exploration & Production",
-      "changePct": 4.96,
-      "close": 85.88999938964844,
-      "tradingValue": 294533556,
+      "ticker": "LULU",
+      "company": "Lululemon Athletica",
+      "sector": "CONSUMER CYCLICAL",
+      "industry": "Apparel, Accessories & Luxury Goods",
+      "changePct": 6.15,
+      "close": 95.47000122070312,
+      "tradingValue": 344078276,
       "priceSource": "yahoo",
-      "marketCapB": 19.837,
-      "reason": "유가 상승에 따른 에너지 섹터 동반 강세",
-      "reasonStatus": "ok",
-      "sectorNote": "Oil & Gas Exploration & Production 업종 동반 상승(시총가중 평균 +2.1%)",
+      "marketCapB": 10.303,
+      "reason": "뚜렷한 재료 확인 안 됨",
+      "reasonStatus": "none",
+      "sectorNote": "",
       "tags": [
-        "섹터동조",
+        "불명"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "섹터",
+        "name": "CONSUMER CYCLICAL",
+        "avgPct": 0.86,
+        "n": 47,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "CASY",
+      "company": "Casey's",
+      "sector": "CONSUMER DEFENSIVE",
+      "industry": "Food Retail",
+      "changePct": 4.54,
+      "close": 792.3699951171875,
+      "tradingValue": 281252522,
+      "priceSource": "yahoo",
+      "marketCapB": 29.23,
+      "reason": "",
+      "reasonStatus": "failed",
+      "sectorNote": "",
+      "tags": [],
+      "evidence": [],
+      "sectorMove": {
+        "level": "섹터",
+        "name": "CONSUMER DEFENSIVE",
+        "avgPct": 1.31,
+        "n": 32,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "MKC",
+      "company": "McCormick & Company",
+      "sector": "CONSUMER DEFENSIVE",
+      "industry": "Packaged Foods & Meats",
+      "changePct": 4.28,
+      "close": 47.5099983215332,
+      "tradingValue": 155172215,
+      "priceSource": "yahoo",
+      "marketCapB": 12.783,
+      "reason": "CEO, 제한주식단위 2,568주 전환",
+      "reasonStatus": "ok",
+      "sectorNote": "",
+      "tags": [
         "뉴스"
       ],
       "evidence": [
         {
           "type": "news",
-          "title": "Expand Energy (EXE) Stock Is Up 5.1% Today: Energy Stocks Rise With Oil",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFViS21jYklrdVJuX0kteTlDeTdxdEJ3bFJUM05sTFdsakFTOWd4UzM1dzJjdEpaT29GS2Z3OWRMVEhhaVlfYTRvQTh4R1dIZDJWaHh5UmVVdHpBdFBRSzB4N1pSM3R4RkhlclIwbk1mblBtN05YeEROMjZiLUxzLVVSVy1sUHpRQXVjNzRkWkhWMl90TE96Y3FjZjZfMThWSHJyeFRfbmk?oc=5",
-          "source": "GuruFocus",
-          "date": "2026-12-22"
+          "title": "McCormick CEO Foley Converts 2,568 Restricted Stock Units",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPREJyamJqc2gyRy1aSWtwb1hha3hWYVVGN3NJZHo4dG8tbmRmczdyMEZ6dC1sbmpKTzFaX3hSS1ZINWoxRGtNdUs3dGpnai1RQVJmRC1jcFl1aTZCRnZWSVkzckxLVHhTR1MyWWtTZVItVU4weVI3UmVNckFZdkdSb1RMeFQ4VUhMMTBoYTRpYnAyRXdLQWRaR0ZnakNQZ3Zyc095bkMzNE40emFNbWhn?oc=5",
+          "source": "StockTitan",
+          "date": "2026-12-23"
         }
       ],
       "sectorMove": {
         "level": "업종",
-        "name": "Oil & Gas Exploration & Production",
-        "avgPct": 2.07,
+        "name": "Packaged Foods & Meats",
+        "avgPct": 1.36,
+        "n": 7,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "GILD",
+      "company": "Gilead Sciences",
+      "sector": "HEALTHCARE",
+      "industry": "Biotechnology",
+      "changePct": 4.05,
+      "close": 161.97000122070312,
+      "tradingValue": 906441788,
+      "priceSource": "yahoo",
+      "marketCapB": 200.898,
+      "reason": "뚜렷한 재료 확인 안 됨",
+      "reasonStatus": "none",
+      "sectorNote": "",
+      "tags": [
+        "불명"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "업종",
+        "name": "Biotechnology",
+        "avgPct": 1.07,
         "n": 8,
         "weighting": "시총가중"
       }
@@ -70,14 +142,89 @@
       "company": "EQT Corporation",
       "sector": "ENERGY",
       "industry": "Oil & Gas Exploration & Production",
-      "changePct": 4.42,
-      "close": 48.400001525878906,
-      "tradingValue": 495583200,
+      "changePct": 4.08,
+      "close": 48.2400016784668,
+      "tradingValue": 206844444,
       "priceSource": "yahoo",
-      "marketCapB": 30.277,
-      "reason": "유가 상승에 따른 에너지 섹터 동반 강세",
+      "marketCapB": 30.177,
+      "reason": "뚜렷한 재료 확인 안 됨",
+      "reasonStatus": "none",
+      "sectorNote": "",
+      "tags": [
+        "불명"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "업종",
+        "name": "Oil & Gas Exploration & Production",
+        "avgPct": 1.92,
+        "n": 8,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "EXE",
+      "company": "Expand Energy",
+      "sector": "ENERGY",
+      "industry": "Oil & Gas Exploration & Production",
+      "changePct": 4.12,
+      "close": 85.19999694824219,
+      "tradingValue": 160875912,
+      "priceSource": "yahoo",
+      "marketCapB": 19.678,
+      "reason": "뚜렷한 재료 확인 안 됨",
+      "reasonStatus": "none",
+      "sectorNote": "",
+      "tags": [
+        "불명"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "업종",
+        "name": "Oil & Gas Exploration & Production",
+        "avgPct": 1.97,
+        "n": 8,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "FISV",
+      "company": "Fiserv",
+      "sector": "FINANCIAL",
+      "industry": "Transaction & Payment Processing Services",
+      "changePct": 3.82,
+      "close": 50.58000183105469,
+      "tradingValue": 472392028,
+      "priceSource": "yahoo",
+      "marketCapB": 26.911,
+      "reason": "뚜렷한 재료 확인 안 됨",
+      "reasonStatus": "none",
+      "sectorNote": "",
+      "tags": [
+        "불명"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "업종",
+        "name": "Transaction & Payment Processing Services",
+        "avgPct": 1.96,
+        "n": 8,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "SMCI",
+      "company": "Supermicro",
+      "sector": "TECHNOLOGY",
+      "industry": "Technology Hardware, Storage & Peripherals",
+      "changePct": 3.59,
+      "close": 27.399999618530273,
+      "tradingValue": 628005251,
+      "priceSource": "yahoo",
+      "marketCapB": 18.063,
+      "reason": "AI 서버 호황 속 저평가",
       "reasonStatus": "ok",
-      "sectorNote": "Oil & Gas Exploration & Production 업종 동반 상승(시총가중 평균 +2.0%)",
+      "sectorNote": "Technology Hardware, Storage & Peripherals 업종 동반 상승(Hewlett Packard Enterprise·HP 등)",
       "tags": [
         "섹터동조",
         "뉴스"
@@ -85,31 +232,31 @@
       "evidence": [
         {
           "type": "news",
-          "title": "EQT (EQT) Stock Is Up 4.7% Today: Energy Stocks Rise With Oil",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0NMSTdGSHlIMEV6cFNaMjhKaDFUUFg4Rm1fRzlVR0pGQjlNOWY3enJ3em9mOTlzeDZHc29YZ0FSeEcwTnJIODQ3XzlSTVZQWnl6OU4yaFJpSkhmZm5CNTFWbTZzQTJyNi1BWElCQkNPNXoxTjgycEVVMkY4eUZSNDhEdUtQRG1NTW94YkNQc1c5eGFPbnp3a0JMYw?oc=5",
-          "source": "GuruFocus",
-          "date": "2026-12-22"
+          "title": "Super Micro Computer: An Undervalued Play On The AI Server Boom (NASDAQ:SMCI)",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbG1FbFJuZld5NkdlSEdYUGxxdGE1WDFoZmF2WGNBYkw2Sm0zalozRmx6ejY0Z2M4a1ZvWUFqLXF4NnppNUhPRmozbFI3UVFoTjY4UzdTMUUzT19rLWsxd01mMlN0LUlkcWNiWHlKcDdyT2VIVVFPS3N4ZUVJMzJ4ZHFVYy1hZUVTRU5qcTF4aW9XdE5wM0pMXw?oc=5",
+          "source": "Seeking Alpha",
+          "date": "2026-12-23"
         }
       ],
       "sectorMove": {
         "level": "업종",
-        "name": "Oil & Gas Exploration & Production",
-        "avgPct": 2.04,
-        "n": 8,
+        "name": "Technology Hardware, Storage & Peripherals",
+        "avgPct": 0.09,
+        "n": 9,
         "weighting": "시총가중"
       }
     },
     {
-      "ticker": "GILD",
-      "company": "Gilead Sciences",
+      "ticker": "HCA",
+      "company": "HCA Healthcare",
       "sector": "HEALTHCARE",
-      "industry": "Biotechnology",
-      "changePct": 3.76,
-      "close": 161.50999450683594,
-      "tradingValue": 1525516650,
+      "industry": "Health Care Facilities",
+      "changePct": 3.45,
+      "close": 509.4100036621094,
+      "tradingValue": 780812447,
       "priceSource": "yahoo",
-      "marketCapB": 200.327,
-      "reason": "FDA, 골수종 치료제 승인",
+      "marketCapB": 106.412,
+      "reason": "하원의원, 주식 매수 공개",
       "reasonStatus": "ok",
       "sectorNote": "",
       "tags": [
@@ -118,91 +265,134 @@
       "evidence": [
         {
           "type": "news",
-          "title": "Gilead Sciences Stock Rebounds on FDA Approval",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWm0tR1hDM3JyVkFkVDhZaTJsQV9oTDBoVW82b181d1V5V2Qtd1duWlQzMWM3U241a0NCLWxZSW1tWllSaXVtcWdhMHlheHROYktOam9WVzFYclMtVWxpdW1HdWxBR0xNNEtoSEstdl9rN1VqMkdSRnZLdmdFbW1rTkIwcw?oc=5",
-          "source": "Finviz",
-          "date": "2026-12-22"
-        },
-        {
-          "type": "news",
-          "title": "GILD Stock Climbs After FDA Clears Myeloma Drug At The Center Of Its $7.8B Arcellx Acquisition",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVmc5d3Bsbnp1bUNxZGNENnE2bUFnbFl6dXpNcVltcW15ZTR3bGpQQ3lOYmNoeHA4OHJiVFN0azQtamFuY1VYWVNLUTIxdnVYa2F3SFU0Y043QWx0LS1DeXhBdGRGSHRPZ0NvLVZ0MVl3a19qbHMyMmFGVmxXajBjMjZaLURIbkdQSkp4Q1FEd0luOHA0LWFrc25OSUpzb0RkRGRwdjJvRVdNd01jNEwxU011b3JNcDBabE50RUQwNGZKdUc3bElfWm5hamN5ZUU3elpZbURHVWZpVzgwZlQ1NXlReDg4Q1k5RTFFc0hadw?oc=5",
-          "source": "Stocktwits",
-          "date": "2026-12-22"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "Biotechnology",
-        "avgPct": -0.05,
-        "n": 7,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "GDDY",
-      "company": "GoDaddy",
-      "sector": "TECHNOLOGY",
-      "industry": "Internet Services & Infrastructure",
-      "changePct": 3.64,
-      "close": 104.95999908447266,
-      "tradingValue": 243142042,
-      "priceSource": "yahoo",
-      "marketCapB": 11.945,
-      "reason": "개발자 포털, 2026 DevPortal Awards 수상",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "GoDaddy Developer Portal Wins Award at 2026 DevPortal Awards",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMlpOWFQxNDA3TVBHWl91QlpaOUhWVURtTENHNC03QTJMMUYwYThkRVZob0x6UjNndkZ0cVFRZlRiajJKR3otcmxqRDhBODg5UUdaYW1CMndpQy11aGMzeWs2T3dteGZaR0ZuVjQ5WE9DTmpPME84cm16ZjZsRmFSTDJwS0FlQjNWWnZmSlNUYXNTS3Bkb0gxcDRHNzRLaXN0TEYtZkI4UTVGUEdVbngzcHRLaGQyQk4wNDZYTTlSMDY3UjRPMmZra0dycUhaUkRrajkzbTNTemhDZmg2cmpLTkF5U1oxNHRSdHd0WG9XZ0Fyb2hZWHZWcVlRQ3ItYUc4RlU4M0c2QmZYOXFDNVBVMVZWaEFXQTZBQ0IyeHJ2UTlOMjA?oc=5",
-          "source": "www.marketscreener.com",
-          "date": "2026-12-22"
+          "title": "HCA Healthcare (NYSE:HCA) Stock Purchase Disclosed by Rep. Jared Moskowitz",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUVOQ25hLVdTUWlyamFFM2ItU2dydjRvMm9oV1drSW5xUXcwRURLT2c4aXRVSVUyZ2w5QXBqVjNKVWJxcl9pQ1dRZkVBREZFUEd3WFFUU25SemtfeW5Za1ZPVDlwRzJRaFZyXy05dTdnREVQTVFTS3FHWm9UeHlTeWsyM21BU0ZPd1NpSldqWWFEVzJmTDVlR2JxVGJWSU1kQ2tIOVEyT2xKYm4wVHhuUFZ3cDlvYVFVQU0tZE96WFc4QzNscE1wQWFlYlVjbDA?oc=5",
+          "source": "MarketBeat",
+          "date": "2026-12-23"
         }
       ],
       "sectorMove": {
         "level": "섹터",
-        "name": "TECHNOLOGY",
-        "avgPct": -2.0,
-        "n": 76,
+        "name": "HEALTHCARE",
+        "avgPct": 0.92,
+        "n": 59,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "CMCSA",
+      "company": "Comcast",
+      "sector": "COMMUNICATION SERVICES",
+      "industry": "Cable & Satellite",
+      "changePct": 3.32,
+      "close": 27.100000381469727,
+      "tradingValue": 505550128,
+      "priceSource": "yahoo",
+      "marketCapB": 96.232,
+      "reason": "뚜렷한 재료 확인 안 됨",
+      "reasonStatus": "none",
+      "sectorNote": "",
+      "tags": [
+        "불명"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "섹터",
+        "name": "COMMUNICATION SERVICES",
+        "avgPct": 0.55,
+        "n": 20,
         "weighting": "시총가중"
       }
     }
   ],
   "down": [
     {
+      "ticker": "IONQ",
+      "company": "IonQ",
+      "sector": "TECHNOLOGY",
+      "industry": "Computer Hardware",
+      "changePct": -13.86,
+      "close": 31.209999084472656,
+      "tradingValue": 643594406,
+      "priceSource": "yahoo",
+      "marketCapB": 14.447,
+      "reason": "",
+      "reasonStatus": "failed",
+      "sectorNote": "",
+      "tags": [],
+      "evidence": [],
+      "sectorMove": {
+        "level": "섹터",
+        "name": "TECHNOLOGY",
+        "avgPct": -0.69,
+        "n": 76,
+        "weighting": "시총가중"
+      }
+    },
+    {
       "ticker": "CDNS",
       "company": "Cadence Design Systems",
       "sector": "TECHNOLOGY",
       "industry": "Application Software",
-      "changePct": -13.86,
-      "close": 277.7099914550781,
-      "tradingValue": 1084735782,
+      "changePct": -13.56,
+      "close": 278.67999267578125,
+      "tradingValue": 653495386,
       "priceSource": "yahoo",
-      "marketCapB": 76.198,
-      "reason": "미국, 칩 수출 규제 강화 영향",
+      "marketCapB": 76.464,
+      "reason": "칩 수출 규제 영향",
       "reasonStatus": "ok",
-      "sectorNote": "",
+      "sectorNote": "Application Software 업종 동반 하락(Synopsys·Datadog 등)",
       "tags": [
+        "섹터동조",
         "뉴스"
       ],
       "evidence": [
         {
           "type": "news",
-          "title": "Cadence Design Systems Slides as Chip Export Curbs Weigh on EDA Names",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGNlRHRmS3lWNHhPUUdPcWNwaVFCV1BsTDI3RHYweTRTTHNXakNQVDlnS1g4TVlNdnQyMlI3YV9OeTlFV2JyV1BHRGJlbFdkdzRrcThCeU11UGN0TVZHYTdEcTFDSkQtYk9RSFpXRHV4YjVtUE9CdXJZQ01IUHhaVG0wbUt4OTNyVmhuajc4WXp4OXBqWVAyNXZTT3pZN3V1SVA1SQ?oc=5",
-          "source": "Quiver Quantitative",
-          "date": "2026-12-22"
+          "title": "Why Cadence Design Systems Stock Is Moving on Chip Export Curbs",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT0N4RVBMMzB4MDg2WHJlQm5NUFZQVnFiXzVzcHJWZldzUTJ0ZDdJNnV0TllWZXJselFKV3hPUEVCMUl3Zm1zclZxR1prQnZIYnpDWjBZaEF3MUNiaGVrYXNLVVJTQVZDNjVaUEhubjN2R2hjdGg2UzRoaTlubmgzRFh0dXVzdzF3RFBFZ3lENUZLbHJCV0ZEbDI5R3FvLUY1bXR3d1BMaldXZUU2ODdFOG5TT2lZLWZocGR6VEM5Y00zZ3RNZ0hzS1l4NW5qLTJmb3B1dVNSR1_SAd4BQVVfeXFMUDB3VklpdGlMNjk1cE14d1N0MTNJTWJUNjN4UTAxd2ZyeEwwQ29fWTJvQVNWczZpb1JtbTA2cWc1M29EbW1VV0Fsay1YVmE0V04tR0Q1ZXUyb0FLcGNMdjNMa0VfZFFJMzdzRVgwRE5BODVhYm4xSjkweS1TV0hFM2ZCVzlMOGg2MXhBbWplazVIalYtcTJ6NnF6eXplUDI0Q2VvN2pTalJoZGpYc3BZV05FSHBRdWpzYUVySlJiWFpPYzN5cUN2T0REV29sNU5kTGNVVWlfYzdJUkl4M2pR?oc=5",
+          "source": "Simply Wall St",
+          "date": "2026-12-23"
         }
       ],
       "sectorMove": {
         "level": "업종",
         "name": "Application Software",
-        "avgPct": -1.37,
+        "avgPct": -1.21,
+        "n": 14,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "SNPS",
+      "company": "Synopsys",
+      "sector": "TECHNOLOGY",
+      "industry": "Application Software",
+      "changePct": -10.61,
+      "close": 422.4100036621094,
+      "tradingValue": 845086548,
+      "priceSource": "yahoo",
+      "marketCapB": 80.38,
+      "reason": "칩 수출법 영향",
+      "reasonStatus": "ok",
+      "sectorNote": "Application Software 업종 동반 하락(Cadence Design Systems·Datadog 등)",
+      "tags": [
+        "섹터동조",
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "Synopsys stock falls on chip export bill",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByRk9RT3EwQkRMX1RaajVDclFDam01d0N4NEd2VWxUeHBhNmNUSkYySDU1RDJhVnhnUUdyOThYUFJkNG83WnR0eXZSVDdSeFRRQ1VGbEVkR0psWmQ5SC1HRktQRFdlT2pRb1R3U29xN29UQlhQVjBEZ3JhdWs?oc=5",
+          "source": "Startup Fortune",
+          "date": "2026-12-23"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "Application Software",
+        "avgPct": -1.34,
         "n": 14,
         "weighting": "시총가중"
       }
@@ -212,100 +402,22 @@
       "company": "Coherent Corp.",
       "sector": "TECHNOLOGY",
       "industry": "Electronic Components",
-      "changePct": -12.62,
-      "close": 248.6300048828125,
-      "tradingValue": 3074029556,
+      "changePct": -8.02,
+      "close": 261.7300109863281,
+      "tradingValue": 1613305096,
       "priceSource": "yahoo",
-      "marketCapB": 48.97,
-      "reason": "미국, 칩 수출 규제 강화 영향",
-      "reasonStatus": "ok",
+      "marketCapB": 51.55,
+      "reason": "뚜렷한 재료 확인 안 됨",
+      "reasonStatus": "none",
       "sectorNote": "",
       "tags": [
-        "뉴스"
+        "불명"
       ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXRCSlFaSEdSenJRYVFaQ0hOYjFIejlOMnczRUxKVlMyRHNYOVl6emsyN05FZktoZVE1Q0ZPRkdScUZJczU0V1U0MDRaRTRKZnFzWVhxdEw5N0tkYUFIRFhtUjdlRkdDRFZ0bXNHUVpMVjhhNXByaHFBc3ByOFJSdkdfRVBnSHJRRFlaVmk4RkVnaDNwakZjaDNB?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-22"
-        },
-        {
-          "type": "news",
-          "title": "Coherent stock plunges 14% as US chip export curbs trigger AI selloff",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUEhkUDZvQ19VLWZrckdEc2FNb0V1VzZVRkVDem11eTlJZldaMFE5YzQwcVVRX2FsdTZzd3UzQ1JnOTdhd0o5aGdrUjZZYWF4Wlkza0wwV09rNTNzLWo3bjhoRGxHbHBnU09tNUxsWldtcFJZbVktM0k5US1GbktLeWNJUm5VRmxUMWtaTnJIWFlDbnpBV092OVlRaE14MFgyalJWVllNdGJmYVZRWk9sYzlHZVZpb2ZsYWxRWDlrc3A2RDQ?oc=5",
-          "source": "TradingView",
-          "date": "2026-12-22"
-        }
-      ],
-      "sectorMove": {
-        "level": "섹터",
-        "name": "TECHNOLOGY",
-        "avgPct": -1.98,
-        "n": 76,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "SNPS",
-      "company": "Synopsys",
-      "sector": "TECHNOLOGY",
-      "industry": "Application Software",
-      "changePct": -10.68,
-      "close": 422.1000061035156,
-      "tradingValue": 1270019141,
-      "priceSource": "yahoo",
-      "marketCapB": 80.321,
-      "reason": "중국 수출 규제 법안 영향",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "Why Synopsys (SNPS) Stock Is Down Today: Chip Stocks Slide on China Export Bill",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc0dIdHFPbXNMZUx3bldFdkVKSU4xTTh0eXFrX0Z5X2FmWGRFWHA3X2xYa1Y0ZUVNR2pMcTMwM2FSZUVHOUdHVXpLMGZCaTVPd3gxaVc5VVpiSVVDbnJhUGJnRV9LTEtGalBSejZMdXdHeEs4Y3B4bkF6X25uZktmNF8tV0RldzVEQVVteG1OVzFNZXAyM2pRUVlCOEpLT1hITkhWamVJWWNiMzdBeENINlJNRnR2dw?oc=5",
-          "source": "GuruFocus",
-          "date": "2026-12-22"
-        },
-        {
-          "type": "news",
-          "title": "Synopsys Slides as Chip-Sector Risk Sentiment Overshadows Recent Strong Outlook",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa0xxQXVlaDRJZ0hHRHZuT001S000MGkyb1B4b0tXQTlLb2J1cHcxdVhjUnNPMjNWMTRLamY2bFZyWXgxNjUzMl85Ul9STkZudl8weDk4TVF5QzlnRDFiVkp2X1dyNWdwUzFIZkxkaDhBZUp0cmthQmRuckx5TUxETEpCZVh1RzljZEhYMFl0NmxlT2ZXeEZpcWF3bjNETnZWbzRLS1hBbG9CTFZlUkZYYVB3?oc=5",
-          "source": "Quiver Quantitative",
-          "date": "2026-12-22"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "Application Software",
-        "avgPct": -1.51,
-        "n": 14,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "IONQ",
-      "company": "IonQ",
-      "sector": "TECHNOLOGY",
-      "industry": "Computer Hardware",
-      "changePct": -9.74,
-      "close": 32.70000076293945,
-      "tradingValue": 872056112,
-      "priceSource": "yahoo",
-      "marketCapB": 15.136,
-      "reason": "",
-      "reasonStatus": "failed",
-      "sectorNote": "",
-      "tags": [],
       "evidence": [],
       "sectorMove": {
         "level": "섹터",
         "name": "TECHNOLOGY",
-        "avgPct": -2.0,
+        "avgPct": -0.69,
         "n": 76,
         "weighting": "시총가중"
       }
@@ -315,38 +427,22 @@
       "company": "Teradyne",
       "sector": "TECHNOLOGY",
       "industry": "Semiconductor Materials & Equipment",
-      "changePct": -8.35,
-      "close": 223.9199981689453,
-      "tradingValue": 818735483,
+      "changePct": -7.33,
+      "close": 226.38999938964844,
+      "tradingValue": 454176599,
       "priceSource": "yahoo",
-      "marketCapB": 34.959,
-      "reason": "반도체 장비 섹터 약세 영향",
-      "reasonStatus": "ok",
-      "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(KLA·Lam Research 등)",
+      "marketCapB": 35.345,
+      "reason": "Semiconductor Materials & Equipment 업종 동반 하락(Lam Research·Applied Materials 등)",
+      "reasonStatus": "sector",
+      "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Lam Research·Applied Materials 등)",
       "tags": [
-        "섹터동조",
-        "뉴스"
+        "섹터동조"
       ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "Teradyne slides 9% amid pressure on technology and semiconductor shares (TER)",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2Y0SWtSemVscW9Qc2dSYzVLcktvRUJDUTBWY3FyY0N0bGxMbDRNeEFBcWdBd2ZJUEV6WHBxYWJhcTRXWS1aSjJBTWtyUVVJUHU4YmRYbG9CN1p5VDRMQlFaU2VuOFNfcnpkeXA0dTB6LW43TGRqNXZPQVZ2RnpickRRTHJMVEhtRlRRclVaTlhCUEVtU0VyWmpzRkFtaEpQOGNlQW5ELWhIR3lUakFwaHVheHQ0MGM?oc=5",
-          "source": "Seeking Alpha",
-          "date": "2026-12-22"
-        },
-        {
-          "type": "news",
-          "title": "Teradyne (TER) Stock Falls 9% on Chip Equipment Worries",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlNobmVmNzM0QlBnZml0QmlRMnlEUnZpRHMyNjZMZW5kLTI3UFRVUVprWUt2blVUTEFtUjNHdjFzeUdCelMxSXJyV1Z6YmZkN29PamdnV2NBN0E1UmQ4ZS14clp6WnZhZFd2UF9pUnNiSkRfSVRaMk9BT2dYRTIzVy1laGdGMkt5cTVfaGI3ZW9JU3dJckE?oc=5",
-          "source": "GuruFocus",
-          "date": "2026-12-22"
-        }
-      ],
+      "evidence": [],
       "sectorMove": {
         "level": "섹터",
         "name": "TECHNOLOGY",
-        "avgPct": -1.99,
+        "avgPct": -0.69,
         "n": 76,
         "weighting": "시총가중"
       }
@@ -356,12 +452,12 @@
       "company": "Lumentum",
       "sector": "TECHNOLOGY",
       "industry": "Communications Equipment",
-      "changePct": -8.12,
-      "close": 632.8699951171875,
-      "tradingValue": 2507558128,
+      "changePct": -6.5,
+      "close": 643.989990234375,
+      "tradingValue": 1177275525,
       "priceSource": "yahoo",
-      "marketCapB": 57.392,
-      "reason": "미국, 칩 수출 규제 강화 영향",
+      "marketCapB": 58.4,
+      "reason": "중국 리스크, 인수합병 지연",
       "reasonStatus": "ok",
       "sectorNote": "",
       "tags": [
@@ -370,23 +466,41 @@
       "evidence": [
         {
           "type": "news",
-          "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXRCSlFaSEdSenJRYVFaQ0hOYjFIejlOMnczRUxKVlMyRHNYOVl6emsyN05FZktoZVE1Q0ZPRkdScUZJczU0V1U0MDRaRTRKZnFzWVhxdEw5N0tkYUFIRFhtUjdlRkdDRFZ0bXNHUVpMVjhhNXByaHFBc3ByOFJSdkdfRVBnSHJRRFlaVmk4RkVnaDNwakZjaDNB?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-22"
-        },
-        {
-          "type": "news",
-          "title": "Lumentum shares drop amid chip export rules, merger risk",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYkhvT09IU1lpR1c4RGtBSlhoM2dwcXNoRUlFOGdXM0NSdURxTktIaUhiaTlmZFpFbF9fRTBLeFhvRHcyb05Eb1JJY3haSi0wc1oyREFNNTZ4MTFHY1M4S2VhdHZSSWR4SUN5SmlTdGVTWERDMDhJa3BWQjVDNlo4Z08yMVNiUWZxMWtnQzB6RE5SaGhfSEY4eEV2UTBMTFdyNU91MXN6NXctalR4LXd6dDhR?oc=5",
-          "source": "StreetInsider",
-          "date": "2026-12-22"
+          "title": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZUhqZ2NicG9EOFVkY05KT2gtOWhzVkpXZ0c5TjBOcjZpbkdmS2VkUFItTVJMaFZDOUxhYVFKd3pfSTRKeHY5anNoSzFzTGQ2MTlVVFNwaXpXQ09qSnB0eWVlWC1hMWNKWDhZanpHVEttaEJHeHRCU2pjLURub2VpdExlU2Uwc2xZamdVOGsxTzRvODdHTTRiZVNzV2JBT2ZyUVFrdkVhdWxsb2xFVV9WX1FCdl9feFUzSzUzeks3Q1pSME1WQUJhSXEyYWJxVUJxN0pKWHpWb2dHalpXZ0VqQlVZbE5NTk9qZzdwb09ERkJIMzZJV0ww?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-23"
         }
       ],
       "sectorMove": {
         "level": "업종",
         "name": "Communications Equipment",
-        "avgPct": -1.18,
+        "avgPct": -0.22,
+        "n": 5,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "CIEN",
+      "company": "Ciena",
+      "sector": "TECHNOLOGY",
+      "industry": "Communications Equipment",
+      "changePct": -6.53,
+      "close": 274.3800048828125,
+      "tradingValue": 496601743,
+      "priceSource": "yahoo",
+      "marketCapB": 38.894,
+      "reason": "뚜렷한 재료 확인 안 됨",
+      "reasonStatus": "none",
+      "sectorNote": "",
+      "tags": [
+        "불명"
+      ],
+      "evidence": [],
+      "sectorMove": {
+        "level": "업종",
+        "name": "Communications Equipment",
+        "avgPct": -0.35,
         "n": 5,
         "weighting": "시총가중"
       }
@@ -396,12 +510,12 @@
       "company": "Rocket Lab",
       "sector": "INDUSTRIALS",
       "industry": "Aerospace & Defense",
-      "changePct": -7.98,
-      "close": 56.2400016784668,
-      "tradingValue": 942927236,
+      "changePct": -6.09,
+      "close": 57.39500045776367,
+      "tradingValue": 807714963,
       "priceSource": "yahoo",
-      "marketCapB": 37.848,
-      "reason": "우주 섹터 전반 약세 영향",
+      "marketCapB": 38.625,
+      "reason": "이리듐 인수 완료, 우주 사업 통합",
       "reasonStatus": "ok",
       "sectorNote": "",
       "tags": [
@@ -410,23 +524,16 @@
       "evidence": [
         {
           "type": "news",
-          "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc0M4NkVpeWdHTElPZ3pPS2tzVXhkR0VOcGJ1Qm56ck12cElpNVlNblV5R2k3bVp4UXAyV0h5NGlYU2Y0VGpGSWlpR1UtaVFzWGdOX1lYSEptNUEyZmo1UTZ2cGdRcUE1a0pkX0RKZ3A2SU5TTjBOT0p3alV5Y2V6Rkp0UnhXNldIWThXdV8xM0o3b2drbFpjdng1MUFueGJtbzVKMXRGSXpTVGdoMUVsbkFuTF80MEFKaXcwOUxWQThpRzVveHhCbUJ5TmV5RDR3d01LYk14RHRQNGduQzZFeGxmQ1JEWnFsdU1ZVg?oc=5",
-          "source": "24/7 Wall St.",
-          "date": "2026-12-22"
-        },
-        {
-          "type": "news",
-          "title": "Rocket Lab slides 7% amid weakness in space stocks (RKLB)",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0NRMklidEQxRDlfOXowczRFOUVwSWMtcXN5TXc3b3p3SVdpQmdrcXRqZVh6RnJ3TTFfclAxSUpRTGtnQXJXb3NlMGF6WVlmQXEyVEZ6RGd6dU40S2JLUWFXTzFzMHNoT3Q4dGtZM0M5TzhyUEpwYy03TVp1QVFSeHM1eUlCT1VHT1VTem9EcFo?oc=5",
-          "source": "Seeking Alpha",
-          "date": "2026-12-22"
+          "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5",
+          "source": "Rocket Lab",
+          "date": "2026-12-23"
         }
       ],
       "sectorMove": {
         "level": "업종",
         "name": "Aerospace & Defense",
-        "avgPct": 0.11,
+        "avgPct": 1.31,
         "n": 13,
         "weighting": "시총가중"
       }
@@ -436,45 +543,30 @@
       "company": "Marvell Technology",
       "sector": "TECHNOLOGY",
       "industry": "Semiconductors",
-      "changePct": -7.64,
-      "close": 161.52999877929688,
-      "tradingValue": 4083597740,
+      "changePct": -5.9,
+      "close": 164.5800018310547,
+      "tradingValue": 1982621550,
       "priceSource": "yahoo",
-      "marketCapB": 145.262,
-      "reason": "수출 규제 복귀 및 칩 섹터 약세 영향",
+      "marketCapB": 148.005,
+      "reason": "화요일 주가 하락",
       "reasonStatus": "ok",
-      "sectorNote": "Semiconductors 업종 동반 하락(시총가중 평균 -3.9%)",
+      "sectorNote": "",
       "tags": [
-        "섹터동조",
         "뉴스"
       ],
       "evidence": [
         {
           "type": "news",
-          "title": "Marvell (MRVL) Stock May Trade At A Premium As Export Curbs Return",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMlg3S0NpTWM4V0NrWWVUTl9HaVg1MVdDckctTi0zdWdPeG5vU3ZKOTRxT0l2N2h4Rnh2Y3RrVGZYVlI1QTR5WVY2Tk5XM1ExcTF6VnB0NEZNbmJDZnI3NzcyamR2NUxseHpLaEtPQ3RFOGZ3SGE5aG8wS2w0eXBCUG0wdUNUUjJIZGpMdFFGSWRxcnNtdGdybA?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-22"
-        },
-        {
-          "type": "news",
-          "title": "Why is Marvell Technology stock sliding today?",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ0x5Mm9GdE9tZVlfWUpBcW9wejZFVkpMeUtfNUpxSWxzVTJJY1JzVF85N241cG01WGFuQTgxMFdjQTdyTlJKT2Jsc1N1Tk9RTWxLRmlHNjJOR2dlTWJRMjBjSmlRVFFZazVPcEYyaFRUYlJ0ZWZ0X1Z6dUctcXczb1NlSElGSTNEYW01Umh3dENMZVItRWg0bHVTUFhBMkVuOWxrVF8wc3RtN3c?oc=5",
-          "source": "Investing.com",
-          "date": "2026-12-22"
-        },
-        {
-          "type": "news",
-          "title": "Marvell Shares Fall as Export Bill Pressures Chip Stocks",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0FXZXV2OXEtNkdVOEhDYnpGVmowaDBRY3I1YjhUemZqVHVRNEpuX3NZRlZsa2taeVFHbU1WeE04ZGRJYUNOdUU4bmlqelNCOFJDLWJNTWpXSjBHU09ybnJCSHowdVR5YmliNkN2QzV4VlVrc0FEeC1hZ2lva05HWUV0djM3X0czQTB0YW9GVUI5Z0pHUGVnUjdqRi1CWFJlcWlZalM2S0lRU1pQRngtLW02UC16Nlla?oc=5",
-          "source": "Benzinga",
-          "date": "2026-12-22"
+          "title": "Why Did Marvell Stock Fall On Tuesday?",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2FRei0yNGJ0Qkw5QU1ZRUFRMTE5dGVfX2I3TDJCRGc3cVR3WVVWZk9KZGMtSkx6TFI3Wk5Vc3FpdEstUVE5R0xKYTRfd2JJSUxPMlRnRGpQWUhjbWxJanBiZUItYmlpZFNTNDdONGN0V2JRYWctYUZYODRUNjBfcS1KTWw1MTZWX3ZmaV9QYnk3bHQ4eWRPRkw1TmFlZm8?oc=5",
+          "source": "Trefis",
+          "date": "2026-12-23"
         }
       ],
       "sectorMove": {
         "level": "업종",
         "name": "Semiconductors",
-        "avgPct": -3.9,
+        "avgPct": -1.13,
         "n": 14,
         "weighting": "시총가중"
       }
@@ -484,79 +576,23 @@
       "company": "Monolithic Power Systems",
       "sector": "TECHNOLOGY",
       "industry": "Semiconductors",
-      "changePct": -7.46,
-      "close": 1418.260009765625,
-      "tradingValue": 1260114091,
+      "changePct": -5.41,
+      "close": 1449.6199951171875,
+      "tradingValue": 713669668,
       "priceSource": "yahoo",
-      "marketCapB": 69.166,
-      "reason": "칩 섹터 전반 약세 영향",
-      "reasonStatus": "ok",
-      "sectorNote": "Semiconductors 업종 동반 하락(시총가중 평균 -3.9%)",
+      "marketCapB": 70.695,
+      "reason": "뚜렷한 재료 확인 안 됨",
+      "reasonStatus": "none",
+      "sectorNote": "",
       "tags": [
-        "섹터동조",
-        "뉴스"
+        "불명"
       ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "Monolithic Power Systems retreats 9% amid tech and semiconductor sell-off (MPWR)",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFhMbGF2a1g2Y3pESi02Sk5pYUxvMzBiZEo3UDl6b284cDFjX0RvVWhzUHBjZF9CaldMeUxkbmlONWRZSWctWXJTY21Qb050bDJiNHVRa0QxbjhQeFBoMHdMcTJXWVcwZWUxeFpNTTF6VVZWR3NFczBHaGlJREhQYmNWVVRpM2ROV3BPNmdxRENqRXNmVlhvZlNseW5HazNpOWpma0FLVUtuUUxjbVpqZ3RXWjRncFVRN3c?oc=5",
-          "source": "Seeking Alpha",
-          "date": "2026-12-22"
-        },
-        {
-          "type": "news",
-          "title": "MPWR slides as chip-sector selloff and China export-control fears weigh on sentiment",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbkl3MGVWWXd1anE1MFQ3Z2U0UkNRZ1lFbkFwTEVHNE81cjQ1TTgxQkNGbE1Ka2hqcnNKOVZCT2tWSGpZcmJqYWh6SExOTWdhbWN5WWt2SnJRRENUMlVUa0Ewck51QmRTamktbFNyM28yc1l1Tlp2Vzk0LWZKWk1tUWlNWnFRVlNjUER0T2VySG1ic2dtelNZdnZnYWFWM3NxWlZCTVNoczlJdHBnN3A5OFQ0YWxaSmFi?oc=5",
-          "source": "Quiver Quantitative",
-          "date": "2026-12-22"
-        }
-      ],
+      "evidence": [],
       "sectorMove": {
         "level": "업종",
         "name": "Semiconductors",
-        "avgPct": -3.94,
+        "avgPct": -1.18,
         "n": 14,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "CIEN",
-      "company": "Ciena",
-      "sector": "TECHNOLOGY",
-      "industry": "Communications Equipment",
-      "changePct": -7.36,
-      "close": 271.9599914550781,
-      "tradingValue": 588834447,
-      "priceSource": "yahoo",
-      "marketCapB": 38.551,
-      "reason": "기술주 전반 약세 영향",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "Ciena sheds 8% as tech stocks pull back (CIEN)",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaEJSMzdpemUzVUJSRHV3cmpyODNpLWRsNFZrbGh3ZmowNndISnVCdDlzeWxreTZmZFJqUWdkN0U5OWdMb3M0UXVKWFFLclVLaUU5U0hFd2N1RUQwQnY3QVhGU3Z1LU9jaUJpQUFaZVdSRDdzVnZFXzNvNUZoeWtIWlF3?oc=5",
-          "source": "Seeking Alpha",
-          "date": "2026-12-22"
-        },
-        {
-          "type": "news",
-          "title": "Ciena (CIEN) executive Rothenstein gave up 18,404.77 shares at $293.31 to cover taxes or an exercise price",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlhRQTZOckd2eXdHZUx0MnZJZ2MtcTdtcVJsYy1TR241VEZIcllHOF9MT00yZ3Q1NlR6YWpDbFVocmhyOVQ1bzNNQzU0MWIzb3l2dzJjWk5HX3Zfcy1nbG9ESzF5VEtHaXpQZlRpbXJRWFlORzV6ZTBBOTIzeVRkeG95eVU0YTNaSXVkbEl1Zkdoc1VzMG8yODFFMU9GM2ZUWnhIV1ROTTYyeXp2SEx2WXNmYXlQb25EQU00?oc=5",
-          "source": "Quantisnow",
-          "date": "2026-12-22"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "Communications Equipment",
-        "avgPct": -1.34,
-        "n": 5,
         "weighting": "시총가중"
       }
     }
@@ -566,70 +602,83 @@
       "criteria": "시총 20억 달러 이상 · 거래대금 2,500만 달러 이상 · ETF 제외 · 등락률 ±3% 이상 · 방향별 최대 20종목",
       "up": [
         {
-          "ticker": "EXE",
-          "company": "Expand Energy",
-          "sector": "ENERGY",
-          "industry": "Oil & Gas Exploration & Production",
-          "changePct": 4.96,
-          "close": 85.88999938964844,
-          "tradingValue": 294533556,
+          "ticker": "LULU",
+          "company": "Lululemon Athletica",
+          "sector": "CONSUMER CYCLICAL",
+          "industry": "Apparel, Accessories & Luxury Goods",
+          "changePct": 6.15,
+          "close": 95.47000122070312,
+          "tradingValue": 344078276,
           "priceSource": "yahoo",
-          "marketCapB": 19.837,
-          "reason": "유가 상승에 따른 에너지 섹터 동반 강세",
-          "reasonStatus": "ok",
-          "sectorNote": "Oil & Gas Exploration & Production 업종 동반 상승(시총가중 평균 +2.1%)",
+          "marketCapB": 10.303,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
           "tags": [
-            "섹터동조",
-            "뉴스"
+            "불명"
           ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Expand Energy (EXE) Stock Is Up 5.1% Today: Energy Stocks Rise With Oil",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFViS21jYklrdVJuX0kteTlDeTdxdEJ3bFJUM05sTFdsakFTOWd4UzM1dzJjdEpaT29GS2Z3OWRMVEhhaVlfYTRvQTh4R1dIZDJWaHh5UmVVdHpBdFBRSzB4N1pSM3R4RkhlclIwbk1mblBtN05YeEROMjZiLUxzLVVSVy1sUHpRQXVjNzRkWkhWMl90TE96Y3FjZjZfMThWSHJyeFRfbmk?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            }
-          ],
+          "evidence": [],
           "sectorMove": {
-            "level": "업종",
-            "name": "Oil & Gas Exploration & Production",
-            "avgPct": 2.07,
-            "n": 8,
+            "level": "섹터",
+            "name": "CONSUMER CYCLICAL",
+            "avgPct": 0.86,
+            "n": 47,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "EQT",
-          "company": "EQT Corporation",
-          "sector": "ENERGY",
-          "industry": "Oil & Gas Exploration & Production",
-          "changePct": 4.42,
-          "close": 48.400001525878906,
-          "tradingValue": 495583200,
+          "ticker": "CASY",
+          "company": "Casey's",
+          "sector": "CONSUMER DEFENSIVE",
+          "industry": "Food Retail",
+          "changePct": 4.54,
+          "close": 792.3699951171875,
+          "tradingValue": 281252522,
           "priceSource": "yahoo",
-          "marketCapB": 30.277,
-          "reason": "유가 상승에 따른 에너지 섹터 동반 강세",
+          "marketCapB": 29.23,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "CONSUMER DEFENSIVE",
+            "avgPct": 1.31,
+            "n": 32,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "MKC",
+          "company": "McCormick & Company",
+          "sector": "CONSUMER DEFENSIVE",
+          "industry": "Packaged Foods & Meats",
+          "changePct": 4.28,
+          "close": 47.5099983215332,
+          "tradingValue": 155172215,
+          "priceSource": "yahoo",
+          "marketCapB": 12.783,
+          "reason": "CEO, 제한주식단위 2,568주 전환",
           "reasonStatus": "ok",
-          "sectorNote": "Oil & Gas Exploration & Production 업종 동반 상승(시총가중 평균 +2.0%)",
+          "sectorNote": "",
           "tags": [
-            "섹터동조",
             "뉴스"
           ],
           "evidence": [
             {
               "type": "news",
-              "title": "EQT (EQT) Stock Is Up 4.7% Today: Energy Stocks Rise With Oil",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0NMSTdGSHlIMEV6cFNaMjhKaDFUUFg4Rm1fRzlVR0pGQjlNOWY3enJ3em9mOTlzeDZHc29YZ0FSeEcwTnJIODQ3XzlSTVZQWnl6OU4yaFJpSkhmZm5CNTFWbTZzQTJyNi1BWElCQkNPNXoxTjgycEVVMkY4eUZSNDhEdUtQRG1NTW94YkNQc1c5eGFPbnp3a0JMYw?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
+              "title": "McCormick CEO Foley Converts 2,568 Restricted Stock Units",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPREJyamJqc2gyRy1aSWtwb1hha3hWYVVGN3NJZHo4dG8tbmRmczdyMEZ6dC1sbmpKTzFaX3hSS1ZINWoxRGtNdUs3dGpnai1RQVJmRC1jcFl1aTZCRnZWSVkzckxLVHhTR1MyWWtTZVItVU4weVI3UmVNckFZdkdSb1RMeFQ4VUhMMTBoYTRpYnAyRXdLQWRaR0ZnakNQZ3Zyc095bkMzNE40emFNbWhn?oc=5",
+              "source": "StockTitan",
+              "date": "2026-12-23"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "Oil & Gas Exploration & Production",
-            "avgPct": 2.04,
-            "n": 8,
+            "name": "Packaged Foods & Meats",
+            "avgPct": 1.36,
+            "n": 7,
             "weighting": "시총가중"
           }
         },
@@ -638,817 +687,11 @@
           "company": "Gilead Sciences",
           "sector": "HEALTHCARE",
           "industry": "Biotechnology",
-          "changePct": 3.76,
-          "close": 161.50999450683594,
-          "tradingValue": 1525516650,
+          "changePct": 4.05,
+          "close": 161.97000122070312,
+          "tradingValue": 906441788,
           "priceSource": "yahoo",
-          "marketCapB": 200.327,
-          "reason": "FDA, 골수종 치료제 승인",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Gilead Sciences Stock Rebounds on FDA Approval",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWm0tR1hDM3JyVkFkVDhZaTJsQV9oTDBoVW82b181d1V5V2Qtd1duWlQzMWM3U241a0NCLWxZSW1tWllSaXVtcWdhMHlheHROYktOam9WVzFYclMtVWxpdW1HdWxBR0xNNEtoSEstdl9rN1VqMkdSRnZLdmdFbW1rTkIwcw?oc=5",
-              "source": "Finviz",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "GILD Stock Climbs After FDA Clears Myeloma Drug At The Center Of Its $7.8B Arcellx Acquisition",
-              "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVmc5d3Bsbnp1bUNxZGNENnE2bUFnbFl6dXpNcVltcW15ZTR3bGpQQ3lOYmNoeHA4OHJiVFN0azQtamFuY1VYWVNLUTIxdnVYa2F3SFU0Y043QWx0LS1DeXhBdGRGSHRPZ0NvLVZ0MVl3a19qbHMyMmFGVmxXajBjMjZaLURIbkdQSkp4Q1FEd0luOHA0LWFrc25OSUpzb0RkRGRwdjJvRVdNd01jNEwxU011b3JNcDBabE50RUQwNGZKdUc3bElfWm5hamN5ZUU3elpZbURHVWZpVzgwZlQ1NXlReDg4Q1k5RTFFc0hadw?oc=5",
-              "source": "Stocktwits",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Biotechnology",
-            "avgPct": -0.05,
-            "n": 7,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "GDDY",
-          "company": "GoDaddy",
-          "sector": "TECHNOLOGY",
-          "industry": "Internet Services & Infrastructure",
-          "changePct": 3.64,
-          "close": 104.95999908447266,
-          "tradingValue": 243142042,
-          "priceSource": "yahoo",
-          "marketCapB": 11.945,
-          "reason": "개발자 포털, 2026 DevPortal Awards 수상",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "GoDaddy Developer Portal Wins Award at 2026 DevPortal Awards",
-              "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMlpOWFQxNDA3TVBHWl91QlpaOUhWVURtTENHNC03QTJMMUYwYThkRVZob0x6UjNndkZ0cVFRZlRiajJKR3otcmxqRDhBODg5UUdaYW1CMndpQy11aGMzeWs2T3dteGZaR0ZuVjQ5WE9DTmpPME84cm16ZjZsRmFSTDJwS0FlQjNWWnZmSlNUYXNTS3Bkb0gxcDRHNzRLaXN0TEYtZkI4UTVGUEdVbngzcHRLaGQyQk4wNDZYTTlSMDY3UjRPMmZra0dycUhaUkRrajkzbTNTemhDZmg2cmpLTkF5U1oxNHRSdHd0WG9XZ0Fyb2hZWHZWcVlRQ3ItYUc4RlU4M0c2QmZYOXFDNVBVMVZWaEFXQTZBQ0IyeHJ2UTlOMjA?oc=5",
-              "source": "www.marketscreener.com",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -2.0,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        }
-      ],
-      "down": [
-        {
-          "ticker": "CDNS",
-          "company": "Cadence Design Systems",
-          "sector": "TECHNOLOGY",
-          "industry": "Application Software",
-          "changePct": -13.86,
-          "close": 277.7099914550781,
-          "tradingValue": 1084735782,
-          "priceSource": "yahoo",
-          "marketCapB": 76.198,
-          "reason": "미국, 칩 수출 규제 강화 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Cadence Design Systems Slides as Chip Export Curbs Weigh on EDA Names",
-              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGNlRHRmS3lWNHhPUUdPcWNwaVFCV1BsTDI3RHYweTRTTHNXakNQVDlnS1g4TVlNdnQyMlI3YV9OeTlFV2JyV1BHRGJlbFdkdzRrcThCeU11UGN0TVZHYTdEcTFDSkQtYk9RSFpXRHV4YjVtUE9CdXJZQ01IUHhaVG0wbUt4OTNyVmhuajc4WXp4OXBqWVAyNXZTT3pZN3V1SVA1SQ?oc=5",
-              "source": "Quiver Quantitative",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Application Software",
-            "avgPct": -1.37,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "COHR",
-          "company": "Coherent Corp.",
-          "sector": "TECHNOLOGY",
-          "industry": "Electronic Components",
-          "changePct": -12.62,
-          "close": 248.6300048828125,
-          "tradingValue": 3074029556,
-          "priceSource": "yahoo",
-          "marketCapB": 48.97,
-          "reason": "미국, 칩 수출 규제 강화 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXRCSlFaSEdSenJRYVFaQ0hOYjFIejlOMnczRUxKVlMyRHNYOVl6emsyN05FZktoZVE1Q0ZPRkdScUZJczU0V1U0MDRaRTRKZnFzWVhxdEw5N0tkYUFIRFhtUjdlRkdDRFZ0bXNHUVpMVjhhNXByaHFBc3ByOFJSdkdfRVBnSHJRRFlaVmk4RkVnaDNwakZjaDNB?oc=5",
-              "source": "Yahoo Finance",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Coherent stock plunges 14% as US chip export curbs trigger AI selloff",
-              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUEhkUDZvQ19VLWZrckdEc2FNb0V1VzZVRkVDem11eTlJZldaMFE5YzQwcVVRX2FsdTZzd3UzQ1JnOTdhd0o5aGdrUjZZYWF4Wlkza0wwV09rNTNzLWo3bjhoRGxHbHBnU09tNUxsWldtcFJZbVktM0k5US1GbktLeWNJUm5VRmxUMWtaTnJIWFlDbnpBV092OVlRaE14MFgyalJWVllNdGJmYVZRWk9sYzlHZVZpb2ZsYWxRWDlrc3A2RDQ?oc=5",
-              "source": "TradingView",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -1.98,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "SNPS",
-          "company": "Synopsys",
-          "sector": "TECHNOLOGY",
-          "industry": "Application Software",
-          "changePct": -10.68,
-          "close": 422.1000061035156,
-          "tradingValue": 1270019141,
-          "priceSource": "yahoo",
-          "marketCapB": 80.321,
-          "reason": "중국 수출 규제 법안 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Why Synopsys (SNPS) Stock Is Down Today: Chip Stocks Slide on China Export Bill",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc0dIdHFPbXNMZUx3bldFdkVKSU4xTTh0eXFrX0Z5X2FmWGRFWHA3X2xYa1Y0ZUVNR2pMcTMwM2FSZUVHOUdHVXpLMGZCaTVPd3gxaVc5VVpiSVVDbnJhUGJnRV9LTEtGalBSejZMdXdHeEs4Y3B4bkF6X25uZktmNF8tV0RldzVEQVVteG1OVzFNZXAyM2pRUVlCOEpLT1hITkhWamVJWWNiMzdBeENINlJNRnR2dw?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Synopsys Slides as Chip-Sector Risk Sentiment Overshadows Recent Strong Outlook",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa0xxQXVlaDRJZ0hHRHZuT001S000MGkyb1B4b0tXQTlLb2J1cHcxdVhjUnNPMjNWMTRLamY2bFZyWXgxNjUzMl85Ul9STkZudl8weDk4TVF5QzlnRDFiVkp2X1dyNWdwUzFIZkxkaDhBZUp0cmthQmRuckx5TUxETEpCZVh1RzljZEhYMFl0NmxlT2ZXeEZpcWF3bjNETnZWbzRLS1hBbG9CTFZlUkZYYVB3?oc=5",
-              "source": "Quiver Quantitative",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Application Software",
-            "avgPct": -1.51,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "IONQ",
-          "company": "IonQ",
-          "sector": "TECHNOLOGY",
-          "industry": "Computer Hardware",
-          "changePct": -9.74,
-          "close": 32.70000076293945,
-          "tradingValue": 872056112,
-          "priceSource": "yahoo",
-          "marketCapB": 15.136,
-          "reason": "",
-          "reasonStatus": "failed",
-          "sectorNote": "",
-          "tags": [],
-          "evidence": [],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -2.0,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "TER",
-          "company": "Teradyne",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": -8.35,
-          "close": 223.9199981689453,
-          "tradingValue": 818735483,
-          "priceSource": "yahoo",
-          "marketCapB": 34.959,
-          "reason": "반도체 장비 섹터 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(KLA·Lam Research 등)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Teradyne slides 9% amid pressure on technology and semiconductor shares (TER)",
-              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2Y0SWtSemVscW9Qc2dSYzVLcktvRUJDUTBWY3FyY0N0bGxMbDRNeEFBcWdBd2ZJUEV6WHBxYWJhcTRXWS1aSjJBTWtyUVVJUHU4YmRYbG9CN1p5VDRMQlFaU2VuOFNfcnpkeXA0dTB6LW43TGRqNXZPQVZ2RnpickRRTHJMVEhtRlRRclVaTlhCUEVtU0VyWmpzRkFtaEpQOGNlQW5ELWhIR3lUakFwaHVheHQ0MGM?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Teradyne (TER) Stock Falls 9% on Chip Equipment Worries",
-              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlNobmVmNzM0QlBnZml0QmlRMnlEUnZpRHMyNjZMZW5kLTI3UFRVUVprWUt2blVUTEFtUjNHdjFzeUdCelMxSXJyV1Z6YmZkN29PamdnV2NBN0E1UmQ4ZS14clp6WnZhZFd2UF9pUnNiSkRfSVRaMk9BT2dYRTIzVy1laGdGMkt5cTVfaGI3ZW9JU3dJckE?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -1.99,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "sector": "TECHNOLOGY",
-          "industry": "Communications Equipment",
-          "changePct": -8.12,
-          "close": 632.8699951171875,
-          "tradingValue": 2507558128,
-          "priceSource": "yahoo",
-          "marketCapB": 57.392,
-          "reason": "미국, 칩 수출 규제 강화 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXRCSlFaSEdSenJRYVFaQ0hOYjFIejlOMnczRUxKVlMyRHNYOVl6emsyN05FZktoZVE1Q0ZPRkdScUZJczU0V1U0MDRaRTRKZnFzWVhxdEw5N0tkYUFIRFhtUjdlRkdDRFZ0bXNHUVpMVjhhNXByaHFBc3ByOFJSdkdfRVBnSHJRRFlaVmk4RkVnaDNwakZjaDNB?oc=5",
-              "source": "Yahoo Finance",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Lumentum shares drop amid chip export rules, merger risk",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYkhvT09IU1lpR1c4RGtBSlhoM2dwcXNoRUlFOGdXM0NSdURxTktIaUhiaTlmZFpFbF9fRTBLeFhvRHcyb05Eb1JJY3haSi0wc1oyREFNNTZ4MTFHY1M4S2VhdHZSSWR4SUN5SmlTdGVTWERDMDhJa3BWQjVDNlo4Z08yMVNiUWZxMWtnQzB6RE5SaGhfSEY4eEV2UTBMTFdyNU91MXN6NXctalR4LXd6dDhR?oc=5",
-              "source": "StreetInsider",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Communications Equipment",
-            "avgPct": -1.18,
-            "n": 5,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "RKLB",
-          "company": "Rocket Lab",
-          "sector": "INDUSTRIALS",
-          "industry": "Aerospace & Defense",
-          "changePct": -7.98,
-          "close": 56.2400016784668,
-          "tradingValue": 942927236,
-          "priceSource": "yahoo",
-          "marketCapB": 37.848,
-          "reason": "우주 섹터 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?",
-              "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc0M4NkVpeWdHTElPZ3pPS2tzVXhkR0VOcGJ1Qm56ck12cElpNVlNblV5R2k3bVp4UXAyV0h5NGlYU2Y0VGpGSWlpR1UtaVFzWGdOX1lYSEptNUEyZmo1UTZ2cGdRcUE1a0pkX0RKZ3A2SU5TTjBOT0p3alV5Y2V6Rkp0UnhXNldIWThXdV8xM0o3b2drbFpjdng1MUFueGJtbzVKMXRGSXpTVGdoMUVsbkFuTF80MEFKaXcwOUxWQThpRzVveHhCbUJ5TmV5RDR3d01LYk14RHRQNGduQzZFeGxmQ1JEWnFsdU1ZVg?oc=5",
-              "source": "24/7 Wall St.",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Rocket Lab slides 7% amid weakness in space stocks (RKLB)",
-              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0NRMklidEQxRDlfOXowczRFOUVwSWMtcXN5TXc3b3p3SVdpQmdrcXRqZVh6RnJ3TTFfclAxSUpRTGtnQXJXb3NlMGF6WVlmQXEyVEZ6RGd6dU40S2JLUWFXTzFzMHNoT3Q4dGtZM0M5TzhyUEpwYy03TVp1QVFSeHM1eUlCT1VHT1VTem9EcFo?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Aerospace & Defense",
-            "avgPct": 0.11,
-            "n": 13,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "MRVL",
-          "company": "Marvell Technology",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductors",
-          "changePct": -7.64,
-          "close": 161.52999877929688,
-          "tradingValue": 4083597740,
-          "priceSource": "yahoo",
-          "marketCapB": 145.262,
-          "reason": "수출 규제 복귀 및 칩 섹터 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductors 업종 동반 하락(시총가중 평균 -3.9%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Marvell (MRVL) Stock May Trade At A Premium As Export Curbs Return",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMlg3S0NpTWM4V0NrWWVUTl9HaVg1MVdDckctTi0zdWdPeG5vU3ZKOTRxT0l2N2h4Rnh2Y3RrVGZYVlI1QTR5WVY2Tk5XM1ExcTF6VnB0NEZNbmJDZnI3NzcyamR2NUxseHpLaEtPQ3RFOGZ3SGE5aG8wS2w0eXBCUG0wdUNUUjJIZGpMdFFGSWRxcnNtdGdybA?oc=5",
-              "source": "Yahoo Finance",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Why is Marvell Technology stock sliding today?",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ0x5Mm9GdE9tZVlfWUpBcW9wejZFVkpMeUtfNUpxSWxzVTJJY1JzVF85N241cG01WGFuQTgxMFdjQTdyTlJKT2Jsc1N1Tk9RTWxLRmlHNjJOR2dlTWJRMjBjSmlRVFFZazVPcEYyaFRUYlJ0ZWZ0X1Z6dUctcXczb1NlSElGSTNEYW01Umh3dENMZVItRWg0bHVTUFhBMkVuOWxrVF8wc3RtN3c?oc=5",
-              "source": "Investing.com",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Marvell Shares Fall as Export Bill Pressures Chip Stocks",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0FXZXV2OXEtNkdVOEhDYnpGVmowaDBRY3I1YjhUemZqVHVRNEpuX3NZRlZsa2taeVFHbU1WeE04ZGRJYUNOdUU4bmlqelNCOFJDLWJNTWpXSjBHU09ybnJCSHowdVR5YmliNkN2QzV4VlVrc0FEeC1hZ2lva05HWUV0djM3X0czQTB0YW9GVUI5Z0pHUGVnUjdqRi1CWFJlcWlZalM2S0lRU1pQRngtLW02UC16Nlla?oc=5",
-              "source": "Benzinga",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Semiconductors",
-            "avgPct": -3.9,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "MPWR",
-          "company": "Monolithic Power Systems",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductors",
-          "changePct": -7.46,
-          "close": 1418.260009765625,
-          "tradingValue": 1260114091,
-          "priceSource": "yahoo",
-          "marketCapB": 69.166,
-          "reason": "칩 섹터 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductors 업종 동반 하락(시총가중 평균 -3.9%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Monolithic Power Systems retreats 9% amid tech and semiconductor sell-off (MPWR)",
-              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFhMbGF2a1g2Y3pESi02Sk5pYUxvMzBiZEo3UDl6b284cDFjX0RvVWhzUHBjZF9CaldMeUxkbmlONWRZSWctWXJTY21Qb050bDJiNHVRa0QxbjhQeFBoMHdMcTJXWVcwZWUxeFpNTTF6VVZWR3NFczBHaGlJREhQYmNWVVRpM2ROV3BPNmdxRENqRXNmVlhvZlNseW5HazNpOWpma0FLVUtuUUxjbVpqZ3RXWjRncFVRN3c?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "MPWR slides as chip-sector selloff and China export-control fears weigh on sentiment",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbkl3MGVWWXd1anE1MFQ3Z2U0UkNRZ1lFbkFwTEVHNE81cjQ1TTgxQkNGbE1Ka2hqcnNKOVZCT2tWSGpZcmJqYWh6SExOTWdhbWN5WWt2SnJRRENUMlVUa0Ewck51QmRTamktbFNyM28yc1l1Tlp2Vzk0LWZKWk1tUWlNWnFRVlNjUER0T2VySG1ic2dtelNZdnZnYWFWM3NxWlZCTVNoczlJdHBnN3A5OFQ0YWxaSmFi?oc=5",
-              "source": "Quiver Quantitative",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Semiconductors",
-            "avgPct": -3.94,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "CIEN",
-          "company": "Ciena",
-          "sector": "TECHNOLOGY",
-          "industry": "Communications Equipment",
-          "changePct": -7.36,
-          "close": 271.9599914550781,
-          "tradingValue": 588834447,
-          "priceSource": "yahoo",
-          "marketCapB": 38.551,
-          "reason": "기술주 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Ciena sheds 8% as tech stocks pull back (CIEN)",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaEJSMzdpemUzVUJSRHV3cmpyODNpLWRsNFZrbGh3ZmowNndISnVCdDlzeWxreTZmZFJqUWdkN0U5OWdMb3M0UXVKWFFLclVLaUU5U0hFd2N1RUQwQnY3QVhGU3Z1LU9jaUJpQUFaZVdSRDdzVnZFXzNvNUZoeWtIWlF3?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Ciena (CIEN) executive Rothenstein gave up 18,404.77 shares at $293.31 to cover taxes or an exercise price",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlhRQTZOckd2eXdHZUx0MnZJZ2MtcTdtcVJsYy1TR241VEZIcllHOF9MT00yZ3Q1NlR6YWpDbFVocmhyOVQ1bzNNQzU0MWIzb3l2dzJjWk5HX3Zfcy1nbG9ESzF5VEtHaXpQZlRpbXJRWFlORzV6ZTBBOTIzeVRkeG95eVU0YTNaSXVkbEl1Zkdoc1VzMG8yODFFMU9GM2ZUWnhIV1ROTTYyeXp2SEx2WXNmYXlQb25EQU00?oc=5",
-              "source": "Quantisnow",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Communications Equipment",
-            "avgPct": -1.34,
-            "n": 5,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "VRT",
-          "company": "Vertiv",
-          "sector": "INDUSTRIALS",
-          "industry": "Electrical Components & Equipment",
-          "changePct": -6.85,
-          "close": 181.7100067138672,
-          "tradingValue": 1065566196,
-          "priceSource": "yahoo",
-          "marketCapB": 69.969,
-          "reason": "기술주 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Vertiv Holdings retreats 7% amid heavy selling in technology shares (VRT)",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTmhmTkNHZlFSV0o5TmxPaDRIcWU3VGtJNmV5bDhFNUF5azJQTFBvYmhtRm12MW1zR3dHNTFrRUs1VWtmd1lUUHNuOTJwRDJtSXh3SVZMc2I5V1IzdHBybG9jZ2ZoLXFBS1hfTTRmZ1hMMnNGMi1JNmtmeWJOVGRyUlJDWkcxalROVElPUzEtWXItVzY0a0lSbDRlQkRrcTRoXzRhWVU3cw?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Vertiv Holdings (VRT) Down 6.8%, Now Undervalued?",
-              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1l3NWU3WjVoVzlVWDNGSG5zLXZmM0VzYTdWamlZSlVBeldnOVZhT2J0Vi1xN1hOTUdPNlRXaTA1NWgyVGE5UXNUaUliWk40WnBidlMwMHc5a1ZlbVNxVzc0cTloRE13cEJkS3h4OEx0bkVtcDRVaWZLaFA3cU53V3hfT1dFSDFtX1E?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Electrical Components & Equipment",
-            "avgPct": -1.44,
-            "n": 5,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "SN",
-          "company": "SharkNinja",
-          "sector": "CONSUMER CYCLICAL",
-          "industry": "Household Appliances",
-          "changePct": -6.95,
-          "close": 235.75999450683594,
-          "tradingValue": 716258903,
-          "priceSource": "yahoo",
-          "marketCapB": 33.221,
-          "reason": "FDA, LED 마스크 안전성 우려 제기",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "SharkNinja Stock Slides on FDA Safety Concerns. It Could Be a Buying Opportunity.",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4eDh1YnVNc09TdGxQVFBXZkp3aFQwcVNVODJ3Tm5TTWN4RVZ2RjJXZ0d0b1Q2UFI2WkJaZkI0Tko0cDFxbDJmdVkwbEtDRktlanptVjB4UFBEU2VLVkxfcEhaTW5uN1QyLUhTWldnbw?oc=5",
-              "source": "Barron's",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "SharkNinja shares drop after FDA flags LED mask safety concerns",
-              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLWxhSW04NXRvY0tNUDdsMTNlOHRXV3c4VjFSc3lJeGhCTDVQT1NJY01BaWFqajVWWE9rRGJSSzFCNV9CTUNqcFpDNklVRHJ1T2F2WXhtX1JsRExTWmpYbnhMYTQ5TGxXRzRSVzFLbnZZVktHTi1GdEFTV3BLWGk3WnUwTTU5NF9FSDdvZi0xMm9GTU9NQnYwMk54dy1lUDVFU0RnR0l4NzFpb1R2dDR6bGpDZW1NOFktMnowSQ?oc=5",
-              "source": "Investing.com",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Why Is SharkNinja (SN) Stock Down Today? FDA Reviews Shark CryoGlow Masks",
-              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3FJNGZJc3hoY25UYzhoM2FCdG84UEUzeUhPaDhibEtuU0UwZFJhV05JRElzLVp4VmhxOWJCck5jU3lMaENBQXFia3dIVHFsb3lWdVc0c2E3U0R5NS1KZlNxN0dEZ0dIMXQ4MnZ5MU43T190VUYtQVMwU1lCcXA5YUc5bmp1eU8xenVXTmxjajdXSXZKVXhPUG9obHplNTJVTFdISk5xbnlFcXlCYUE?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "CONSUMER CYCLICAL",
-            "avgPct": 0.64,
-            "n": 47,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "SNDK",
-          "company": "Sandisk",
-          "sector": "TECHNOLOGY",
-          "industry": "Technology Hardware, Storage & Peripherals",
-          "changePct": -6.0,
-          "close": 86.33999633789062,
-          "tradingValue": 7176546132,
-          "priceSource": "yahoo",
-          "marketCapB": 98.282,
-          "reason": "미국, 칩 수출 규제 법안 통과 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Sandisk Drops 7% as Congress Sends China Chip Curbs to Trump and Memory Stocks Sell Off. It's Still Up 187% This Year",
-              "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPalJaSnROdmZPRjJucGJLaXV6NmR4dFVJZC1QLWZwMEJlOWJmeW5WaHpuYWFveEhISTMtZVlZcG5tSl9yaE8tM3hGNEZzMnA4X2RzOFVMQ25jZVB4dE44WU42aTg0elFiUzZFN1ZBUUhHVk1PNGhkODZiMC1UaUlfT0ctZUw0WllpWmFkQ2tnWHdQQ0RfSkk0WTc5NEdxWkl5T09wLUd5bDZlektPX0Exdy1FdUNiczN1UUlUQUQ2ZjhwV0xveFE2ZE1zZlZxV2FQTy1sRDdxRXIwSG1sbS13a09hYjNOQkh0ZmJ2VHhn?oc=5",
-              "source": "24/7 Wall St.",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Sandisk Stock Tumbles as Congress Passes AI Chip Export Bill",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOHZfZ3V3RHVvdzdtMHIwUks4ODhTazhycGxEemxzYjJlWVI1Vld1dV9FUXEyM3NPY3dFeUVHVjZUcTZsd2dmOTFmTlJZS180SzJDcGJ1MWpoZmdzRGl0MVdwNDNvRFlRdGN2bFNFWkFlOWxxb3NDSHlld193cWdMMEhuQTlQMmNGN1NTRTJDMTVRdHhMY0NLRW9sLVhIZWRDcjRSYVJvWkktTHFjYzhFaE9sYzhmQnJ2bzB3?oc=5",
-              "source": "TradingView",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Technology Hardware, Storage & Peripherals",
-            "avgPct": -0.34,
-            "n": 9,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "KLAC",
-          "company": "KLA Corporation",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": -5.88,
-          "close": 138.39500427246094,
-          "tradingValue": 1539891319,
-          "priceSource": "yahoo",
-          "marketCapB": 180.323,
-          "reason": "중국 수출 규제 강화 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "KLA slides as tighter China chip-export rules pressure semiconductor equipment stocks",
-              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOWNQX3REeXVuWV9XQ1dhcU85M29KVlQxZmZZT3puWG9xUk13clc5OXJldWFRZW1PYVMxRjFzU1FlYlJMMnE5Uld3MTN6djRHTzJ0eGdlNkp6U2pHXzdrY3MwSFQtY210YU5wdG92RXJVWWR4ODd4Qi1JeTBVOW94bUx3czlRVU1Sd1FDLTViaFg5WHZ1RWd3alYtWi1Cd3JBcFY1Y2pkVGhpWjFoNUUyY1k5SldnNkhDUEE?oc=5",
-              "source": "Quiver Quantitative",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -1.97,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "AMD",
-          "company": "Advanced Micro Devices",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductors",
-          "changePct": -5.8,
-          "close": 475.6400146484375,
-          "tradingValue": 11738986769,
-          "priceSource": "yahoo",
-          "marketCapB": 787.215,
-          "reason": "기술주 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductors 업종 동반 하락(시총가중 평균 -3.8%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Advanced Micro Devices declines 7% as tech stocks lose ground (AMD)",
-              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVgtWXp1RjFUWVpvVGhlUG1VUW9jMXF0ZnVVeWVuXzQ4Ujh0bkVUVWxnaHZxY1N3UUFuNkZwc0QxMFNsQk5XMnJ3bl9rVGRteGRXdTktZ3Nuc0RuSUZYdWhNWEM2bkRTbGxDR0dGeW5oczhaTjY4a1E4R2syU0trSGxwZlBjOEFPbUlSRGNQRUc4bXZyMWFjNW05NUx2OEE?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Semiconductors",
-            "avgPct": -3.77,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "LRCX",
-          "company": "Lam Research",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": -5.78,
-          "close": 180.0800018310547,
-          "tradingValue": 2109274900,
-          "priceSource": "yahoo",
-          "marketCapB": 224.951,
-          "reason": "미국, 칩 수출 규제 법안 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·KLA 등)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Lam Research sheds 7% amid new U.S. chip-export legislation (LRCX)",
-              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDBfUUlOeDgwVmNBckU3b2x6TVpCSEVhbXY1aFZqRGwzOV9WdlhFUW1VdzdPTW96YVlWdUFBNVM1MXVDUmZ3MjVZaUxjUHJJV0JzNFMyQ3lLME5peVRDYkp6R2kxYlVJRUN0cTU3OV8xY3pEU0ZPcUVqeVdjTnFCVUVnbDBjNk8wdk9ZSHItV1BSSWhjN3RjakJPRkJ4RnRXQUhHRC13?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "How Tighter China Export Rules Will Impact Lam Research (LRCX) Investors",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT3dJNDducTBBaTU2UjRFZjZPeTlYQ0dBUmJVRnQ1MmcyWjZUQTlOeXp3ZVRnN2M3cXVicXo1UHd1NFl1U3BCb3RrYWhKa00tZFAwSFFoQW85amhzTF9Ec1YwOGZONkdmRlFiR001ZWRCU2dLSWExbEpWbHJDeVdfUWFYVnRyTXlVcWVta3pkb01TdzNlUFozUVdB?oc=5",
-              "source": "Yahoo Finance",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Why Lam Research (LRCX) Stock Is Down Today: China Chip Export Curbs",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY19qdWc3aENERDdxamxuUVJ4NUsyQU5JZXhpa2RUOTFMZ2I5bnhLc1gxWWxxQk94Mm1iSGpVeTVEUkE1Z0NhN24zd19TVzdUSXZlLVN3b3ItNGFzTmtra2dnREVmNEI0LUFCU3RuZF9fQldkWThnZjRxQ19qbS1aUloxVzJjUzJkUl9neEtDWk5UM0xLSzJad3ZFa0JTdV9faWRiX3JnTQ?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -1.96,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "AMAT",
-          "company": "Applied Materials",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": -5.6,
-          "close": 299.94500732421875,
-          "tradingValue": 2024016312,
-          "priceSource": "yahoo",
-          "marketCapB": 236.095,
-          "reason": "미국, 칩 수출 규제 법안 통과 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·KLA 등)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "'We Need More Info,' Says Jim Cramer. Applied Materials Just Slid 7% as Congress Sends China Chip-Equipment Curbs to Trump",
-              "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQa2ZFd2xuSHN5bzB4M1dMNndKN3NLNlRDZzFiUUtuOTRkTnRuaTFoTVc3NWJ6cXdGMl8xVjE2cTg0UWlIVE9jc21SbjduM2s5MUpOMy1DRnNvYS02RW8xbG5hY240aGpCa3FQcS1oVGtpam12UnhQRGZ3R2ppUVF3MWR6Qk5iSU1FZnNVLXA3MXVmMEN1TVFVNm5EXzlYRTIyZHE5TURDQlhvdllzS2dTSWlKeFFObUlWMTktak9ucVRfLWxYUmRBakUxeUlpa0lBOW5jTXUwVnpTOG95UWswTkt6UnhXcFhuYnlUYjgzSlVfT2c?oc=5",
-              "source": "24/7 Wall St.",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -1.96,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "NVDA",
-          "company": "Nvidia",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductors",
-          "changePct": -4.6,
-          "close": 134.92999267578125,
-          "tradingValue": 27400374345,
-          "priceSource": "yahoo",
-          "marketCapB": 3238.32,
-          "reason": "새로운 칩 통제 규제 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductors 업종 동반 하락(시총가중 평균 -3.5%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Nvidia Stock Is Getting Hit by New Chip Controls—It’s Not the Only Drag on the Stock",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5",
-              "source": "Barron's",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Semiconductors",
-            "avgPct": -3.54,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "Q",
-          "company": "Qnity Electronics",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": -4.5,
-          "close": 109.3499984741211,
-          "tradingValue": 135661139,
-          "priceSource": "yahoo",
-          "marketCapB": 22.859,
-          "reason": "기술주 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "TECHNOLOGY 섹터 동반 하락(시총가중 평균 -2.0%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Qnity Electronics retreats 5% as technology stocks pull back (Q)",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTgwUklRVzZodHg3WkZzOWk1NlVzQnZGbzFCRzcxWnRDSkVnd1BaQ2FrQUVPYkp4dFlVdEkxakxFVXo1MDhaMk0xUmlqWFVZeWo4VGtlSmFaVDliWVdmTzhfN3Z2R1EyX3JEN3hOOU9uMkxkb25qT0RDSHVxa3hXQ2dQWmpSaU1GcXdvRlI5UmxEa3Y1Q045NnlTTnVZcDRfVTJwSVE3M20?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -2.0,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "NCLH",
-          "company": "Norwegian Cruise Line Holdings",
-          "sector": "CONSUMER CYCLICAL",
-          "industry": "Hotels, Resorts & Cruise Lines",
-          "changePct": -4.37,
-          "close": 18.399999618530273,
-          "tradingValue": 272410706,
-          "priceSource": "yahoo",
-          "marketCapB": 8.451,
+          "marketCapB": 200.898,
           "reason": "뚜렷한 재료 확인 안 됨",
           "reasonStatus": "none",
           "sectorNote": "",
@@ -1458,9 +701,1027 @@
           "evidence": [],
           "sectorMove": {
             "level": "업종",
-            "name": "Hotels, Resorts & Cruise Lines",
-            "avgPct": -0.43,
-            "n": 7,
+            "name": "Biotechnology",
+            "avgPct": 1.07,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "EQT",
+          "company": "EQT Corporation",
+          "sector": "ENERGY",
+          "industry": "Oil & Gas Exploration & Production",
+          "changePct": 4.08,
+          "close": 48.2400016784668,
+          "tradingValue": 206844444,
+          "priceSource": "yahoo",
+          "marketCapB": 30.177,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Oil & Gas Exploration & Production",
+            "avgPct": 1.92,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "EXE",
+          "company": "Expand Energy",
+          "sector": "ENERGY",
+          "industry": "Oil & Gas Exploration & Production",
+          "changePct": 4.12,
+          "close": 85.19999694824219,
+          "tradingValue": 160875912,
+          "priceSource": "yahoo",
+          "marketCapB": 19.678,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Oil & Gas Exploration & Production",
+            "avgPct": 1.97,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "FISV",
+          "company": "Fiserv",
+          "sector": "FINANCIAL",
+          "industry": "Transaction & Payment Processing Services",
+          "changePct": 3.82,
+          "close": 50.58000183105469,
+          "tradingValue": 472392028,
+          "priceSource": "yahoo",
+          "marketCapB": 26.911,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Transaction & Payment Processing Services",
+            "avgPct": 1.96,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "SMCI",
+          "company": "Supermicro",
+          "sector": "TECHNOLOGY",
+          "industry": "Technology Hardware, Storage & Peripherals",
+          "changePct": 3.59,
+          "close": 27.399999618530273,
+          "tradingValue": 628005251,
+          "priceSource": "yahoo",
+          "marketCapB": 18.063,
+          "reason": "AI 서버 호황 속 저평가",
+          "reasonStatus": "ok",
+          "sectorNote": "Technology Hardware, Storage & Peripherals 업종 동반 상승(Hewlett Packard Enterprise·HP 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Super Micro Computer: An Undervalued Play On The AI Server Boom (NASDAQ:SMCI)",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbG1FbFJuZld5NkdlSEdYUGxxdGE1WDFoZmF2WGNBYkw2Sm0zalozRmx6ejY0Z2M4a1ZvWUFqLXF4NnppNUhPRmozbFI3UVFoTjY4UzdTMUUzT19rLWsxd01mMlN0LUlkcWNiWHlKcDdyT2VIVVFPS3N4ZUVJMzJ4ZHFVYy1hZUVTRU5qcTF4aW9XdE5wM0pMXw?oc=5",
+              "source": "Seeking Alpha",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Technology Hardware, Storage & Peripherals",
+            "avgPct": 0.09,
+            "n": 9,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "HCA",
+          "company": "HCA Healthcare",
+          "sector": "HEALTHCARE",
+          "industry": "Health Care Facilities",
+          "changePct": 3.45,
+          "close": 509.4100036621094,
+          "tradingValue": 780812447,
+          "priceSource": "yahoo",
+          "marketCapB": 106.412,
+          "reason": "하원의원, 주식 매수 공개",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "HCA Healthcare (NYSE:HCA) Stock Purchase Disclosed by Rep. Jared Moskowitz",
+              "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUVOQ25hLVdTUWlyamFFM2ItU2dydjRvMm9oV1drSW5xUXcwRURLT2c4aXRVSVUyZ2w5QXBqVjNKVWJxcl9pQ1dRZkVBREZFUEd3WFFUU25SemtfeW5Za1ZPVDlwRzJRaFZyXy05dTdnREVQTVFTS3FHWm9UeHlTeWsyM21BU0ZPd1NpSldqWWFEVzJmTDVlR2JxVGJWSU1kQ2tIOVEyT2xKYm4wVHhuUFZ3cDlvYVFVQU0tZE96WFc4QzNscE1wQWFlYlVjbDA?oc=5",
+              "source": "MarketBeat",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "HEALTHCARE",
+            "avgPct": 0.92,
+            "n": 59,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "CMCSA",
+          "company": "Comcast",
+          "sector": "COMMUNICATION SERVICES",
+          "industry": "Cable & Satellite",
+          "changePct": 3.32,
+          "close": 27.100000381469727,
+          "tradingValue": 505550128,
+          "priceSource": "yahoo",
+          "marketCapB": 96.232,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "COMMUNICATION SERVICES",
+            "avgPct": 0.55,
+            "n": 20,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "DIS",
+          "company": "Walt Disney Company (The)",
+          "sector": "COMMUNICATION SERVICES",
+          "industry": "Movies & Entertainment",
+          "changePct": 3.22,
+          "close": 134.94000244140625,
+          "tradingValue": 1372419035,
+          "priceSource": "yahoo",
+          "marketCapB": 230.482,
+          "reason": "애널리스트, 목표가 상향",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "DIS Maintained by Guggenheim at Buy, PT Raised to $145",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWVmUVl3QmRPU0tnUmZUMlVhWVN0ZExrM2xfbjlMYmNGYjJaUC01d25Xa2t2alR3b2JOWTVmVXIyUXZJZzZ4RW9wSHZBNXJaZEUwM05JWG0xWVMyLVVYbDNiNEFMbjEzaktuSWNYay1TT0drYkxiaUhBZG9YVXVXSGoxMkhXeEN3MDNWeDJramR1Mkd2SUE?oc=5",
+              "source": "GuruFocus",
+              "date": "2026-12-23"
+            },
+            {
+              "type": "news",
+              "title": "Goldman Sees Disney As ‘Multi-Year Earnings Compounder,’ Raises DIS Target On Parks And ‘Avengers’ Strength",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0FKS0pRalRWRzk1TjZoSkNqenN2R1YzZnNGX3Y5dkJOQlRCcG1rQmZBY2c1RWlHbXRkSkNjM1FSSl8wWDNmeFBlb3pSMTgtM2dOUFZNYlM1UkNDOXlmTzliU015VG1YUGI5dl9PSExrSklYZHNuTkc5Xzd6UUtMNkd4WTg4OEV0b0QyaGJkUzIzZ3cyRUdBRXNtMDhZVkRC?oc=5",
+              "source": "Yahoo Finance",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "COMMUNICATION SERVICES",
+            "avgPct": 0.5,
+            "n": 20,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "BE",
+          "company": "Bloom Energy",
+          "sector": "INDUSTRIALS",
+          "industry": "Electrical Components & Equipment",
+          "changePct": 3.22,
+          "close": 217.50999450683594,
+          "tradingValue": 2229872877,
+          "priceSource": "yahoo",
+          "marketCapB": 64.308,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Electrical Components & Equipment",
+            "avgPct": -0.51,
+            "n": 5,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "FDXF",
+          "company": "FedEx Freight",
+          "sector": "INDUSTRIALS",
+          "industry": "Cargo Ground Transportation",
+          "changePct": 3.18,
+          "close": 124.20999908447266,
+          "tradingValue": 77334512,
+          "priceSource": "yahoo",
+          "marketCapB": 18.572,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "INDUSTRIALS",
+            "avgPct": 1.06,
+            "n": 83,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "COR",
+          "company": "Cencora",
+          "sector": "HEALTHCARE",
+          "industry": "Health Care Distributors",
+          "changePct": 3.07,
+          "close": 360.8900146484375,
+          "tradingValue": 441392307,
+          "priceSource": "yahoo",
+          "marketCapB": 68.706,
+          "reason": "CEO, 1,500주 매도 및 2,800주 증여",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Cencora CEO Mauch Sells 1,500 Shares and Gifts 2,800 Shares",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUl5a2R4NHdsaVhRVGNLZGdSWG5zTjYzcEhlZEVjNm91ekVTYmhxVFRraEhOMGREcUhoZmlLUnpRa3JOb2hCdURFTTNmMzdtb0JyZ2R1ODN4NGQ0TjZYUTdaUHV6RENpcnBaYzAzeS14a2ozdF94NWtBWWJ5dFpja0NFVzd3THRaYnZVT3pJS3VyNVhDd19RZ1ZuSUd1VUVja1lRM3Babw?oc=5",
+              "source": "StockTitan",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "HEALTHCARE",
+            "avgPct": 0.94,
+            "n": 59,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "HPE",
+          "company": "Hewlett Packard Enterprise",
+          "sector": "TECHNOLOGY",
+          "industry": "Technology Hardware, Storage & Peripherals",
+          "changePct": 3.07,
+          "close": 49.95000076293945,
+          "tradingValue": 821477463,
+          "priceSource": "yahoo",
+          "marketCapB": 65.613,
+          "reason": "6일 연속 상승, 17% 상승",
+          "reasonStatus": "ok",
+          "sectorNote": "Technology Hardware, Storage & Peripherals 업종 동반 상승(Supermicro·HP 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Hewlett Packard Enterprise Stock Climbs 17% On A 6-Day Winning Streak",
+              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQblJmRUF4anhIUl92LXo0V1M0aTFoVkhkZk9PQVlBMFlkY04zNVhPeERhSUR1Q2N5dXpQSEVxbUoyNld2LUt5Xzk3R0Y2WWRMRmVCelk2Tm9jVWtTU0ZCeVphZE05LUVoa003VUxmbmh3clU3al9SZUZsZXJvRGVWM0RRMWxqOERsYmNESnlWbzdUanR1c3dta2VURnZZQnJTdWxpaW4wN242aGpkOXplWHN3bk01TzFrSzdybjRGVTFWTnZiaXNR?oc=5",
+              "source": "Trefis",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Technology Hardware, Storage & Peripherals",
+            "avgPct": 0.07,
+            "n": 9,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "OKTA",
+          "company": "Okta, Inc.",
+          "sector": "TECHNOLOGY",
+          "industry": "Application Software",
+          "changePct": 3.05,
+          "close": 231.07000732421875,
+          "tradingValue": 448319255,
+          "priceSource": "yahoo",
+          "marketCapB": 40.429,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Application Software",
+            "avgPct": -1.95,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "PAYX",
+          "company": "Paychex",
+          "sector": "INDUSTRIALS",
+          "industry": "Human Resource & Employment Services",
+          "changePct": 3.11,
+          "close": 110.80000305175781,
+          "tradingValue": 254594917,
+          "priceSource": "yahoo",
+          "marketCapB": 39.443,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "INDUSTRIALS",
+            "avgPct": 1.05,
+            "n": 83,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "ZBH",
+          "company": "Zimmer Biomet",
+          "sector": "HEALTHCARE",
+          "industry": "Health Care Equipment",
+          "changePct": 3.06,
+          "close": 106.02999877929688,
+          "tradingValue": 145946158,
+          "priceSource": "yahoo",
+          "marketCapB": 20.067,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Health Care Equipment",
+            "avgPct": 1.09,
+            "n": 15,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "ROIV",
+          "company": "Roivant Sciences",
+          "sector": "HEALTHCARE",
+          "industry": "Biotechnology",
+          "changePct": 2.95,
+          "close": 43.2400016784668,
+          "tradingValue": 233609946,
+          "priceSource": "yahoo",
+          "marketCapB": 31.33,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Biotechnology",
+            "avgPct": 1.46,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "HPQ",
+          "company": "HP Inc.",
+          "sector": "TECHNOLOGY",
+          "industry": "Technology Hardware, Storage & Peripherals",
+          "changePct": 2.99,
+          "close": 32.02000045776367,
+          "tradingValue": 333354589,
+          "priceSource": "yahoo",
+          "marketCapB": 28.364,
+          "reason": "Technology Hardware, Storage & Peripherals 업종 동반 상승(Supermicro·Hewlett Packard Enterprise 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "Technology Hardware, Storage & Peripherals 업종 동반 상승(Supermicro·Hewlett Packard Enterprise 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Technology Hardware, Storage & Peripherals",
+            "avgPct": 0.09,
+            "n": 9,
+            "weighting": "시총가중"
+          }
+        }
+      ],
+      "down": [
+        {
+          "ticker": "IONQ",
+          "company": "IonQ",
+          "sector": "TECHNOLOGY",
+          "industry": "Computer Hardware",
+          "changePct": -13.86,
+          "close": 31.209999084472656,
+          "tradingValue": 643594406,
+          "priceSource": "yahoo",
+          "marketCapB": 14.447,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.69,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "CDNS",
+          "company": "Cadence Design Systems",
+          "sector": "TECHNOLOGY",
+          "industry": "Application Software",
+          "changePct": -13.56,
+          "close": 278.67999267578125,
+          "tradingValue": 653495386,
+          "priceSource": "yahoo",
+          "marketCapB": 76.464,
+          "reason": "칩 수출 규제 영향",
+          "reasonStatus": "ok",
+          "sectorNote": "Application Software 업종 동반 하락(Synopsys·Datadog 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Why Cadence Design Systems Stock Is Moving on Chip Export Curbs",
+              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT0N4RVBMMzB4MDg2WHJlQm5NUFZQVnFiXzVzcHJWZldzUTJ0ZDdJNnV0TllWZXJselFKV3hPUEVCMUl3Zm1zclZxR1prQnZIYnpDWjBZaEF3MUNiaGVrYXNLVVJTQVZDNjVaUEhubjN2R2hjdGg2UzRoaTlubmgzRFh0dXVzdzF3RFBFZ3lENUZLbHJCV0ZEbDI5R3FvLUY1bXR3d1BMaldXZUU2ODdFOG5TT2lZLWZocGR6VEM5Y00zZ3RNZ0hzS1l4NW5qLTJmb3B1dVNSR1_SAd4BQVVfeXFMUDB3VklpdGlMNjk1cE14d1N0MTNJTWJUNjN4UTAxd2ZyeEwwQ29fWTJvQVNWczZpb1JtbTA2cWc1M29EbW1VV0Fsay1YVmE0V04tR0Q1ZXUyb0FLcGNMdjNMa0VfZFFJMzdzRVgwRE5BODVhYm4xSjkweS1TV0hFM2ZCVzlMOGg2MXhBbWplazVIalYtcTJ6NnF6eXplUDI0Q2VvN2pTalJoZGpYc3BZV05FSHBRdWpzYUVySlJiWFpPYzN5cUN2T0REV29sNU5kTGNVVWlfYzdJUkl4M2pR?oc=5",
+              "source": "Simply Wall St",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Application Software",
+            "avgPct": -1.21,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "SNPS",
+          "company": "Synopsys",
+          "sector": "TECHNOLOGY",
+          "industry": "Application Software",
+          "changePct": -10.61,
+          "close": 422.4100036621094,
+          "tradingValue": 845086548,
+          "priceSource": "yahoo",
+          "marketCapB": 80.38,
+          "reason": "칩 수출법 영향",
+          "reasonStatus": "ok",
+          "sectorNote": "Application Software 업종 동반 하락(Cadence Design Systems·Datadog 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Synopsys stock falls on chip export bill",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByRk9RT3EwQkRMX1RaajVDclFDam01d0N4NEd2VWxUeHBhNmNUSkYySDU1RDJhVnhnUUdyOThYUFJkNG83WnR0eXZSVDdSeFRRQ1VGbEVkR0psWmQ5SC1HRktQRFdlT2pRb1R3U29xN29UQlhQVjBEZ3JhdWs?oc=5",
+              "source": "Startup Fortune",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Application Software",
+            "avgPct": -1.34,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "COHR",
+          "company": "Coherent Corp.",
+          "sector": "TECHNOLOGY",
+          "industry": "Electronic Components",
+          "changePct": -8.02,
+          "close": 261.7300109863281,
+          "tradingValue": 1613305096,
+          "priceSource": "yahoo",
+          "marketCapB": 51.55,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.69,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "TER",
+          "company": "Teradyne",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductor Materials & Equipment",
+          "changePct": -7.33,
+          "close": 226.38999938964844,
+          "tradingValue": 454176599,
+          "priceSource": "yahoo",
+          "marketCapB": 35.345,
+          "reason": "Semiconductor Materials & Equipment 업종 동반 하락(Lam Research·Applied Materials 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Lam Research·Applied Materials 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.69,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "sector": "TECHNOLOGY",
+          "industry": "Communications Equipment",
+          "changePct": -6.5,
+          "close": 643.989990234375,
+          "tradingValue": 1177275525,
+          "priceSource": "yahoo",
+          "marketCapB": 58.4,
+          "reason": "중국 리스크, 인수합병 지연",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
+              "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZUhqZ2NicG9EOFVkY05KT2gtOWhzVkpXZ0c5TjBOcjZpbkdmS2VkUFItTVJMaFZDOUxhYVFKd3pfSTRKeHY5anNoSzFzTGQ2MTlVVFNwaXpXQ09qSnB0eWVlWC1hMWNKWDhZanpHVEttaEJHeHRCU2pjLURub2VpdExlU2Uwc2xZamdVOGsxTzRvODdHTTRiZVNzV2JBT2ZyUVFrdkVhdWxsb2xFVV9WX1FCdl9feFUzSzUzeks3Q1pSME1WQUJhSXEyYWJxVUJxN0pKWHpWb2dHalpXZ0VqQlVZbE5NTk9qZzdwb09ERkJIMzZJV0ww?oc=5",
+              "source": "TradingView",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Communications Equipment",
+            "avgPct": -0.22,
+            "n": 5,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "CIEN",
+          "company": "Ciena",
+          "sector": "TECHNOLOGY",
+          "industry": "Communications Equipment",
+          "changePct": -6.53,
+          "close": 274.3800048828125,
+          "tradingValue": 496601743,
+          "priceSource": "yahoo",
+          "marketCapB": 38.894,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Communications Equipment",
+            "avgPct": -0.35,
+            "n": 5,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "RKLB",
+          "company": "Rocket Lab",
+          "sector": "INDUSTRIALS",
+          "industry": "Aerospace & Defense",
+          "changePct": -6.09,
+          "close": 57.39500045776367,
+          "tradingValue": 807714963,
+          "priceSource": "yahoo",
+          "marketCapB": 38.625,
+          "reason": "이리듐 인수 완료, 우주 사업 통합",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
+              "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5",
+              "source": "Rocket Lab",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Aerospace & Defense",
+            "avgPct": 1.31,
+            "n": 13,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "MRVL",
+          "company": "Marvell Technology",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductors",
+          "changePct": -5.9,
+          "close": 164.5800018310547,
+          "tradingValue": 1982621550,
+          "priceSource": "yahoo",
+          "marketCapB": 148.005,
+          "reason": "화요일 주가 하락",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Why Did Marvell Stock Fall On Tuesday?",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2FRei0yNGJ0Qkw5QU1ZRUFRMTE5dGVfX2I3TDJCRGc3cVR3WVVWZk9KZGMtSkx6TFI3Wk5Vc3FpdEstUVE5R0xKYTRfd2JJSUxPMlRnRGpQWUhjbWxJanBiZUItYmlpZFNTNDdONGN0V2JRYWctYUZYODRUNjBfcS1KTWw1MTZWX3ZmaV9QYnk3bHQ4eWRPRkw1TmFlZm8?oc=5",
+              "source": "Trefis",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Semiconductors",
+            "avgPct": -1.13,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "MPWR",
+          "company": "Monolithic Power Systems",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductors",
+          "changePct": -5.41,
+          "close": 1449.6199951171875,
+          "tradingValue": 713669668,
+          "priceSource": "yahoo",
+          "marketCapB": 70.695,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Semiconductors",
+            "avgPct": -1.18,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "CSGP",
+          "company": "CoStar Group",
+          "sector": "REAL ESTATE",
+          "industry": "Real Estate Services",
+          "changePct": -5.34,
+          "close": 31.360000610351562,
+          "tradingValue": 117786312,
+          "priceSource": "yahoo",
+          "marketCapB": 12.617,
+          "reason": "AI 랠리 동력 상실 후 하락",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "CoStar Group stock drops nearly 4% after recent AI-driven rally loses steam",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYjUySHFvaFcyQ0dJMFBDaWxoak9JZVd0dlloSHJEZENPeFdBX3k3UU1ldk1xTm1RNVhZZ2tyWlBiUXhQY3drd2xHeVdUVWNMS20xREhIS1hsb0FMemtpRW41TWExWXJCNDc5eWg3T3lTWFhScjJ0Z2xwVlIySmhaS0YyQmJ6VDJvVTlBM29GY0NWUQ?oc=5",
+              "source": "Traders Union",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "REAL ESTATE",
+            "avgPct": 1.69,
+            "n": 28,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "LRCX",
+          "company": "Lam Research",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductor Materials & Equipment",
+          "changePct": -5.15,
+          "close": 181.27999877929688,
+          "tradingValue": 1609942412,
+          "priceSource": "yahoo",
+          "marketCapB": 226.45,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Applied Materials 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.66,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "AMAT",
+          "company": "Applied Materials",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductor Materials & Equipment",
+          "changePct": -4.92,
+          "close": 302.1199951171875,
+          "tradingValue": 1647323473,
+          "priceSource": "yahoo",
+          "marketCapB": 237.807,
+          "reason": "중국 반도체 수출 통제 영향",
+          "reasonStatus": "ok",
+          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Applied Materials stock falls on new China chip export controls",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa29ZUGlGMV80aDlKcXFZVmZMZmswbTQ1MHFNanVXc3B0SUpKWGxtSkZUcjFHdGRld01hTFZvV1pnVFN5cGNDeXJzS21QZDVrX3dKa2I2ajlsYndMcU5qYU16NnZQN0loc3lKbGVnZGlQSDN6ejAzUU5jdTJPVXd0UTFfZEtxN1hzYjY3NnhTLVdTaDhMcjBMazBSMzVoenhyV3B1TlJ3VTVUU19GTzRHOV9VdGFqTWpP?oc=5",
+              "source": "StreetInsider",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.66,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "SNDK",
+          "company": "Sandisk",
+          "sector": "TECHNOLOGY",
+          "industry": "Technology Hardware, Storage & Peripherals",
+          "changePct": -4.94,
+          "close": 87.31500244140625,
+          "tradingValue": 5843020424,
+          "priceSource": "yahoo",
+          "marketCapB": 99.392,
+          "reason": "주가 하락",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Why Is Sandisk Stock Falling?",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbWFjc2NTLUM5ai1hdVhDRk53UktXR2NEYTJ6bzEtNWhfY3cyX3ZjRldhUnNiMVNlSk9jNU4zakY4QnFYMzVUTG9jeDdzWHFYaGF4QXFaWVJGd3pXaG5VblVNdGsyY1ZRNDRZNFBOUUlEeG5KbkZMNWU4YnhJS3phcVF1LU5STk1hRTFndmlGRlVWNkt4?oc=5",
+              "source": "Yahoo Finance",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Technology Hardware, Storage & Peripherals",
+            "avgPct": 0.19,
+            "n": 9,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "KEYS",
+          "company": "Keysight Technologies",
+          "sector": "TECHNOLOGY",
+          "industry": "Electronic Equipment & Instruments",
+          "changePct": -4.94,
+          "close": 312.8599853515625,
+          "tradingValue": 249146049,
+          "priceSource": "yahoo",
+          "marketCapB": 53.299,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.69,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "AXON",
+          "company": "Axon Enterprise",
+          "sector": "INDUSTRIALS",
+          "industry": "Aerospace & Defense",
+          "changePct": -4.9,
+          "close": 423.92999267578125,
+          "tradingValue": 332484478,
+          "priceSource": "yahoo",
+          "marketCapB": 34.522,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Aerospace & Defense",
+            "avgPct": 1.26,
+            "n": 13,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "Q",
+          "company": "Qnity Electronics",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductor Materials & Equipment",
+          "changePct": -4.59,
+          "close": 109.25,
+          "tradingValue": 110746944,
+          "priceSource": "yahoo",
+          "marketCapB": 22.838,
+          "reason": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.7,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "KLAC",
+          "company": "KLA Corporation",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductor Materials & Equipment",
+          "changePct": -4.4,
+          "close": 140.57000732421875,
+          "tradingValue": 784391746,
+          "priceSource": "yahoo",
+          "marketCapB": 183.157,
+          "reason": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.67,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "DDOG",
+          "company": "Datadog",
+          "sector": "TECHNOLOGY",
+          "industry": "Application Software",
+          "changePct": -4.38,
+          "close": 195.1999969482422,
+          "tradingValue": 413819894,
+          "priceSource": "yahoo",
+          "marketCapB": 70.476,
+          "reason": "Application Software 업종 동반 하락(Cadence Design Systems·Synopsys 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "Application Software 업종 동반 하락(Cadence Design Systems·Synopsys 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Application Software",
+            "avgPct": -1.69,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "VRT",
+          "company": "Vertiv",
+          "sector": "INDUSTRIALS",
+          "industry": "Electrical Components & Equipment",
+          "changePct": -4.16,
+          "close": 186.97000122070312,
+          "tradingValue": 671932790,
+          "priceSource": "yahoo",
+          "marketCapB": 71.995,
+          "reason": "AI 데이터센터 냉각 솔루션 공급",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Vertiv Stock In Focus After AI Data Center Cooling Win And Supply Deals",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVWdNU0E1OG8zZkVqZlFTNmdDaUphb0dNYXBya0hUMGd2Mkpla2RQdXdGQThFWjFQcGRGU3ZjLU5rcDAxTmhCQVU0aEV3UHFNZngxOG5hbW51OWNSTVhlR3RUUm9yYjZvWXU3Sk1TZW5Mc0kwaF9ZU0RHX3VxYk1MaVZXZ2dtaDlVLTkxS18wZkVYZVlGSjNfYzdmUWFkcmx3REZ2VTJ3MGN3NzNUQWo1TVZzeWhvcXE3c3RrM0FMRE56N3p3OVl6UUVpOEV1b001bDFkSGRn0gHbAUFVX3lxTE9WZ1gwWURqVmpMM012anZfVEJKQXJDSXFLQ09YRzQ4Ull6Rkt5MzU1VnBudGhVNDRENVE1VzctRFp3OVVGOUdua25HdWp5blVHVGxPSmhKWm9GRDBtMjRYS0pGaVVNdE9DMGgxRmRBd01mci1haWQxOFl0Q21XbGhfRmdoV3hGaDJrcl9sYWtfbzFBa0t1alhVcnplR3JvaGlyYUNwN1RFbFY2bDJqazQzX2VuZ2VGemFGU0dzRlZaTUpaYm8wRGZqZW5malZ4YVp2NjlnQnAtak16NA?oc=5",
+              "source": "Simply Wall St",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Electrical Components & Equipment",
+            "avgPct": 0.8,
+            "n": 5,
             "weighting": "시총가중"
           }
         }
@@ -1470,70 +1731,83 @@
       "criteria": "전체 시장(시총·거래대금 하한 없음) · ETF 제외 · 등락률 ±3% 이상 · 방향별 최대 20종목",
       "up": [
         {
-          "ticker": "EXE",
-          "company": "Expand Energy",
-          "sector": "ENERGY",
-          "industry": "Oil & Gas Exploration & Production",
-          "changePct": 4.96,
-          "close": 85.88999938964844,
-          "tradingValue": 294533556,
+          "ticker": "LULU",
+          "company": "Lululemon Athletica",
+          "sector": "CONSUMER CYCLICAL",
+          "industry": "Apparel, Accessories & Luxury Goods",
+          "changePct": 6.15,
+          "close": 95.47000122070312,
+          "tradingValue": 344078276,
           "priceSource": "yahoo",
-          "marketCapB": 19.837,
-          "reason": "유가 상승에 따른 에너지 섹터 동반 강세",
-          "reasonStatus": "ok",
-          "sectorNote": "Oil & Gas Exploration & Production 업종 동반 상승(시총가중 평균 +2.1%)",
+          "marketCapB": 10.303,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
           "tags": [
-            "섹터동조",
-            "뉴스"
+            "불명"
           ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Expand Energy (EXE) Stock Is Up 5.1% Today: Energy Stocks Rise With Oil",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFViS21jYklrdVJuX0kteTlDeTdxdEJ3bFJUM05sTFdsakFTOWd4UzM1dzJjdEpaT29GS2Z3OWRMVEhhaVlfYTRvQTh4R1dIZDJWaHh5UmVVdHpBdFBRSzB4N1pSM3R4RkhlclIwbk1mblBtN05YeEROMjZiLUxzLVVSVy1sUHpRQXVjNzRkWkhWMl90TE96Y3FjZjZfMThWSHJyeFRfbmk?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            }
-          ],
+          "evidence": [],
           "sectorMove": {
-            "level": "업종",
-            "name": "Oil & Gas Exploration & Production",
-            "avgPct": 2.07,
-            "n": 8,
+            "level": "섹터",
+            "name": "CONSUMER CYCLICAL",
+            "avgPct": 0.86,
+            "n": 47,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "EQT",
-          "company": "EQT Corporation",
-          "sector": "ENERGY",
-          "industry": "Oil & Gas Exploration & Production",
-          "changePct": 4.42,
-          "close": 48.400001525878906,
-          "tradingValue": 495583200,
+          "ticker": "CASY",
+          "company": "Casey's",
+          "sector": "CONSUMER DEFENSIVE",
+          "industry": "Food Retail",
+          "changePct": 4.54,
+          "close": 792.3699951171875,
+          "tradingValue": 281252522,
           "priceSource": "yahoo",
-          "marketCapB": 30.277,
-          "reason": "유가 상승에 따른 에너지 섹터 동반 강세",
+          "marketCapB": 29.23,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "CONSUMER DEFENSIVE",
+            "avgPct": 1.31,
+            "n": 32,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "MKC",
+          "company": "McCormick & Company",
+          "sector": "CONSUMER DEFENSIVE",
+          "industry": "Packaged Foods & Meats",
+          "changePct": 4.28,
+          "close": 47.5099983215332,
+          "tradingValue": 155172215,
+          "priceSource": "yahoo",
+          "marketCapB": 12.783,
+          "reason": "CEO, 제한주식단위 2,568주 전환",
           "reasonStatus": "ok",
-          "sectorNote": "Oil & Gas Exploration & Production 업종 동반 상승(시총가중 평균 +2.0%)",
+          "sectorNote": "",
           "tags": [
-            "섹터동조",
             "뉴스"
           ],
           "evidence": [
             {
               "type": "news",
-              "title": "EQT (EQT) Stock Is Up 4.7% Today: Energy Stocks Rise With Oil",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0NMSTdGSHlIMEV6cFNaMjhKaDFUUFg4Rm1fRzlVR0pGQjlNOWY3enJ3em9mOTlzeDZHc29YZ0FSeEcwTnJIODQ3XzlSTVZQWnl6OU4yaFJpSkhmZm5CNTFWbTZzQTJyNi1BWElCQkNPNXoxTjgycEVVMkY4eUZSNDhEdUtQRG1NTW94YkNQc1c5eGFPbnp3a0JMYw?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
+              "title": "McCormick CEO Foley Converts 2,568 Restricted Stock Units",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPREJyamJqc2gyRy1aSWtwb1hha3hWYVVGN3NJZHo4dG8tbmRmczdyMEZ6dC1sbmpKTzFaX3hSS1ZINWoxRGtNdUs3dGpnai1RQVJmRC1jcFl1aTZCRnZWSVkzckxLVHhTR1MyWWtTZVItVU4weVI3UmVNckFZdkdSb1RMeFQ4VUhMMTBoYTRpYnAyRXdLQWRaR0ZnakNQZ3Zyc095bkMzNE40emFNbWhn?oc=5",
+              "source": "StockTitan",
+              "date": "2026-12-23"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "Oil & Gas Exploration & Production",
-            "avgPct": 2.04,
-            "n": 8,
+            "name": "Packaged Foods & Meats",
+            "avgPct": 1.36,
+            "n": 7,
             "weighting": "시총가중"
           }
         },
@@ -1542,817 +1816,11 @@
           "company": "Gilead Sciences",
           "sector": "HEALTHCARE",
           "industry": "Biotechnology",
-          "changePct": 3.76,
-          "close": 161.50999450683594,
-          "tradingValue": 1525516650,
+          "changePct": 4.05,
+          "close": 161.97000122070312,
+          "tradingValue": 906441788,
           "priceSource": "yahoo",
-          "marketCapB": 200.327,
-          "reason": "FDA, 골수종 치료제 승인",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Gilead Sciences Stock Rebounds on FDA Approval",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWm0tR1hDM3JyVkFkVDhZaTJsQV9oTDBoVW82b181d1V5V2Qtd1duWlQzMWM3U241a0NCLWxZSW1tWllSaXVtcWdhMHlheHROYktOam9WVzFYclMtVWxpdW1HdWxBR0xNNEtoSEstdl9rN1VqMkdSRnZLdmdFbW1rTkIwcw?oc=5",
-              "source": "Finviz",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "GILD Stock Climbs After FDA Clears Myeloma Drug At The Center Of Its $7.8B Arcellx Acquisition",
-              "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVmc5d3Bsbnp1bUNxZGNENnE2bUFnbFl6dXpNcVltcW15ZTR3bGpQQ3lOYmNoeHA4OHJiVFN0azQtamFuY1VYWVNLUTIxdnVYa2F3SFU0Y043QWx0LS1DeXhBdGRGSHRPZ0NvLVZ0MVl3a19qbHMyMmFGVmxXajBjMjZaLURIbkdQSkp4Q1FEd0luOHA0LWFrc25OSUpzb0RkRGRwdjJvRVdNd01jNEwxU011b3JNcDBabE50RUQwNGZKdUc3bElfWm5hamN5ZUU3elpZbURHVWZpVzgwZlQ1NXlReDg4Q1k5RTFFc0hadw?oc=5",
-              "source": "Stocktwits",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Biotechnology",
-            "avgPct": -0.05,
-            "n": 7,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "GDDY",
-          "company": "GoDaddy",
-          "sector": "TECHNOLOGY",
-          "industry": "Internet Services & Infrastructure",
-          "changePct": 3.64,
-          "close": 104.95999908447266,
-          "tradingValue": 243142042,
-          "priceSource": "yahoo",
-          "marketCapB": 11.945,
-          "reason": "개발자 포털, 2026 DevPortal Awards 수상",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "GoDaddy Developer Portal Wins Award at 2026 DevPortal Awards",
-              "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMlpOWFQxNDA3TVBHWl91QlpaOUhWVURtTENHNC03QTJMMUYwYThkRVZob0x6UjNndkZ0cVFRZlRiajJKR3otcmxqRDhBODg5UUdaYW1CMndpQy11aGMzeWs2T3dteGZaR0ZuVjQ5WE9DTmpPME84cm16ZjZsRmFSTDJwS0FlQjNWWnZmSlNUYXNTS3Bkb0gxcDRHNzRLaXN0TEYtZkI4UTVGUEdVbngzcHRLaGQyQk4wNDZYTTlSMDY3UjRPMmZra0dycUhaUkRrajkzbTNTemhDZmg2cmpLTkF5U1oxNHRSdHd0WG9XZ0Fyb2hZWHZWcVlRQ3ItYUc4RlU4M0c2QmZYOXFDNVBVMVZWaEFXQTZBQ0IyeHJ2UTlOMjA?oc=5",
-              "source": "www.marketscreener.com",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -2.0,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        }
-      ],
-      "down": [
-        {
-          "ticker": "CDNS",
-          "company": "Cadence Design Systems",
-          "sector": "TECHNOLOGY",
-          "industry": "Application Software",
-          "changePct": -13.86,
-          "close": 277.7099914550781,
-          "tradingValue": 1084735782,
-          "priceSource": "yahoo",
-          "marketCapB": 76.198,
-          "reason": "미국, 칩 수출 규제 강화 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Cadence Design Systems Slides as Chip Export Curbs Weigh on EDA Names",
-              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGNlRHRmS3lWNHhPUUdPcWNwaVFCV1BsTDI3RHYweTRTTHNXakNQVDlnS1g4TVlNdnQyMlI3YV9OeTlFV2JyV1BHRGJlbFdkdzRrcThCeU11UGN0TVZHYTdEcTFDSkQtYk9RSFpXRHV4YjVtUE9CdXJZQ01IUHhaVG0wbUt4OTNyVmhuajc4WXp4OXBqWVAyNXZTT3pZN3V1SVA1SQ?oc=5",
-              "source": "Quiver Quantitative",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Application Software",
-            "avgPct": -1.37,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "COHR",
-          "company": "Coherent Corp.",
-          "sector": "TECHNOLOGY",
-          "industry": "Electronic Components",
-          "changePct": -12.62,
-          "close": 248.6300048828125,
-          "tradingValue": 3074029556,
-          "priceSource": "yahoo",
-          "marketCapB": 48.97,
-          "reason": "미국, 칩 수출 규제 강화 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXRCSlFaSEdSenJRYVFaQ0hOYjFIejlOMnczRUxKVlMyRHNYOVl6emsyN05FZktoZVE1Q0ZPRkdScUZJczU0V1U0MDRaRTRKZnFzWVhxdEw5N0tkYUFIRFhtUjdlRkdDRFZ0bXNHUVpMVjhhNXByaHFBc3ByOFJSdkdfRVBnSHJRRFlaVmk4RkVnaDNwakZjaDNB?oc=5",
-              "source": "Yahoo Finance",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Coherent stock plunges 14% as US chip export curbs trigger AI selloff",
-              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUEhkUDZvQ19VLWZrckdEc2FNb0V1VzZVRkVDem11eTlJZldaMFE5YzQwcVVRX2FsdTZzd3UzQ1JnOTdhd0o5aGdrUjZZYWF4Wlkza0wwV09rNTNzLWo3bjhoRGxHbHBnU09tNUxsWldtcFJZbVktM0k5US1GbktLeWNJUm5VRmxUMWtaTnJIWFlDbnpBV092OVlRaE14MFgyalJWVllNdGJmYVZRWk9sYzlHZVZpb2ZsYWxRWDlrc3A2RDQ?oc=5",
-              "source": "TradingView",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -1.98,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "SNPS",
-          "company": "Synopsys",
-          "sector": "TECHNOLOGY",
-          "industry": "Application Software",
-          "changePct": -10.68,
-          "close": 422.1000061035156,
-          "tradingValue": 1270019141,
-          "priceSource": "yahoo",
-          "marketCapB": 80.321,
-          "reason": "중국 수출 규제 법안 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Why Synopsys (SNPS) Stock Is Down Today: Chip Stocks Slide on China Export Bill",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc0dIdHFPbXNMZUx3bldFdkVKSU4xTTh0eXFrX0Z5X2FmWGRFWHA3X2xYa1Y0ZUVNR2pMcTMwM2FSZUVHOUdHVXpLMGZCaTVPd3gxaVc5VVpiSVVDbnJhUGJnRV9LTEtGalBSejZMdXdHeEs4Y3B4bkF6X25uZktmNF8tV0RldzVEQVVteG1OVzFNZXAyM2pRUVlCOEpLT1hITkhWamVJWWNiMzdBeENINlJNRnR2dw?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Synopsys Slides as Chip-Sector Risk Sentiment Overshadows Recent Strong Outlook",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa0xxQXVlaDRJZ0hHRHZuT001S000MGkyb1B4b0tXQTlLb2J1cHcxdVhjUnNPMjNWMTRLamY2bFZyWXgxNjUzMl85Ul9STkZudl8weDk4TVF5QzlnRDFiVkp2X1dyNWdwUzFIZkxkaDhBZUp0cmthQmRuckx5TUxETEpCZVh1RzljZEhYMFl0NmxlT2ZXeEZpcWF3bjNETnZWbzRLS1hBbG9CTFZlUkZYYVB3?oc=5",
-              "source": "Quiver Quantitative",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Application Software",
-            "avgPct": -1.51,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "IONQ",
-          "company": "IonQ",
-          "sector": "TECHNOLOGY",
-          "industry": "Computer Hardware",
-          "changePct": -9.74,
-          "close": 32.70000076293945,
-          "tradingValue": 872056112,
-          "priceSource": "yahoo",
-          "marketCapB": 15.136,
-          "reason": "",
-          "reasonStatus": "failed",
-          "sectorNote": "",
-          "tags": [],
-          "evidence": [],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -2.0,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "TER",
-          "company": "Teradyne",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": -8.35,
-          "close": 223.9199981689453,
-          "tradingValue": 818735483,
-          "priceSource": "yahoo",
-          "marketCapB": 34.959,
-          "reason": "반도체 장비 섹터 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(KLA·Lam Research 등)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Teradyne slides 9% amid pressure on technology and semiconductor shares (TER)",
-              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2Y0SWtSemVscW9Qc2dSYzVLcktvRUJDUTBWY3FyY0N0bGxMbDRNeEFBcWdBd2ZJUEV6WHBxYWJhcTRXWS1aSjJBTWtyUVVJUHU4YmRYbG9CN1p5VDRMQlFaU2VuOFNfcnpkeXA0dTB6LW43TGRqNXZPQVZ2RnpickRRTHJMVEhtRlRRclVaTlhCUEVtU0VyWmpzRkFtaEpQOGNlQW5ELWhIR3lUakFwaHVheHQ0MGM?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Teradyne (TER) Stock Falls 9% on Chip Equipment Worries",
-              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlNobmVmNzM0QlBnZml0QmlRMnlEUnZpRHMyNjZMZW5kLTI3UFRVUVprWUt2blVUTEFtUjNHdjFzeUdCelMxSXJyV1Z6YmZkN29PamdnV2NBN0E1UmQ4ZS14clp6WnZhZFd2UF9pUnNiSkRfSVRaMk9BT2dYRTIzVy1laGdGMkt5cTVfaGI3ZW9JU3dJckE?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -1.99,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "sector": "TECHNOLOGY",
-          "industry": "Communications Equipment",
-          "changePct": -8.12,
-          "close": 632.8699951171875,
-          "tradingValue": 2507558128,
-          "priceSource": "yahoo",
-          "marketCapB": 57.392,
-          "reason": "미국, 칩 수출 규제 강화 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXRCSlFaSEdSenJRYVFaQ0hOYjFIejlOMnczRUxKVlMyRHNYOVl6emsyN05FZktoZVE1Q0ZPRkdScUZJczU0V1U0MDRaRTRKZnFzWVhxdEw5N0tkYUFIRFhtUjdlRkdDRFZ0bXNHUVpMVjhhNXByaHFBc3ByOFJSdkdfRVBnSHJRRFlaVmk4RkVnaDNwakZjaDNB?oc=5",
-              "source": "Yahoo Finance",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Lumentum shares drop amid chip export rules, merger risk",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYkhvT09IU1lpR1c4RGtBSlhoM2dwcXNoRUlFOGdXM0NSdURxTktIaUhiaTlmZFpFbF9fRTBLeFhvRHcyb05Eb1JJY3haSi0wc1oyREFNNTZ4MTFHY1M4S2VhdHZSSWR4SUN5SmlTdGVTWERDMDhJa3BWQjVDNlo4Z08yMVNiUWZxMWtnQzB6RE5SaGhfSEY4eEV2UTBMTFdyNU91MXN6NXctalR4LXd6dDhR?oc=5",
-              "source": "StreetInsider",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Communications Equipment",
-            "avgPct": -1.18,
-            "n": 5,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "RKLB",
-          "company": "Rocket Lab",
-          "sector": "INDUSTRIALS",
-          "industry": "Aerospace & Defense",
-          "changePct": -7.98,
-          "close": 56.2400016784668,
-          "tradingValue": 942927236,
-          "priceSource": "yahoo",
-          "marketCapB": 37.848,
-          "reason": "우주 섹터 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?",
-              "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc0M4NkVpeWdHTElPZ3pPS2tzVXhkR0VOcGJ1Qm56ck12cElpNVlNblV5R2k3bVp4UXAyV0h5NGlYU2Y0VGpGSWlpR1UtaVFzWGdOX1lYSEptNUEyZmo1UTZ2cGdRcUE1a0pkX0RKZ3A2SU5TTjBOT0p3alV5Y2V6Rkp0UnhXNldIWThXdV8xM0o3b2drbFpjdng1MUFueGJtbzVKMXRGSXpTVGdoMUVsbkFuTF80MEFKaXcwOUxWQThpRzVveHhCbUJ5TmV5RDR3d01LYk14RHRQNGduQzZFeGxmQ1JEWnFsdU1ZVg?oc=5",
-              "source": "24/7 Wall St.",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Rocket Lab slides 7% amid weakness in space stocks (RKLB)",
-              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0NRMklidEQxRDlfOXowczRFOUVwSWMtcXN5TXc3b3p3SVdpQmdrcXRqZVh6RnJ3TTFfclAxSUpRTGtnQXJXb3NlMGF6WVlmQXEyVEZ6RGd6dU40S2JLUWFXTzFzMHNoT3Q4dGtZM0M5TzhyUEpwYy03TVp1QVFSeHM1eUlCT1VHT1VTem9EcFo?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Aerospace & Defense",
-            "avgPct": 0.11,
-            "n": 13,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "MRVL",
-          "company": "Marvell Technology",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductors",
-          "changePct": -7.64,
-          "close": 161.52999877929688,
-          "tradingValue": 4083597740,
-          "priceSource": "yahoo",
-          "marketCapB": 145.262,
-          "reason": "수출 규제 복귀 및 칩 섹터 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductors 업종 동반 하락(시총가중 평균 -3.9%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Marvell (MRVL) Stock May Trade At A Premium As Export Curbs Return",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMlg3S0NpTWM4V0NrWWVUTl9HaVg1MVdDckctTi0zdWdPeG5vU3ZKOTRxT0l2N2h4Rnh2Y3RrVGZYVlI1QTR5WVY2Tk5XM1ExcTF6VnB0NEZNbmJDZnI3NzcyamR2NUxseHpLaEtPQ3RFOGZ3SGE5aG8wS2w0eXBCUG0wdUNUUjJIZGpMdFFGSWRxcnNtdGdybA?oc=5",
-              "source": "Yahoo Finance",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Why is Marvell Technology stock sliding today?",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ0x5Mm9GdE9tZVlfWUpBcW9wejZFVkpMeUtfNUpxSWxzVTJJY1JzVF85N241cG01WGFuQTgxMFdjQTdyTlJKT2Jsc1N1Tk9RTWxLRmlHNjJOR2dlTWJRMjBjSmlRVFFZazVPcEYyaFRUYlJ0ZWZ0X1Z6dUctcXczb1NlSElGSTNEYW01Umh3dENMZVItRWg0bHVTUFhBMkVuOWxrVF8wc3RtN3c?oc=5",
-              "source": "Investing.com",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Marvell Shares Fall as Export Bill Pressures Chip Stocks",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0FXZXV2OXEtNkdVOEhDYnpGVmowaDBRY3I1YjhUemZqVHVRNEpuX3NZRlZsa2taeVFHbU1WeE04ZGRJYUNOdUU4bmlqelNCOFJDLWJNTWpXSjBHU09ybnJCSHowdVR5YmliNkN2QzV4VlVrc0FEeC1hZ2lva05HWUV0djM3X0czQTB0YW9GVUI5Z0pHUGVnUjdqRi1CWFJlcWlZalM2S0lRU1pQRngtLW02UC16Nlla?oc=5",
-              "source": "Benzinga",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Semiconductors",
-            "avgPct": -3.9,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "MPWR",
-          "company": "Monolithic Power Systems",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductors",
-          "changePct": -7.46,
-          "close": 1418.260009765625,
-          "tradingValue": 1260114091,
-          "priceSource": "yahoo",
-          "marketCapB": 69.166,
-          "reason": "칩 섹터 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductors 업종 동반 하락(시총가중 평균 -3.9%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Monolithic Power Systems retreats 9% amid tech and semiconductor sell-off (MPWR)",
-              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFhMbGF2a1g2Y3pESi02Sk5pYUxvMzBiZEo3UDl6b284cDFjX0RvVWhzUHBjZF9CaldMeUxkbmlONWRZSWctWXJTY21Qb050bDJiNHVRa0QxbjhQeFBoMHdMcTJXWVcwZWUxeFpNTTF6VVZWR3NFczBHaGlJREhQYmNWVVRpM2ROV3BPNmdxRENqRXNmVlhvZlNseW5HazNpOWpma0FLVUtuUUxjbVpqZ3RXWjRncFVRN3c?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "MPWR slides as chip-sector selloff and China export-control fears weigh on sentiment",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbkl3MGVWWXd1anE1MFQ3Z2U0UkNRZ1lFbkFwTEVHNE81cjQ1TTgxQkNGbE1Ka2hqcnNKOVZCT2tWSGpZcmJqYWh6SExOTWdhbWN5WWt2SnJRRENUMlVUa0Ewck51QmRTamktbFNyM28yc1l1Tlp2Vzk0LWZKWk1tUWlNWnFRVlNjUER0T2VySG1ic2dtelNZdnZnYWFWM3NxWlZCTVNoczlJdHBnN3A5OFQ0YWxaSmFi?oc=5",
-              "source": "Quiver Quantitative",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Semiconductors",
-            "avgPct": -3.94,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "CIEN",
-          "company": "Ciena",
-          "sector": "TECHNOLOGY",
-          "industry": "Communications Equipment",
-          "changePct": -7.36,
-          "close": 271.9599914550781,
-          "tradingValue": 588834447,
-          "priceSource": "yahoo",
-          "marketCapB": 38.551,
-          "reason": "기술주 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Ciena sheds 8% as tech stocks pull back (CIEN)",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaEJSMzdpemUzVUJSRHV3cmpyODNpLWRsNFZrbGh3ZmowNndISnVCdDlzeWxreTZmZFJqUWdkN0U5OWdMb3M0UXVKWFFLclVLaUU5U0hFd2N1RUQwQnY3QVhGU3Z1LU9jaUJpQUFaZVdSRDdzVnZFXzNvNUZoeWtIWlF3?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Ciena (CIEN) executive Rothenstein gave up 18,404.77 shares at $293.31 to cover taxes or an exercise price",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlhRQTZOckd2eXdHZUx0MnZJZ2MtcTdtcVJsYy1TR241VEZIcllHOF9MT00yZ3Q1NlR6YWpDbFVocmhyOVQ1bzNNQzU0MWIzb3l2dzJjWk5HX3Zfcy1nbG9ESzF5VEtHaXpQZlRpbXJRWFlORzV6ZTBBOTIzeVRkeG95eVU0YTNaSXVkbEl1Zkdoc1VzMG8yODFFMU9GM2ZUWnhIV1ROTTYyeXp2SEx2WXNmYXlQb25EQU00?oc=5",
-              "source": "Quantisnow",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Communications Equipment",
-            "avgPct": -1.34,
-            "n": 5,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "VRT",
-          "company": "Vertiv",
-          "sector": "INDUSTRIALS",
-          "industry": "Electrical Components & Equipment",
-          "changePct": -6.85,
-          "close": 181.7100067138672,
-          "tradingValue": 1065566196,
-          "priceSource": "yahoo",
-          "marketCapB": 69.969,
-          "reason": "기술주 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Vertiv Holdings retreats 7% amid heavy selling in technology shares (VRT)",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTmhmTkNHZlFSV0o5TmxPaDRIcWU3VGtJNmV5bDhFNUF5azJQTFBvYmhtRm12MW1zR3dHNTFrRUs1VWtmd1lUUHNuOTJwRDJtSXh3SVZMc2I5V1IzdHBybG9jZ2ZoLXFBS1hfTTRmZ1hMMnNGMi1JNmtmeWJOVGRyUlJDWkcxalROVElPUzEtWXItVzY0a0lSbDRlQkRrcTRoXzRhWVU3cw?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Vertiv Holdings (VRT) Down 6.8%, Now Undervalued?",
-              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1l3NWU3WjVoVzlVWDNGSG5zLXZmM0VzYTdWamlZSlVBeldnOVZhT2J0Vi1xN1hOTUdPNlRXaTA1NWgyVGE5UXNUaUliWk40WnBidlMwMHc5a1ZlbVNxVzc0cTloRE13cEJkS3h4OEx0bkVtcDRVaWZLaFA3cU53V3hfT1dFSDFtX1E?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Electrical Components & Equipment",
-            "avgPct": -1.44,
-            "n": 5,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "SN",
-          "company": "SharkNinja",
-          "sector": "CONSUMER CYCLICAL",
-          "industry": "Household Appliances",
-          "changePct": -6.95,
-          "close": 235.75999450683594,
-          "tradingValue": 716258903,
-          "priceSource": "yahoo",
-          "marketCapB": 33.221,
-          "reason": "FDA, LED 마스크 안전성 우려 제기",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "SharkNinja Stock Slides on FDA Safety Concerns. It Could Be a Buying Opportunity.",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4eDh1YnVNc09TdGxQVFBXZkp3aFQwcVNVODJ3Tm5TTWN4RVZ2RjJXZ0d0b1Q2UFI2WkJaZkI0Tko0cDFxbDJmdVkwbEtDRktlanptVjB4UFBEU2VLVkxfcEhaTW5uN1QyLUhTWldnbw?oc=5",
-              "source": "Barron's",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "SharkNinja shares drop after FDA flags LED mask safety concerns",
-              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLWxhSW04NXRvY0tNUDdsMTNlOHRXV3c4VjFSc3lJeGhCTDVQT1NJY01BaWFqajVWWE9rRGJSSzFCNV9CTUNqcFpDNklVRHJ1T2F2WXhtX1JsRExTWmpYbnhMYTQ5TGxXRzRSVzFLbnZZVktHTi1GdEFTV3BLWGk3WnUwTTU5NF9FSDdvZi0xMm9GTU9NQnYwMk54dy1lUDVFU0RnR0l4NzFpb1R2dDR6bGpDZW1NOFktMnowSQ?oc=5",
-              "source": "Investing.com",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Why Is SharkNinja (SN) Stock Down Today? FDA Reviews Shark CryoGlow Masks",
-              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3FJNGZJc3hoY25UYzhoM2FCdG84UEUzeUhPaDhibEtuU0UwZFJhV05JRElzLVp4VmhxOWJCck5jU3lMaENBQXFia3dIVHFsb3lWdVc0c2E3U0R5NS1KZlNxN0dEZ0dIMXQ4MnZ5MU43T190VUYtQVMwU1lCcXA5YUc5bmp1eU8xenVXTmxjajdXSXZKVXhPUG9obHplNTJVTFdISk5xbnlFcXlCYUE?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "CONSUMER CYCLICAL",
-            "avgPct": 0.64,
-            "n": 47,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "SNDK",
-          "company": "Sandisk",
-          "sector": "TECHNOLOGY",
-          "industry": "Technology Hardware, Storage & Peripherals",
-          "changePct": -6.0,
-          "close": 86.33999633789062,
-          "tradingValue": 7176546132,
-          "priceSource": "yahoo",
-          "marketCapB": 98.282,
-          "reason": "미국, 칩 수출 규제 법안 통과 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Sandisk Drops 7% as Congress Sends China Chip Curbs to Trump and Memory Stocks Sell Off. It's Still Up 187% This Year",
-              "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPalJaSnROdmZPRjJucGJLaXV6NmR4dFVJZC1QLWZwMEJlOWJmeW5WaHpuYWFveEhISTMtZVlZcG5tSl9yaE8tM3hGNEZzMnA4X2RzOFVMQ25jZVB4dE44WU42aTg0elFiUzZFN1ZBUUhHVk1PNGhkODZiMC1UaUlfT0ctZUw0WllpWmFkQ2tnWHdQQ0RfSkk0WTc5NEdxWkl5T09wLUd5bDZlektPX0Exdy1FdUNiczN1UUlUQUQ2ZjhwV0xveFE2ZE1zZlZxV2FQTy1sRDdxRXIwSG1sbS13a09hYjNOQkh0ZmJ2VHhn?oc=5",
-              "source": "24/7 Wall St.",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Sandisk Stock Tumbles as Congress Passes AI Chip Export Bill",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOHZfZ3V3RHVvdzdtMHIwUks4ODhTazhycGxEemxzYjJlWVI1Vld1dV9FUXEyM3NPY3dFeUVHVjZUcTZsd2dmOTFmTlJZS180SzJDcGJ1MWpoZmdzRGl0MVdwNDNvRFlRdGN2bFNFWkFlOWxxb3NDSHlld193cWdMMEhuQTlQMmNGN1NTRTJDMTVRdHhMY0NLRW9sLVhIZWRDcjRSYVJvWkktTHFjYzhFaE9sYzhmQnJ2bzB3?oc=5",
-              "source": "TradingView",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Technology Hardware, Storage & Peripherals",
-            "avgPct": -0.34,
-            "n": 9,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "KLAC",
-          "company": "KLA Corporation",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": -5.88,
-          "close": 138.39500427246094,
-          "tradingValue": 1539891319,
-          "priceSource": "yahoo",
-          "marketCapB": 180.323,
-          "reason": "중국 수출 규제 강화 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "KLA slides as tighter China chip-export rules pressure semiconductor equipment stocks",
-              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOWNQX3REeXVuWV9XQ1dhcU85M29KVlQxZmZZT3puWG9xUk13clc5OXJldWFRZW1PYVMxRjFzU1FlYlJMMnE5Uld3MTN6djRHTzJ0eGdlNkp6U2pHXzdrY3MwSFQtY210YU5wdG92RXJVWWR4ODd4Qi1JeTBVOW94bUx3czlRVU1Sd1FDLTViaFg5WHZ1RWd3alYtWi1Cd3JBcFY1Y2pkVGhpWjFoNUUyY1k5SldnNkhDUEE?oc=5",
-              "source": "Quiver Quantitative",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -1.97,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "AMD",
-          "company": "Advanced Micro Devices",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductors",
-          "changePct": -5.8,
-          "close": 475.6400146484375,
-          "tradingValue": 11738986769,
-          "priceSource": "yahoo",
-          "marketCapB": 787.215,
-          "reason": "기술주 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductors 업종 동반 하락(시총가중 평균 -3.8%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Advanced Micro Devices declines 7% as tech stocks lose ground (AMD)",
-              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVgtWXp1RjFUWVpvVGhlUG1VUW9jMXF0ZnVVeWVuXzQ4Ujh0bkVUVWxnaHZxY1N3UUFuNkZwc0QxMFNsQk5XMnJ3bl9rVGRteGRXdTktZ3Nuc0RuSUZYdWhNWEM2bkRTbGxDR0dGeW5oczhaTjY4a1E4R2syU0trSGxwZlBjOEFPbUlSRGNQRUc4bXZyMWFjNW05NUx2OEE?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Semiconductors",
-            "avgPct": -3.77,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "LRCX",
-          "company": "Lam Research",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": -5.78,
-          "close": 180.0800018310547,
-          "tradingValue": 2109274900,
-          "priceSource": "yahoo",
-          "marketCapB": 224.951,
-          "reason": "미국, 칩 수출 규제 법안 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·KLA 등)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Lam Research sheds 7% amid new U.S. chip-export legislation (LRCX)",
-              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDBfUUlOeDgwVmNBckU3b2x6TVpCSEVhbXY1aFZqRGwzOV9WdlhFUW1VdzdPTW96YVlWdUFBNVM1MXVDUmZ3MjVZaUxjUHJJV0JzNFMyQ3lLME5peVRDYkp6R2kxYlVJRUN0cTU3OV8xY3pEU0ZPcUVqeVdjTnFCVUVnbDBjNk8wdk9ZSHItV1BSSWhjN3RjakJPRkJ4RnRXQUhHRC13?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "How Tighter China Export Rules Will Impact Lam Research (LRCX) Investors",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT3dJNDducTBBaTU2UjRFZjZPeTlYQ0dBUmJVRnQ1MmcyWjZUQTlOeXp3ZVRnN2M3cXVicXo1UHd1NFl1U3BCb3RrYWhKa00tZFAwSFFoQW85amhzTF9Ec1YwOGZONkdmRlFiR001ZWRCU2dLSWExbEpWbHJDeVdfUWFYVnRyTXlVcWVta3pkb01TdzNlUFozUVdB?oc=5",
-              "source": "Yahoo Finance",
-              "date": "2026-12-22"
-            },
-            {
-              "type": "news",
-              "title": "Why Lam Research (LRCX) Stock Is Down Today: China Chip Export Curbs",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY19qdWc3aENERDdxamxuUVJ4NUsyQU5JZXhpa2RUOTFMZ2I5bnhLc1gxWWxxQk94Mm1iSGpVeTVEUkE1Z0NhN24zd19TVzdUSXZlLVN3b3ItNGFzTmtra2dnREVmNEI0LUFCU3RuZF9fQldkWThnZjRxQ19qbS1aUloxVzJjUzJkUl9neEtDWk5UM0xLSzJad3ZFa0JTdV9faWRiX3JnTQ?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -1.96,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "AMAT",
-          "company": "Applied Materials",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": -5.6,
-          "close": 299.94500732421875,
-          "tradingValue": 2024016312,
-          "priceSource": "yahoo",
-          "marketCapB": 236.095,
-          "reason": "미국, 칩 수출 규제 법안 통과 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·KLA 등)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "'We Need More Info,' Says Jim Cramer. Applied Materials Just Slid 7% as Congress Sends China Chip-Equipment Curbs to Trump",
-              "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQa2ZFd2xuSHN5bzB4M1dMNndKN3NLNlRDZzFiUUtuOTRkTnRuaTFoTVc3NWJ6cXdGMl8xVjE2cTg0UWlIVE9jc21SbjduM2s5MUpOMy1DRnNvYS02RW8xbG5hY240aGpCa3FQcS1oVGtpam12UnhQRGZ3R2ppUVF3MWR6Qk5iSU1FZnNVLXA3MXVmMEN1TVFVNm5EXzlYRTIyZHE5TURDQlhvdllzS2dTSWlKeFFObUlWMTktak9ucVRfLWxYUmRBakUxeUlpa0lBOW5jTXUwVnpTOG95UWswTkt6UnhXcFhuYnlUYjgzSlVfT2c?oc=5",
-              "source": "24/7 Wall St.",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -1.96,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "NVDA",
-          "company": "Nvidia",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductors",
-          "changePct": -4.6,
-          "close": 134.92999267578125,
-          "tradingValue": 27400374345,
-          "priceSource": "yahoo",
-          "marketCapB": 3238.32,
-          "reason": "새로운 칩 통제 규제 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "Semiconductors 업종 동반 하락(시총가중 평균 -3.5%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Nvidia Stock Is Getting Hit by New Chip Controls—It’s Not the Only Drag on the Stock",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5",
-              "source": "Barron's",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Semiconductors",
-            "avgPct": -3.54,
-            "n": 14,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "Q",
-          "company": "Qnity Electronics",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": -4.5,
-          "close": 109.3499984741211,
-          "tradingValue": 135661139,
-          "priceSource": "yahoo",
-          "marketCapB": 22.859,
-          "reason": "기술주 전반 약세 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "TECHNOLOGY 섹터 동반 하락(시총가중 평균 -2.0%)",
-          "tags": [
-            "섹터동조",
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Qnity Electronics retreats 5% as technology stocks pull back (Q)",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTgwUklRVzZodHg3WkZzOWk1NlVzQnZGbzFCRzcxWnRDSkVnd1BaQ2FrQUVPYkp4dFlVdEkxakxFVXo1MDhaMk0xUmlqWFVZeWo4VGtlSmFaVDliWVdmTzhfN3Z2R1EyX3JEN3hOOU9uMkxkb25qT0RDSHVxa3hXQ2dQWmpSaU1GcXdvRlI5UmxEa3Y1Q045NnlTTnVZcDRfVTJwSVE3M20?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-22"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -2.0,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "NCLH",
-          "company": "Norwegian Cruise Line Holdings",
-          "sector": "CONSUMER CYCLICAL",
-          "industry": "Hotels, Resorts & Cruise Lines",
-          "changePct": -4.37,
-          "close": 18.399999618530273,
-          "tradingValue": 272410706,
-          "priceSource": "yahoo",
-          "marketCapB": 8.451,
+          "marketCapB": 200.898,
           "reason": "뚜렷한 재료 확인 안 됨",
           "reasonStatus": "none",
           "sectorNote": "",
@@ -2362,9 +1830,1027 @@
           "evidence": [],
           "sectorMove": {
             "level": "업종",
-            "name": "Hotels, Resorts & Cruise Lines",
-            "avgPct": -0.43,
-            "n": 7,
+            "name": "Biotechnology",
+            "avgPct": 1.07,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "EQT",
+          "company": "EQT Corporation",
+          "sector": "ENERGY",
+          "industry": "Oil & Gas Exploration & Production",
+          "changePct": 4.08,
+          "close": 48.2400016784668,
+          "tradingValue": 206844444,
+          "priceSource": "yahoo",
+          "marketCapB": 30.177,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Oil & Gas Exploration & Production",
+            "avgPct": 1.92,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "EXE",
+          "company": "Expand Energy",
+          "sector": "ENERGY",
+          "industry": "Oil & Gas Exploration & Production",
+          "changePct": 4.12,
+          "close": 85.19999694824219,
+          "tradingValue": 160875912,
+          "priceSource": "yahoo",
+          "marketCapB": 19.678,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Oil & Gas Exploration & Production",
+            "avgPct": 1.97,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "FISV",
+          "company": "Fiserv",
+          "sector": "FINANCIAL",
+          "industry": "Transaction & Payment Processing Services",
+          "changePct": 3.82,
+          "close": 50.58000183105469,
+          "tradingValue": 472392028,
+          "priceSource": "yahoo",
+          "marketCapB": 26.911,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Transaction & Payment Processing Services",
+            "avgPct": 1.96,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "SMCI",
+          "company": "Supermicro",
+          "sector": "TECHNOLOGY",
+          "industry": "Technology Hardware, Storage & Peripherals",
+          "changePct": 3.59,
+          "close": 27.399999618530273,
+          "tradingValue": 628005251,
+          "priceSource": "yahoo",
+          "marketCapB": 18.063,
+          "reason": "AI 서버 호황 속 저평가",
+          "reasonStatus": "ok",
+          "sectorNote": "Technology Hardware, Storage & Peripherals 업종 동반 상승(Hewlett Packard Enterprise·HP 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Super Micro Computer: An Undervalued Play On The AI Server Boom (NASDAQ:SMCI)",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbG1FbFJuZld5NkdlSEdYUGxxdGE1WDFoZmF2WGNBYkw2Sm0zalozRmx6ejY0Z2M4a1ZvWUFqLXF4NnppNUhPRmozbFI3UVFoTjY4UzdTMUUzT19rLWsxd01mMlN0LUlkcWNiWHlKcDdyT2VIVVFPS3N4ZUVJMzJ4ZHFVYy1hZUVTRU5qcTF4aW9XdE5wM0pMXw?oc=5",
+              "source": "Seeking Alpha",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Technology Hardware, Storage & Peripherals",
+            "avgPct": 0.09,
+            "n": 9,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "HCA",
+          "company": "HCA Healthcare",
+          "sector": "HEALTHCARE",
+          "industry": "Health Care Facilities",
+          "changePct": 3.45,
+          "close": 509.4100036621094,
+          "tradingValue": 780812447,
+          "priceSource": "yahoo",
+          "marketCapB": 106.412,
+          "reason": "하원의원, 주식 매수 공개",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "HCA Healthcare (NYSE:HCA) Stock Purchase Disclosed by Rep. Jared Moskowitz",
+              "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUVOQ25hLVdTUWlyamFFM2ItU2dydjRvMm9oV1drSW5xUXcwRURLT2c4aXRVSVUyZ2w5QXBqVjNKVWJxcl9pQ1dRZkVBREZFUEd3WFFUU25SemtfeW5Za1ZPVDlwRzJRaFZyXy05dTdnREVQTVFTS3FHWm9UeHlTeWsyM21BU0ZPd1NpSldqWWFEVzJmTDVlR2JxVGJWSU1kQ2tIOVEyT2xKYm4wVHhuUFZ3cDlvYVFVQU0tZE96WFc4QzNscE1wQWFlYlVjbDA?oc=5",
+              "source": "MarketBeat",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "HEALTHCARE",
+            "avgPct": 0.92,
+            "n": 59,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "CMCSA",
+          "company": "Comcast",
+          "sector": "COMMUNICATION SERVICES",
+          "industry": "Cable & Satellite",
+          "changePct": 3.32,
+          "close": 27.100000381469727,
+          "tradingValue": 505550128,
+          "priceSource": "yahoo",
+          "marketCapB": 96.232,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "COMMUNICATION SERVICES",
+            "avgPct": 0.55,
+            "n": 20,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "DIS",
+          "company": "Walt Disney Company (The)",
+          "sector": "COMMUNICATION SERVICES",
+          "industry": "Movies & Entertainment",
+          "changePct": 3.22,
+          "close": 134.94000244140625,
+          "tradingValue": 1372419035,
+          "priceSource": "yahoo",
+          "marketCapB": 230.482,
+          "reason": "애널리스트, 목표가 상향",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "DIS Maintained by Guggenheim at Buy, PT Raised to $145",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWVmUVl3QmRPU0tnUmZUMlVhWVN0ZExrM2xfbjlMYmNGYjJaUC01d25Xa2t2alR3b2JOWTVmVXIyUXZJZzZ4RW9wSHZBNXJaZEUwM05JWG0xWVMyLVVYbDNiNEFMbjEzaktuSWNYay1TT0drYkxiaUhBZG9YVXVXSGoxMkhXeEN3MDNWeDJramR1Mkd2SUE?oc=5",
+              "source": "GuruFocus",
+              "date": "2026-12-23"
+            },
+            {
+              "type": "news",
+              "title": "Goldman Sees Disney As ‘Multi-Year Earnings Compounder,’ Raises DIS Target On Parks And ‘Avengers’ Strength",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0FKS0pRalRWRzk1TjZoSkNqenN2R1YzZnNGX3Y5dkJOQlRCcG1rQmZBY2c1RWlHbXRkSkNjM1FSSl8wWDNmeFBlb3pSMTgtM2dOUFZNYlM1UkNDOXlmTzliU015VG1YUGI5dl9PSExrSklYZHNuTkc5Xzd6UUtMNkd4WTg4OEV0b0QyaGJkUzIzZ3cyRUdBRXNtMDhZVkRC?oc=5",
+              "source": "Yahoo Finance",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "COMMUNICATION SERVICES",
+            "avgPct": 0.5,
+            "n": 20,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "BE",
+          "company": "Bloom Energy",
+          "sector": "INDUSTRIALS",
+          "industry": "Electrical Components & Equipment",
+          "changePct": 3.22,
+          "close": 217.50999450683594,
+          "tradingValue": 2229872877,
+          "priceSource": "yahoo",
+          "marketCapB": 64.308,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Electrical Components & Equipment",
+            "avgPct": -0.51,
+            "n": 5,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "FDXF",
+          "company": "FedEx Freight",
+          "sector": "INDUSTRIALS",
+          "industry": "Cargo Ground Transportation",
+          "changePct": 3.18,
+          "close": 124.20999908447266,
+          "tradingValue": 77334512,
+          "priceSource": "yahoo",
+          "marketCapB": 18.572,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "INDUSTRIALS",
+            "avgPct": 1.06,
+            "n": 83,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "COR",
+          "company": "Cencora",
+          "sector": "HEALTHCARE",
+          "industry": "Health Care Distributors",
+          "changePct": 3.07,
+          "close": 360.8900146484375,
+          "tradingValue": 441392307,
+          "priceSource": "yahoo",
+          "marketCapB": 68.706,
+          "reason": "CEO, 1,500주 매도 및 2,800주 증여",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Cencora CEO Mauch Sells 1,500 Shares and Gifts 2,800 Shares",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUl5a2R4NHdsaVhRVGNLZGdSWG5zTjYzcEhlZEVjNm91ekVTYmhxVFRraEhOMGREcUhoZmlLUnpRa3JOb2hCdURFTTNmMzdtb0JyZ2R1ODN4NGQ0TjZYUTdaUHV6RENpcnBaYzAzeS14a2ozdF94NWtBWWJ5dFpja0NFVzd3THRaYnZVT3pJS3VyNVhDd19RZ1ZuSUd1VUVja1lRM3Babw?oc=5",
+              "source": "StockTitan",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "HEALTHCARE",
+            "avgPct": 0.94,
+            "n": 59,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "HPE",
+          "company": "Hewlett Packard Enterprise",
+          "sector": "TECHNOLOGY",
+          "industry": "Technology Hardware, Storage & Peripherals",
+          "changePct": 3.07,
+          "close": 49.95000076293945,
+          "tradingValue": 821477463,
+          "priceSource": "yahoo",
+          "marketCapB": 65.613,
+          "reason": "6일 연속 상승, 17% 상승",
+          "reasonStatus": "ok",
+          "sectorNote": "Technology Hardware, Storage & Peripherals 업종 동반 상승(Supermicro·HP 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Hewlett Packard Enterprise Stock Climbs 17% On A 6-Day Winning Streak",
+              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQblJmRUF4anhIUl92LXo0V1M0aTFoVkhkZk9PQVlBMFlkY04zNVhPeERhSUR1Q2N5dXpQSEVxbUoyNld2LUt5Xzk3R0Y2WWRMRmVCelk2Tm9jVWtTU0ZCeVphZE05LUVoa003VUxmbmh3clU3al9SZUZsZXJvRGVWM0RRMWxqOERsYmNESnlWbzdUanR1c3dta2VURnZZQnJTdWxpaW4wN242aGpkOXplWHN3bk01TzFrSzdybjRGVTFWTnZiaXNR?oc=5",
+              "source": "Trefis",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Technology Hardware, Storage & Peripherals",
+            "avgPct": 0.07,
+            "n": 9,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "OKTA",
+          "company": "Okta, Inc.",
+          "sector": "TECHNOLOGY",
+          "industry": "Application Software",
+          "changePct": 3.05,
+          "close": 231.07000732421875,
+          "tradingValue": 448319255,
+          "priceSource": "yahoo",
+          "marketCapB": 40.429,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Application Software",
+            "avgPct": -1.95,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "PAYX",
+          "company": "Paychex",
+          "sector": "INDUSTRIALS",
+          "industry": "Human Resource & Employment Services",
+          "changePct": 3.11,
+          "close": 110.80000305175781,
+          "tradingValue": 254594917,
+          "priceSource": "yahoo",
+          "marketCapB": 39.443,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "INDUSTRIALS",
+            "avgPct": 1.05,
+            "n": 83,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "ZBH",
+          "company": "Zimmer Biomet",
+          "sector": "HEALTHCARE",
+          "industry": "Health Care Equipment",
+          "changePct": 3.06,
+          "close": 106.02999877929688,
+          "tradingValue": 145946158,
+          "priceSource": "yahoo",
+          "marketCapB": 20.067,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Health Care Equipment",
+            "avgPct": 1.09,
+            "n": 15,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "ROIV",
+          "company": "Roivant Sciences",
+          "sector": "HEALTHCARE",
+          "industry": "Biotechnology",
+          "changePct": 2.95,
+          "close": 43.2400016784668,
+          "tradingValue": 233609946,
+          "priceSource": "yahoo",
+          "marketCapB": 31.33,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Biotechnology",
+            "avgPct": 1.46,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "HPQ",
+          "company": "HP Inc.",
+          "sector": "TECHNOLOGY",
+          "industry": "Technology Hardware, Storage & Peripherals",
+          "changePct": 2.99,
+          "close": 32.02000045776367,
+          "tradingValue": 333354589,
+          "priceSource": "yahoo",
+          "marketCapB": 28.364,
+          "reason": "Technology Hardware, Storage & Peripherals 업종 동반 상승(Supermicro·Hewlett Packard Enterprise 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "Technology Hardware, Storage & Peripherals 업종 동반 상승(Supermicro·Hewlett Packard Enterprise 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Technology Hardware, Storage & Peripherals",
+            "avgPct": 0.09,
+            "n": 9,
+            "weighting": "시총가중"
+          }
+        }
+      ],
+      "down": [
+        {
+          "ticker": "IONQ",
+          "company": "IonQ",
+          "sector": "TECHNOLOGY",
+          "industry": "Computer Hardware",
+          "changePct": -13.86,
+          "close": 31.209999084472656,
+          "tradingValue": 643594406,
+          "priceSource": "yahoo",
+          "marketCapB": 14.447,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.69,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "CDNS",
+          "company": "Cadence Design Systems",
+          "sector": "TECHNOLOGY",
+          "industry": "Application Software",
+          "changePct": -13.56,
+          "close": 278.67999267578125,
+          "tradingValue": 653495386,
+          "priceSource": "yahoo",
+          "marketCapB": 76.464,
+          "reason": "칩 수출 규제 영향",
+          "reasonStatus": "ok",
+          "sectorNote": "Application Software 업종 동반 하락(Synopsys·Datadog 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Why Cadence Design Systems Stock Is Moving on Chip Export Curbs",
+              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT0N4RVBMMzB4MDg2WHJlQm5NUFZQVnFiXzVzcHJWZldzUTJ0ZDdJNnV0TllWZXJselFKV3hPUEVCMUl3Zm1zclZxR1prQnZIYnpDWjBZaEF3MUNiaGVrYXNLVVJTQVZDNjVaUEhubjN2R2hjdGg2UzRoaTlubmgzRFh0dXVzdzF3RFBFZ3lENUZLbHJCV0ZEbDI5R3FvLUY1bXR3d1BMaldXZUU2ODdFOG5TT2lZLWZocGR6VEM5Y00zZ3RNZ0hzS1l4NW5qLTJmb3B1dVNSR1_SAd4BQVVfeXFMUDB3VklpdGlMNjk1cE14d1N0MTNJTWJUNjN4UTAxd2ZyeEwwQ29fWTJvQVNWczZpb1JtbTA2cWc1M29EbW1VV0Fsay1YVmE0V04tR0Q1ZXUyb0FLcGNMdjNMa0VfZFFJMzdzRVgwRE5BODVhYm4xSjkweS1TV0hFM2ZCVzlMOGg2MXhBbWplazVIalYtcTJ6NnF6eXplUDI0Q2VvN2pTalJoZGpYc3BZV05FSHBRdWpzYUVySlJiWFpPYzN5cUN2T0REV29sNU5kTGNVVWlfYzdJUkl4M2pR?oc=5",
+              "source": "Simply Wall St",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Application Software",
+            "avgPct": -1.21,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "SNPS",
+          "company": "Synopsys",
+          "sector": "TECHNOLOGY",
+          "industry": "Application Software",
+          "changePct": -10.61,
+          "close": 422.4100036621094,
+          "tradingValue": 845086548,
+          "priceSource": "yahoo",
+          "marketCapB": 80.38,
+          "reason": "칩 수출법 영향",
+          "reasonStatus": "ok",
+          "sectorNote": "Application Software 업종 동반 하락(Cadence Design Systems·Datadog 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Synopsys stock falls on chip export bill",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByRk9RT3EwQkRMX1RaajVDclFDam01d0N4NEd2VWxUeHBhNmNUSkYySDU1RDJhVnhnUUdyOThYUFJkNG83WnR0eXZSVDdSeFRRQ1VGbEVkR0psWmQ5SC1HRktQRFdlT2pRb1R3U29xN29UQlhQVjBEZ3JhdWs?oc=5",
+              "source": "Startup Fortune",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Application Software",
+            "avgPct": -1.34,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "COHR",
+          "company": "Coherent Corp.",
+          "sector": "TECHNOLOGY",
+          "industry": "Electronic Components",
+          "changePct": -8.02,
+          "close": 261.7300109863281,
+          "tradingValue": 1613305096,
+          "priceSource": "yahoo",
+          "marketCapB": 51.55,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.69,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "TER",
+          "company": "Teradyne",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductor Materials & Equipment",
+          "changePct": -7.33,
+          "close": 226.38999938964844,
+          "tradingValue": 454176599,
+          "priceSource": "yahoo",
+          "marketCapB": 35.345,
+          "reason": "Semiconductor Materials & Equipment 업종 동반 하락(Lam Research·Applied Materials 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Lam Research·Applied Materials 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.69,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "sector": "TECHNOLOGY",
+          "industry": "Communications Equipment",
+          "changePct": -6.5,
+          "close": 643.989990234375,
+          "tradingValue": 1177275525,
+          "priceSource": "yahoo",
+          "marketCapB": 58.4,
+          "reason": "중국 리스크, 인수합병 지연",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
+              "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZUhqZ2NicG9EOFVkY05KT2gtOWhzVkpXZ0c5TjBOcjZpbkdmS2VkUFItTVJMaFZDOUxhYVFKd3pfSTRKeHY5anNoSzFzTGQ2MTlVVFNwaXpXQ09qSnB0eWVlWC1hMWNKWDhZanpHVEttaEJHeHRCU2pjLURub2VpdExlU2Uwc2xZamdVOGsxTzRvODdHTTRiZVNzV2JBT2ZyUVFrdkVhdWxsb2xFVV9WX1FCdl9feFUzSzUzeks3Q1pSME1WQUJhSXEyYWJxVUJxN0pKWHpWb2dHalpXZ0VqQlVZbE5NTk9qZzdwb09ERkJIMzZJV0ww?oc=5",
+              "source": "TradingView",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Communications Equipment",
+            "avgPct": -0.22,
+            "n": 5,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "CIEN",
+          "company": "Ciena",
+          "sector": "TECHNOLOGY",
+          "industry": "Communications Equipment",
+          "changePct": -6.53,
+          "close": 274.3800048828125,
+          "tradingValue": 496601743,
+          "priceSource": "yahoo",
+          "marketCapB": 38.894,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Communications Equipment",
+            "avgPct": -0.35,
+            "n": 5,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "RKLB",
+          "company": "Rocket Lab",
+          "sector": "INDUSTRIALS",
+          "industry": "Aerospace & Defense",
+          "changePct": -6.09,
+          "close": 57.39500045776367,
+          "tradingValue": 807714963,
+          "priceSource": "yahoo",
+          "marketCapB": 38.625,
+          "reason": "이리듐 인수 완료, 우주 사업 통합",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
+              "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5",
+              "source": "Rocket Lab",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Aerospace & Defense",
+            "avgPct": 1.31,
+            "n": 13,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "MRVL",
+          "company": "Marvell Technology",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductors",
+          "changePct": -5.9,
+          "close": 164.5800018310547,
+          "tradingValue": 1982621550,
+          "priceSource": "yahoo",
+          "marketCapB": 148.005,
+          "reason": "화요일 주가 하락",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Why Did Marvell Stock Fall On Tuesday?",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2FRei0yNGJ0Qkw5QU1ZRUFRMTE5dGVfX2I3TDJCRGc3cVR3WVVWZk9KZGMtSkx6TFI3Wk5Vc3FpdEstUVE5R0xKYTRfd2JJSUxPMlRnRGpQWUhjbWxJanBiZUItYmlpZFNTNDdONGN0V2JRYWctYUZYODRUNjBfcS1KTWw1MTZWX3ZmaV9QYnk3bHQ4eWRPRkw1TmFlZm8?oc=5",
+              "source": "Trefis",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Semiconductors",
+            "avgPct": -1.13,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "MPWR",
+          "company": "Monolithic Power Systems",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductors",
+          "changePct": -5.41,
+          "close": 1449.6199951171875,
+          "tradingValue": 713669668,
+          "priceSource": "yahoo",
+          "marketCapB": 70.695,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Semiconductors",
+            "avgPct": -1.18,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "CSGP",
+          "company": "CoStar Group",
+          "sector": "REAL ESTATE",
+          "industry": "Real Estate Services",
+          "changePct": -5.34,
+          "close": 31.360000610351562,
+          "tradingValue": 117786312,
+          "priceSource": "yahoo",
+          "marketCapB": 12.617,
+          "reason": "AI 랠리 동력 상실 후 하락",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "CoStar Group stock drops nearly 4% after recent AI-driven rally loses steam",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYjUySHFvaFcyQ0dJMFBDaWxoak9JZVd0dlloSHJEZENPeFdBX3k3UU1ldk1xTm1RNVhZZ2tyWlBiUXhQY3drd2xHeVdUVWNMS20xREhIS1hsb0FMemtpRW41TWExWXJCNDc5eWg3T3lTWFhScjJ0Z2xwVlIySmhaS0YyQmJ6VDJvVTlBM29GY0NWUQ?oc=5",
+              "source": "Traders Union",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "REAL ESTATE",
+            "avgPct": 1.69,
+            "n": 28,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "LRCX",
+          "company": "Lam Research",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductor Materials & Equipment",
+          "changePct": -5.15,
+          "close": 181.27999877929688,
+          "tradingValue": 1609942412,
+          "priceSource": "yahoo",
+          "marketCapB": 226.45,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Applied Materials 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.66,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "AMAT",
+          "company": "Applied Materials",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductor Materials & Equipment",
+          "changePct": -4.92,
+          "close": 302.1199951171875,
+          "tradingValue": 1647323473,
+          "priceSource": "yahoo",
+          "marketCapB": 237.807,
+          "reason": "중국 반도체 수출 통제 영향",
+          "reasonStatus": "ok",
+          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Applied Materials stock falls on new China chip export controls",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa29ZUGlGMV80aDlKcXFZVmZMZmswbTQ1MHFNanVXc3B0SUpKWGxtSkZUcjFHdGRld01hTFZvV1pnVFN5cGNDeXJzS21QZDVrX3dKa2I2ajlsYndMcU5qYU16NnZQN0loc3lKbGVnZGlQSDN6ejAzUU5jdTJPVXd0UTFfZEtxN1hzYjY3NnhTLVdTaDhMcjBMazBSMzVoenhyV3B1TlJ3VTVUU19GTzRHOV9VdGFqTWpP?oc=5",
+              "source": "StreetInsider",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.66,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "SNDK",
+          "company": "Sandisk",
+          "sector": "TECHNOLOGY",
+          "industry": "Technology Hardware, Storage & Peripherals",
+          "changePct": -4.94,
+          "close": 87.31500244140625,
+          "tradingValue": 5843020424,
+          "priceSource": "yahoo",
+          "marketCapB": 99.392,
+          "reason": "주가 하락",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Why Is Sandisk Stock Falling?",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbWFjc2NTLUM5ai1hdVhDRk53UktXR2NEYTJ6bzEtNWhfY3cyX3ZjRldhUnNiMVNlSk9jNU4zakY4QnFYMzVUTG9jeDdzWHFYaGF4QXFaWVJGd3pXaG5VblVNdGsyY1ZRNDRZNFBOUUlEeG5KbkZMNWU4YnhJS3phcVF1LU5STk1hRTFndmlGRlVWNkt4?oc=5",
+              "source": "Yahoo Finance",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Technology Hardware, Storage & Peripherals",
+            "avgPct": 0.19,
+            "n": 9,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "KEYS",
+          "company": "Keysight Technologies",
+          "sector": "TECHNOLOGY",
+          "industry": "Electronic Equipment & Instruments",
+          "changePct": -4.94,
+          "close": 312.8599853515625,
+          "tradingValue": 249146049,
+          "priceSource": "yahoo",
+          "marketCapB": 53.299,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.69,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "AXON",
+          "company": "Axon Enterprise",
+          "sector": "INDUSTRIALS",
+          "industry": "Aerospace & Defense",
+          "changePct": -4.9,
+          "close": 423.92999267578125,
+          "tradingValue": 332484478,
+          "priceSource": "yahoo",
+          "marketCapB": 34.522,
+          "reason": "뚜렷한 재료 확인 안 됨",
+          "reasonStatus": "none",
+          "sectorNote": "",
+          "tags": [
+            "불명"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Aerospace & Defense",
+            "avgPct": 1.26,
+            "n": 13,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "Q",
+          "company": "Qnity Electronics",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductor Materials & Equipment",
+          "changePct": -4.59,
+          "close": 109.25,
+          "tradingValue": 110746944,
+          "priceSource": "yahoo",
+          "marketCapB": 22.838,
+          "reason": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.7,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "KLAC",
+          "company": "KLA Corporation",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductor Materials & Equipment",
+          "changePct": -4.4,
+          "close": 140.57000732421875,
+          "tradingValue": 784391746,
+          "priceSource": "yahoo",
+          "marketCapB": 183.157,
+          "reason": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "Semiconductor Materials & Equipment 업종 동반 하락(Teradyne·Lam Research 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.67,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "DDOG",
+          "company": "Datadog",
+          "sector": "TECHNOLOGY",
+          "industry": "Application Software",
+          "changePct": -4.38,
+          "close": 195.1999969482422,
+          "tradingValue": 413819894,
+          "priceSource": "yahoo",
+          "marketCapB": 70.476,
+          "reason": "Application Software 업종 동반 하락(Cadence Design Systems·Synopsys 등)",
+          "reasonStatus": "sector",
+          "sectorNote": "Application Software 업종 동반 하락(Cadence Design Systems·Synopsys 등)",
+          "tags": [
+            "섹터동조"
+          ],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Application Software",
+            "avgPct": -1.69,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "VRT",
+          "company": "Vertiv",
+          "sector": "INDUSTRIALS",
+          "industry": "Electrical Components & Equipment",
+          "changePct": -4.16,
+          "close": 186.97000122070312,
+          "tradingValue": 671932790,
+          "priceSource": "yahoo",
+          "marketCapB": 71.995,
+          "reason": "AI 데이터센터 냉각 솔루션 공급",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Vertiv Stock In Focus After AI Data Center Cooling Win And Supply Deals",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVWdNU0E1OG8zZkVqZlFTNmdDaUphb0dNYXBya0hUMGd2Mkpla2RQdXdGQThFWjFQcGRGU3ZjLU5rcDAxTmhCQVU0aEV3UHFNZngxOG5hbW51OWNSTVhlR3RUUm9yYjZvWXU3Sk1TZW5Mc0kwaF9ZU0RHX3VxYk1MaVZXZ2dtaDlVLTkxS18wZkVYZVlGSjNfYzdmUWFkcmx3REZ2VTJ3MGN3NzNUQWo1TVZzeWhvcXE3c3RrM0FMRE56N3p3OVl6UUVpOEV1b001bDFkSGRn0gHbAUFVX3lxTE9WZ1gwWURqVmpMM012anZfVEJKQXJDSXFLQ09YRzQ4Ull6Rkt5MzU1VnBudGhVNDRENVE1VzctRFp3OVVGOUdua25HdWp5blVHVGxPSmhKWm9GRDBtMjRYS0pGaVVNdE9DMGgxRmRBd01mci1haWQxOFl0Q21XbGhfRmdoV3hGaDJrcl9sYWtfbzFBa0t1alhVcnplR3JvaGlyYUNwN1RFbFY2bDJqazQzX2VuZ2VGemFGU0dzRlZaTUpaYm8wRGZqZW5malZ4YVp2NjlnQnAtak16NA?oc=5",
+              "source": "Simply Wall St",
+              "date": "2026-12-23"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Electrical Components & Equipment",
+            "avgPct": 0.8,
+            "n": 5,
             "weighting": "시총가중"
           }
         }

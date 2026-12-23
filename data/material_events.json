@@ -1,12 +1,343 @@
 {
-  "updatedAtKst": "2026-12-22 13:24 KST",
-  "lastFileDate": "2026-12-21",
+  "updatedAtKst": "2026-12-23 13:25 KST",
+  "lastFileDate": "2026-12-22",
   "partialFetch": false,
-  "count": 872,
+  "count": 886,
   "source": "SEC EDGAR 8-K",
   "note": "추적 종목 한정. item 코드 기반 이벤트 분류이며 상세는 원문 링크 참조. kind=buyback 은 전문검색 매칭 자사주 발표, amountUsd 는 원문에서 단일 값으로 확정된 경우만. summary 는 8-K 본문에서 규칙(템플릿+정규식)으로 뽑은 3줄 요약(숫자·이름은 원문 표기 그대로), aiSummary 는 시총 상위 일부만 Gemini 요약 후 원문에 없는 숫자가 든 줄을 버린 것.",
-  "summaryCount": 523,
+  "summaryCount": 531,
   "events": [
+    {
+      "ticker": "VSNT",
+      "company": "Versant Media Group, Inc.  (VSNT)",
+      "items": [
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0002067876-26-000057",
+      "link": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000057/vsnt-20261222.htm",
+      "summary": {
+        "item": "7.01",
+        "what": "보도자료 제출(Reg FD)",
+        "who": "",
+        "amount": "",
+        "date": "2026-12-22",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "CRCL",
+      "company": "Circle Internet Group, Inc.  (CRCL)",
+      "items": [
+        {
+          "code": "3.02",
+          "label": "주식 비등록 매각"
+        },
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0001876042-26-000331",
+      "link": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/crcl-20261222.htm",
+      "summary": {
+        "item": "3.02",
+        "what": "미등록 증권 발행(사모)",
+        "who": "",
+        "amount": "",
+        "date": "2026-12-21",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "TOON",
+      "company": "Kartoon Studios, Inc.  (TOON)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0001683168-26-009718",
+      "link": "https://www.sec.gov/Archives/edgar/data/1355848/000168316826009718/kartoon_8k.htm",
+      "summary": {
+        "item": "8.01",
+        "what": "증권 공모 가격 결정",
+        "who": "",
+        "amount": "$132,250,000",
+        "date": "2026-12-17",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "WYY",
+      "company": "WIDEPOINT CORP  (WYY)",
+      "items": [
+        {
+          "code": "1.01",
+          "label": "중요계약 체결"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-22",
+      "accession": "0001654954-26-010714",
+      "link": "https://www.sec.gov/Archives/edgar/data/1034760/000165495426010714/wyy_8k.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "IP",
+      "company": "INTERNATIONAL PAPER CO /NEW/  (IP, INPAP)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0001628280-26-080768",
+      "link": "https://www.sec.gov/Archives/edgar/data/51434/000162828026080768/ip-20261222.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "NWSA",
+      "company": "NEWS CORP  (NWS, NWSA, NWSLL)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0001564708-26-000287",
+      "link": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000287/nws-20261221.htm",
+      "buybackMention": true,
+      "amountUsd": 1000000000.0,
+      "kind": "buyback",
+      "buybackChecked": true,
+      "summary": {
+        "item": "8.01",
+        "what": "자사주 매입 프로그램",
+        "who": "",
+        "amount": "$1 billion",
+        "date": "",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "KAPA",
+      "company": "Kairos Pharma, LTD.  (KAPA)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0001493152-26-057788",
+      "link": "https://www.sec.gov/Archives/edgar/data/1962011/000149315226057788/form8-k.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "PAAI",
+      "company": "Paradium.AI, Inc.  (PAAI)",
+      "items": [
+        {
+          "code": "5.07",
+          "label": "주총 투표결과"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0001493152-26-057753",
+      "link": "https://www.sec.gov/Archives/edgar/data/894871/000149315226057753/form8-k.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "SOAR",
+      "company": "SOAR AI, Inc.  (SOAR, SOARW)",
+      "items": [
+        {
+          "code": "5.03",
+          "label": "정관 변경"
+        },
+        {
+          "code": "5.07",
+          "label": "주총 투표결과"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0001493152-26-057713",
+      "link": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057713/form8-ka.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "IONQ",
+      "company": "IonQ, Inc.  (IONQ)",
+      "items": [
+        {
+          "code": "3.02",
+          "label": "주식 비등록 매각"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0001193125-26-506080",
+      "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
+      "summary": {
+        "item": "3.02",
+        "what": "미등록 증권 발행(사모) — 3,450,179주",
+        "who": "",
+        "amount": "",
+        "date": "2026-12-22",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "WAFD",
+      "company": "WAFD INC  (WAFD, WAFDP)",
+      "items": [
+        {
+          "code": "5.07",
+          "label": "주총 투표결과"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0001140361-26-049071",
+      "link": "https://www.sec.gov/Archives/edgar/data/936528/000114036126049071/wfsl-20261216.htm",
+      "summary": {
+        "item": "5.07",
+        "what": "임시 주주총회 투표 결과",
+        "who": "",
+        "amount": "안건 2건 · 부결 1건 (안건별 표 수는 원문)",
+        "date": "2026-11-04",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "FANG",
+      "company": "Diamondback Energy, Inc.  (FANG)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0001104659-26-139738",
+      "link": "https://www.sec.gov/Archives/edgar/data/1539838/000110465926139738/tm2632337d4_8k.htm",
+      "buybackMention": true,
+      "buybackChecked": true,
+      "summary": {
+        "item": "8.01",
+        "what": "자사주 매입 프로그램",
+        "who": "",
+        "amount": "",
+        "date": "2026-12-21",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "PAYX",
+      "company": "PAYCHEX INC  (PAYX)",
+      "items": [
+        {
+          "code": "2.02",
+          "label": "실적 발표"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-22",
+      "accession": "0000723531-26-000011",
+      "link": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-20261222.htm"
+    },
+    {
+      "ticker": "AOS",
+      "company": "SMITH A O CORP  (AOS)",
+      "items": [
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-22",
+      "accession": "0000091142-26-000111",
+      "link": "https://www.sec.gov/Archives/edgar/data/91142/000009114226000111/aos-20261221.htm",
+      "summary": {
+        "item": "7.01",
+        "what": "투자자 프레젠테이션 자료 공개(Reg FD)",
+        "who": "",
+        "amount": "",
+        "date": "2026-10-27",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
     {
       "ticker": "TPG",
       "company": "TPG Inc.  (TPG, TPGXL)",

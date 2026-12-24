@@ -1,11 +1,193 @@
 {
-  "updatedAtKst": "2026-12-23 13:34 KST",
+  "updatedAtKst": "2026-12-24 13:34 KST",
   "lastFileDate": "2026-12-22",
-  "partialFetch": false,
-  "count": 477,
+  "partialFetch": true,
+  "count": 476,
   "source": "SEC EDGAR S-1 / 424B4",
   "note": "424B4=가격확정(상장 임박/직후), S-1=등록 신청. 티커는 prospectus에 표기된 경우만. offerPrice(공모가 USD)는 424B4 원문에서 단일 값으로 확정된 경우만 채운다. offerPriceKind='unit'이면 주당이 아니라 유닛당 가격(SPAC 등). offerPriceNone=true는 공모가가 존재하지 않는 공시(리세일/직상장/ATM/채권/보충서, 사유는 offerPriceNoneReason). 둘 다 없으면 '아직 모름'이다.",
   "ipos": [
+    {
+      "company": "RZ Wellness Ltd",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0002130959-26-000009:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000009/rz_s1a3.htm"
+    },
+    {
+      "company": "Rafex Gold Corp.",
+      "ticker": "RAFX",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001683168-26-009778:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826009778/rafex_s1a1.htm"
+    },
+    {
+      "company": "Cashlin",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001683168-26-009746:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009746/cashlin_s1a2.htm"
+    },
+    {
+      "company": "Lantern Pharma Inc.",
+      "ticker": "LTRN",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-23",
+      "accession": "0001493152-26-058221:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226058221/forms-1.htm"
+    },
+    {
+      "company": "SOAR AI, Inc.  (SOAR, SOARW)",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-23",
+      "accession": "0001493152-26-058184:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226058184/forms-1.htm"
+    },
+    {
+      "company": "BoluoC Acquisition Corp",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001493152-26-058074:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2078482/000149315226058074/forms-1a.htm"
+    },
+    {
+      "company": "EvoAir Holdings Inc.",
+      "ticker": "EVOH",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001493152-26-057960:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/forms-1a.htm"
+    },
+    {
+      "company": "Host Digital Inc.",
+      "ticker": "HOST",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132641:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1948864/000121390026132641/ea0313049-s1a1_host.htm"
+    },
+    {
+      "company": "Fly-E Group, Inc.",
+      "ticker": "FLYE",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132627:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026132627/ea0315716-s1a1_flyegroup.htm"
+    },
+    {
+      "company": "Nauticus Robotics, Inc.  (KITT, KITTW)",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132622:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1849820/000121390026132622/ea0316430-s1a1_nauticus.htm"
+    },
+    {
+      "company": "Onfolio Holdings, Inc  (ONFO, ONFOP, ONFOW)",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132479:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026132479/ea0315517-s1a1_onfolio.htm"
+    },
+    {
+      "company": "ReadySpaces Industrial Growth Partners, Inc.",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132380:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2107094/000121390026132380/ea0272204-06.htm"
+    },
+    {
+      "company": "60 DEGREES PHARMACEUTICALS, INC.  (SXTP, SXTPW)",
+      "ticker": null,
+      "stage": "priced",
+      "stageLabel": "상장(가격확정)",
+      "form": "424B4",
+      "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132206:424B4",
+      "link": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/ea0316355-424b4_60degrees.htm",
+      "offerPrice": 0.75,
+      "offerPriceChecked": 2
+    },
+    {
+      "company": "KiNRG, Inc.",
+      "ticker": "BYOP",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132077:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/95572/000121390026132077/ea0310493-s1a4_kinrg.htm"
+    },
+    {
+      "company": "American Ventures Acquisition Corp. I",
+      "ticker": "AVAC",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132051:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026132051/ea0315467-s1a2_american.htm"
+    },
+    {
+      "company": "Oak Hill Bio Inc.",
+      "ticker": "RACC",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-23",
+      "accession": "0001193125-26-508731:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508731/d110498ds1.htm"
+    },
+    {
+      "company": "Rezera Inc.",
+      "ticker": "RZRA",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001104659-26-140673:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm"
+    },
+    {
+      "company": "Winklevoss Zcash ETF",
+      "ticker": "WINK",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001104659-26-140643:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2158471/000110465926140643/tm2626975-2_s1a.htm"
+    },
     {
       "company": "YIJIA HOLDINGS INC.",
       "ticker": null,
@@ -4689,198 +4871,6 @@
       "fileDate": "2026-10-26",
       "accession": "0001104659-26-118704:S-1",
       "link": "https://www.sec.gov/Archives/edgar/data/1070965/000110465926118704/tm2620318-18_s1a.htm"
-    },
-    {
-      "company": "Canary Staked INJ ETF",
-      "ticker": null,
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001999371-26-023446:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/2073616/000199937126023446/inj-s1a_102326.htm"
-    },
-    {
-      "company": "Canary Staked INJ ETF",
-      "ticker": null,
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001999371-26-023446:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2073616/000199937126023446/inj-s1a_102326.htm"
-    },
-    {
-      "company": "Evernorth Holdings Inc.  (XRPN, XRPNW)",
-      "ticker": null,
-      "stage": "filed",
-      "stageLabel": "등록 신청",
-      "form": "S-1",
-      "fileDate": "2026-10-23",
-      "accession": "0001628280-26-067081:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2092592/000162828026067081/xrpn-20261023.htm"
-    },
-    {
-      "company": "Lycia Therapeutics, Inc.",
-      "ticker": null,
-      "stage": "priced",
-      "stageLabel": "상장(가격확정)",
-      "form": "424B4",
-      "fileDate": "2026-10-23",
-      "accession": "0001628280-26-067048:424B4",
-      "link": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026067048/lyciatherapeutics-424b4.htm",
-      "offerPrice": 18.0,
-      "offerPriceChecked": 2
-    },
-    {
-      "company": "AEI CapForce II Investment Corp",
-      "ticker": "AEIB",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001493152-26-048203:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226048203/forms-1a.htm"
-    },
-    {
-      "company": "AEI CapForce II Investment Corp",
-      "ticker": "AEIB",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001493152-26-048203:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226048203/forms-1a.htm"
-    },
-    {
-      "company": "Onfolio Holdings, Inc  (ONFO, ONFOP, ONFOW)",
-      "ticker": null,
-      "stage": "filed",
-      "stageLabel": "등록 신청",
-      "form": "S-1",
-      "fileDate": "2026-10-23",
-      "accession": "0001213900-26-112189:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026112189/ea0309406-s1_onfolio.htm"
-    },
-    {
-      "company": "BHAV Acquisition Corp II",
-      "ticker": "BHAI",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001213900-26-112173:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026112173/ea0298196-04.htm"
-    },
-    {
-      "company": "BHAV Acquisition Corp II",
-      "ticker": "BHAI",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001213900-26-112173:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026112173/ea0298196-04.htm"
-    },
-    {
-      "company": "Cryptex Digital Market Cap ETF",
-      "ticker": "BAGZ",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001213900-26-112016:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026112016/ea0309477-s1a6_cryptex.htm"
-    },
-    {
-      "company": "Cryptex Digital Market Cap ETF",
-      "ticker": "BAGZ",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001213900-26-112016:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026112016/ea0309477-s1a6_cryptex.htm"
-    },
-    {
-      "company": "Boxlight Corp",
-      "ticker": "BOXL",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001213900-26-111803:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026111803/ea0307649-s1a1_boxlight.htm"
-    },
-    {
-      "company": "Boxlight Corp",
-      "ticker": "BOXL",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001213900-26-111803:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026111803/ea0307649-s1a1_boxlight.htm"
-    },
-    {
-      "company": "Grayscale Bittensor Trust (TAO)",
-      "ticker": "GTAO",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001193125-26-430543:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/2029297/000119312526430543/gtao_s-1_amendment_2.htm"
-    },
-    {
-      "company": "Grayscale Bittensor Trust (TAO)",
-      "ticker": "GTAO",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001193125-26-430543:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2029297/000119312526430543/gtao_s-1_amendment_2.htm"
-    },
-    {
-      "company": "Hometown Financial Group, Inc./MD",
-      "ticker": "HFG",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001193125-26-430519:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/2152644/000119312526430519/hfg-20261023.htm"
-    },
-    {
-      "company": "Hometown Financial Group, Inc./MD",
-      "ticker": "HFG",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001193125-26-430519:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2152644/000119312526430519/hfg-20261023.htm"
-    },
-    {
-      "company": "MFB Bancorp, Inc.",
-      "ticker": "MFDB",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001104659-26-118481:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/2152813/000110465926118481/tm2624212-10_s1a.htm"
-    },
-    {
-      "company": "MFB Bancorp, Inc.",
-      "ticker": "MFDB",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-23",
-      "accession": "0001104659-26-118481:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2152813/000110465926118481/tm2624212-10_s1a.htm"
     }
   ]
 }

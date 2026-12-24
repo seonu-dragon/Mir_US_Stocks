@@ -1,6 +1,6 @@
 {
   "source": "Quiver Quant (최신) + House/Senate PTR 공시 미러",
-  "updatedAtKst": "2026-12-24 06:40:20 KST",
+  "updatedAtKst": "2026-12-24 13:41:37 KST",
   "lookbackYears": 5,
   "note": "의회 PTR(Periodic Transaction Report) 공시 기반입니다. 실제 체결 후 최대 45일 지연될 수 있으며, 수익률은 최근 매수 거래의 추정값입니다.",
   "tradeCount": 11113,
@@ -286,18 +286,6 @@
     },
     {
       "rank": 24,
-      "id": "house-julia-letlow",
-      "name": "Julia Letlow",
-      "chamber": "House",
-      "party": "R",
-      "estReturnPct": 5.31,
-      "buyCount": 70,
-      "sellCount": 34,
-      "tradeCount": 104,
-      "committees": []
-    },
-    {
-      "rank": 25,
       "id": "house-dan-newhouse",
       "name": "Dan Newhouse",
       "chamber": "House",
@@ -309,7 +297,7 @@
       "committees": []
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "house-david-j-taylor",
       "name": "David J. Taylor",
       "chamber": "House",
@@ -321,7 +309,7 @@
       "committees": []
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "house-josh-gottheimer",
       "name": "Josh Gottheimer",
       "chamber": "House",
@@ -332,6 +320,21 @@
       "tradeCount": 539,
       "committees": [
         "Financial Services"
+      ]
+    },
+    {
+      "rank": 27,
+      "id": "senate-john-boozman",
+      "name": "John Boozman",
+      "chamber": "Senate",
+      "party": "R",
+      "estReturnPct": 1.24,
+      "buyCount": 243,
+      "sellCount": 221,
+      "tradeCount": 464,
+      "committees": [
+        "Agriculture",
+        "Appropriations"
       ]
     },
     {
@@ -348,21 +351,6 @@
     },
     {
       "rank": 29,
-      "id": "senate-john-boozman",
-      "name": "John Boozman",
-      "chamber": "Senate",
-      "party": "R",
-      "estReturnPct": 0.76,
-      "buyCount": 243,
-      "sellCount": 221,
-      "tradeCount": 464,
-      "committees": [
-        "Agriculture",
-        "Appropriations"
-      ]
-    },
-    {
-      "rank": 30,
       "id": "house-maria-elvira-salazar",
       "name": "Maria Elvira Salazar",
       "chamber": "House",
@@ -374,7 +362,7 @@
       "committees": []
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "house-cleo-fields",
       "name": "Cleo Fields",
       "chamber": "House",
@@ -386,7 +374,7 @@
       "committees": []
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "house-michael-rulli",
       "name": "Michael Rulli",
       "chamber": "House",
@@ -398,7 +386,7 @@
       "committees": []
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": "house-julie-johnson",
       "name": "Julie Johnson",
       "chamber": "House",
@@ -410,7 +398,7 @@
       "committees": []
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "senate-sheldon-whitehouse",
       "name": "Sheldon Whitehouse",
       "chamber": "Senate",
@@ -425,7 +413,7 @@
       ]
     },
     {
-      "rank": 35,
+      "rank": 34,
       "id": "house-john-mcguire",
       "name": "John McGuire",
       "chamber": "House",
@@ -437,7 +425,7 @@
       "committees": []
     },
     {
-      "rank": 36,
+      "rank": 35,
       "id": "senate-markwayne-mullin",
       "name": "Markwayne Mullin",
       "chamber": "Senate",
@@ -452,7 +440,7 @@
       ]
     },
     {
-      "rank": 37,
+      "rank": 36,
       "id": "senate-a-mitchell-mcconnell-jr",
       "name": "A. Mitchell McConnell, Jr.",
       "chamber": "Senate",
@@ -461,6 +449,18 @@
       "buyCount": 21,
       "sellCount": 2,
       "tradeCount": 23,
+      "committees": []
+    },
+    {
+      "rank": 37,
+      "id": "house-julia-letlow",
+      "name": "Julia Letlow",
+      "chamber": "House",
+      "party": "R",
+      "estReturnPct": -4.25,
+      "buyCount": 70,
+      "sellCount": 34,
+      "tradeCount": 104,
       "committees": []
     },
     {
@@ -2702,7 +2702,7 @@
           "party": "R"
         }
       ],
-      "estReturnPct": 0.76
+      "estReturnPct": 1.24
     },
     {
       "id": "senate-thomas-r-carper",
@@ -9790,7 +9790,7 @@
           "party": "R"
         }
       ],
-      "estReturnPct": 5.31
+      "estReturnPct": -4.25
     },
     {
       "id": "house-jonathan-jackson",
@@ -213999,57 +213999,83 @@
     "horizonDays": 365,
     "minTrades": 10,
     "asOf": "2026-12-23",
-    "measuredTrades": 6932,
+    "measuredTrades": 6586,
     "members": [
-      {
-        "name": "Debbie Wasserman Schultz",
-        "tx": {
-          "n": 10,
-          "avgExcess": 27.59,
-          "medianExcess": 24.35,
-          "winRate": 70.0
-        },
-        "buyAvgExcess": 35.92,
-        "lagDays": 1,
-        "id": "house-debbie-wasserman-schultz",
-        "chamber": "House",
-        "party": "D"
-      },
       {
         "name": "Tim Walberg",
         "tx": {
-          "n": 14,
-          "avgExcess": 15.78,
-          "medianExcess": 6.07,
-          "winRate": 71.4
+          "n": 11,
+          "avgExcess": 16.18,
+          "medianExcess": 6.43,
+          "winRate": 72.7
         },
         "disc": {
-          "n": 14,
-          "avgExcess": 0.35,
-          "medianExcess": 4.39,
-          "winRate": 57.1
+          "n": 11,
+          "avgExcess": -0.08,
+          "medianExcess": 3.06,
+          "winRate": 54.5
         },
-        "buyAvgExcess": 15.1,
+        "buyAvgExcess": 18.53,
         "lagDays": 476,
         "id": "house-tim-walberg",
         "chamber": "House",
         "party": "R"
       },
       {
-        "name": "John James",
+        "name": "Katie Britt",
         "tx": {
-          "n": 66,
-          "avgExcess": 9.3,
-          "medianExcess": 10.46,
+          "n": 22,
+          "avgExcess": 9.61,
+          "medianExcess": 5.64,
           "winRate": 68.2
         },
         "disc": {
-          "n": 65,
-          "avgExcess": 6.44,
-          "medianExcess": 9.25,
-          "winRate": 61.5
+          "n": 22,
+          "avgExcess": 4.62,
+          "medianExcess": 5.37,
+          "winRate": 54.5
         },
-        "buyAvgExcess": 18.12,
+        "buyAvgExcess": 8.58,
+        "lagDays": 271,
+        "id": "senate-katie-britt",
+        "chamber": "Senate",
+        "party": "R"
+      },
+      {
+        "name": "James Comer",
+        "tx": {
+          "n": 14,
+          "avgExcess": 9.53,
+          "medianExcess": -10.49,
+          "winRate": 42.9
+        },
+        "disc": {
+          "n": 14,
+          "avgExcess": 9.58,
+          "medianExcess": -9.89,
+          "winRate": 35.7
+        },
+        "buyAvgExcess": 9.53,
+        "lagDays": 1,
+        "id": "house-james-comer",
+        "chamber": "House",
+        "party": "R"
+      },
+      {
+        "name": "John James",
+        "tx": {
+          "n": 60,
+          "avgExcess": 9.29,
+          "medianExcess": 10.46,
+          "winRate": 68.3
+        },
+        "disc": {
+          "n": 59,
+          "avgExcess": 6.94,
+          "medianExcess": 10.85,
+          "winRate": 62.7
+        },
+        "buyAvgExcess": 16.04,
         "lagDays": 1,
         "id": "house-john-james",
         "chamber": "House",
@@ -214058,50 +214084,30 @@
       {
         "name": "Marjorie Taylor Greene",
         "tx": {
-          "n": 182,
-          "avgExcess": 8.83,
+          "n": 178,
+          "avgExcess": 9.23,
           "medianExcess": 5.26,
-          "winRate": 56.0
+          "winRate": 56.2
         },
         "disc": {
-          "n": 171,
-          "avgExcess": 9.12,
+          "n": 167,
+          "avgExcess": 9.56,
           "medianExcess": 5.92,
-          "winRate": 56.1
+          "winRate": 56.3
         },
-        "buyAvgExcess": 8.83,
+        "buyAvgExcess": 9.23,
         "lagDays": 1,
         "id": "house-marjorie-taylor-greene",
         "chamber": "House",
         "party": "R"
       },
       {
-        "name": "Katie Britt",
-        "tx": {
-          "n": 24,
-          "avgExcess": 7.95,
-          "medianExcess": 5.64,
-          "winRate": 66.7
-        },
-        "disc": {
-          "n": 24,
-          "avgExcess": 6.57,
-          "medianExcess": 6.09,
-          "winRate": 58.3
-        },
-        "buyAvgExcess": 6.22,
-        "lagDays": 271,
-        "id": "senate-katie-britt",
-        "chamber": "Senate",
-        "party": "R"
-      },
-      {
         "name": "Kelly Louise Morrison",
         "tx": {
-          "n": 23,
-          "avgExcess": 7.65,
-          "medianExcess": 2.49,
-          "winRate": 52.2
+          "n": 22,
+          "avgExcess": 6.93,
+          "medianExcess": -4.99,
+          "winRate": 50.0
         },
         "buyAvgExcess": 10.02,
         "lagDays": 15,
@@ -214110,20 +214116,93 @@
         "party": "D"
       },
       {
-        "name": "Angus S King, Jr.",
+        "name": "Shelley M Capito",
         "tx": {
-          "n": 37,
-          "avgExcess": 7.42,
-          "medianExcess": 6.07,
-          "winRate": 59.5
+          "n": 119,
+          "avgExcess": 6.79,
+          "medianExcess": 5.49,
+          "winRate": 58.8
         },
         "disc": {
-          "n": 37,
-          "avgExcess": 9.5,
-          "medianExcess": 6.36,
-          "winRate": 56.8
+          "n": 119,
+          "avgExcess": 6.34,
+          "medianExcess": 2.07,
+          "winRate": 57.1
         },
-        "buyAvgExcess": 9.42,
+        "buyAvgExcess": 18.1,
+        "lagDays": 17,
+        "id": "senate-shelley-m-capito",
+        "chamber": "Senate",
+        "party": "R"
+      },
+      {
+        "name": "Thomas H Tuberville",
+        "tx": {
+          "n": 249,
+          "avgExcess": 6.09,
+          "medianExcess": 6.01,
+          "winRate": 57.0
+        },
+        "disc": {
+          "n": 249,
+          "avgExcess": -0.1,
+          "medianExcess": -2.31,
+          "winRate": 46.6
+        },
+        "buyAvgExcess": -17.95,
+        "lagDays": 231,
+        "id": "senate-thomas-h-tuberville",
+        "chamber": "Senate",
+        "party": "R"
+      },
+      {
+        "name": "Nancy Pelosi",
+        "tx": {
+          "n": 11,
+          "avgExcess": 6.02,
+          "medianExcess": 12.08,
+          "winRate": 63.6
+        },
+        "buyAvgExcess": 7.27,
+        "id": "house-nancy-pelosi",
+        "chamber": "House",
+        "party": "D"
+      },
+      {
+        "name": "Gary C Peters",
+        "tx": {
+          "n": 17,
+          "avgExcess": 5.9,
+          "medianExcess": 6.61,
+          "winRate": 64.7
+        },
+        "disc": {
+          "n": 17,
+          "avgExcess": 7.27,
+          "medianExcess": 1.8,
+          "winRate": 64.7
+        },
+        "buyAvgExcess": 3.94,
+        "lagDays": 15,
+        "id": "senate-gary-c-peters",
+        "chamber": "Senate",
+        "party": "D"
+      },
+      {
+        "name": "Angus S King, Jr.",
+        "tx": {
+          "n": 34,
+          "avgExcess": 5.73,
+          "medianExcess": 6.02,
+          "winRate": 58.8
+        },
+        "disc": {
+          "n": 34,
+          "avgExcess": 8.33,
+          "medianExcess": 5.76,
+          "winRate": 55.9
+        },
+        "buyAvgExcess": 7.63,
         "lagDays": 28,
         "id": "senate-angus-s-king-jr",
         "chamber": "Senate",
@@ -214132,16 +214211,16 @@
       {
         "name": "Michael C. Burgess",
         "tx": {
-          "n": 12,
-          "avgExcess": 7.23,
-          "medianExcess": 3.16,
-          "winRate": 50.0
+          "n": 11,
+          "avgExcess": 5.72,
+          "medianExcess": -0.3,
+          "winRate": 45.5
         },
         "disc": {
-          "n": 12,
-          "avgExcess": 6.48,
-          "medianExcess": 2.43,
-          "winRate": 50.0
+          "n": 11,
+          "avgExcess": 5.85,
+          "medianExcess": -0.52,
+          "winRate": 45.5
         },
         "buyAvgExcess": -17.85,
         "lagDays": 2,
@@ -214150,93 +214229,40 @@
         "party": "R"
       },
       {
-        "name": "Nancy Pelosi",
+        "name": "Byron Donalds",
         "tx": {
-          "n": 11,
-          "avgExcess": 6.92,
-          "medianExcess": 11.55,
-          "winRate": 63.6
+          "n": 68,
+          "avgExcess": 5.65,
+          "medianExcess": 0.2,
+          "winRate": 50.0
         },
-        "buyAvgExcess": 8.43,
-        "id": "house-nancy-pelosi",
+        "disc": {
+          "n": 68,
+          "avgExcess": 7.67,
+          "medianExcess": 11.96,
+          "winRate": 58.8
+        },
+        "buyAvgExcess": -4.58,
+        "lagDays": 19,
+        "id": "house-byron-donalds",
         "chamber": "House",
-        "party": "D"
-      },
-      {
-        "name": "Shelley M Capito",
-        "tx": {
-          "n": 122,
-          "avgExcess": 6.39,
-          "medianExcess": 5.43,
-          "winRate": 58.2
-        },
-        "disc": {
-          "n": 122,
-          "avgExcess": 6.19,
-          "medianExcess": 2.48,
-          "winRate": 57.4
-        },
-        "buyAvgExcess": 15.89,
-        "lagDays": 17,
-        "id": "senate-shelley-m-capito",
-        "chamber": "Senate",
-        "party": "R"
-      },
-      {
-        "name": "Gary C Peters",
-        "tx": {
-          "n": 17,
-          "avgExcess": 5.94,
-          "medianExcess": 6.99,
-          "winRate": 64.7
-        },
-        "disc": {
-          "n": 17,
-          "avgExcess": 7.3,
-          "medianExcess": 1.8,
-          "winRate": 64.7
-        },
-        "buyAvgExcess": 3.99,
-        "lagDays": 15,
-        "id": "senate-gary-c-peters",
-        "chamber": "Senate",
-        "party": "D"
-      },
-      {
-        "name": "Thomas H Tuberville",
-        "tx": {
-          "n": 260,
-          "avgExcess": 5.86,
-          "medianExcess": 5.87,
-          "winRate": 56.9
-        },
-        "disc": {
-          "n": 260,
-          "avgExcess": -0.12,
-          "medianExcess": -2.45,
-          "winRate": 46.5
-        },
-        "buyAvgExcess": -17.85,
-        "lagDays": 266,
-        "id": "senate-thomas-h-tuberville",
-        "chamber": "Senate",
         "party": "R"
       },
       {
         "name": "Jefferson Shreve",
         "tx": {
-          "n": 246,
-          "avgExcess": 5.41,
-          "medianExcess": 8.49,
+          "n": 237,
+          "avgExcess": 5.2,
+          "medianExcess": 8.66,
           "winRate": 55.7
         },
         "disc": {
-          "n": 246,
-          "avgExcess": 5.35,
-          "medianExcess": 7.19,
-          "winRate": 56.9
+          "n": 237,
+          "avgExcess": 5.1,
+          "medianExcess": 7.2,
+          "winRate": 57.0
         },
-        "buyAvgExcess": -0.91,
+        "buyAvgExcess": 0.31,
         "lagDays": 5,
         "id": "house-jefferson-shreve",
         "chamber": "House",
@@ -214246,39 +214272,19 @@
         "name": "Tim Moore",
         "tx": {
           "n": 76,
-          "avgExcess": 4.73,
+          "avgExcess": 4.75,
           "medianExcess": -5.04,
           "winRate": 48.7
         },
         "disc": {
           "n": 66,
-          "avgExcess": 4.53,
+          "avgExcess": 4.51,
           "medianExcess": -0.27,
           "winRate": 50.0
         },
-        "buyAvgExcess": 9.59,
+        "buyAvgExcess": 9.66,
         "lagDays": 24,
         "id": "house-tim-moore",
-        "chamber": "House",
-        "party": "R"
-      },
-      {
-        "name": "Byron Donalds",
-        "tx": {
-          "n": 75,
-          "avgExcess": 4.2,
-          "medianExcess": -0.82,
-          "winRate": 49.3
-        },
-        "disc": {
-          "n": 75,
-          "avgExcess": 6.21,
-          "medianExcess": 11.93,
-          "winRate": 57.3
-        },
-        "buyAvgExcess": -8.29,
-        "lagDays": 20,
-        "id": "house-byron-donalds",
         "chamber": "House",
         "party": "R"
       },
@@ -214286,13 +214292,13 @@
         "name": "Matthew Robert Van Epps",
         "tx": {
           "n": 13,
-          "avgExcess": 3.51,
+          "avgExcess": 3.49,
           "medianExcess": -2.82,
           "winRate": 46.2
         },
         "disc": {
           "n": 13,
-          "avgExcess": 3.28,
+          "avgExcess": 3.25,
           "medianExcess": -0.06,
           "winRate": 46.2
         },
@@ -214302,98 +214308,78 @@
         "party": ""
       },
       {
-        "name": "James Comer",
-        "tx": {
-          "n": 15,
-          "avgExcess": 3.15,
-          "medianExcess": -11.6,
-          "winRate": 40.0
-        },
-        "disc": {
-          "n": 15,
-          "avgExcess": 3.22,
-          "medianExcess": -11.49,
-          "winRate": 33.3
-        },
-        "buyAvgExcess": 3.15,
-        "lagDays": 1,
-        "id": "house-james-comer",
-        "chamber": "House",
-        "party": "R"
-      },
-      {
         "name": "Jared Moskowitz",
         "tx": {
-          "n": 170,
-          "avgExcess": 3.01,
-          "medianExcess": 1.9,
-          "winRate": 53.5
-        },
-        "disc": {
-          "n": 149,
-          "avgExcess": 2.56,
-          "medianExcess": 1.72,
+          "n": 164,
+          "avgExcess": 3.4,
+          "medianExcess": 2.27,
           "winRate": 53.7
         },
-        "buyAvgExcess": 3.94,
+        "disc": {
+          "n": 143,
+          "avgExcess": 2.73,
+          "medianExcess": 1.72,
+          "winRate": 53.8
+        },
+        "buyAvgExcess": 4.0,
         "lagDays": 22,
         "id": "house-jared-moskowitz",
         "chamber": "House",
         "party": "D"
       },
       {
-        "name": "Valerie Hoyle",
+        "name": "Josh Gottheimer",
         "tx": {
-          "n": 180,
-          "avgExcess": 2.78,
-          "medianExcess": 0.51,
-          "winRate": 51.1
+          "n": 249,
+          "avgExcess": 2.54,
+          "medianExcess": 2.36,
+          "winRate": 53.0
         },
         "disc": {
-          "n": 107,
-          "avgExcess": 2.92,
-          "medianExcess": -3.96,
-          "winRate": 48.6
+          "n": 247,
+          "avgExcess": 3.06,
+          "medianExcess": -0.85,
+          "winRate": 49.8
         },
-        "buyAvgExcess": -2.77,
+        "buyAvgExcess": 1.35,
+        "lagDays": 21,
+        "id": "house-josh-gottheimer",
+        "chamber": "House",
+        "party": "D"
+      },
+      {
+        "name": "Valerie Hoyle",
+        "tx": {
+          "n": 166,
+          "avgExcess": 2.12,
+          "medianExcess": -0.66,
+          "winRate": 50.0
+        },
+        "disc": {
+          "n": 100,
+          "avgExcess": 3.09,
+          "medianExcess": -1.07,
+          "winRate": 50.0
+        },
+        "buyAvgExcess": -3.53,
         "lagDays": 317,
         "id": "house-valerie-hoyle",
         "chamber": "House",
         "party": "D"
       },
       {
-        "name": "Julie Johnson",
-        "tx": {
-          "n": 230,
-          "avgExcess": 2.33,
-          "medianExcess": 5.71,
-          "winRate": 57.4
-        },
-        "disc": {
-          "n": 230,
-          "avgExcess": 3.56,
-          "medianExcess": 5.92,
-          "winRate": 57.4
-        },
-        "buyAvgExcess": -7.12,
-        "lagDays": 22,
-        "id": "house-julie-johnson",
-        "chamber": "House",
-        "party": "D"
-      },
-      {
         "name": "William R. Keating",
         "tx": {
-          "n": 55,
-          "avgExcess": 1.88,
-          "medianExcess": 0.24,
-          "winRate": 50.9
+          "n": 54,
+          "avgExcess": 2.0,
+          "medianExcess": 0.27,
+          "winRate": 51.9
         },
         "disc": {
-          "n": 53,
-          "avgExcess": 1.71,
-          "medianExcess": 1.61,
-          "winRate": 52.8
+          "n": 52,
+          "avgExcess": 1.76,
+          "medianExcess": 1.69,
+          "winRate": 53.8
         },
         "buyAvgExcess": -0.73,
         "lagDays": 10,
@@ -214402,44 +214388,104 @@
         "party": "D"
       },
       {
-        "name": "Josh Gottheimer",
+        "name": "John W Hickenlooper",
         "tx": {
-          "n": 265,
-          "avgExcess": 1.86,
-          "medianExcess": 1.07,
+          "n": 29,
+          "avgExcess": 1.87,
+          "medianExcess": 1.99,
           "winRate": 51.7
         },
         "disc": {
-          "n": 263,
-          "avgExcess": 2.15,
-          "medianExcess": -1.5,
-          "winRate": 48.3
+          "n": 26,
+          "avgExcess": 0.42,
+          "medianExcess": 3.84,
+          "winRate": 50.0
         },
-        "buyAvgExcess": 0.15,
-        "lagDays": 21,
-        "id": "house-josh-gottheimer",
-        "chamber": "House",
+        "buyAvgExcess": -12.49,
+        "lagDays": 25,
+        "id": "senate-john-w-hickenlooper",
+        "chamber": "Senate",
         "party": "D"
       },
       {
         "name": "Greg Landsman",
         "tx": {
-          "n": 45,
-          "avgExcess": 1.66,
+          "n": 41,
+          "avgExcess": 1.82,
           "medianExcess": 1.47,
-          "winRate": 55.6
+          "winRate": 56.1
         },
         "disc": {
-          "n": 45,
-          "avgExcess": 2.97,
-          "medianExcess": 7.86,
-          "winRate": 55.6
+          "n": 41,
+          "avgExcess": 3.57,
+          "medianExcess": 12.74,
+          "winRate": 58.5
         },
         "buyAvgExcess": 0.39,
-        "lagDays": 10,
+        "lagDays": 8,
         "id": "house-greg-landsman",
         "chamber": "House",
         "party": "D"
+      },
+      {
+        "name": "Julie Johnson",
+        "tx": {
+          "n": 218,
+          "avgExcess": 1.7,
+          "medianExcess": 4.46,
+          "winRate": 56.9
+        },
+        "disc": {
+          "n": 218,
+          "avgExcess": 2.88,
+          "medianExcess": 5.4,
+          "winRate": 57.3
+        },
+        "buyAvgExcess": -6.8,
+        "lagDays": 22,
+        "id": "house-julie-johnson",
+        "chamber": "House",
+        "party": "D"
+      },
+      {
+        "name": "Bruce Westerman",
+        "tx": {
+          "n": 94,
+          "avgExcess": 1.54,
+          "medianExcess": 0.68,
+          "winRate": 52.1
+        },
+        "disc": {
+          "n": 94,
+          "avgExcess": 0.44,
+          "medianExcess": 1.45,
+          "winRate": 53.2
+        },
+        "buyAvgExcess": 4.48,
+        "lagDays": 11,
+        "id": "house-bruce-westerman",
+        "chamber": "House",
+        "party": "R"
+      },
+      {
+        "name": "Markwayne Mullin",
+        "tx": {
+          "n": 198,
+          "avgExcess": 0.97,
+          "medianExcess": 2.97,
+          "winRate": 53.0
+        },
+        "disc": {
+          "n": 198,
+          "avgExcess": 1.6,
+          "medianExcess": 0.72,
+          "winRate": 51.0
+        },
+        "buyAvgExcess": 1.32,
+        "lagDays": 26,
+        "id": "senate-markwayne-mullin",
+        "chamber": "Senate",
+        "party": "R"
       },
       {
         "name": "Robert E. Latta",
@@ -214456,56 +214502,16 @@
         "party": "R"
       },
       {
-        "name": "John W Hickenlooper",
-        "tx": {
-          "n": 30,
-          "avgExcess": 0.64,
-          "medianExcess": -0.99,
-          "winRate": 50.0
-        },
-        "disc": {
-          "n": 27,
-          "avgExcess": -0.59,
-          "medianExcess": -9.37,
-          "winRate": 48.1
-        },
-        "buyAvgExcess": -15.02,
-        "lagDays": 24,
-        "id": "senate-john-w-hickenlooper",
-        "chamber": "Senate",
-        "party": "D"
-      },
-      {
-        "name": "Bruce Westerman",
-        "tx": {
-          "n": 97,
-          "avgExcess": 0.63,
-          "medianExcess": 0.18,
-          "winRate": 51.5
-        },
-        "disc": {
-          "n": 97,
-          "avgExcess": -0.36,
-          "medianExcess": 1.29,
-          "winRate": 52.6
-        },
-        "buyAvgExcess": 4.42,
-        "lagDays": 10,
-        "id": "house-bruce-westerman",
-        "chamber": "House",
-        "party": "R"
-      },
-      {
         "name": "Richard Dean McCormick",
         "tx": {
           "n": 43,
-          "avgExcess": 0.48,
+          "avgExcess": 0.46,
           "medianExcess": -1.54,
           "winRate": 46.5
         },
         "disc": {
           "n": 43,
-          "avgExcess": -0.56,
+          "avgExcess": -0.58,
           "medianExcess": -2.23,
           "winRate": 39.5
         },
@@ -214516,190 +214522,116 @@
         "party": "R"
       },
       {
-        "name": "A. Mitchell McConnell, Jr.",
+        "name": "Rob Bresnahan",
         "tx": {
-          "n": 11,
-          "avgExcess": 0.08,
-          "medianExcess": -5.19,
-          "winRate": 45.5
+          "n": 244,
+          "avgExcess": 0.1,
+          "medianExcess": 5.62,
+          "winRate": 53.7
         },
-        "disc": {
-          "n": 11,
-          "avgExcess": 2.77,
-          "medianExcess": -2.95,
-          "winRate": 36.4
-        },
-        "buyAvgExcess": 0.08,
-        "lagDays": 16,
-        "id": "senate-a-mitchell-mcconnell-jr",
-        "chamber": "Senate",
-        "party": ""
-      },
-      {
-        "name": "Markwayne Mullin",
-        "tx": {
-          "n": 216,
-          "avgExcess": 0.07,
-          "medianExcess": 1.47,
-          "winRate": 50.9
-        },
-        "disc": {
-          "n": 216,
-          "avgExcess": 1.04,
-          "medianExcess": -0.21,
-          "winRate": 49.5
-        },
-        "buyAvgExcess": 0.79,
-        "lagDays": 26,
-        "id": "senate-markwayne-mullin",
-        "chamber": "Senate",
+        "buyAvgExcess": -4.34,
+        "lagDays": 11,
+        "id": "house-rob-bresnahan",
+        "chamber": "House",
         "party": "R"
       },
       {
         "name": "John Boozman",
         "tx": {
-          "n": 437,
-          "avgExcess": -0.28,
+          "n": 419,
+          "avgExcess": -0.06,
           "medianExcess": -0.02,
           "winRate": 48.7
         },
         "disc": {
-          "n": 408,
-          "avgExcess": 0.21,
-          "medianExcess": -0.25,
-          "winRate": 46.3
+          "n": 390,
+          "avgExcess": 0.48,
+          "medianExcess": -0.18,
+          "winRate": 46.7
         },
-        "buyAvgExcess": -1.31,
-        "lagDays": 29,
+        "buyAvgExcess": -0.92,
+        "lagDays": 28,
         "id": "senate-john-boozman",
         "chamber": "Senate",
         "party": "R"
       },
       {
-        "name": "Thomas H. Kean",
-        "tx": {
-          "n": 53,
-          "avgExcess": -0.3,
-          "medianExcess": -3.22,
-          "winRate": 49.1
-        },
-        "disc": {
-          "n": 50,
-          "avgExcess": 0.12,
-          "medianExcess": -5.56,
-          "winRate": 38.0
-        },
-        "buyAvgExcess": -1.75,
-        "lagDays": 18,
-        "id": "house-thomas-h-kean",
-        "chamber": "House",
-        "party": "R"
-      },
-      {
         "name": "Alan Armstrong",
         "tx": {
-          "n": 364,
-          "avgExcess": -0.31,
-          "medianExcess": -2.31,
-          "winRate": 45.6
+          "n": 350,
+          "avgExcess": -0.4,
+          "medianExcess": -2.41,
+          "winRate": 45.1
         },
         "disc": {
-          "n": 364,
-          "avgExcess": 1.55,
+          "n": 350,
+          "avgExcess": 1.69,
           "medianExcess": 0.19,
-          "winRate": 50.8
+          "winRate": 50.9
         },
-        "buyAvgExcess": -1.01,
+        "buyAvgExcess": -1.07,
         "lagDays": 116,
         "id": "senate-alan-armstrong",
         "chamber": "Senate",
         "party": "R"
       },
       {
-        "name": "David J. Taylor",
+        "name": "Dan Newhouse",
         "tx": {
-          "n": 138,
-          "avgExcess": -0.41,
-          "medianExcess": 2.18,
-          "winRate": 52.2
+          "n": 50,
+          "avgExcess": -0.9,
+          "medianExcess": 0.36,
+          "winRate": 50.0
         },
         "disc": {
-          "n": 138,
-          "avgExcess": -0.66,
-          "medianExcess": 1.5,
-          "winRate": 52.9
+          "n": 18,
+          "avgExcess": -1.55,
+          "medianExcess": 4.28,
+          "winRate": 55.6
         },
-        "buyAvgExcess": 2.4,
-        "lagDays": 8,
-        "id": "house-david-j-taylor",
+        "buyAvgExcess": -4.78,
+        "lagDays": 15,
+        "id": "house-dan-newhouse",
         "chamber": "House",
         "party": "R"
       },
       {
-        "name": "Rob Bresnahan",
+        "name": "Ritchie John Torres",
         "tx": {
-          "n": 270,
-          "avgExcess": -0.59,
-          "medianExcess": 4.39,
-          "winRate": 52.6
-        },
-        "buyAvgExcess": -5.78,
-        "lagDays": 10,
-        "id": "house-rob-bresnahan",
-        "chamber": "House",
-        "party": "R"
-      },
-      {
-        "name": "Kathy Manning",
-        "tx": {
-          "n": 39,
-          "avgExcess": -0.7,
-          "medianExcess": 0.48,
-          "winRate": 51.3
+          "n": 61,
+          "avgExcess": -1.04,
+          "medianExcess": -0.48,
+          "winRate": 47.5
         },
         "disc": {
-          "n": 39,
-          "avgExcess": -2.22,
-          "medianExcess": -2.02,
-          "winRate": 46.2
+          "n": 61,
+          "avgExcess": 5.18,
+          "medianExcess": 9.42,
+          "winRate": 55.7
         },
-        "buyAvgExcess": -5.01,
-        "lagDays": 18,
-        "id": "house-kathy-manning",
+        "buyAvgExcess": -10.37,
+        "lagDays": 288,
+        "id": "house-ritchie-john-torres",
         "chamber": "House",
         "party": "D"
       },
       {
-        "name": "Lisa McClain",
+        "name": "David J. Taylor",
         "tx": {
-          "n": 643,
-          "avgExcess": -0.89,
-          "medianExcess": -2.46,
-          "winRate": 47.9
+          "n": 131,
+          "avgExcess": -1.12,
+          "medianExcess": 2.32,
+          "winRate": 51.9
         },
         "disc": {
-          "n": 643,
-          "avgExcess": -0.31,
-          "medianExcess": -0.72,
-          "winRate": 49.6
+          "n": 131,
+          "avgExcess": -1.35,
+          "medianExcess": 1.46,
+          "winRate": 52.7
         },
-        "buyAvgExcess": -6.19,
-        "lagDays": 20,
-        "id": "house-lisa-mcclain",
-        "chamber": "House",
-        "party": "R"
-      },
-      {
-        "name": "Harriet Hageman",
-        "tx": {
-          "n": 83,
-          "avgExcess": -1.16,
-          "medianExcess": -1.42,
-          "winRate": 47.0
-        },
-        "buyAvgExcess": -1.39,
-        "lagDays": 3,
-        "id": "house-harriet-hageman",
+        "buyAvgExcess": 1.07,
+        "lagDays": 8,
+        "id": "house-david-j-taylor",
         "chamber": "House",
         "party": "R"
       },
@@ -214724,98 +214656,132 @@
         "party": "D"
       },
       {
-        "name": "Dan Newhouse",
+        "name": "Harriet Hageman",
         "tx": {
-          "n": 52,
-          "avgExcess": -1.32,
-          "medianExcess": -0.6,
-          "winRate": 48.1
+          "n": 78,
+          "avgExcess": -1.29,
+          "medianExcess": -1.53,
+          "winRate": 46.2
         },
-        "disc": {
-          "n": 19,
-          "avgExcess": -2.2,
-          "medianExcess": 2.41,
-          "winRate": 52.6
-        },
-        "buyAvgExcess": -5.16,
-        "lagDays": 15,
-        "id": "house-dan-newhouse",
+        "buyAvgExcess": -1.11,
+        "lagDays": 3,
+        "id": "house-harriet-hageman",
         "chamber": "House",
         "party": "R"
       },
       {
-        "name": "Ritchie John Torres",
+        "name": "Lisa McClain",
         "tx": {
-          "n": 62,
-          "avgExcess": -1.39,
-          "medianExcess": -1.07,
-          "winRate": 46.8
+          "n": 607,
+          "avgExcess": -1.6,
+          "medianExcess": -3.06,
+          "winRate": 47.1
         },
         "disc": {
-          "n": 62,
-          "avgExcess": 5.68,
-          "medianExcess": 9.58,
-          "winRate": 56.5
+          "n": 607,
+          "avgExcess": -0.84,
+          "medianExcess": -0.72,
+          "winRate": 49.6
         },
-        "buyAvgExcess": -10.85,
-        "lagDays": 298,
-        "id": "house-ritchie-john-torres",
+        "buyAvgExcess": -6.98,
+        "lagDays": 20,
+        "id": "house-lisa-mcclain",
+        "chamber": "House",
+        "party": "R"
+      },
+      {
+        "name": "Thomas H. Kean",
+        "tx": {
+          "n": 50,
+          "avgExcess": -2.13,
+          "medianExcess": -4.46,
+          "winRate": 46.0
+        },
+        "disc": {
+          "n": 47,
+          "avgExcess": -1.74,
+          "medianExcess": -6.65,
+          "winRate": 34.0
+        },
+        "buyAvgExcess": -4.41,
+        "lagDays": 19,
+        "id": "house-thomas-h-kean",
+        "chamber": "House",
+        "party": "R"
+      },
+      {
+        "name": "Kathy Manning",
+        "tx": {
+          "n": 37,
+          "avgExcess": -2.22,
+          "medianExcess": -0.73,
+          "winRate": 48.6
+        },
+        "disc": {
+          "n": 37,
+          "avgExcess": -3.68,
+          "medianExcess": -3.02,
+          "winRate": 43.2
+        },
+        "buyAvgExcess": -5.75,
+        "lagDays": 10,
+        "id": "house-kathy-manning",
         "chamber": "House",
         "party": "D"
       },
       {
         "name": "Maria Elvira Salazar",
         "tx": {
-          "n": 73,
-          "avgExcess": -2.04,
-          "medianExcess": -3.88,
-          "winRate": 43.8
+          "n": 70,
+          "avgExcess": -2.28,
+          "medianExcess": -4.11,
+          "winRate": 42.9
         },
         "disc": {
-          "n": 58,
-          "avgExcess": -3.26,
-          "medianExcess": -4.11,
-          "winRate": 43.1
+          "n": 55,
+          "avgExcess": -3.69,
+          "medianExcess": -4.39,
+          "winRate": 41.8
         },
-        "buyAvgExcess": -1.51,
+        "buyAvgExcess": -0.91,
         "lagDays": 19,
         "id": "house-maria-elvira-salazar",
         "chamber": "House",
         "party": "R"
       },
       {
-        "name": "Blake Moore",
+        "name": "Sheldon Whitehouse",
         "tx": {
-          "n": 18,
-          "avgExcess": -2.34,
-          "medianExcess": 2.41,
-          "winRate": 50.0
+          "n": 82,
+          "avgExcess": -2.31,
+          "medianExcess": 1.71,
+          "winRate": 52.4
         },
         "disc": {
-          "n": 18,
-          "avgExcess": -2.36,
-          "medianExcess": 2.44,
-          "winRate": 50.0
+          "n": 82,
+          "avgExcess": 0.51,
+          "medianExcess": 2.7,
+          "winRate": 61.0
         },
-        "buyAvgExcess": 3.45,
-        "lagDays": 3,
-        "id": "house-blake-moore",
-        "chamber": "House",
-        "party": "R"
+        "buyAvgExcess": -1.88,
+        "lagDays": 21,
+        "id": "senate-sheldon-whitehouse",
+        "chamber": "Senate",
+        "party": "D"
       },
       {
         "name": "Gilbert Cisneros",
         "tx": {
-          "n": 734,
-          "avgExcess": -2.46,
-          "medianExcess": -2.64,
-          "winRate": 45.5
+          "n": 696,
+          "avgExcess": -2.43,
+          "medianExcess": -2.77,
+          "winRate": 45.1
         },
         "disc": {
-          "n": 690,
-          "avgExcess": -2.89,
-          "medianExcess": -4.29,
-          "winRate": 42.9
+          "n": 654,
+          "avgExcess": -2.91,
+          "medianExcess": -4.51,
+          "winRate": 42.7
         },
         "buyAvgExcess": -3.11,
         "lagDays": 23,
@@ -214824,102 +214790,42 @@
         "party": "D"
       },
       {
-        "name": "Sheldon Whitehouse",
+        "name": "Richard W. Allen",
         "tx": {
-          "n": 83,
-          "avgExcess": -2.54,
-          "medianExcess": 1.5,
-          "winRate": 51.8
+          "n": 34,
+          "avgExcess": -3.06,
+          "medianExcess": -1.69,
+          "winRate": 44.1
         },
         "disc": {
-          "n": 83,
-          "avgExcess": 0.19,
-          "medianExcess": 2.63,
-          "winRate": 60.2
+          "n": 34,
+          "avgExcess": -2.23,
+          "medianExcess": -1.54,
+          "winRate": 44.1
         },
-        "buyAvgExcess": -1.88,
-        "lagDays": 22,
-        "id": "senate-sheldon-whitehouse",
-        "chamber": "Senate",
-        "party": "D"
-      },
-      {
-        "name": "Cleo Fields",
-        "tx": {
-          "n": 117,
-          "avgExcess": -2.65,
-          "medianExcess": -2.27,
-          "winRate": 45.3
-        },
-        "disc": {
-          "n": 18,
-          "avgExcess": 12.23,
-          "medianExcess": 1.61,
-          "winRate": 66.7
-        },
-        "buyAvgExcess": -3.84,
-        "lagDays": 3,
-        "id": "house-cleo-fields",
+        "buyAvgExcess": -11.81,
+        "lagDays": 24,
+        "id": "house-richard-w-allen",
         "chamber": "House",
-        "party": "D"
+        "party": ""
       },
       {
-        "name": "Earl Blumenauer",
+        "name": "Blake Moore",
         "tx": {
-          "n": 13,
-          "avgExcess": -3.12,
-          "medianExcess": -4.61,
-          "winRate": 38.5
-        },
-        "disc": {
-          "n": 13,
-          "avgExcess": -2.87,
-          "medianExcess": 0.45,
-          "winRate": 53.8
-        },
-        "buyAvgExcess": 1.84,
-        "lagDays": 18,
-        "id": "house-earl-blumenauer",
-        "chamber": "House",
-        "party": "D"
-      },
-      {
-        "name": "Jonathan Jackson",
-        "tx": {
-          "n": 80,
-          "avgExcess": -3.17,
-          "medianExcess": -6.6,
+          "n": 16,
+          "avgExcess": -3.28,
+          "medianExcess": -4.26,
           "winRate": 43.8
         },
         "disc": {
-          "n": 76,
-          "avgExcess": -2.78,
-          "medianExcess": -5.66,
-          "winRate": 43.4
+          "n": 16,
+          "avgExcess": -3.27,
+          "medianExcess": -4.65,
+          "winRate": 43.8
         },
-        "buyAvgExcess": -5.62,
-        "lagDays": 20,
-        "id": "house-jonathan-jackson",
-        "chamber": "House",
-        "party": "D"
-      },
-      {
-        "name": "Julia Letlow",
-        "tx": {
-          "n": 98,
-          "avgExcess": -3.17,
-          "medianExcess": -8.76,
-          "winRate": 37.8
-        },
-        "disc": {
-          "n": 98,
-          "avgExcess": -3.5,
-          "medianExcess": -8.2,
-          "winRate": 41.8
-        },
-        "buyAvgExcess": -8.8,
-        "lagDays": 105,
-        "id": "house-julia-letlow",
+        "buyAvgExcess": 0.0,
+        "lagDays": 3,
+        "id": "house-blake-moore",
         "chamber": "House",
         "party": "R"
       },
@@ -214944,24 +214850,44 @@
         "party": "D"
       },
       {
-        "name": "Richard W. Allen",
+        "name": "Julia Letlow",
         "tx": {
-          "n": 37,
-          "avgExcess": -3.86,
-          "medianExcess": -4.11,
-          "winRate": 40.5
+          "n": 92,
+          "avgExcess": -3.39,
+          "medianExcess": -8.76,
+          "winRate": 37.0
         },
         "disc": {
-          "n": 37,
-          "avgExcess": -3.1,
-          "medianExcess": -2.74,
-          "winRate": 40.5
+          "n": 92,
+          "avgExcess": -4.59,
+          "medianExcess": -8.3,
+          "winRate": 40.2
         },
-        "buyAvgExcess": -12.06,
-        "lagDays": 25,
-        "id": "house-richard-w-allen",
+        "buyAvgExcess": -10.19,
+        "lagDays": 105,
+        "id": "house-julia-letlow",
         "chamber": "House",
-        "party": ""
+        "party": "R"
+      },
+      {
+        "name": "Jonathan Jackson",
+        "tx": {
+          "n": 78,
+          "avgExcess": -3.62,
+          "medianExcess": -7.57,
+          "winRate": 42.3
+        },
+        "disc": {
+          "n": 74,
+          "avgExcess": -3.05,
+          "medianExcess": -6.28,
+          "winRate": 43.2
+        },
+        "buyAvgExcess": -6.14,
+        "lagDays": 20,
+        "id": "house-jonathan-jackson",
+        "chamber": "House",
+        "party": "D"
       },
       {
         "name": "Carol Devine Miller",
@@ -214984,44 +214910,64 @@
         "party": "R"
       },
       {
-        "name": "Rick Larsen",
+        "name": "Earl Blumenauer",
         "tx": {
-          "n": 27,
-          "avgExcess": -4.64,
-          "medianExcess": -10.51,
-          "winRate": 25.9
+          "n": 12,
+          "avgExcess": -3.95,
+          "medianExcess": -5.27,
+          "winRate": 33.3
         },
         "disc": {
-          "n": 27,
-          "avgExcess": -5.1,
-          "medianExcess": -10.86,
-          "winRate": 22.2
+          "n": 12,
+          "avgExcess": -3.62,
+          "medianExcess": -0.58,
+          "winRate": 50.0
         },
-        "buyAvgExcess": -11.76,
-        "lagDays": 2,
-        "id": "house-rick-larsen",
+        "buyAvgExcess": 1.84,
+        "lagDays": 20,
+        "id": "house-earl-blumenauer",
         "chamber": "House",
         "party": "D"
       },
       {
         "name": "Pete Sessions",
         "tx": {
-          "n": 44,
-          "avgExcess": -4.86,
+          "n": 42,
+          "avgExcess": -4.76,
           "medianExcess": -9.9,
-          "winRate": 34.1
+          "winRate": 33.3
         },
         "disc": {
-          "n": 26,
-          "avgExcess": -9.63,
+          "n": 24,
+          "avgExcess": -9.93,
           "medianExcess": -13.26,
-          "winRate": 26.9
+          "winRate": 25.0
         },
-        "buyAvgExcess": 13.89,
+        "buyAvgExcess": 14.51,
         "lagDays": 3,
         "id": "house-pete-sessions",
         "chamber": "House",
         "party": "R"
+      },
+      {
+        "name": "Cleo Fields",
+        "tx": {
+          "n": 106,
+          "avgExcess": -5.13,
+          "medianExcess": -3.86,
+          "winRate": 43.4
+        },
+        "disc": {
+          "n": 14,
+          "avgExcess": 0.33,
+          "medianExcess": 0.33,
+          "winRate": 57.1
+        },
+        "buyAvgExcess": -6.6,
+        "lagDays": 3,
+        "id": "house-cleo-fields",
+        "chamber": "House",
+        "party": "D"
       },
       {
         "name": "Mike Kelly",
@@ -215055,44 +215001,44 @@
         "party": "D"
       },
       {
-        "name": "Kevin Hern",
+        "name": "Rick Larsen",
         "tx": {
-          "n": 107,
-          "avgExcess": -6.39,
-          "medianExcess": -7.05,
-          "winRate": 27.1
+          "n": 25,
+          "avgExcess": -6.07,
+          "medianExcess": -10.51,
+          "winRate": 24.0
         },
         "disc": {
-          "n": 98,
-          "avgExcess": -7.01,
-          "medianExcess": -6.94,
-          "winRate": 29.6
+          "n": 25,
+          "avgExcess": -6.55,
+          "medianExcess": -10.86,
+          "winRate": 20.0
         },
-        "buyAvgExcess": -2.44,
+        "buyAvgExcess": -8.86,
+        "lagDays": 2,
+        "id": "house-rick-larsen",
+        "chamber": "House",
+        "party": "D"
+      },
+      {
+        "name": "Kevin Hern",
+        "tx": {
+          "n": 101,
+          "avgExcess": -6.15,
+          "medianExcess": -6.62,
+          "winRate": 27.7
+        },
+        "disc": {
+          "n": 93,
+          "avgExcess": -7.0,
+          "medianExcess": -6.94,
+          "winRate": 30.1
+        },
+        "buyAvgExcess": -1.85,
         "lagDays": 9,
         "id": "house-kevin-hern",
         "chamber": "House",
         "party": "R"
-      },
-      {
-        "name": "Thomas R Carper",
-        "tx": {
-          "n": 40,
-          "avgExcess": -6.52,
-          "medianExcess": -3.95,
-          "winRate": 42.5
-        },
-        "disc": {
-          "n": 40,
-          "avgExcess": -7.24,
-          "medianExcess": -1.73,
-          "winRate": 42.5
-        },
-        "buyAvgExcess": -11.69,
-        "lagDays": 18,
-        "id": "senate-thomas-r-carper",
-        "chamber": "Senate",
-        "party": "D"
       },
       {
         "name": "Scott Franklin",
@@ -215156,18 +215102,18 @@
       {
         "name": "April McClain Delaney",
         "tx": {
-          "n": 183,
-          "avgExcess": -7.75,
-          "medianExcess": -5.92,
-          "winRate": 36.6
+          "n": 181,
+          "avgExcess": -7.96,
+          "medianExcess": -6.21,
+          "winRate": 36.5
         },
         "disc": {
-          "n": 183,
-          "avgExcess": -6.47,
-          "medianExcess": -4.69,
-          "winRate": 44.3
+          "n": 181,
+          "avgExcess": -6.65,
+          "medianExcess": -5.31,
+          "winRate": 44.2
         },
-        "buyAvgExcess": -8.39,
+        "buyAvgExcess": -8.57,
         "lagDays": 12,
         "id": "house-april-mcclain-delaney",
         "chamber": "House",
@@ -215197,11 +215143,11 @@
         "name": "Michael Rulli",
         "tx": {
           "n": 38,
-          "avgExcess": -8.63,
+          "avgExcess": -8.65,
           "medianExcess": -8.01,
           "winRate": 42.1
         },
-        "buyAvgExcess": -5.16,
+        "buyAvgExcess": -5.11,
         "lagDays": 1,
         "id": "house-michael-rulli",
         "chamber": "House",
@@ -215210,32 +215156,52 @@
       {
         "name": "James French Hill",
         "tx": {
-          "n": 12,
-          "avgExcess": -9.18,
-          "medianExcess": -4.0,
-          "winRate": 16.7
+          "n": 11,
+          "avgExcess": -9.04,
+          "medianExcess": -3.41,
+          "winRate": 18.2
         },
-        "buyAvgExcess": -13.15,
+        "buyAvgExcess": -14.75,
         "lagDays": 7,
         "id": "house-james-french-hill",
         "chamber": "House",
         "party": ""
       },
       {
-        "name": "Sheri Biggs",
+        "name": "Thomas R Carper",
         "tx": {
           "n": 36,
-          "avgExcess": -10.46,
-          "medianExcess": -3.34,
-          "winRate": 36.1
+          "avgExcess": -9.48,
+          "medianExcess": -5.8,
+          "winRate": 38.9
         },
         "disc": {
           "n": 36,
-          "avgExcess": -6.84,
-          "medianExcess": -1.66,
-          "winRate": 47.2
+          "avgExcess": -9.89,
+          "medianExcess": -2.72,
+          "winRate": 38.9
         },
-        "buyAvgExcess": -44.03,
+        "buyAvgExcess": -11.61,
+        "lagDays": 18,
+        "id": "senate-thomas-r-carper",
+        "chamber": "Senate",
+        "party": "D"
+      },
+      {
+        "name": "Sheri Biggs",
+        "tx": {
+          "n": 35,
+          "avgExcess": -10.66,
+          "medianExcess": -3.42,
+          "winRate": 37.1
+        },
+        "disc": {
+          "n": 35,
+          "avgExcess": -5.45,
+          "medianExcess": -1.5,
+          "winRate": 48.6
+        },
+        "buyAvgExcess": -43.37,
         "lagDays": 146,
         "id": "house-sheri-biggs",
         "chamber": "House",
@@ -215245,7 +215211,7 @@
         "name": "Robert For Onder",
         "tx": {
           "n": 10,
-          "avgExcess": -11.52,
+          "avgExcess": -11.6,
           "medianExcess": -8.1,
           "winRate": 0.0
         },
@@ -215297,7 +215263,7 @@
         },
         "disc": {
           "n": 26,
-          "avgExcess": -35.25,
+          "avgExcess": -35.2,
           "medianExcess": -38.1,
           "winRate": 7.7
         },

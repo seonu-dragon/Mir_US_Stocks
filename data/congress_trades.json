@@ -1,6 +1,6 @@
 {
   "source": "Quiver Quant (최신) + House/Senate PTR 공시 미러",
-  "updatedAtKst": "2026-12-25 06:38:28 KST",
+  "updatedAtKst": "2026-12-25 13:43:18 KST",
   "lookbackYears": 5,
   "note": "의회 PTR(Periodic Transaction Report) 공시 기반입니다. 실제 체결 후 최대 45일 지연될 수 있으며, 수익률은 최근 매수 거래의 추정값입니다.",
   "tradeCount": 12926,
@@ -194,7 +194,7 @@
       "name": "Gilbert Cisneros",
       "chamber": "House",
       "party": "D",
-      "estReturnPct": 11.82,
+      "estReturnPct": 11.26,
       "buyCount": 613,
       "sellCount": 164,
       "tradeCount": 782,
@@ -349,6 +349,21 @@
     },
     {
       "rank": 29,
+      "id": "senate-markwayne-mullin",
+      "name": "Markwayne Mullin",
+      "chamber": "Senate",
+      "party": "R",
+      "estReturnPct": -0.76,
+      "buyCount": 254,
+      "sellCount": 101,
+      "tradeCount": 355,
+      "committees": [
+        "Armed Services",
+        "Environment"
+      ]
+    },
+    {
+      "rank": 30,
       "id": "house-maria-elvira-salazar",
       "name": "Maria Elvira Salazar",
       "chamber": "House",
@@ -360,7 +375,7 @@
       "committees": []
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": "house-michael-rulli",
       "name": "Michael Rulli",
       "chamber": "House",
@@ -372,7 +387,7 @@
       "committees": []
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": "house-josh-gottheimer",
       "name": "Josh Gottheimer",
       "chamber": "House",
@@ -386,7 +401,7 @@
       ]
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": "house-john-mcguire",
       "name": "John McGuire",
       "chamber": "House",
@@ -396,21 +411,6 @@
       "sellCount": 0,
       "tradeCount": 8,
       "committees": []
-    },
-    {
-      "rank": 33,
-      "id": "senate-markwayne-mullin",
-      "name": "Markwayne Mullin",
-      "chamber": "Senate",
-      "party": "R",
-      "estReturnPct": -1.53,
-      "buyCount": 254,
-      "sellCount": 101,
-      "tradeCount": 355,
-      "committees": [
-        "Armed Services",
-        "Environment"
-      ]
     },
     {
       "rank": 34,
@@ -1647,7 +1647,7 @@
           "party": "D"
         }
       ],
-      "estReturnPct": 11.82
+      "estReturnPct": 11.26
     },
     {
       "id": "house-lisa-mcclain",
@@ -4133,7 +4133,7 @@
           "party": "R"
         }
       ],
-      "estReturnPct": -1.53
+      "estReturnPct": -0.76
     },
     {
       "id": "house-rob-bresnahan",
@@ -235703,7 +235703,7 @@
         "disc": {
           "n": 260,
           "avgExcess": -0.21,
-          "medianExcess": -2.46,
+          "medianExcess": -2.81,
           "winRate": 46.5
         },
         "buyAvgExcess": -17.85,
@@ -236069,17 +236069,17 @@
         "name": "John Boozman",
         "tx": {
           "n": 437,
-          "avgExcess": -0.27,
+          "avgExcess": -0.26,
           "medianExcess": -0.02,
           "winRate": 48.5
         },
         "disc": {
           "n": 408,
           "avgExcess": 0.21,
-          "medianExcess": -0.31,
+          "medianExcess": -0.32,
           "winRate": 46.3
         },
-        "buyAvgExcess": -1.33,
+        "buyAvgExcess": -1.34,
         "lagDays": 29,
         "id": "senate-john-boozman",
         "chamber": "Senate",
@@ -236097,7 +236097,7 @@
           "n": 364,
           "avgExcess": 1.58,
           "medianExcess": 0.29,
-          "winRate": 50.5
+          "winRate": 50.8
         },
         "buyAvgExcess": -1.02,
         "lagDays": 116,
@@ -236237,17 +236237,17 @@
         "name": "Dan Newhouse",
         "tx": {
           "n": 52,
-          "avgExcess": -1.44,
+          "avgExcess": -1.43,
           "medianExcess": -0.53,
           "winRate": 50.0
         },
         "disc": {
           "n": 19,
-          "avgExcess": -2.45,
-          "medianExcess": 1.5,
+          "avgExcess": -2.42,
+          "medianExcess": 2.04,
           "winRate": 52.6
         },
-        "buyAvgExcess": -5.2,
+        "buyAvgExcess": -5.19,
         "lagDays": 15,
         "id": "house-dan-newhouse",
         "chamber": "House",
@@ -236317,13 +236317,13 @@
         "name": "Gilbert Cisneros",
         "tx": {
           "n": 734,
-          "avgExcess": -2.5,
+          "avgExcess": -2.51,
           "medianExcess": -2.73,
           "winRate": 45.6
         },
         "disc": {
           "n": 690,
-          "avgExcess": -2.93,
+          "avgExcess": -2.94,
           "medianExcess": -4.29,
           "winRate": 42.6
         },
@@ -236403,7 +236403,7 @@
         },
         "disc": {
           "n": 98,
-          "avgExcess": -3.52,
+          "avgExcess": -3.53,
           "medianExcess": -8.25,
           "winRate": 41.8
         },
@@ -236568,7 +236568,7 @@
         "name": "Kevin Hern",
         "tx": {
           "n": 107,
-          "avgExcess": -6.5,
+          "avgExcess": -6.51,
           "medianExcess": -7.05,
           "winRate": 28.0
         },

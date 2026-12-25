@@ -1,1 +1,1 @@
-window.KOREA_EARNINGS_CALENDAR = {"market":"kr","updatedAtKst":"2026-12-24 16:45 KST","count":0,"basisCounts":{},"kospi200Coverage":{"covered":0,"total":200},"coverageStart":"2025-08-08","source":"DART 실제 발표 이력(잠정실적·정기보고서) 기반 추정","earnings":[]};
+window.KOREA_EARNINGS_CALENDAR = {"market":"kr","updatedAtKst":"2026-12-25 22:49 KST","count":0,"basisCounts":{},"kospi200Coverage":{"covered":0,"total":200},"coverageStart":"2025-08-08","source":"DART 실제 발표 이력(잠정실적·정기보고서) 기반 추정","earnings":[]};

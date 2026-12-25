@@ -1,11 +1,21 @@
 {
-  "updatedAtKst": "2026-12-24 13:34 KST",
-  "lastFileDate": "2026-12-22",
-  "partialFetch": true,
-  "count": 476,
+  "updatedAtKst": "2026-12-25 13:34 KST",
+  "lastFileDate": "2026-12-23",
+  "partialFetch": false,
+  "count": 489,
   "source": "SEC EDGAR S-1 / 424B4",
   "note": "424B4=가격확정(상장 임박/직후), S-1=등록 신청. 티커는 prospectus에 표기된 경우만. offerPrice(공모가 USD)는 424B4 원문에서 단일 값으로 확정된 경우만 채운다. offerPriceKind='unit'이면 주당이 아니라 유닛당 가격(SPAC 등). offerPriceNone=true는 공모가가 존재하지 않는 공시(리세일/직상장/ATM/채권/보충서, 사유는 offerPriceNoneReason). 둘 다 없으면 '아직 모름'이다.",
   "ipos": [
+    {
+      "company": "RZ Wellness Ltd",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0002130959-26-000009:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000009/rz_s1a3.htm"
+    },
     {
       "company": "RZ Wellness Ltd",
       "ticker": null,
@@ -23,8 +33,28 @@
       "stageLabel": "등록 정정",
       "form": "S-1/A",
       "fileDate": "2026-12-23",
+      "accession": "0001683168-26-009778:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826009778/rafex_s1a1.htm"
+    },
+    {
+      "company": "Rafex Gold Corp.",
+      "ticker": "RAFX",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
       "accession": "0001683168-26-009778:S-1",
       "link": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826009778/rafex_s1a1.htm"
+    },
+    {
+      "company": "Cashlin",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001683168-26-009746:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009746/cashlin_s1a2.htm"
     },
     {
       "company": "Cashlin",
@@ -63,8 +93,28 @@
       "stageLabel": "등록 정정",
       "form": "S-1/A",
       "fileDate": "2026-12-23",
+      "accession": "0001493152-26-058074:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2078482/000149315226058074/forms-1a.htm"
+    },
+    {
+      "company": "BoluoC Acquisition Corp",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
       "accession": "0001493152-26-058074:S-1",
       "link": "https://www.sec.gov/Archives/edgar/data/2078482/000149315226058074/forms-1a.htm"
+    },
+    {
+      "company": "EvoAir Holdings Inc.",
+      "ticker": "EVOH",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001493152-26-057960:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/forms-1a.htm"
     },
     {
       "company": "EvoAir Holdings Inc.",
@@ -83,8 +133,28 @@
       "stageLabel": "등록 정정",
       "form": "S-1/A",
       "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132641:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1948864/000121390026132641/ea0313049-s1a1_host.htm"
+    },
+    {
+      "company": "Host Digital Inc.",
+      "ticker": "HOST",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
       "accession": "0001213900-26-132641:S-1",
       "link": "https://www.sec.gov/Archives/edgar/data/1948864/000121390026132641/ea0313049-s1a1_host.htm"
+    },
+    {
+      "company": "Fly-E Group, Inc.",
+      "ticker": "FLYE",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132627:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026132627/ea0315716-s1a1_flyegroup.htm"
     },
     {
       "company": "Fly-E Group, Inc.",
@@ -103,8 +173,28 @@
       "stageLabel": "등록 정정",
       "form": "S-1/A",
       "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132622:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1849820/000121390026132622/ea0316430-s1a1_nauticus.htm"
+    },
+    {
+      "company": "Nauticus Robotics, Inc.  (KITT, KITTW)",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
       "accession": "0001213900-26-132622:S-1",
       "link": "https://www.sec.gov/Archives/edgar/data/1849820/000121390026132622/ea0316430-s1a1_nauticus.htm"
+    },
+    {
+      "company": "Onfolio Holdings, Inc  (ONFO, ONFOP, ONFOW)",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132479:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026132479/ea0315517-s1a1_onfolio.htm"
     },
     {
       "company": "Onfolio Holdings, Inc  (ONFO, ONFOP, ONFOW)",
@@ -145,8 +235,28 @@
       "stageLabel": "등록 정정",
       "form": "S-1/A",
       "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132077:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/95572/000121390026132077/ea0310493-s1a4_kinrg.htm"
+    },
+    {
+      "company": "KiNRG, Inc.",
+      "ticker": "BYOP",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
       "accession": "0001213900-26-132077:S-1",
       "link": "https://www.sec.gov/Archives/edgar/data/95572/000121390026132077/ea0310493-s1a4_kinrg.htm"
+    },
+    {
+      "company": "American Ventures Acquisition Corp. I",
+      "ticker": "AVAC",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001213900-26-132051:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026132051/ea0315467-s1a2_american.htm"
     },
     {
       "company": "American Ventures Acquisition Corp. I",
@@ -175,8 +285,28 @@
       "stageLabel": "등록 정정",
       "form": "S-1/A",
       "fileDate": "2026-12-23",
+      "accession": "0001104659-26-140673:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm"
+    },
+    {
+      "company": "Rezera Inc.",
+      "ticker": "RZRA",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
       "accession": "0001104659-26-140673:S-1",
       "link": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm"
+    },
+    {
+      "company": "Winklevoss Zcash ETF",
+      "ticker": "WINK",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-23",
+      "accession": "0001104659-26-140643:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2158471/000110465926140643/tm2626975-2_s1a.htm"
     },
     {
       "company": "Winklevoss Zcash ETF",

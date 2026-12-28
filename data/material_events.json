@@ -1,11 +1,11 @@
 {
-  "updatedAtKst": "2026-12-27 13:24 KST",
+  "updatedAtKst": "2026-12-28 13:24 KST",
   "lastFileDate": "2026-12-23",
   "partialFetch": false,
-  "count": 814,
+  "count": 819,
   "source": "SEC EDGAR 8-K",
   "note": "추적 종목 한정. item 코드 기반 이벤트 분류이며 상세는 원문 링크 참조. kind=buyback 은 전문검색 매칭 자사주 발표, amountUsd 는 원문에서 단일 값으로 확정된 경우만. summary 는 8-K 본문에서 규칙(템플릿+정규식)으로 뽑은 3줄 요약(숫자·이름은 원문 표기 그대로), aiSummary 는 시총 상위 일부만 Gemini 요약 후 원문에 없는 숫자가 든 줄을 버린 것.",
-  "summaryCount": 483,
+  "summaryCount": 487,
   "events": [
     {
       "ticker": "SLND",
@@ -498,6 +498,33 @@
       "summaryChecked": true
     },
     {
+      "ticker": "IDCC",
+      "company": "InterDigital, Inc.  (IDCC)",
+      "items": [
+        {
+          "code": "1.01",
+          "label": "중요계약 체결"
+        },
+        {
+          "code": "3.02",
+          "label": "주식 비등록 매각"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-23",
+      "accession": "0001405495-26-000090",
+      "link": "https://www.sec.gov/Archives/edgar/data/1405495/000140549526000090/idcc-20261223.htm",
+      "summary": {
+        "item": "3.02",
+        "what": "미등록 증권 발행(사모)",
+        "who": "",
+        "amount": "",
+        "date": "2026-12-23",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
       "ticker": "MORN",
       "company": "Morningstar, Inc.  (MORN)",
       "items": [
@@ -963,6 +990,33 @@
       "fileDate": "2026-12-23",
       "accession": "0000920148-26-000239",
       "link": "https://www.sec.gov/Archives/edgar/data/920148/000092014826000239/lh-20261223.htm",
+      "summary": {
+        "item": "7.01",
+        "what": "보도자료 제출(Reg FD)",
+        "who": "",
+        "amount": "",
+        "date": "2026-12-23",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "CHDN",
+      "company": "Churchill Downs Inc  (CHDN)",
+      "items": [
+        {
+          "code": "7.01",
+          "label": "Reg FD 공시"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-23",
+      "accession": "0000020212-26-000093",
+      "link": "https://www.sec.gov/Archives/edgar/data/20212/000002021226000093/chdn-20261223.htm",
       "summary": {
         "item": "7.01",
         "what": "보도자료 제출(Reg FD)",
@@ -1486,6 +1540,37 @@
       "summaryChecked": true
     },
     {
+      "ticker": "TXNM",
+      "company": "TXNM ENERGY INC  (TXNM)",
+      "items": [
+        {
+          "code": "1.01",
+          "label": "중요계약 체결"
+        },
+        {
+          "code": "2.03",
+          "label": "채무·부외부채 발생"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-22",
+      "accession": "0001108426-26-000074",
+      "link": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000074/pnm-20261222.htm",
+      "summary": {
+        "item": "1.01",
+        "what": "중요 계약 체결 — Bond Purchase Agreement",
+        "who": "",
+        "amount": "$55,000,000",
+        "date": "2026-12-22",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
       "ticker": "VIRT",
       "company": "Virtu Financial, Inc.  (VIRT)",
       "items": [
@@ -1732,6 +1817,25 @@
         "date": "2026-12-16",
         "src": "rule"
       },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "CTM",
+      "company": "Castellum, Inc.  (CTM)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-21",
+      "accession": "0001877939-26-000108",
+      "link": "https://www.sec.gov/Archives/edgar/data/1877939/000187793926000108/ctm-20261221.htm",
       "summaryChecked": true
     },
     {
@@ -2318,6 +2422,35 @@
         "what": "중요 계약 체결 — First Amendment",
         "who": "",
         "amount": "$1,150,000,000",
+        "date": "2026-12-18",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "CHDN",
+      "company": "Churchill Downs Inc  (CHDN)",
+      "items": [
+        {
+          "code": "1.01",
+          "label": "중요계약 체결"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-21",
+      "accession": "0001193125-26-505224",
+      "link": "https://www.sec.gov/Archives/edgar/data/20212/000119312526505224/d22576d8k.htm",
+      "buybackMention": true,
+      "buybackChecked": true,
+      "summary": {
+        "item": "1.01",
+        "what": "중요 계약 체결 — Ninth Amendment",
+        "who": "",
+        "amount": "",
         "date": "2026-12-18",
         "src": "rule"
       },

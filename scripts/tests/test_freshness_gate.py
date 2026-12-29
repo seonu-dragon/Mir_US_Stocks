@@ -250,3 +250,19 @@ def test_weekly_skip_jobs_ignores_files_of_skipped_jobs(monkeypatch, tmp_path):
     assert F.main() == 0
     monkeypatch.setattr(sys, "argv", ["x", "--group", "weekly"])
     assert F.main() == 1
+
+
+def test_blocked_source_warns_until_review_date_then_fails(monkeypatch, tmp_path, fake_group, capsys):
+    """소스가 일부러 막은 파일은 늙어도 경고만. 다시 볼 날짜가 지났거나 0건·없음이면 그대로 실패."""
+    fake_group([("data/b.json", 2, True)])
+    (tmp_path / "data").mkdir(exist_ok=True)
+    f = tmp_path / "data" / "b.json"
+    f.write_text(json.dumps({"updatedAtKst": _stamp(30), "count": 5}), encoding="utf-8")
+    monkeypatch.setattr(F, "BLOCKED_SOURCES", {"data/b.json": ("막힘", _stamp(-1))})
+    assert _run(monkeypatch, tmp_path, "t") == 0
+    assert "::warning::data/b.json" in capsys.readouterr().out
+    f.write_text(json.dumps({"updatedAtKst": _stamp(30), "count": 0}), encoding="utf-8")
+    assert _run(monkeypatch, tmp_path, "t") == 1
+    f.write_text(json.dumps({"updatedAtKst": _stamp(30), "count": 5}), encoding="utf-8")
+    monkeypatch.setattr(F, "BLOCKED_SOURCES", {"data/b.json": ("막힘", _stamp(1))})
+    assert _run(monkeypatch, tmp_path, "t") == 1

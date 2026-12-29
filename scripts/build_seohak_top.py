@@ -3,6 +3,8 @@
 
 SEIBro '종목별내역(주식TOP50)' 화면(BIP_CNTS10013V)이 쓰는 websquare 엔드포인트를 그대로 부른다.
 인증 없이 XML POST 한 번에 상위 50행이 온다(2026-10-02 실측, 1~2초).
+2026-12-15 무렵부터 SEIBro 가 보안 조치로 **해외 IP 를 막아** Actions(미국)에서는 안내 페이지만 온다. 우회하지 않는다 —
+국내 PC 에서 `py scripts/build_seohak_top.py --push` 로 돌리면 받는다. 신선도 게이트는 경고만 낸다(BLOCKED_SOURCES).
 
   POST https://seibro.or.kr/websquare/engine/proworks/callServletService.jsp
   <reqParam action="getImptFrcurStkCusRemaList"   task="ksd.safe.bip.cnts.OvsSec.process.OvsSecIsinPTask">
@@ -63,6 +65,20 @@ _SPLIT_ISIN = re.compile(r"\b(US[0-9A-Z]{9}[0-9])\b")
 _SPLR_TAIL = re.compile(r"\s+[A-Z]{2,6}\s+\d{6,}(?:\s+[A-Z]{2}[0-9A-Z]{10})?\s*$")
 
 
+class SeibroBlocked(RuntimeError):
+    """SEIBro 가 XML 대신 안내 페이지를 줬다."""
+
+
+def check_response(text: str) -> str:
+    """vector XML 이면 그대로, 안내 페이지면 SeibroBlocked. 200 으로 오므로 본문으로 가른다."""
+    if "<vector" in text:
+        return text
+    plain = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style).*?</\1>", " ", text, flags=re.S | re.I))).strip()
+    if "overseas IP" in plain or "해외 IP" in plain:
+        raise SeibroBlocked("SEIBro 가 해외 IP 접속을 막고 있다(보안 조치) — GitHub Actions 에서는 못 받는다")
+    raise SeibroBlocked(f"SEIBro 응답이 XML 이 아니다: {plain[:200]}")
+
+
 def _post(xml_body: str) -> str:
     req = urllib.request.Request(URL, data=xml_body.encode("utf-8"), headers={
         "User-Agent": "Mozilla/5.0", "Content-Type": "application/xml; charset=UTF-8", "Referer": REFERER,
@@ -71,7 +87,9 @@ def _post(xml_body: str) -> str:
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=40) as resp:
-                return resp.read().decode("utf-8", "ignore")
+                return check_response(resp.read().decode("utf-8", "ignore"))
+        except SeibroBlocked:
+            raise  # 다시 물어도 같다
         except Exception as exc:  # 일시 장애 — 짧게 물러섰다 재시도
             last = exc
             time.sleep(2 * (attempt + 1))
@@ -296,7 +314,11 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8")
         sys.stderr.reconfigure(encoding="utf-8")
     print("=== 서학개미 TOP 수집 시작 ===")
-    payload, state = build()
+    try:
+        payload, state = build()
+    except SeibroBlocked as exc:
+        print(f"  [실패] {exc} — 기존 파일 유지")
+        raise SystemExit(1)
     lists = payload["lists"]
     print("  " + " · ".join(f"{k} {v['date']} {len(v['rows'])}행" for k, v in lists.items()))
     if "custody" not in lists or not any(k.startswith("net_") for k in lists):

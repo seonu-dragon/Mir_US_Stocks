@@ -117,3 +117,24 @@ def test_build_end_to_end_offline(monkeypatch, tmp_path):
     assert payload["count"] == 2 + 6
     assert state["history"]["custody"][-1]["isins"] == ["US88160R1014", "US9229083632"]
     assert sum("NET" in b or 'D_TYPE value="4"' in b for b in seen) >= 1
+
+
+def test_overseas_block_page_is_named_and_file_kept(monkeypatch, tmp_path, capsys):
+    import pytest
+    page = ("<!DOCTYPE html><html><head><title>SERVICE NOTICE</title><style>a{}</style></head><body>"
+            "<p>Notice: Access Restrictions for Overseas IP Addresses</p><p>restricting access from overseas IP addresses</p></body></html>")
+    assert S.check_response(CUSTODY_XML) == CUSTODY_XML
+    with pytest.raises(S.SeibroBlocked, match="해외 IP"):
+        S.check_response(page.replace("Overseas IP", "overseas IP"))
+    with pytest.raises(S.SeibroBlocked, match="XML 이 아니다: 점검"):
+        S.check_response("<html><body>점검 중</body></html>")
+
+    def blocked(_body):
+        raise S.SeibroBlocked("막힘")
+    monkeypatch.setattr(S, "_post", blocked)
+    monkeypatch.setattr(S, "STATE", tmp_path / "state.json")
+    monkeypatch.setattr(S, "OUT_JSON", tmp_path / "out.json")
+    monkeypatch.setattr("sys.argv", ["build_seohak_top.py"])
+    with pytest.raises(SystemExit) as e:
+        S.main()
+    assert e.value.code == 1 and "기존 파일 유지" in capsys.readouterr().out and not (tmp_path / "out.json").exists()

@@ -89,7 +89,7 @@
   - 한계 표시: 국내 실적은 "실적 전에 IR 을 여는 회사만 잡힌다" 한 줄, 미국 실적일은 추정일일 수 있음, 휴장·만기는 거래소 공지가 우선. KR `earningsCalendar`(실적 일정 서브탭)는 2026-10-02 에 켰다 — `scripts/build_kr_earnings_calendar.py` 가 DART 실제 발표 이력(작년 같은 분기 잠정실적 접수일, 없으면 정기보고서 접수일, + 364일 = 같은 요일)으로 예정일을 **추정**(코스피200 199/200 커버). 월별 잠정 공시(현대차 판매·카지노 매출)는 연결/별도 제목별로 걸러 분기 실적일로 쓰지 않는다. 이미 낸 종목은 빠지고, 추정일이 지났는데 안 냈으면 정기보고서 기준 → 법정 기한. 화면은 행마다 '추정' 배지(근거 툴팁), 국내 모드는 미국 섹터 필터를 숨기고 범위 라벨 '시총 상위'. 시총 상위 1,000종목만 발행(`data/korea/earnings_calendar.js`), 이력은 `earnings_dates_state.json`(배포 제외).
   - 렌더 함수 `renderCalendarPanel(host, opts)` 는 host 마다 독립 상태라 오른쪽 레일(UI 4단계)에서 `{ compact: true }` 로 재사용한다 — compact 는 한 열(주간 달력 위, 선택 주·선택일 일정 목록 아래, 320px 폭)이고 끝에 '캘린더 전체 보기'.
   - 워크플로우 `Market calendar + ETF holdings`(매일 06:40 KST calendar 잡, DART_API_KEY), 신선도 그룹 `market-calendar`, 신뢰도 센터 '휴장·만기 달력'·'실적 IR 일정'.
-  - *미국 액면분할·병합 (2026-10-22)*: Nasdaq `api/calendar/splits`(`scripts/build_us_splits.py`) → 통합 캘린더 '액면분할' 칩·구독 .ics. market-calendar 워크플로우 매일 06:40.
+  - *미국 액면분할·병합 (2026-10-22)*: Nasdaq `api/calendar/splits`(`scripts/build_us_splits.py`, 응답이 없으면 Yahoo 분할 일정 — ETF 제외) → 통합 캘린더 '액면분할' 칩·구독 .ics. market-calendar 워크플로우 매일 06:40.
 - **통합 경제 캘린더**:
   - 미국 및 한국의 주요 매크로 경제 지표 발표 일정과 백악관 정치 일정(KST 기준)을 중요도 필터와 함께 통합 타임라인으로 제공.
 - **시장 실적 발표 캘린더**:

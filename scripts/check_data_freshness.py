@@ -597,6 +597,19 @@ def file_date(payload: dict, keys: tuple[str, ...] = TIMESTAMP_KEYS) -> str | No
     return None
 
 
+# 소스가 Actions 를 일부러 막아 우리 쪽에서 고칠 수 없는 파일 → (사유, 다시 볼 날짜). 오래돼도 실패 대신 ::warning:: 만
+# 낸다 — 매일 빨간 잡이 진짜 고장을 가리기 때문이다. 다시 볼 날짜가 지나면 도로 실패로 센다(잊고 묻히지 않게).
+# 파일 없음·깨짐·0건은 여기 있어도 늘 실패다.
+BLOCKED_SOURCES = {
+    "data/seohak_top.json": ("SEIBro 해외 IP 차단 — 국내 PC 에서 build_seohak_top.py --push", "2027-03-31"),
+}
+
+
+def is_blocked_source(rel: str, today) -> bool:
+    entry = BLOCKED_SOURCES.get(rel)
+    return bool(entry) and today.isoformat() <= entry[1]
+
+
 # weekly 그룹 파일 → 그 파일을 만드는 weekly-earnings-history.yml 잡. kr-dart 재시도 슬롯(일요일 12:02)이나
 # 손 실행처럼 일부 잡만 돈 run 에서 weekly-gate 가 안 돈 잡의 파일까지 보고 빨갛게 되던 것(10-14~21 매번)을 막는다.
 # weekly-gate 가 건너뛴 잡을 --skip-jobs 로 넘긴다. 여기 없는 파일은 늘 본다.
@@ -644,7 +657,8 @@ def main() -> int:
             problems.append(f"{rel}: 타임스탬프 키 없음 {stamp_keys}")
             continue
         age = (today - datetime.strptime(stamp, "%Y-%m-%d").date()).days
-        if age > max_age:
+        stale = age > max_age
+        if stale and not is_blocked_source(rel, today):
             problems.append(f"{rel}: {stamp} ({age}일 경과 > 허용 {max_age}일)")
             continue
         if require_rows:
@@ -660,6 +674,9 @@ def main() -> int:
                 note = payload.get("note") or ""
                 problems.append(f"{rel}: {', '.join(zero_keys)} 0건 (note={note!r})")
                 continue
+        if stale:
+            print(f"::warning::{rel}: {stamp} ({age}일 경과) — {BLOCKED_SOURCES[rel][0]}")
+            continue
         print(f"OK {rel}: {stamp} ({age}일)")
 
     for rel, keypath, floor, label in RATIO_CHECKS.get(args.group, []):

@@ -759,7 +759,7 @@ function applyShortLabels(isBal) {
   const p = panel.querySelector(".section-title p");
   if (p) p.innerHTML = isBal
     ? `KRX 공매도 종합포털 기반. <b>잔고비중</b>(미상환 공매도 잔고 ÷ 상장주식수)이 높을수록 공매도 압력이 큽니다. <b>T+2 공시</b>라 기준일은 이틀 전입니다.`
-    : `FINRA 격주 공시(Nasdaq) 기반. <b>잔고일수(Days to Cover)</b>가 높을수록 숏 커버에 오래 걸려 스퀴즈 가능성이 큽니다. <b>Nasdaq 상장 종목 한정</b>.`;
+    : `FINRA 격주 공시 기반. <b>잔고일수(Days to Cover)</b>가 높을수록 숏 커버에 오래 걸려 스퀴즈 가능성이 큽니다. 시가총액 상위 700종목.`;
   const disc = panel.querySelector(".data-disclaimer span");
   if (disc) disc.textContent = isBal
     ? "공매도 잔고는 매 거래일 T+2 로 공시되며 실시간이 아닙니다. 투자 권유가 아닙니다."
@@ -933,7 +933,7 @@ function openDisclosureForTicker(sub, ticker) {
 }
 
 // 종목 상세 › 수급·보유 탭 '공매도 잔고' 카드(US 전용). 보드와 같은 SHORT_INTEREST 파일에서 그 종목 한 행만.
-// 파일에 없는 종목(보드는 Nasdaq 상장 일부만 싣는다)은 카드를 숨긴다 — 0 으로 채우지 않는다.
+// 파일에 없는 종목(보드는 시가총액 상위 700종목만 싣는다)은 카드를 숨긴다 — 0 으로 채우지 않는다.
 function renderStockShortInterest(item) {
   const el = byId("stockShortInterest");
   if (!el) return;

@@ -7261,7 +7261,7 @@ function dataTrustSources() {
   // 국내 일일 공매도 거래비중(T+1, 2026-10-23 등록). 잔고(120h)와 같은 KRX 로그인을 쓰는데 신뢰도 센터·건강 감시에
   // 프로필이 없어 신선도 관문 6일(144h)로만 봤다 — 10-20 로그인 만료(CD010)를 사흘 넘게 '정상'으로 보였다. lazy.
   if (cfg.id === "kr" && cfg.features?.shortInterest !== false) rows.push(source("공매도 거래비중", "KRX 공매도 종합포털", window.KR_SHORT_VOLUME, ["rows"], 24 * 4, "T+1 매 거래일", "krShortVolume"));
-  if (cfg.features?.shortInterest !== false) rows.push(source("공매도", cfg.id === "kr" ? "KRX 공매도 종합포털" : "FINRA · Nasdaq", window.SHORT_INTEREST, ["rows", "stocks"], cfg.id === "kr" ? 120 : 1080, cfg.id === "kr" ? "T+2 매 거래일" : "월 2회", "short"));
+  if (cfg.features?.shortInterest !== false) rows.push(source("공매도", cfg.id === "kr" ? "KRX 공매도 종합포털" : "FINRA", window.SHORT_INTEREST, ["rows", "stocks"], cfg.id === "kr" ? 120 : 1080, cfg.id === "kr" ? "T+2 매 거래일" : "월 2회", "short"));
   if (cfg.features?.sec13f !== false) {
     const row = source("기관 13F", "SEC EDGAR", window.INSTITUTIONAL_13F, ["institutions"], 2880, "분기 공시 후", "inst13f");
     const s13 = trust13fStats(window.INSTITUTIONAL_13F);

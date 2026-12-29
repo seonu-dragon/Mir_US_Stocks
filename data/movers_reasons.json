@@ -1,47 +1,47 @@
 {
   "market": "us",
-  "tradeDate": "2026-12-28",
-  "updatedAtKst": "2026-12-29 08:49 KST",
+  "tradeDate": "2026-12-29",
+  "updatedAtKst": "2026-12-30 08:56 KST",
   "status": "partial",
   "attempt": 1,
-  "count": 16,
+  "count": 12,
   "criteria": "시총 20억 달러 이상 · 거래대금 2,500만 달러 이상 · ETF 제외 · 등락률 ±3% 이상 · 방향별 최대 10종목",
   "source": "SEC 8-K · Google News · Yahoo · 시장 스냅샷",
   "note": "공시·뉴스 헤드라인·업종 평균만을 근거로 한 자동 요약이라 틀릴 수 있다. 근거가 없으면 '뚜렷한 재료 확인 안 됨', 요약이 검증을 통과하지 못하면 '요약 실패'. 매매 신호가 아니다.",
   "llm": {
     "llmCalls": 1,
-    "llmStocks": 16,
+    "llmStocks": 12,
     "reused": 0,
-    "asked": 16,
+    "asked": 12,
     "models": [
       "gemini-2.5-flash-lite"
     ],
     "errors": [],
-    "callDate": "2026-12-29",
+    "callDate": "2026-12-30",
     "callsToday": 1
   },
   "indexMoves": [
     {
       "name": "S&P 500(SPY)",
-      "changePct": -0.2
+      "changePct": -0.3
     },
     {
       "name": "나스닥100(QQQ)",
-      "changePct": -0.3
+      "changePct": -0.6
     }
   ],
   "up": [
     {
-      "ticker": "DLTR",
-      "company": "Dollar Tree",
-      "sector": "CONSUMER DEFENSIVE",
-      "industry": "Consumer Staples Merchandise Retail",
-      "changePct": 4.26,
-      "close": 153.5800018310547,
-      "tradingValue": 389125190,
+      "ticker": "IONQ",
+      "company": "IonQ",
+      "sector": "TECHNOLOGY",
+      "industry": "Computer Hardware",
+      "changePct": 8.39,
+      "close": 32.04999923706055,
+      "tradingValue": 2145355798,
       "priceSource": "yahoo",
-      "marketCapB": 28.554,
-      "reason": "경쟁사 대비 강한 거래일",
+      "marketCapB": 14.835,
+      "reason": "양자 컴퓨팅 관련 주요 성과 달성 및 편입 기대감",
       "reasonStatus": "ok",
       "sectorNote": "",
       "tags": [
@@ -50,57 +50,297 @@
       "evidence": [
         {
           "type": "news",
-          "title": "Dollar Tree Inc. stock outperforms competitors on strong trading day",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTGlsQXA0ZF82VzdoVjluZ0VrbkItUDhyNzVXT3hQdkhnUjMyLV9pQW52REVWLXpqQjhSOWJwdWxON0pTMVp1ZDBYVS1vY2RTZDBkTXotX0R5MDJuMGJnY2JxalFKcVp1aFduTWN0d2syLVh5bFlQRDRaWWQ1azlHM0UtaXk4WTEzZGxjdkJZUDhxMUJ1dTVUb1IzUU9qWFh6X21NRHFxVENaVjZVVWZWZGFlN09vT1hUYWN5ZElrZ1VpdHZVZnc?oc=5",
-          "source": "MarketWatch",
-          "date": "2026-12-28"
+          "title": "IonQ Delivers a Big Moment for Quantum Stocks",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
+          "source": "Barron's",
+          "date": "2026-12-29"
         },
         {
           "type": "news",
-          "title": "Target and Dollar Tree Stocks Rise. Retailers Buck the Market Selloff.",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGJDdDh6QTI4UWVWNGViazlEazlTenpWbXF1N2ZiN0FCY2EzSzFoZTdvbjkyaE94cUNCand2emVkY2l5N18zY1FCbEJlZHZpSUxBMkpNYmdadWxkbHB5RkFGX3Q1VnJ3NXJBSjBRWmhlOU9HNFhtdUkxZ091WjlQNEpUeEZ4YlJPYm80?oc=5",
-          "source": "Barron's",
-          "date": "2026-12-28"
-        }
-      ],
-      "sectorMove": {
-        "level": "섹터",
-        "name": "CONSUMER DEFENSIVE",
-        "avgPct": 0.08,
-        "n": 32,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "LRCX",
-      "company": "Lam Research",
-      "sector": "TECHNOLOGY",
-      "industry": "Semiconductor Materials & Equipment",
-      "changePct": 3.84,
-      "close": 185.92999267578125,
-      "tradingValue": 1753427484,
-      "priceSource": "yahoo",
-      "marketCapB": 232.258,
-      "reason": "수출 통제법 이후 주가 반등",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
+          "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That.",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1pfZXczYXpFZm1OMGN1ZDdhRFlVb19GVEFZMXdKZm93TTdpNjJDZkVxMWFLUVdMNzVTTFlkMWp0RnJYTmVzTkdnNXlpclg3NnBKY0ZDaGpkUS1JM1JZRXM4WjNHNTZLX0E1UE52azhnUFBhOHlQSjBiSk10QVVWSXRmbmdsUGZvcHlqTFU2ZV8xdTAwN2YtQXZhZjhUYzI3eWlTSk5KcWNsRDJ6Njg3SHBBVWxkMV9VLWc?oc=5",
+          "source": "The Motley Fool",
+          "date": "2026-12-29"
+        },
         {
           "type": "news",
-          "title": "Lam Research stock rebounds after new export control law",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFM1RmkzR2t0UG9VMHdsMkJvWlZtaEFtY2FfcHI0RlIzVmlsdVpjOS1CNmJ4ZFdvYnpCZmN2UDFPRm1VQlJEMmdXRXB6bTNTWmprQXE5S3A4dlFaUktBRnlIckY0cHhRWVFFa2FXQXVXVkFSQzE4YWJJTTlKTTdWaXBjVl91OFh4QUY1MUx4SVhRVTNRdndrbEhVbHdOMDhGU3hWWTVQc3haU1F4dmpV?oc=5",
-          "source": "StreetInsider",
-          "date": "2026-12-28"
+          "title": "IonQ stock skyrockets 16% after major Wall Street milestone",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONW55QzdqQ2JaRFJRc2o2SEJoN3lhc25DUV9kYmQ5czc3Zk9Qbks3OVBqR2FXUnZKd0FRVWVyTmhCNkhSZGxYRmtWTHJrN1lSbkJ2YnZQaEtBaE5SNWZFYnh3Skp2QXB5VW5yS04wMEV3TWZXZzB1cG9TRWNVeFRfR1dGSk16SmRzdGF2Qlpsc1FzMUpLc3lUVW1jUkUxWkF5ckVr?oc=5",
+          "source": "TheStreet",
+          "date": "2026-12-29"
         }
       ],
       "sectorMove": {
         "level": "섹터",
         "name": "TECHNOLOGY",
-        "avgPct": -0.18,
+        "avgPct": -0.65,
         "n": 76,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "sector": "HEALTHCARE",
+      "industry": "Biotechnology",
+      "changePct": 6.89,
+      "close": 251.0,
+      "tradingValue": 2102694519,
+      "priceSource": "yahoo",
+      "marketCapB": 101.56,
+      "reason": "",
+      "reasonStatus": "failed",
+      "sectorNote": "",
+      "tags": [],
+      "evidence": [],
+      "sectorMove": {
+        "level": "업종",
+        "name": "Biotechnology",
+        "avgPct": 0.37,
+        "n": 8,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "OKTA",
+      "company": "Okta, Inc.",
+      "sector": "TECHNOLOGY",
+      "industry": "Application Software",
+      "changePct": 4.99,
+      "close": 242.5,
+      "tradingValue": 651203438,
+      "priceSource": "yahoo",
+      "marketCapB": 42.429,
+      "reason": "와이오밍주 사이버 공격 비상사태 선포",
+      "reasonStatus": "ok",
+      "sectorNote": "",
+      "tags": [
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "Okta shares rally as Wyoming cyberattacks put login security in focus",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3hIWmlhLVNEUnZTamFHdkFpenI0aDY5UFlzWXJRamNkZGE3QVpid2JzN3pmTnRsWmZXMlNKSkE2dGp2LUpGOG1QWmtDRFNtZ1B3TkhfSFduRk05RUhjX1JVQkFOMzNMbjROeGxwdlBDN2Y2ZFZBSzBlNmZkMTJRVmtSM1ZCVU5yVGF4V2VaMGRWM3lxWWx0cjhHeEw?oc=5",
+          "source": "PrimeXBT",
+          "date": "2026-12-29"
+        },
+        {
+          "type": "news",
+          "title": "Okta stock climbs after Wyoming declares cyberattack state of emergency",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40dWg0VmZYU0o2OG1xLXRoN1pGNkthRER2TkRmTkFHSnNvcFh2Z3pfMnhteDdDZWl4ZlhOcDAzSmtNSE84R01jSldVYkg2YW12RnlEeVZOSzRBUThValhLZGVqVktXTzllcGhrQnladw?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-29"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "Application Software",
+        "avgPct": -0.24,
+        "n": 14,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "AKAM",
+      "company": "Akamai Technologies",
+      "sector": "TECHNOLOGY",
+      "industry": "Internet Services & Infrastructure",
+      "changePct": 4.02,
+      "close": 122.0,
+      "tradingValue": 466444186,
+      "priceSource": "yahoo",
+      "marketCapB": 17.596,
+      "reason": "경쟁사 대비 강한 거래량 기록",
+      "reasonStatus": "ok",
+      "sectorNote": "",
+      "tags": [
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "Akamai Technologies Inc. stock outperforms competitors on strong trading day",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNno1Q0o3VmVMMTdFUlJ3ZC1YbUJGWE9VSFVaMWYwXzVXWlp3ZFljRmRqSDNOQ3VNXzB5ZEh1NWsyTXpVdlB1WjZXVm5NZjdTNWRudXJISE80WjlBcW4xb1Jrc2NaZXBST01WQjdON2ZIVjNFWEhIYUNfbGtYS1FTUVprcmlkVWlNUkh2UDRFY1JHM0tDLUNHNEFVQ082b0lHZkRpUThKYVg0RDdxS2ozOGI2Yk5ZdWt4M0tqMjVGWF9ZN0RRNHMxZkVQU19ZRXVt?oc=5",
+          "source": "MarketWatch",
+          "date": "2026-12-29"
+        }
+      ],
+      "sectorMove": {
+        "level": "섹터",
+        "name": "TECHNOLOGY",
+        "avgPct": -0.64,
+        "n": 76,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "VLO",
+      "company": "Valero Energy",
+      "sector": "ENERGY",
+      "industry": "Oil & Gas Refining & Marketing",
+      "changePct": 3.18,
+      "close": 377.7099914550781,
+      "tradingValue": 720596633,
+      "priceSource": "yahoo",
+      "marketCapB": 105.337,
+      "reason": "정유업체 호조 및 지정학적 공급 위험",
+      "reasonStatus": "ok",
+      "sectorNote": "Oil & Gas Refining & Marketing 업종 동반 상승(Marathon Petroleum·Phillips 66 등)",
+      "tags": [
+        "섹터동조",
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "Valero Energy gains as investors weigh refinery tailwinds and geopolitical supply risk",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNS12cXZIUDR1eFY0NnNWYnZWMnBta2E1QU41aHZMdjZnYUlRLVhoQUZpNFhzcDg5STVHN18wSE1rbHNNSHBTcmZCLUxCamR5Zjl3VzFQcFphY1lCVGwybDgyMWNxc2hJUG1pMmdYX3kzRVcxN2w0Vi1FTm9hcWtJS1pGNm4zTklnTUR3QWgySm5DMnhpaktmTVM5aUhTYVFrZS0xSk1GMFRuZ2I3V3hnWWlYVlFtc2k2SDVJ?oc=5",
+          "source": "Quiver Quantitative",
+          "date": "2026-12-29"
+        }
+      ],
+      "sectorMove": {
+        "level": "섹터",
+        "name": "ENERGY",
+        "avgPct": 1.17,
+        "n": 21,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "MPC",
+      "company": "Marathon Petroleum",
+      "sector": "ENERGY",
+      "industry": "Oil & Gas Refining & Marketing",
+      "changePct": 3.06,
+      "close": 376.57000732421875,
+      "tradingValue": 543340813,
+      "priceSource": "yahoo",
+      "marketCapB": 102.533,
+      "reason": "자산 매각, 자사주 매입, 정제 경제성",
+      "reasonStatus": "ok",
+      "sectorNote": "Oil & Gas Refining & Marketing 업종 동반 상승(Valero Energy·Phillips 66 등)",
+      "tags": [
+        "섹터동조",
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "Marathon Petroleum gains as investors weigh asset-sale proceeds, buybacks, and strong refining economics",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMXZDN0traHhJVXpNb1A4NkhoWTRwamlXZTZiZ3Q4TVlPdGpJNjNWb1FBUVBJbXVUeGtoenlkVnViVWxZUzZ5Z3dfZ0xBWTNVeWxUNmFuYloxX29SUWVyZF9tMDU0US0zUnMwU1dvdzdLelRLNlRHLW80V0REQ2NNb0J5WkNFRjMwTlcwcXE0UFZtdkJZWDlzWFRCUzNTQkJ2alBzcEl3Q3pkQTVUN1lfaXpzYTdteXhWd2VEWWhrR1duM1ZIU3ZCZDhrZUNJNFJzR0FFLUdxQTI?oc=5",
+          "source": "Quiver Quantitative",
+          "date": "2026-12-29"
+        }
+      ],
+      "sectorMove": {
+        "level": "섹터",
+        "name": "ENERGY",
+        "avgPct": 1.18,
+        "n": 21,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "PSX",
+      "company": "Phillips 66",
+      "sector": "ENERGY",
+      "industry": "Oil & Gas Refining & Marketing",
+      "changePct": 3.11,
+      "close": 261.8500061035156,
+      "tradingValue": 463961290,
+      "priceSource": "yahoo",
+      "marketCapB": 102.14,
+      "reason": "강력한 정제 배경 및 2027년 성장 계획",
+      "reasonStatus": "ok",
+      "sectorNote": "Oil & Gas Refining & Marketing 업종 동반 상승(Valero Energy·Marathon Petroleum 등)",
+      "tags": [
+        "섹터동조",
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "Phillips 66 Rises as Investors Weigh Strong Refining Backdrop and 2027 Growth Plans",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVENKeS1LV2U5c1pEWjlrOG1ZLXJHSTRvcFpRRGNaMVByeHJtSEExU3JFR0JETDRZUTFCZWRCbW0wcTZKaVBmcm80aW56MnRqVWRDZDdXZkRQdEFmQ3lubnI5VVRydHJVVlZUNnl1WVBxQ2FVUnRSOFhqd1pGMkZZaWFGeGhSVU1GOUp3Ri13WnB1dnFPcU5mMHVhQnFJbGI2amswdzlvZXpZX1ZqeWEtS04yV2JKNW8?oc=5",
+          "source": "Quiver Quantitative",
+          "date": "2026-12-29"
+        }
+      ],
+      "sectorMove": {
+        "level": "섹터",
+        "name": "ENERGY",
+        "avgPct": 1.18,
+        "n": 21,
+        "weighting": "시총가중"
+      }
+    }
+  ],
+  "down": [
+    {
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "sector": "TECHNOLOGY",
+      "industry": "Semiconductors",
+      "changePct": -4.54,
+      "close": 712.3499755859375,
+      "tradingValue": 20268350673,
+      "priceSource": "yahoo",
+      "marketCapB": 805.422,
+      "reason": "미 국방부, 최대 경쟁사 제재 명단 제외",
+      "reasonStatus": "ok",
+      "sectorNote": "",
+      "tags": [
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock.",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWjFZZEMzQ0sxVnAxQmlBQ29BbjNBR2tmRHBfUU5xeXkxcjFJSmlRM1I0dlI5M18zeDl5V0t2RHNCZzdZTFFoaXItb0VSOXFVZFlwcmViYzlsX1lyNm1ac3RaRWdOX28xQkZwM2hRY095ZE1uN2VmYjhEWDU1cDRQQTc5cDR1VmFGc3d6Rk95RVRWZHF3cVNiS0ZFY1AySVNiS2NkRXRNZThta3JhWXVKOEp6cU9qc29OM3RKak9CZElxR05BcjlncHNTb3hBN3VxRG5HSDVGa0thc0Z1NUU2WGtLZERhVXY3VDFPc1h4cU5FaUFiZy1Tcg?oc=5",
+          "source": "The Motley Fool",
+          "date": "2026-12-29"
+        }
+      ],
+      "sectorMove": {
+        "level": "업종",
+        "name": "Semiconductors",
+        "avgPct": -1.31,
+        "n": 14,
+        "weighting": "시총가중"
+      }
+    },
+    {
+      "ticker": "RDDT",
+      "company": "Reddit",
+      "sector": "COMMUNICATION SERVICES",
+      "industry": "Interactive Media & Services",
+      "changePct": -3.93,
+      "close": 107.66999816894531,
+      "tradingValue": 557755139,
+      "priceSource": "yahoo",
+      "marketCapB": 20.79,
+      "reason": "구글 데이터 관련 논의",
+      "reasonStatus": "ok",
+      "sectorNote": "",
+      "tags": [
+        "뉴스"
+      ],
+      "evidence": [
+        {
+          "type": "news",
+          "title": "What Is Weighing on Reddit (NYSE:RDDT) Shares Down 3.30% Amid Google Data Talks?",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMm9NT2l4UjVWZFNwam40TERYZXpQRzBnNHFyaVd6cnVxSlpoUnVWanVUV2hUbE9tVHJhZlVlTnBQc0hDZG1OenJhTG45OHdpOGpSSTlLVXJLNGRld1l4WDRkWV9sZUF6bHBEeG9YMTBhOVFDRmtYNC11c0lHUWZIelpfZkswRTBqYXBiWmlCVXBmcEllWnpFNHBrVzBmSFlRd0lBSjVPV0Jqdk5MZ2lGclJvWQ?oc=5",
+          "source": "Kalkine",
+          "date": "2026-12-29"
+        }
+      ],
+      "sectorMove": {
+        "level": "섹터",
+        "name": "COMMUNICATION SERVICES",
+        "avgPct": -1.19,
+        "n": 20,
         "weighting": "시총가중"
       }
     },
@@ -109,12 +349,12 @@
       "company": "Teradyne",
       "sector": "TECHNOLOGY",
       "industry": "Semiconductor Materials & Equipment",
-      "changePct": 3.5,
-      "close": 228.05999755859375,
-      "tradingValue": 588938945,
+      "changePct": -3.4,
+      "close": 220.30999755859375,
+      "tradingValue": 588080526,
       "priceSource": "yahoo",
-      "marketCapB": 35.606,
-      "reason": "GF 점수 89/100 기록",
+      "marketCapB": 34.396,
+      "reason": "AI 인프라 수요 강세",
       "reasonStatus": "ok",
       "sectorNote": "",
       "tags": [
@@ -123,227 +363,31 @@
       "evidence": [
         {
           "type": "news",
-          "title": "Teradyne (TER) Jumps 3.5%, GF Score 89/100",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNUZqNVp1ODUtV1Vod2NtZU1wSTNKRUdZZ0RfcGtkX09WeGhWLVI3alpkUWg1VHZjMGZDV3lERFZ2NVc0VDRCekU2RkFBWHJrU0VrTDdvUnpkSkdIX0ZIZzZmaC1lQTZseGVBZlhKNnQzaUFhdXRQY2J3ajdDczQxeA?oc=5",
-          "source": "GuruFocus",
-          "date": "2026-12-28"
+          "title": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC?",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXVxNW5lcTVsbFQtWl9GRUxOSjROZ2xFU1VMdHNIN1ZfbWkxQXV5Q2x2M2cxWnR4YmpKbGFWR1A3NURqZ1JYYkdGd3dXX01BOGpZQVk5c1BuUFhsZUNSVy1vNzh2Z253QmNiTzkxdkJVMXpubGtReWZGUGota0d6Zjk2a2NEM3psQmx0aFpUSmJDMkU3SExJR0Zyaw?oc=5",
+          "source": "Nasdaq",
+          "date": "2026-12-29"
         }
       ],
       "sectorMove": {
         "level": "섹터",
         "name": "TECHNOLOGY",
-        "avgPct": -0.15,
+        "avgPct": -0.64,
         "n": 76,
         "weighting": "시총가중"
       }
     },
     {
-      "ticker": "DG",
-      "company": "Dollar General",
-      "sector": "CONSUMER DEFENSIVE",
-      "industry": "Consumer Staples Merchandise Retail",
-      "changePct": 3.52,
-      "close": 144.4199981689453,
-      "tradingValue": 316822093,
-      "priceSource": "yahoo",
-      "marketCapB": 31.54,
-      "reason": "EVP, 스토어 운영 부문 지분 매도",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "Dollar General EVP, Store Operations Sold Shares Worth Over $841K",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWmRTcWpiOTkycTFwY1kzZ1o2SDVjUThsOGNReFd5dE1jUHpBQXdHUm9mV2NYaC1oaFpfV2JidTIwNmRqNTloUXVZb1ZQdDI0UDNJRWxaZktVMzg3eldqX0hhdnZkdncwc0ZhZ2E3TzhIckdnTUZxU2ZIcGtjZ3Rwa2FsRVRRYV9FQVhubXUzaHJ2ZFZXNGx2Ymo5bDBJUnhYMmQ3TkpDZDZ4aWNjMm1zZHpaNE9LZVFkQUxIcWh1U3ZhNnc?oc=5",
-          "source": "TradingView",
-          "date": "2026-12-28"
-        },
-        {
-          "type": "news",
-          "title": "Dollar General EVP Herrmann Sells 6,000 Shares",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTRmUG1lMWNIVkUzeFZ5Q0RLajZJUlNsRWxIZXFfLTRSUU5saHNLeWhRVGVoSzZGcTBtWlphRWlIYWZrWjVZbkNMRTl6VVVmNVF6QjJPcGRlbDVzOVVzT1pMOWNqbXVoTXUzTThTazVnMUdmZldrMkNUQVJhbFNaLUpLNXVZaDc5Mkl3cDdUMFB4TTVydmZzLS12TTZtMVpXNTFmQ1VyUUNwN3FBVFpYMA?oc=5",
-          "source": "StockTitan",
-          "date": "2026-12-28"
-        }
-      ],
-      "sectorMove": {
-        "level": "섹터",
-        "name": "CONSUMER DEFENSIVE",
-        "avgPct": 0.09,
-        "n": 32,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "HSY",
-      "company": "Hershey Company (The)",
-      "sector": "CONSUMER DEFENSIVE",
-      "industry": "Packaged Foods & Meats",
-      "changePct": 3.15,
-      "close": 180.25,
-      "tradingValue": 303155085,
-      "priceSource": "yahoo",
-      "marketCapB": 36.227,
-      "reason": "",
-      "reasonStatus": "failed",
-      "sectorNote": "",
-      "tags": [],
-      "evidence": [],
-      "sectorMove": {
-        "level": "업종",
-        "name": "Packaged Foods & Meats",
-        "avgPct": 0.65,
-        "n": 7,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "LULU",
-      "company": "Lululemon Athletica",
-      "sector": "CONSUMER CYCLICAL",
-      "industry": "Apparel, Accessories & Luxury Goods",
-      "changePct": 3.02,
-      "close": 99.08000183105469,
-      "tradingValue": 312927243,
-      "priceSource": "yahoo",
-      "marketCapB": 10.692,
-      "reason": "뚜렷한 재료 확인 안 됨",
-      "reasonStatus": "none",
-      "sectorNote": "",
-      "tags": [
-        "불명"
-      ],
-      "evidence": [],
-      "sectorMove": {
-        "level": "섹터",
-        "name": "CONSUMER CYCLICAL",
-        "avgPct": -0.51,
-        "n": 47,
-        "weighting": "시총가중"
-      }
-    }
-  ],
-  "down": [
-    {
-      "ticker": "MRNA",
-      "company": "Moderna",
-      "sector": "HEALTHCARE",
-      "industry": "Biotechnology",
-      "changePct": -6.39,
-      "close": 234.82000732421875,
-      "tradingValue": 2054848596,
-      "priceSource": "yahoo",
-      "marketCapB": 95.013,
-      "reason": "단기 상승세 둔화",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "Moderna loses 8% as one-month gains cool (MRNA)",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObUM1UlgwcUJrdDlKN2ROT0hjRUVUVnFQam9yZi15ZVJSOHoxVnk2TjRYaFRBUXBIZm9Ka0Y1NkhYcFhPRFRHVVBtRFFFb055a2t5SGJwMlQ2bWxoUW9DZF8yOHlSdXlVUzhueVA2VHl1NWpVYmlPU3lzN25ralFjZUctX2ttZkhENXBCN2VR?oc=5",
-          "source": "Seeking Alpha",
-          "date": "2026-12-28"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "Biotechnology",
-        "avgPct": 0.09,
-        "n": 8,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "IONQ",
-      "company": "IonQ",
-      "sector": "TECHNOLOGY",
-      "industry": "Computer Hardware",
-      "changePct": -4.67,
-      "close": 29.56999969482422,
-      "tradingValue": 628580040,
-      "priceSource": "yahoo",
-      "marketCapB": 13.687,
-      "reason": "중국 반도체법 압박 및 주식 과잉 공급",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "IonQ Stock Slides on China Chip Law Pressure",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOXdHQ19LTzNUZFcxc0dVd1FPYUFfRFo5bW13Zjd4UFFTSm9DSF9ONnNfTnh1MGctbXM1WGUtei1JVFlIci1qekxhdms5Tmt6Yk9INmN4SnpveW1jaVdYdVFLal8zMHZaZUlJLURmS3gtZ1VqMmRPemJpTjZTdGNlQWRmQUhZOGM3aEk0d0ZocHdTOW5zWkFmeV9UcGk0YUJHRUdIYklPSUc?oc=5",
-          "source": "Benzinga",
-          "date": "2026-12-28"
-        },
-        {
-          "type": "news",
-          "title": "IonQ stock drops on chip export law and share overhang",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2dMS0RHVmJRQzQwQjU0a2hnSEY2N05GNURYUXJGS21tUDVvczFVZ0piZmlTUGs0UDEzanE3NzVWejJaVHM3cmRFSjB3aWZZcndvX2xxVk1aOHR3dGJMMlhxcWVoZ3BPRUVhR2JkVW1Zc3A4S0VJMGZGYkVQZWxsMVNsQWRDblhyMmtnTjRlQkplUGJVYU9pem9QNEw0VWFYdmpUQkJPOFMzWUUz?oc=5",
-          "source": "StreetInsider",
-          "date": "2026-12-28"
-        }
-      ],
-      "sectorMove": {
-        "level": "섹터",
-        "name": "TECHNOLOGY",
-        "avgPct": -0.14,
-        "n": 76,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "EXE",
-      "company": "Expand Energy",
-      "sector": "ENERGY",
-      "industry": "Oil & Gas Exploration & Production",
-      "changePct": -4.39,
-      "close": 82.36000061035156,
-      "tradingValue": 230386783,
-      "priceSource": "yahoo",
-      "marketCapB": 19.022,
-      "reason": "천연가스 가격 하락 영향",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "Why Is Expand Energy (EXE) Stock Down Today? Natural Gas Slump Hits Producers",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2p1cF9rVnRLTmw4UFZneGJsTGYwdEZJLTZFb195WUxjNExUY1hJV2dVcHBOYTBMck1QY19jcVpybkQtbFlsb2dmR1BNY252OGtPaG9hUWp2bUwwckgxR2VnV2lOaHRad1BIYmZMMTJpQzVpaTR0WVhyb0FBME9ZWm9BY242M2p2Rko0eFJMaFI3ay1vVVNkUFotUzlQTW50dkFxU1h4VVRXOGxIWDFCX3EwUQ?oc=5",
-          "source": "GuruFocus",
-          "date": "2026-12-28"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "Oil & Gas Exploration & Production",
-        "avgPct": 0.37,
-        "n": 8,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "RKLB",
-      "company": "Rocket Lab",
+      "ticker": "UBER",
+      "company": "Uber",
       "sector": "INDUSTRIALS",
-      "industry": "Aerospace & Defense",
-      "changePct": -3.96,
-      "close": 54.20500183105469,
-      "tradingValue": 686045497,
+      "industry": "Passenger Ground Transportation",
+      "changePct": -3.29,
+      "close": 58.86000061035156,
+      "tradingValue": 1232776684,
       "priceSource": "yahoo",
-      "marketCapB": 36.478,
-      "reason": "이라듐 인수 거래에 대한 부정적 평가",
+      "marketCapB": 120.186,
+      "reason": "사우디 투자자 지분 매각",
       "reasonStatus": "ok",
       "sectorNote": "",
       "tags": [
@@ -352,64 +396,45 @@
       "evidence": [
         {
           "type": "news",
-          "title": "Rocket Lab: I Think The Iridium Acquisition Is A Bad Deal (NASDAQ:RKLB)",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNlJNTWhTdlYzajRJMlNMSUVIUEgycWpuOEZXaVU1ZzhadGV5LXJpRHJrR1pGT3Y0Ni00MFRFU0VFVkJGdnY1YUxZdUZUNDFvRWlxSlNhZFFMcVRyalU3bmJQV0hoY1RjSS1sME1xcllWbGpDbGNBb3AycDlkU1NfcWE3WDZLVm1IY2w5SWh5cDdUbmtUTWJLTVRxMENGQQ?oc=5",
-          "source": "Seeking Alpha",
-          "date": "2026-12-28"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "Aerospace & Defense",
-        "avgPct": -0.28,
-        "n": 13,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "HOOD",
-      "company": "Robinhood Markets",
-      "sector": "FINANCIAL",
-      "industry": "Investment Banking & Brokerage",
-      "changePct": -3.67,
-      "close": 73.83000183105469,
-      "tradingValue": 832454460,
-      "priceSource": "yahoo",
-      "marketCapB": 66.483,
-      "reason": "암호화폐 약세 및 위험 회피 심리",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
+          "title": "Uber shares fall as Kingdom Holding discloses partial stake sale",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWg3RVpxSU05ZE1kNW95NEFtLVNDcDJsNVJSbVNQM2tzRGZBSHVVTzRMQUtWd0dXV21IYS1kM01RWS1LN2NFTUtPZHQ3VXZsT0tULWxvM211dktXM245SmYzZnJmZ1FFc0M2bzR4Yzdfc3VvSXB3akZOa0R5ZEhncll4ZTBvYW9YYTZRMm5wVGxVUEpBWFE?oc=5",
+          "source": "PrimeXBT",
+          "date": "2026-12-29"
+        },
         {
           "type": "news",
-          "title": "Robinhood slips as crypto weakness and risk-off sentiment weigh on trading-linked names",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjZiZnNFV0d2aDVPUjFQTHgyMnk2SGkzNFhIWld5T2FSUWdfSlhsRHY1QkxSaG0xc1pSYXNJNUxpdlR6MDl4eFN5NDJpSVVVZTNPUE5KNjFEVzhOc1A1Z3RiY2h6eDNUdF85bHhGWjVUVThkd0J1WENrQkxidm5fMm9vM2p2NXNWWmprVndFM2ZGeUMyMjNlbG1sOTNsRm5YaUxJX04ySWh5UU5hX1pELS14a0JoeFBQVWxnbQ?oc=5",
+          "title": "Uber shares drop as Saudi investor sells stake amid $2.07B divestiture",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1pUZm4xajJTOV9rUmJoR1lRVVJXN0lTcWJxNGFXWUd1RWJhSExxel9CSEV6c0x3Z1h6b2s1VGl5VXpxZ1k3OWYyZ0lfR2JOejVpMENmRXdJSTVMMkJzcVd4Q1V1b0htWnVwZU40TGNEa21uRTdPMEpreXNoU01UYnRaNGhodUQxNlM1UHFHZFFWYTMwUUItSFp1cXAzNnppak9wVkdaSU9EelRHdEJWTkpYVEFnenNaV3d0VHkybjZjbENN?oc=5",
+          "source": "StreetInsider",
+          "date": "2026-12-29"
+        },
+        {
+          "type": "news",
+          "title": "Uber Falls as Large Shareholder Sale Appears to Pressure Shares",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEd1Yl9uQXF5cjJXajhMTTZMXzhiRlNNN3dEeHZaWFA5cjJOOVVFTGl1NkZDeEU4LTlfclJ3bzluY19IaWZrWFVvN2phN3dmT29JQWJqYy1wQ3liX3F5TXljT2pxbkRYTElVN2JDbHk4alVlcjQ1blBudkZpdS1xUDMyWFhIejV3UTFORFp2VjhyMVdibE1lZjJWV1o?oc=5",
           "source": "Quiver Quantitative",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         }
       ],
       "sectorMove": {
-        "level": "업종",
-        "name": "Investment Banking & Brokerage",
-        "avgPct": -0.49,
-        "n": 5,
+        "level": "섹터",
+        "name": "INDUSTRIALS",
+        "avgPct": -0.24,
+        "n": 82,
         "weighting": "시총가중"
       }
     },
     {
-      "ticker": "EQT",
-      "company": "EQT Corporation",
-      "sector": "ENERGY",
-      "industry": "Oil & Gas Exploration & Production",
-      "changePct": -3.61,
-      "close": 46.9900016784668,
-      "tradingValue": 296917979,
+      "ticker": "PODD",
+      "company": "Insulet Corporation",
+      "sector": "HEALTHCARE",
+      "industry": "Health Care Equipment",
+      "changePct": -3.1,
+      "close": 139.39999389648438,
+      "tradingValue": 100851435,
       "priceSource": "yahoo",
-      "marketCapB": 29.395,
-      "reason": "카카쿠닷컴 인수 제안 상향",
+      "marketCapB": 9.67,
+      "reason": "NXP USA와 구매 계약 개정",
       "reasonStatus": "ok",
       "sectorNote": "",
       "tags": [
@@ -418,163 +443,24 @@
       "evidence": [
         {
           "type": "news",
-          "title": "EQT Consortium Further Raises Kakaku.com Offer to JPY3,751 Per Share",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeDBuNUxEUU5EVThWMjZRcWp0MjFwbXNmUWRjNEQxYlBpa1RBbGQxVWQ2RnpRbDRnUldNUzR5a0ZTR01Kb3ltT25Lcm1sM2JLcDFjRmNKQ3lLLWhuQ3JBcE0yNUpObi1PeDNzSHBOVFBOOExLNjRwelBNVk5BbjdvblBsZnFMdTNObW5WMW5QaWUxb3JnUk5fLUlLWF8tU2hBa01lVW9aUGtqZ0xDZ3REdEJHbHFxcW5OQjZ2V1BB?oc=5",
+          "title": "Insulet Corporation Enters into Amendment No. 2 to Purchase Agreement with NXP USA, Inc.",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXJvVEdyZEtBMTI3c0U2UlpQR1VXa054N3ZIMk9oUUR6MjZNVXpfMmRub2xhQ3VhN0ZVT2pLRk9HQ1BJSnAzS0sybHBveVp0VkJyZElOMzYtTUVmQzRpbWhTTTI1M1Z1N1VNSksxRHMzcWZIU0xEa1hhRU9QMUhLRjVMR3JlMDR3dlBsLXp0Mzk3eHhHSWZFY3JTMnBWOVNBUjJ1eDVGdw?oc=5",
+          "source": "Nasdaq",
+          "date": "2026-12-29"
+        },
+        {
+          "type": "news",
+          "title": "Insulet, NXP USA Extend Purchase Agreement",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRUI1Wi0xaGRZVnZMZm5CejBVck1BYlR1V3Fwa1RMNjRWSHRGUEVTQ01XWTZGRjlRa1hHalBBNTNQeGNxcVlzcDdwWEMzc3l6Zk5Edzh3WXpYVDVfWWRuSXBydnh2QTRNSnFFbHF2enkxRzZIWlU3dHV1Sy1STHdfallqRXUtbHc1dGNDNjNSWlh3amZfRGwwVkRn?oc=5",
           "source": "marketscreener.com",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         }
       ],
       "sectorMove": {
         "level": "업종",
-        "name": "Oil & Gas Exploration & Production",
-        "avgPct": 0.42,
-        "n": 8,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "COIN",
-      "company": "Coinbase",
-      "sector": "FINANCIAL",
-      "industry": "Financial Exchanges & Data",
-      "changePct": -3.58,
-      "close": 98.08000183105469,
-      "tradingValue": 654557685,
-      "priceSource": "yahoo",
-      "marketCapB": 25.968,
-      "reason": "크리스마스 해킹으로 인한 손실 및 비트코인 하락",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbW9GVnE0WjFmaGxMek1sYUJOM3h1R0J0Tkt2YkoxSXYwNFZKb1dKOWNqNHlmc0JrTnFKNUpjWGF6ZXM2SHNUOUQxS0FMWGNLRXB0UDNyOUF3bU00b1F5clRzZ0FnUG0wdGlyOFFGYV8zX1pyTWpWRERkQ0s3Y0R3UEJaS2lRdk03SUpMLUJ3TkRucWVFMXVEWE9SZw?oc=5",
-          "source": "WSJ",
-          "date": "2026-12-28"
-        },
-        {
-          "type": "news",
-          "title": "Coinbase Stock Dinged by Christmas Day Hack, Bitcoin Drop",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU2VuUjFCMDZOdGRyZnBPODhObV9sN3FqdkFQbkJkYkVmekhsTXl5UnY4TUQ3Q3dDeURzOTU2R3EzLUh3RElHb1NadG5SMDQyV0NJeVpLSktLbjNDXzNvTzRfTVgwT2FnbzZSX295YkVBdkFnXzNpTTktZlJCVG16dzVibXJ2Y2RQTjhaQ1NUbWRPOWVfa25qQk9CSkZoUGpEME1MczE2TVJhS0EtbzNYWm1EbFZ5dw?oc=5",
-          "source": "Schaeffer's Investment Research",
-          "date": "2026-12-28"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "Financial Exchanges & Data",
-        "avgPct": 0.03,
-        "n": 8,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "SMCI",
-      "company": "Supermicro",
-      "sector": "TECHNOLOGY",
-      "industry": "Technology Hardware, Storage & Peripherals",
-      "changePct": -3.43,
-      "close": 26.729999542236328,
-      "tradingValue": 518164917,
-      "priceSource": "yahoo",
-      "marketCapB": 17.621,
-      "reason": "주식 희석 우려",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "Why Is Super Micro Computer (NASDAQ:SMCI) Stock Falling Today? SMCI Shares Slide 4% as Dilution Concerns Grow",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04d2ZxcFRtdmFEYlpjcDNEV20ybHNaMVZCbkRGR240OW1VZkpHdHBCbnRPYmFjT3BKM3EyUnRKZHprMWxPTWJ5Z3JWbzcteFpCejh4dTZoRTdyWDZRbVNuYkZySm5MUjkzUjZiOUJhcEoyaWpfanh2WGMyZnU4YTg?oc=5",
-          "source": "Stocks Down Under",
-          "date": "2026-12-28"
-        },
-        {
-          "type": "news",
-          "title": "SMCI Stock Sinks 6% as Supermicro Share Authorization Plan Stirs Dilution Fears",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWVpa2w5RWY5RjYxZy04Uy1aaExGWC1abnRTa0JXc2xrbWhCNjZOUEVFb09Td3hucHpYd2YwWU5PaWVKMlZfbVJZTktONGpDQnNvb1J1MkdkQjBoSVVLb3oxZ2k1UW1NNlQxVkJEcWFSSVZnMUZpRF9Uc2F2Q2gyblVWNXJCN25Gd0hhV3N6R3U2RGFuQW04bWlUZGIwck05UTlsM0J2QXpsbmVFangzNy14blN4QQ?oc=5",
-          "source": "CoinCodex",
-          "date": "2026-12-28"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "Technology Hardware, Storage & Peripherals",
-        "avgPct": -0.69,
-        "n": 9,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "DELL",
-      "company": "Dell Technologies",
-      "sector": "TECHNOLOGY",
-      "industry": "Technology Hardware, Storage & Peripherals",
-      "changePct": -3.27,
-      "close": 357.6300048828125,
-      "tradingValue": 1537764675,
-      "priceSource": "yahoo",
-      "marketCapB": 222.994,
-      "reason": "AI 칩 수출 규제 및 엔비디아 공급망 변화",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "Dell (NYSE:DELL) Stock Falls Nearly 4% as New AI Chip Export Rules and Nvidia Supply Shift Raise Growth Concerns",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tTWhreVZSUDVhQTZwSzNfZmF5VmRyajF0Sjl2NWVfZzl0RXdZVG16YjhZcTJ6YjZxamlhcDhrWmFxX2FQVnRYQUYwM051N3Q5SnVhV3VKS1BqcXlGX003ZEF5MmRsWTUxeUxnWmlQR0UzTlJlWGNkLVZxZw?oc=5",
-          "source": "Stocks Down Under",
-          "date": "2026-12-28"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "Technology Hardware, Storage & Peripherals",
-        "avgPct": -0.59,
-        "n": 9,
-        "weighting": "시총가중"
-      }
-    },
-    {
-      "ticker": "NCLH",
-      "company": "Norwegian Cruise Line Holdings",
-      "sector": "CONSUMER CYCLICAL",
-      "industry": "Hotels, Resorts & Cruise Lines",
-      "changePct": -2.98,
-      "close": 17.899999618530273,
-      "tradingValue": 367389598,
-      "priceSource": "yahoo",
-      "marketCapB": 8.221,
-      "reason": "쿠바 파업 및 유가 공급 우려",
-      "reasonStatus": "ok",
-      "sectorNote": "",
-      "tags": [
-        "뉴스"
-      ],
-      "evidence": [
-        {
-          "type": "news",
-          "title": "RCL, CCH, NCLH Stocks Dip: US Cruise Liner Stocks Suffer Amid US Strike On Cuba, But Oil Supply Concerns Quickly Fade",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOblB3dUdPZnFuV2lzcE1UTjBPMTYwbUdrR21rd3ZOZlZ0MWFiRW1EaE9pNVdMY3FaZU5JYlhTYnJLVmJwWDlQMy1GUUphbzVxbVBIUzNJZ0F3eU13Ty1TNGxuemtKT3dxZ2JEUjF1dXVtWm9UaGdUYk9sTm9fTnpIblVnZXJNUUI2YV9TNDBjWFh5M3FIaXVnOGNVdGxZU0tzREg1Tzd0dkVIWXoyQzZvRkUxOEhlQ0oxeXFNbnZyOEdSa19LMEhSMVdKc2laSUZ6OUw2ZTRBbks5Sm5vQUdyS2IzYXNkNVNRUmJ4aDlFMU5iVXB3X1BheHdESndERXVFM2JrMWI2Vml6WjdhMUE?oc=5",
-          "source": "Stocktwits",
-          "date": "2026-12-28"
-        }
-      ],
-      "sectorMove": {
-        "level": "업종",
-        "name": "Hotels, Resorts & Cruise Lines",
-        "avgPct": -0.77,
-        "n": 7,
+        "name": "Health Care Equipment",
+        "avgPct": -0.6,
+        "n": 15,
         "weighting": "시총가중"
       }
     }
@@ -584,16 +470,16 @@
       "criteria": "시총 20억 달러 이상 · 거래대금 2,500만 달러 이상 · ETF 제외 · 등락률 ±3% 이상 · 방향별 최대 20종목",
       "up": [
         {
-          "ticker": "DLTR",
-          "company": "Dollar Tree",
-          "sector": "CONSUMER DEFENSIVE",
-          "industry": "Consumer Staples Merchandise Retail",
-          "changePct": 4.26,
-          "close": 153.5800018310547,
-          "tradingValue": 389125190,
+          "ticker": "IONQ",
+          "company": "IonQ",
+          "sector": "TECHNOLOGY",
+          "industry": "Computer Hardware",
+          "changePct": 8.39,
+          "close": 32.04999923706055,
+          "tradingValue": 2145355798,
           "priceSource": "yahoo",
-          "marketCapB": 28.554,
-          "reason": "경쟁사 대비 강한 거래일",
+          "marketCapB": 14.835,
+          "reason": "양자 컴퓨팅 관련 주요 성과 달성 및 편입 기대감",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -602,57 +488,297 @@
           "evidence": [
             {
               "type": "news",
-              "title": "Dollar Tree Inc. stock outperforms competitors on strong trading day",
-              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTGlsQXA0ZF82VzdoVjluZ0VrbkItUDhyNzVXT3hQdkhnUjMyLV9pQW52REVWLXpqQjhSOWJwdWxON0pTMVp1ZDBYVS1vY2RTZDBkTXotX0R5MDJuMGJnY2JxalFKcVp1aFduTWN0d2syLVh5bFlQRDRaWWQ1azlHM0UtaXk4WTEzZGxjdkJZUDhxMUJ1dTVUb1IzUU9qWFh6X21NRHFxVENaVjZVVWZWZGFlN09vT1hUYWN5ZElrZ1VpdHZVZnc?oc=5",
-              "source": "MarketWatch",
-              "date": "2026-12-28"
+              "title": "IonQ Delivers a Big Moment for Quantum Stocks",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
+              "source": "Barron's",
+              "date": "2026-12-29"
             },
             {
               "type": "news",
-              "title": "Target and Dollar Tree Stocks Rise. Retailers Buck the Market Selloff.",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGJDdDh6QTI4UWVWNGViazlEazlTenpWbXF1N2ZiN0FCY2EzSzFoZTdvbjkyaE94cUNCand2emVkY2l5N18zY1FCbEJlZHZpSUxBMkpNYmdadWxkbHB5RkFGX3Q1VnJ3NXJBSjBRWmhlOU9HNFhtdUkxZ091WjlQNEpUeEZ4YlJPYm80?oc=5",
-              "source": "Barron's",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "CONSUMER DEFENSIVE",
-            "avgPct": 0.08,
-            "n": 32,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "LRCX",
-          "company": "Lam Research",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": 3.84,
-          "close": 185.92999267578125,
-          "tradingValue": 1753427484,
-          "priceSource": "yahoo",
-          "marketCapB": 232.258,
-          "reason": "수출 통제법 이후 주가 반등",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
+              "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That.",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1pfZXczYXpFZm1OMGN1ZDdhRFlVb19GVEFZMXdKZm93TTdpNjJDZkVxMWFLUVdMNzVTTFlkMWp0RnJYTmVzTkdnNXlpclg3NnBKY0ZDaGpkUS1JM1JZRXM4WjNHNTZLX0E1UE52azhnUFBhOHlQSjBiSk10QVVWSXRmbmdsUGZvcHlqTFU2ZV8xdTAwN2YtQXZhZjhUYzI3eWlTSk5KcWNsRDJ6Njg3SHBBVWxkMV9VLWc?oc=5",
+              "source": "The Motley Fool",
+              "date": "2026-12-29"
+            },
             {
               "type": "news",
-              "title": "Lam Research stock rebounds after new export control law",
-              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFM1RmkzR2t0UG9VMHdsMkJvWlZtaEFtY2FfcHI0RlIzVmlsdVpjOS1CNmJ4ZFdvYnpCZmN2UDFPRm1VQlJEMmdXRXB6bTNTWmprQXE5S3A4dlFaUktBRnlIckY0cHhRWVFFa2FXQXVXVkFSQzE4YWJJTTlKTTdWaXBjVl91OFh4QUY1MUx4SVhRVTNRdndrbEhVbHdOMDhGU3hWWTVQc3haU1F4dmpV?oc=5",
-              "source": "StreetInsider",
-              "date": "2026-12-28"
+              "title": "IonQ stock skyrockets 16% after major Wall Street milestone",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONW55QzdqQ2JaRFJRc2o2SEJoN3lhc25DUV9kYmQ5czc3Zk9Qbks3OVBqR2FXUnZKd0FRVWVyTmhCNkhSZGxYRmtWTHJrN1lSbkJ2YnZQaEtBaE5SNWZFYnh3Skp2QXB5VW5yS04wMEV3TWZXZzB1cG9TRWNVeFRfR1dGSk16SmRzdGF2Qlpsc1FzMUpLc3lUVW1jUkUxWkF5ckVr?oc=5",
+              "source": "TheStreet",
+              "date": "2026-12-29"
             }
           ],
           "sectorMove": {
             "level": "섹터",
             "name": "TECHNOLOGY",
-            "avgPct": -0.18,
+            "avgPct": -0.65,
             "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "MRNA",
+          "company": "Moderna",
+          "sector": "HEALTHCARE",
+          "industry": "Biotechnology",
+          "changePct": 6.89,
+          "close": 251.0,
+          "tradingValue": 2102694519,
+          "priceSource": "yahoo",
+          "marketCapB": 101.56,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Biotechnology",
+            "avgPct": 0.37,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "OKTA",
+          "company": "Okta, Inc.",
+          "sector": "TECHNOLOGY",
+          "industry": "Application Software",
+          "changePct": 4.99,
+          "close": 242.5,
+          "tradingValue": 651203438,
+          "priceSource": "yahoo",
+          "marketCapB": 42.429,
+          "reason": "와이오밍주 사이버 공격 비상사태 선포",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Okta shares rally as Wyoming cyberattacks put login security in focus",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3hIWmlhLVNEUnZTamFHdkFpenI0aDY5UFlzWXJRamNkZGE3QVpid2JzN3pmTnRsWmZXMlNKSkE2dGp2LUpGOG1QWmtDRFNtZ1B3TkhfSFduRk05RUhjX1JVQkFOMzNMbjROeGxwdlBDN2Y2ZFZBSzBlNmZkMTJRVmtSM1ZCVU5yVGF4V2VaMGRWM3lxWWx0cjhHeEw?oc=5",
+              "source": "PrimeXBT",
+              "date": "2026-12-29"
+            },
+            {
+              "type": "news",
+              "title": "Okta stock climbs after Wyoming declares cyberattack state of emergency",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40dWg0VmZYU0o2OG1xLXRoN1pGNkthRER2TkRmTkFHSnNvcFh2Z3pfMnhteDdDZWl4ZlhOcDAzSmtNSE84R01jSldVYkg2YW12RnlEeVZOSzRBUThValhLZGVqVktXTzllcGhrQnladw?oc=5",
+              "source": "Crypto Briefing",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Application Software",
+            "avgPct": -0.24,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "AKAM",
+          "company": "Akamai Technologies",
+          "sector": "TECHNOLOGY",
+          "industry": "Internet Services & Infrastructure",
+          "changePct": 4.02,
+          "close": 122.0,
+          "tradingValue": 466444186,
+          "priceSource": "yahoo",
+          "marketCapB": 17.596,
+          "reason": "경쟁사 대비 강한 거래량 기록",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Akamai Technologies Inc. stock outperforms competitors on strong trading day",
+              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNno1Q0o3VmVMMTdFUlJ3ZC1YbUJGWE9VSFVaMWYwXzVXWlp3ZFljRmRqSDNOQ3VNXzB5ZEh1NWsyTXpVdlB1WjZXVm5NZjdTNWRudXJISE80WjlBcW4xb1Jrc2NaZXBST01WQjdON2ZIVjNFWEhIYUNfbGtYS1FTUVprcmlkVWlNUkh2UDRFY1JHM0tDLUNHNEFVQ082b0lHZkRpUThKYVg0RDdxS2ozOGI2Yk5ZdWt4M0tqMjVGWF9ZN0RRNHMxZkVQU19ZRXVt?oc=5",
+              "source": "MarketWatch",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.64,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "VLO",
+          "company": "Valero Energy",
+          "sector": "ENERGY",
+          "industry": "Oil & Gas Refining & Marketing",
+          "changePct": 3.18,
+          "close": 377.7099914550781,
+          "tradingValue": 720596633,
+          "priceSource": "yahoo",
+          "marketCapB": 105.337,
+          "reason": "정유업체 호조 및 지정학적 공급 위험",
+          "reasonStatus": "ok",
+          "sectorNote": "Oil & Gas Refining & Marketing 업종 동반 상승(Marathon Petroleum·Phillips 66 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Valero Energy gains as investors weigh refinery tailwinds and geopolitical supply risk",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNS12cXZIUDR1eFY0NnNWYnZWMnBta2E1QU41aHZMdjZnYUlRLVhoQUZpNFhzcDg5STVHN18wSE1rbHNNSHBTcmZCLUxCamR5Zjl3VzFQcFphY1lCVGwybDgyMWNxc2hJUG1pMmdYX3kzRVcxN2w0Vi1FTm9hcWtJS1pGNm4zTklnTUR3QWgySm5DMnhpaktmTVM5aUhTYVFrZS0xSk1GMFRuZ2I3V3hnWWlYVlFtc2k2SDVJ?oc=5",
+              "source": "Quiver Quantitative",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "ENERGY",
+            "avgPct": 1.17,
+            "n": 21,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "MPC",
+          "company": "Marathon Petroleum",
+          "sector": "ENERGY",
+          "industry": "Oil & Gas Refining & Marketing",
+          "changePct": 3.06,
+          "close": 376.57000732421875,
+          "tradingValue": 543340813,
+          "priceSource": "yahoo",
+          "marketCapB": 102.533,
+          "reason": "자산 매각, 자사주 매입, 정제 경제성",
+          "reasonStatus": "ok",
+          "sectorNote": "Oil & Gas Refining & Marketing 업종 동반 상승(Valero Energy·Phillips 66 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Marathon Petroleum gains as investors weigh asset-sale proceeds, buybacks, and strong refining economics",
+              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMXZDN0traHhJVXpNb1A4NkhoWTRwamlXZTZiZ3Q4TVlPdGpJNjNWb1FBUVBJbXVUeGtoenlkVnViVWxZUzZ5Z3dfZ0xBWTNVeWxUNmFuYloxX29SUWVyZF9tMDU0US0zUnMwU1dvdzdLelRLNlRHLW80V0REQ2NNb0J5WkNFRjMwTlcwcXE0UFZtdkJZWDlzWFRCUzNTQkJ2alBzcEl3Q3pkQTVUN1lfaXpzYTdteXhWd2VEWWhrR1duM1ZIU3ZCZDhrZUNJNFJzR0FFLUdxQTI?oc=5",
+              "source": "Quiver Quantitative",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "ENERGY",
+            "avgPct": 1.18,
+            "n": 21,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "PSX",
+          "company": "Phillips 66",
+          "sector": "ENERGY",
+          "industry": "Oil & Gas Refining & Marketing",
+          "changePct": 3.11,
+          "close": 261.8500061035156,
+          "tradingValue": 463961290,
+          "priceSource": "yahoo",
+          "marketCapB": 102.14,
+          "reason": "강력한 정제 배경 및 2027년 성장 계획",
+          "reasonStatus": "ok",
+          "sectorNote": "Oil & Gas Refining & Marketing 업종 동반 상승(Valero Energy·Marathon Petroleum 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Phillips 66 Rises as Investors Weigh Strong Refining Backdrop and 2027 Growth Plans",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVENKeS1LV2U5c1pEWjlrOG1ZLXJHSTRvcFpRRGNaMVByeHJtSEExU3JFR0JETDRZUTFCZWRCbW0wcTZKaVBmcm80aW56MnRqVWRDZDdXZkRQdEFmQ3lubnI5VVRydHJVVlZUNnl1WVBxQ2FVUnRSOFhqd1pGMkZZaWFGeGhSVU1GOUp3Ri13WnB1dnFPcU5mMHVhQnFJbGI2amswdzlvZXpZX1ZqeWEtS04yV2JKNW8?oc=5",
+              "source": "Quiver Quantitative",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "ENERGY",
+            "avgPct": 1.18,
+            "n": 21,
+            "weighting": "시총가중"
+          }
+        }
+      ],
+      "down": [
+        {
+          "ticker": "MU",
+          "company": "Micron Technology",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductors",
+          "changePct": -4.54,
+          "close": 712.3499755859375,
+          "tradingValue": 20268350673,
+          "priceSource": "yahoo",
+          "marketCapB": 805.422,
+          "reason": "미 국방부, 최대 경쟁사 제재 명단 제외",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock.",
+              "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWjFZZEMzQ0sxVnAxQmlBQ29BbjNBR2tmRHBfUU5xeXkxcjFJSmlRM1I0dlI5M18zeDl5V0t2RHNCZzdZTFFoaXItb0VSOXFVZFlwcmViYzlsX1lyNm1ac3RaRWdOX28xQkZwM2hRY095ZE1uN2VmYjhEWDU1cDRQQTc5cDR1VmFGc3d6Rk95RVRWZHF3cVNiS0ZFY1AySVNiS2NkRXRNZThta3JhWXVKOEp6cU9qc29OM3RKak9CZElxR05BcjlncHNTb3hBN3VxRG5HSDVGa0thc0Z1NUU2WGtLZERhVXY3VDFPc1h4cU5FaUFiZy1Tcg?oc=5",
+              "source": "The Motley Fool",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Semiconductors",
+            "avgPct": -1.31,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "RDDT",
+          "company": "Reddit",
+          "sector": "COMMUNICATION SERVICES",
+          "industry": "Interactive Media & Services",
+          "changePct": -3.93,
+          "close": 107.66999816894531,
+          "tradingValue": 557755139,
+          "priceSource": "yahoo",
+          "marketCapB": 20.79,
+          "reason": "구글 데이터 관련 논의",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "What Is Weighing on Reddit (NYSE:RDDT) Shares Down 3.30% Amid Google Data Talks?",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMm9NT2l4UjVWZFNwam40TERYZXpQRzBnNHFyaVd6cnVxSlpoUnVWanVUV2hUbE9tVHJhZlVlTnBQc0hDZG1OenJhTG45OHdpOGpSSTlLVXJLNGRld1l4WDRkWV9sZUF6bHBEeG9YMTBhOVFDRmtYNC11c0lHUWZIelpfZkswRTBqYXBiWmlCVXBmcEllWnpFNHBrVzBmSFlRd0lBSjVPV0Jqdk5MZ2lGclJvWQ?oc=5",
+              "source": "Kalkine",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "COMMUNICATION SERVICES",
+            "avgPct": -1.19,
+            "n": 20,
             "weighting": "시총가중"
           }
         },
@@ -661,12 +787,12 @@
           "company": "Teradyne",
           "sector": "TECHNOLOGY",
           "industry": "Semiconductor Materials & Equipment",
-          "changePct": 3.5,
-          "close": 228.05999755859375,
-          "tradingValue": 588938945,
+          "changePct": -3.4,
+          "close": 220.30999755859375,
+          "tradingValue": 588080526,
           "priceSource": "yahoo",
-          "marketCapB": 35.606,
-          "reason": "GF 점수 89/100 기록",
+          "marketCapB": 34.396,
+          "reason": "AI 인프라 수요 강세",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -675,227 +801,31 @@
           "evidence": [
             {
               "type": "news",
-              "title": "Teradyne (TER) Jumps 3.5%, GF Score 89/100",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNUZqNVp1ODUtV1Vod2NtZU1wSTNKRUdZZ0RfcGtkX09WeGhWLVI3alpkUWg1VHZjMGZDV3lERFZ2NVc0VDRCekU2RkFBWHJrU0VrTDdvUnpkSkdIX0ZIZzZmaC1lQTZseGVBZlhKNnQzaUFhdXRQY2J3ajdDczQxeA?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-28"
+              "title": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC?",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXVxNW5lcTVsbFQtWl9GRUxOSjROZ2xFU1VMdHNIN1ZfbWkxQXV5Q2x2M2cxWnR4YmpKbGFWR1A3NURqZ1JYYkdGd3dXX01BOGpZQVk5c1BuUFhsZUNSVy1vNzh2Z253QmNiTzkxdkJVMXpubGtReWZGUGota0d6Zjk2a2NEM3psQmx0aFpUSmJDMkU3SExJR0Zyaw?oc=5",
+              "source": "Nasdaq",
+              "date": "2026-12-29"
             }
           ],
           "sectorMove": {
             "level": "섹터",
             "name": "TECHNOLOGY",
-            "avgPct": -0.15,
+            "avgPct": -0.64,
             "n": 76,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "DG",
-          "company": "Dollar General",
-          "sector": "CONSUMER DEFENSIVE",
-          "industry": "Consumer Staples Merchandise Retail",
-          "changePct": 3.52,
-          "close": 144.4199981689453,
-          "tradingValue": 316822093,
-          "priceSource": "yahoo",
-          "marketCapB": 31.54,
-          "reason": "EVP, 스토어 운영 부문 지분 매도",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Dollar General EVP, Store Operations Sold Shares Worth Over $841K",
-              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWmRTcWpiOTkycTFwY1kzZ1o2SDVjUThsOGNReFd5dE1jUHpBQXdHUm9mV2NYaC1oaFpfV2JidTIwNmRqNTloUXVZb1ZQdDI0UDNJRWxaZktVMzg3eldqX0hhdnZkdncwc0ZhZ2E3TzhIckdnTUZxU2ZIcGtjZ3Rwa2FsRVRRYV9FQVhubXUzaHJ2ZFZXNGx2Ymo5bDBJUnhYMmQ3TkpDZDZ4aWNjMm1zZHpaNE9LZVFkQUxIcWh1U3ZhNnc?oc=5",
-              "source": "TradingView",
-              "date": "2026-12-28"
-            },
-            {
-              "type": "news",
-              "title": "Dollar General EVP Herrmann Sells 6,000 Shares",
-              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTRmUG1lMWNIVkUzeFZ5Q0RLajZJUlNsRWxIZXFfLTRSUU5saHNLeWhRVGVoSzZGcTBtWlphRWlIYWZrWjVZbkNMRTl6VVVmNVF6QjJPcGRlbDVzOVVzT1pMOWNqbXVoTXUzTThTazVnMUdmZldrMkNUQVJhbFNaLUpLNXVZaDc5Mkl3cDdUMFB4TTVydmZzLS12TTZtMVpXNTFmQ1VyUUNwN3FBVFpYMA?oc=5",
-              "source": "StockTitan",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "CONSUMER DEFENSIVE",
-            "avgPct": 0.09,
-            "n": 32,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "HSY",
-          "company": "Hershey Company (The)",
-          "sector": "CONSUMER DEFENSIVE",
-          "industry": "Packaged Foods & Meats",
-          "changePct": 3.15,
-          "close": 180.25,
-          "tradingValue": 303155085,
-          "priceSource": "yahoo",
-          "marketCapB": 36.227,
-          "reason": "",
-          "reasonStatus": "failed",
-          "sectorNote": "",
-          "tags": [],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Packaged Foods & Meats",
-            "avgPct": 0.65,
-            "n": 7,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "LULU",
-          "company": "Lululemon Athletica",
-          "sector": "CONSUMER CYCLICAL",
-          "industry": "Apparel, Accessories & Luxury Goods",
-          "changePct": 3.02,
-          "close": 99.08000183105469,
-          "tradingValue": 312927243,
-          "priceSource": "yahoo",
-          "marketCapB": 10.692,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "CONSUMER CYCLICAL",
-            "avgPct": -0.51,
-            "n": 47,
-            "weighting": "시총가중"
-          }
-        }
-      ],
-      "down": [
-        {
-          "ticker": "MRNA",
-          "company": "Moderna",
-          "sector": "HEALTHCARE",
-          "industry": "Biotechnology",
-          "changePct": -6.39,
-          "close": 234.82000732421875,
-          "tradingValue": 2054848596,
-          "priceSource": "yahoo",
-          "marketCapB": 95.013,
-          "reason": "단기 상승세 둔화",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Moderna loses 8% as one-month gains cool (MRNA)",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObUM1UlgwcUJrdDlKN2ROT0hjRUVUVnFQam9yZi15ZVJSOHoxVnk2TjRYaFRBUXBIZm9Ka0Y1NkhYcFhPRFRHVVBtRFFFb055a2t5SGJwMlQ2bWxoUW9DZF8yOHlSdXlVUzhueVA2VHl1NWpVYmlPU3lzN25ralFjZUctX2ttZkhENXBCN2VR?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Biotechnology",
-            "avgPct": 0.09,
-            "n": 8,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "IONQ",
-          "company": "IonQ",
-          "sector": "TECHNOLOGY",
-          "industry": "Computer Hardware",
-          "changePct": -4.67,
-          "close": 29.56999969482422,
-          "tradingValue": 628580040,
-          "priceSource": "yahoo",
-          "marketCapB": 13.687,
-          "reason": "중국 반도체법 압박 및 주식 과잉 공급",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "IonQ Stock Slides on China Chip Law Pressure",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOXdHQ19LTzNUZFcxc0dVd1FPYUFfRFo5bW13Zjd4UFFTSm9DSF9ONnNfTnh1MGctbXM1WGUtei1JVFlIci1qekxhdms5Tmt6Yk9INmN4SnpveW1jaVdYdVFLal8zMHZaZUlJLURmS3gtZ1VqMmRPemJpTjZTdGNlQWRmQUhZOGM3aEk0d0ZocHdTOW5zWkFmeV9UcGk0YUJHRUdIYklPSUc?oc=5",
-              "source": "Benzinga",
-              "date": "2026-12-28"
-            },
-            {
-              "type": "news",
-              "title": "IonQ stock drops on chip export law and share overhang",
-              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2dMS0RHVmJRQzQwQjU0a2hnSEY2N05GNURYUXJGS21tUDVvczFVZ0piZmlTUGs0UDEzanE3NzVWejJaVHM3cmRFSjB3aWZZcndvX2xxVk1aOHR3dGJMMlhxcWVoZ3BPRUVhR2JkVW1Zc3A4S0VJMGZGYkVQZWxsMVNsQWRDblhyMmtnTjRlQkplUGJVYU9pem9QNEw0VWFYdmpUQkJPOFMzWUUz?oc=5",
-              "source": "StreetInsider",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -0.14,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "EXE",
-          "company": "Expand Energy",
-          "sector": "ENERGY",
-          "industry": "Oil & Gas Exploration & Production",
-          "changePct": -4.39,
-          "close": 82.36000061035156,
-          "tradingValue": 230386783,
-          "priceSource": "yahoo",
-          "marketCapB": 19.022,
-          "reason": "천연가스 가격 하락 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Why Is Expand Energy (EXE) Stock Down Today? Natural Gas Slump Hits Producers",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2p1cF9rVnRLTmw4UFZneGJsTGYwdEZJLTZFb195WUxjNExUY1hJV2dVcHBOYTBMck1QY19jcVpybkQtbFlsb2dmR1BNY252OGtPaG9hUWp2bUwwckgxR2VnV2lOaHRad1BIYmZMMTJpQzVpaTR0WVhyb0FBME9ZWm9BY242M2p2Rko0eFJMaFI3ay1vVVNkUFotUzlQTW50dkFxU1h4VVRXOGxIWDFCX3EwUQ?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Oil & Gas Exploration & Production",
-            "avgPct": 0.37,
-            "n": 8,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "RKLB",
-          "company": "Rocket Lab",
+          "ticker": "UBER",
+          "company": "Uber",
           "sector": "INDUSTRIALS",
-          "industry": "Aerospace & Defense",
-          "changePct": -3.96,
-          "close": 54.20500183105469,
-          "tradingValue": 686045497,
+          "industry": "Passenger Ground Transportation",
+          "changePct": -3.29,
+          "close": 58.86000061035156,
+          "tradingValue": 1232776684,
           "priceSource": "yahoo",
-          "marketCapB": 36.478,
-          "reason": "이라듐 인수 거래에 대한 부정적 평가",
+          "marketCapB": 120.186,
+          "reason": "사우디 투자자 지분 매각",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -904,64 +834,45 @@
           "evidence": [
             {
               "type": "news",
-              "title": "Rocket Lab: I Think The Iridium Acquisition Is A Bad Deal (NASDAQ:RKLB)",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNlJNTWhTdlYzajRJMlNMSUVIUEgycWpuOEZXaVU1ZzhadGV5LXJpRHJrR1pGT3Y0Ni00MFRFU0VFVkJGdnY1YUxZdUZUNDFvRWlxSlNhZFFMcVRyalU3bmJQV0hoY1RjSS1sME1xcllWbGpDbGNBb3AycDlkU1NfcWE3WDZLVm1IY2w5SWh5cDdUbmtUTWJLTVRxMENGQQ?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Aerospace & Defense",
-            "avgPct": -0.28,
-            "n": 13,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "HOOD",
-          "company": "Robinhood Markets",
-          "sector": "FINANCIAL",
-          "industry": "Investment Banking & Brokerage",
-          "changePct": -3.67,
-          "close": 73.83000183105469,
-          "tradingValue": 832454460,
-          "priceSource": "yahoo",
-          "marketCapB": 66.483,
-          "reason": "암호화폐 약세 및 위험 회피 심리",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
+              "title": "Uber shares fall as Kingdom Holding discloses partial stake sale",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWg3RVpxSU05ZE1kNW95NEFtLVNDcDJsNVJSbVNQM2tzRGZBSHVVTzRMQUtWd0dXV21IYS1kM01RWS1LN2NFTUtPZHQ3VXZsT0tULWxvM211dktXM245SmYzZnJmZ1FFc0M2bzR4Yzdfc3VvSXB3akZOa0R5ZEhncll4ZTBvYW9YYTZRMm5wVGxVUEpBWFE?oc=5",
+              "source": "PrimeXBT",
+              "date": "2026-12-29"
+            },
             {
               "type": "news",
-              "title": "Robinhood slips as crypto weakness and risk-off sentiment weigh on trading-linked names",
-              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjZiZnNFV0d2aDVPUjFQTHgyMnk2SGkzNFhIWld5T2FSUWdfSlhsRHY1QkxSaG0xc1pSYXNJNUxpdlR6MDl4eFN5NDJpSVVVZTNPUE5KNjFEVzhOc1A1Z3RiY2h6eDNUdF85bHhGWjVUVThkd0J1WENrQkxidm5fMm9vM2p2NXNWWmprVndFM2ZGeUMyMjNlbG1sOTNsRm5YaUxJX04ySWh5UU5hX1pELS14a0JoeFBQVWxnbQ?oc=5",
+              "title": "Uber shares drop as Saudi investor sells stake amid $2.07B divestiture",
+              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1pUZm4xajJTOV9rUmJoR1lRVVJXN0lTcWJxNGFXWUd1RWJhSExxel9CSEV6c0x3Z1h6b2s1VGl5VXpxZ1k3OWYyZ0lfR2JOejVpMENmRXdJSTVMMkJzcVd4Q1V1b0htWnVwZU40TGNEa21uRTdPMEpreXNoU01UYnRaNGhodUQxNlM1UHFHZFFWYTMwUUItSFp1cXAzNnppak9wVkdaSU9EelRHdEJWTkpYVEFnenNaV3d0VHkybjZjbENN?oc=5",
+              "source": "StreetInsider",
+              "date": "2026-12-29"
+            },
+            {
+              "type": "news",
+              "title": "Uber Falls as Large Shareholder Sale Appears to Pressure Shares",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEd1Yl9uQXF5cjJXajhMTTZMXzhiRlNNN3dEeHZaWFA5cjJOOVVFTGl1NkZDeEU4LTlfclJ3bzluY19IaWZrWFVvN2phN3dmT29JQWJqYy1wQ3liX3F5TXljT2pxbkRYTElVN2JDbHk4alVlcjQ1blBudkZpdS1xUDMyWFhIejV3UTFORFp2VjhyMVdibE1lZjJWV1o?oc=5",
               "source": "Quiver Quantitative",
-              "date": "2026-12-28"
+              "date": "2026-12-29"
             }
           ],
           "sectorMove": {
-            "level": "업종",
-            "name": "Investment Banking & Brokerage",
-            "avgPct": -0.49,
-            "n": 5,
+            "level": "섹터",
+            "name": "INDUSTRIALS",
+            "avgPct": -0.24,
+            "n": 82,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "EQT",
-          "company": "EQT Corporation",
-          "sector": "ENERGY",
-          "industry": "Oil & Gas Exploration & Production",
-          "changePct": -3.61,
-          "close": 46.9900016784668,
-          "tradingValue": 296917979,
+          "ticker": "PODD",
+          "company": "Insulet Corporation",
+          "sector": "HEALTHCARE",
+          "industry": "Health Care Equipment",
+          "changePct": -3.1,
+          "close": 139.39999389648438,
+          "tradingValue": 100851435,
           "priceSource": "yahoo",
-          "marketCapB": 29.395,
-          "reason": "카카쿠닷컴 인수 제안 상향",
+          "marketCapB": 9.67,
+          "reason": "NXP USA와 구매 계약 개정",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -970,163 +881,24 @@
           "evidence": [
             {
               "type": "news",
-              "title": "EQT Consortium Further Raises Kakaku.com Offer to JPY3,751 Per Share",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeDBuNUxEUU5EVThWMjZRcWp0MjFwbXNmUWRjNEQxYlBpa1RBbGQxVWQ2RnpRbDRnUldNUzR5a0ZTR01Kb3ltT25Lcm1sM2JLcDFjRmNKQ3lLLWhuQ3JBcE0yNUpObi1PeDNzSHBOVFBOOExLNjRwelBNVk5BbjdvblBsZnFMdTNObW5WMW5QaWUxb3JnUk5fLUlLWF8tU2hBa01lVW9aUGtqZ0xDZ3REdEJHbHFxcW5OQjZ2V1BB?oc=5",
+              "title": "Insulet Corporation Enters into Amendment No. 2 to Purchase Agreement with NXP USA, Inc.",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXJvVEdyZEtBMTI3c0U2UlpQR1VXa054N3ZIMk9oUUR6MjZNVXpfMmRub2xhQ3VhN0ZVT2pLRk9HQ1BJSnAzS0sybHBveVp0VkJyZElOMzYtTUVmQzRpbWhTTTI1M1Z1N1VNSksxRHMzcWZIU0xEa1hhRU9QMUhLRjVMR3JlMDR3dlBsLXp0Mzk3eHhHSWZFY3JTMnBWOVNBUjJ1eDVGdw?oc=5",
+              "source": "Nasdaq",
+              "date": "2026-12-29"
+            },
+            {
+              "type": "news",
+              "title": "Insulet, NXP USA Extend Purchase Agreement",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRUI1Wi0xaGRZVnZMZm5CejBVck1BYlR1V3Fwa1RMNjRWSHRGUEVTQ01XWTZGRjlRa1hHalBBNTNQeGNxcVlzcDdwWEMzc3l6Zk5Edzh3WXpYVDVfWWRuSXBydnh2QTRNSnFFbHF2enkxRzZIWlU3dHV1Sy1STHdfallqRXUtbHc1dGNDNjNSWlh3amZfRGwwVkRn?oc=5",
               "source": "marketscreener.com",
-              "date": "2026-12-28"
+              "date": "2026-12-29"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "Oil & Gas Exploration & Production",
-            "avgPct": 0.42,
-            "n": 8,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "COIN",
-          "company": "Coinbase",
-          "sector": "FINANCIAL",
-          "industry": "Financial Exchanges & Data",
-          "changePct": -3.58,
-          "close": 98.08000183105469,
-          "tradingValue": 654557685,
-          "priceSource": "yahoo",
-          "marketCapB": 25.968,
-          "reason": "크리스마스 해킹으로 인한 손실 및 비트코인 하락",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbW9GVnE0WjFmaGxMek1sYUJOM3h1R0J0Tkt2YkoxSXYwNFZKb1dKOWNqNHlmc0JrTnFKNUpjWGF6ZXM2SHNUOUQxS0FMWGNLRXB0UDNyOUF3bU00b1F5clRzZ0FnUG0wdGlyOFFGYV8zX1pyTWpWRERkQ0s3Y0R3UEJaS2lRdk03SUpMLUJ3TkRucWVFMXVEWE9SZw?oc=5",
-              "source": "WSJ",
-              "date": "2026-12-28"
-            },
-            {
-              "type": "news",
-              "title": "Coinbase Stock Dinged by Christmas Day Hack, Bitcoin Drop",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU2VuUjFCMDZOdGRyZnBPODhObV9sN3FqdkFQbkJkYkVmekhsTXl5UnY4TUQ3Q3dDeURzOTU2R3EzLUh3RElHb1NadG5SMDQyV0NJeVpLSktLbjNDXzNvTzRfTVgwT2FnbzZSX295YkVBdkFnXzNpTTktZlJCVG16dzVibXJ2Y2RQTjhaQ1NUbWRPOWVfa25qQk9CSkZoUGpEME1MczE2TVJhS0EtbzNYWm1EbFZ5dw?oc=5",
-              "source": "Schaeffer's Investment Research",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Financial Exchanges & Data",
-            "avgPct": 0.03,
-            "n": 8,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "SMCI",
-          "company": "Supermicro",
-          "sector": "TECHNOLOGY",
-          "industry": "Technology Hardware, Storage & Peripherals",
-          "changePct": -3.43,
-          "close": 26.729999542236328,
-          "tradingValue": 518164917,
-          "priceSource": "yahoo",
-          "marketCapB": 17.621,
-          "reason": "주식 희석 우려",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Why Is Super Micro Computer (NASDAQ:SMCI) Stock Falling Today? SMCI Shares Slide 4% as Dilution Concerns Grow",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04d2ZxcFRtdmFEYlpjcDNEV20ybHNaMVZCbkRGR240OW1VZkpHdHBCbnRPYmFjT3BKM3EyUnRKZHprMWxPTWJ5Z3JWbzcteFpCejh4dTZoRTdyWDZRbVNuYkZySm5MUjkzUjZiOUJhcEoyaWpfanh2WGMyZnU4YTg?oc=5",
-              "source": "Stocks Down Under",
-              "date": "2026-12-28"
-            },
-            {
-              "type": "news",
-              "title": "SMCI Stock Sinks 6% as Supermicro Share Authorization Plan Stirs Dilution Fears",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWVpa2w5RWY5RjYxZy04Uy1aaExGWC1abnRTa0JXc2xrbWhCNjZOUEVFb09Td3hucHpYd2YwWU5PaWVKMlZfbVJZTktONGpDQnNvb1J1MkdkQjBoSVVLb3oxZ2k1UW1NNlQxVkJEcWFSSVZnMUZpRF9Uc2F2Q2gyblVWNXJCN25Gd0hhV3N6R3U2RGFuQW04bWlUZGIwck05UTlsM0J2QXpsbmVFangzNy14blN4QQ?oc=5",
-              "source": "CoinCodex",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Technology Hardware, Storage & Peripherals",
-            "avgPct": -0.69,
-            "n": 9,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "DELL",
-          "company": "Dell Technologies",
-          "sector": "TECHNOLOGY",
-          "industry": "Technology Hardware, Storage & Peripherals",
-          "changePct": -3.27,
-          "close": 357.6300048828125,
-          "tradingValue": 1537764675,
-          "priceSource": "yahoo",
-          "marketCapB": 222.994,
-          "reason": "AI 칩 수출 규제 및 엔비디아 공급망 변화",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Dell (NYSE:DELL) Stock Falls Nearly 4% as New AI Chip Export Rules and Nvidia Supply Shift Raise Growth Concerns",
-              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tTWhreVZSUDVhQTZwSzNfZmF5VmRyajF0Sjl2NWVfZzl0RXdZVG16YjhZcTJ6YjZxamlhcDhrWmFxX2FQVnRYQUYwM051N3Q5SnVhV3VKS1BqcXlGX003ZEF5MmRsWTUxeUxnWmlQR0UzTlJlWGNkLVZxZw?oc=5",
-              "source": "Stocks Down Under",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Technology Hardware, Storage & Peripherals",
-            "avgPct": -0.59,
-            "n": 9,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "NCLH",
-          "company": "Norwegian Cruise Line Holdings",
-          "sector": "CONSUMER CYCLICAL",
-          "industry": "Hotels, Resorts & Cruise Lines",
-          "changePct": -2.98,
-          "close": 17.899999618530273,
-          "tradingValue": 367389598,
-          "priceSource": "yahoo",
-          "marketCapB": 8.221,
-          "reason": "쿠바 파업 및 유가 공급 우려",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "RCL, CCH, NCLH Stocks Dip: US Cruise Liner Stocks Suffer Amid US Strike On Cuba, But Oil Supply Concerns Quickly Fade",
-              "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOblB3dUdPZnFuV2lzcE1UTjBPMTYwbUdrR21rd3ZOZlZ0MWFiRW1EaE9pNVdMY3FaZU5JYlhTYnJLVmJwWDlQMy1GUUphbzVxbVBIUzNJZ0F3eU13Ty1TNGxuemtKT3dxZ2JEUjF1dXVtWm9UaGdUYk9sTm9fTnpIblVnZXJNUUI2YV9TNDBjWFh5M3FIaXVnOGNVdGxZU0tzREg1Tzd0dkVIWXoyQzZvRkUxOEhlQ0oxeXFNbnZyOEdSa19LMEhSMVdKc2laSUZ6OUw2ZTRBbks5Sm5vQUdyS2IzYXNkNVNRUmJ4aDlFMU5iVXB3X1BheHdESndERXVFM2JrMWI2Vml6WjdhMUE?oc=5",
-              "source": "Stocktwits",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Hotels, Resorts & Cruise Lines",
-            "avgPct": -0.77,
-            "n": 7,
+            "name": "Health Care Equipment",
+            "avgPct": -0.6,
+            "n": 15,
             "weighting": "시총가중"
           }
         }
@@ -1136,16 +908,16 @@
       "criteria": "전체 시장(시총·거래대금 하한 없음) · ETF 제외 · 등락률 ±3% 이상 · 방향별 최대 20종목",
       "up": [
         {
-          "ticker": "DLTR",
-          "company": "Dollar Tree",
-          "sector": "CONSUMER DEFENSIVE",
-          "industry": "Consumer Staples Merchandise Retail",
-          "changePct": 4.26,
-          "close": 153.5800018310547,
-          "tradingValue": 389125190,
+          "ticker": "IONQ",
+          "company": "IonQ",
+          "sector": "TECHNOLOGY",
+          "industry": "Computer Hardware",
+          "changePct": 8.39,
+          "close": 32.04999923706055,
+          "tradingValue": 2145355798,
           "priceSource": "yahoo",
-          "marketCapB": 28.554,
-          "reason": "경쟁사 대비 강한 거래일",
+          "marketCapB": 14.835,
+          "reason": "양자 컴퓨팅 관련 주요 성과 달성 및 편입 기대감",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -1154,57 +926,297 @@
           "evidence": [
             {
               "type": "news",
-              "title": "Dollar Tree Inc. stock outperforms competitors on strong trading day",
-              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTGlsQXA0ZF82VzdoVjluZ0VrbkItUDhyNzVXT3hQdkhnUjMyLV9pQW52REVWLXpqQjhSOWJwdWxON0pTMVp1ZDBYVS1vY2RTZDBkTXotX0R5MDJuMGJnY2JxalFKcVp1aFduTWN0d2syLVh5bFlQRDRaWWQ1azlHM0UtaXk4WTEzZGxjdkJZUDhxMUJ1dTVUb1IzUU9qWFh6X21NRHFxVENaVjZVVWZWZGFlN09vT1hUYWN5ZElrZ1VpdHZVZnc?oc=5",
-              "source": "MarketWatch",
-              "date": "2026-12-28"
+              "title": "IonQ Delivers a Big Moment for Quantum Stocks",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
+              "source": "Barron's",
+              "date": "2026-12-29"
             },
             {
               "type": "news",
-              "title": "Target and Dollar Tree Stocks Rise. Retailers Buck the Market Selloff.",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGJDdDh6QTI4UWVWNGViazlEazlTenpWbXF1N2ZiN0FCY2EzSzFoZTdvbjkyaE94cUNCand2emVkY2l5N18zY1FCbEJlZHZpSUxBMkpNYmdadWxkbHB5RkFGX3Q1VnJ3NXJBSjBRWmhlOU9HNFhtdUkxZ091WjlQNEpUeEZ4YlJPYm80?oc=5",
-              "source": "Barron's",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "CONSUMER DEFENSIVE",
-            "avgPct": 0.08,
-            "n": 32,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "LRCX",
-          "company": "Lam Research",
-          "sector": "TECHNOLOGY",
-          "industry": "Semiconductor Materials & Equipment",
-          "changePct": 3.84,
-          "close": 185.92999267578125,
-          "tradingValue": 1753427484,
-          "priceSource": "yahoo",
-          "marketCapB": 232.258,
-          "reason": "수출 통제법 이후 주가 반등",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
+              "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That.",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1pfZXczYXpFZm1OMGN1ZDdhRFlVb19GVEFZMXdKZm93TTdpNjJDZkVxMWFLUVdMNzVTTFlkMWp0RnJYTmVzTkdnNXlpclg3NnBKY0ZDaGpkUS1JM1JZRXM4WjNHNTZLX0E1UE52azhnUFBhOHlQSjBiSk10QVVWSXRmbmdsUGZvcHlqTFU2ZV8xdTAwN2YtQXZhZjhUYzI3eWlTSk5KcWNsRDJ6Njg3SHBBVWxkMV9VLWc?oc=5",
+              "source": "The Motley Fool",
+              "date": "2026-12-29"
+            },
             {
               "type": "news",
-              "title": "Lam Research stock rebounds after new export control law",
-              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFM1RmkzR2t0UG9VMHdsMkJvWlZtaEFtY2FfcHI0RlIzVmlsdVpjOS1CNmJ4ZFdvYnpCZmN2UDFPRm1VQlJEMmdXRXB6bTNTWmprQXE5S3A4dlFaUktBRnlIckY0cHhRWVFFa2FXQXVXVkFSQzE4YWJJTTlKTTdWaXBjVl91OFh4QUY1MUx4SVhRVTNRdndrbEhVbHdOMDhGU3hWWTVQc3haU1F4dmpV?oc=5",
-              "source": "StreetInsider",
-              "date": "2026-12-28"
+              "title": "IonQ stock skyrockets 16% after major Wall Street milestone",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONW55QzdqQ2JaRFJRc2o2SEJoN3lhc25DUV9kYmQ5czc3Zk9Qbks3OVBqR2FXUnZKd0FRVWVyTmhCNkhSZGxYRmtWTHJrN1lSbkJ2YnZQaEtBaE5SNWZFYnh3Skp2QXB5VW5yS04wMEV3TWZXZzB1cG9TRWNVeFRfR1dGSk16SmRzdGF2Qlpsc1FzMUpLc3lUVW1jUkUxWkF5ckVr?oc=5",
+              "source": "TheStreet",
+              "date": "2026-12-29"
             }
           ],
           "sectorMove": {
             "level": "섹터",
             "name": "TECHNOLOGY",
-            "avgPct": -0.18,
+            "avgPct": -0.65,
             "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "MRNA",
+          "company": "Moderna",
+          "sector": "HEALTHCARE",
+          "industry": "Biotechnology",
+          "changePct": 6.89,
+          "close": 251.0,
+          "tradingValue": 2102694519,
+          "priceSource": "yahoo",
+          "marketCapB": 101.56,
+          "reason": "",
+          "reasonStatus": "failed",
+          "sectorNote": "",
+          "tags": [],
+          "evidence": [],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Biotechnology",
+            "avgPct": 0.37,
+            "n": 8,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "OKTA",
+          "company": "Okta, Inc.",
+          "sector": "TECHNOLOGY",
+          "industry": "Application Software",
+          "changePct": 4.99,
+          "close": 242.5,
+          "tradingValue": 651203438,
+          "priceSource": "yahoo",
+          "marketCapB": 42.429,
+          "reason": "와이오밍주 사이버 공격 비상사태 선포",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Okta shares rally as Wyoming cyberattacks put login security in focus",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3hIWmlhLVNEUnZTamFHdkFpenI0aDY5UFlzWXJRamNkZGE3QVpid2JzN3pmTnRsWmZXMlNKSkE2dGp2LUpGOG1QWmtDRFNtZ1B3TkhfSFduRk05RUhjX1JVQkFOMzNMbjROeGxwdlBDN2Y2ZFZBSzBlNmZkMTJRVmtSM1ZCVU5yVGF4V2VaMGRWM3lxWWx0cjhHeEw?oc=5",
+              "source": "PrimeXBT",
+              "date": "2026-12-29"
+            },
+            {
+              "type": "news",
+              "title": "Okta stock climbs after Wyoming declares cyberattack state of emergency",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40dWg0VmZYU0o2OG1xLXRoN1pGNkthRER2TkRmTkFHSnNvcFh2Z3pfMnhteDdDZWl4ZlhOcDAzSmtNSE84R01jSldVYkg2YW12RnlEeVZOSzRBUThValhLZGVqVktXTzllcGhrQnladw?oc=5",
+              "source": "Crypto Briefing",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Application Software",
+            "avgPct": -0.24,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "AKAM",
+          "company": "Akamai Technologies",
+          "sector": "TECHNOLOGY",
+          "industry": "Internet Services & Infrastructure",
+          "changePct": 4.02,
+          "close": 122.0,
+          "tradingValue": 466444186,
+          "priceSource": "yahoo",
+          "marketCapB": 17.596,
+          "reason": "경쟁사 대비 강한 거래량 기록",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Akamai Technologies Inc. stock outperforms competitors on strong trading day",
+              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNno1Q0o3VmVMMTdFUlJ3ZC1YbUJGWE9VSFVaMWYwXzVXWlp3ZFljRmRqSDNOQ3VNXzB5ZEh1NWsyTXpVdlB1WjZXVm5NZjdTNWRudXJISE80WjlBcW4xb1Jrc2NaZXBST01WQjdON2ZIVjNFWEhIYUNfbGtYS1FTUVprcmlkVWlNUkh2UDRFY1JHM0tDLUNHNEFVQ082b0lHZkRpUThKYVg0RDdxS2ozOGI2Yk5ZdWt4M0tqMjVGWF9ZN0RRNHMxZkVQU19ZRXVt?oc=5",
+              "source": "MarketWatch",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "TECHNOLOGY",
+            "avgPct": -0.64,
+            "n": 76,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "VLO",
+          "company": "Valero Energy",
+          "sector": "ENERGY",
+          "industry": "Oil & Gas Refining & Marketing",
+          "changePct": 3.18,
+          "close": 377.7099914550781,
+          "tradingValue": 720596633,
+          "priceSource": "yahoo",
+          "marketCapB": 105.337,
+          "reason": "정유업체 호조 및 지정학적 공급 위험",
+          "reasonStatus": "ok",
+          "sectorNote": "Oil & Gas Refining & Marketing 업종 동반 상승(Marathon Petroleum·Phillips 66 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Valero Energy gains as investors weigh refinery tailwinds and geopolitical supply risk",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNS12cXZIUDR1eFY0NnNWYnZWMnBta2E1QU41aHZMdjZnYUlRLVhoQUZpNFhzcDg5STVHN18wSE1rbHNNSHBTcmZCLUxCamR5Zjl3VzFQcFphY1lCVGwybDgyMWNxc2hJUG1pMmdYX3kzRVcxN2w0Vi1FTm9hcWtJS1pGNm4zTklnTUR3QWgySm5DMnhpaktmTVM5aUhTYVFrZS0xSk1GMFRuZ2I3V3hnWWlYVlFtc2k2SDVJ?oc=5",
+              "source": "Quiver Quantitative",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "ENERGY",
+            "avgPct": 1.17,
+            "n": 21,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "MPC",
+          "company": "Marathon Petroleum",
+          "sector": "ENERGY",
+          "industry": "Oil & Gas Refining & Marketing",
+          "changePct": 3.06,
+          "close": 376.57000732421875,
+          "tradingValue": 543340813,
+          "priceSource": "yahoo",
+          "marketCapB": 102.533,
+          "reason": "자산 매각, 자사주 매입, 정제 경제성",
+          "reasonStatus": "ok",
+          "sectorNote": "Oil & Gas Refining & Marketing 업종 동반 상승(Valero Energy·Phillips 66 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Marathon Petroleum gains as investors weigh asset-sale proceeds, buybacks, and strong refining economics",
+              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMXZDN0traHhJVXpNb1A4NkhoWTRwamlXZTZiZ3Q4TVlPdGpJNjNWb1FBUVBJbXVUeGtoenlkVnViVWxZUzZ5Z3dfZ0xBWTNVeWxUNmFuYloxX29SUWVyZF9tMDU0US0zUnMwU1dvdzdLelRLNlRHLW80V0REQ2NNb0J5WkNFRjMwTlcwcXE0UFZtdkJZWDlzWFRCUzNTQkJ2alBzcEl3Q3pkQTVUN1lfaXpzYTdteXhWd2VEWWhrR1duM1ZIU3ZCZDhrZUNJNFJzR0FFLUdxQTI?oc=5",
+              "source": "Quiver Quantitative",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "ENERGY",
+            "avgPct": 1.18,
+            "n": 21,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "PSX",
+          "company": "Phillips 66",
+          "sector": "ENERGY",
+          "industry": "Oil & Gas Refining & Marketing",
+          "changePct": 3.11,
+          "close": 261.8500061035156,
+          "tradingValue": 463961290,
+          "priceSource": "yahoo",
+          "marketCapB": 102.14,
+          "reason": "강력한 정제 배경 및 2027년 성장 계획",
+          "reasonStatus": "ok",
+          "sectorNote": "Oil & Gas Refining & Marketing 업종 동반 상승(Valero Energy·Marathon Petroleum 등)",
+          "tags": [
+            "섹터동조",
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "Phillips 66 Rises as Investors Weigh Strong Refining Backdrop and 2027 Growth Plans",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVENKeS1LV2U5c1pEWjlrOG1ZLXJHSTRvcFpRRGNaMVByeHJtSEExU3JFR0JETDRZUTFCZWRCbW0wcTZKaVBmcm80aW56MnRqVWRDZDdXZkRQdEFmQ3lubnI5VVRydHJVVlZUNnl1WVBxQ2FVUnRSOFhqd1pGMkZZaWFGeGhSVU1GOUp3Ri13WnB1dnFPcU5mMHVhQnFJbGI2amswdzlvZXpZX1ZqeWEtS04yV2JKNW8?oc=5",
+              "source": "Quiver Quantitative",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "ENERGY",
+            "avgPct": 1.18,
+            "n": 21,
+            "weighting": "시총가중"
+          }
+        }
+      ],
+      "down": [
+        {
+          "ticker": "MU",
+          "company": "Micron Technology",
+          "sector": "TECHNOLOGY",
+          "industry": "Semiconductors",
+          "changePct": -4.54,
+          "close": 712.3499755859375,
+          "tradingValue": 20268350673,
+          "priceSource": "yahoo",
+          "marketCapB": 805.422,
+          "reason": "미 국방부, 최대 경쟁사 제재 명단 제외",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock.",
+              "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWjFZZEMzQ0sxVnAxQmlBQ29BbjNBR2tmRHBfUU5xeXkxcjFJSmlRM1I0dlI5M18zeDl5V0t2RHNCZzdZTFFoaXItb0VSOXFVZFlwcmViYzlsX1lyNm1ac3RaRWdOX28xQkZwM2hRY095ZE1uN2VmYjhEWDU1cDRQQTc5cDR1VmFGc3d6Rk95RVRWZHF3cVNiS0ZFY1AySVNiS2NkRXRNZThta3JhWXVKOEp6cU9qc29OM3RKak9CZElxR05BcjlncHNTb3hBN3VxRG5HSDVGa0thc0Z1NUU2WGtLZERhVXY3VDFPc1h4cU5FaUFiZy1Tcg?oc=5",
+              "source": "The Motley Fool",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "업종",
+            "name": "Semiconductors",
+            "avgPct": -1.31,
+            "n": 14,
+            "weighting": "시총가중"
+          }
+        },
+        {
+          "ticker": "RDDT",
+          "company": "Reddit",
+          "sector": "COMMUNICATION SERVICES",
+          "industry": "Interactive Media & Services",
+          "changePct": -3.93,
+          "close": 107.66999816894531,
+          "tradingValue": 557755139,
+          "priceSource": "yahoo",
+          "marketCapB": 20.79,
+          "reason": "구글 데이터 관련 논의",
+          "reasonStatus": "ok",
+          "sectorNote": "",
+          "tags": [
+            "뉴스"
+          ],
+          "evidence": [
+            {
+              "type": "news",
+              "title": "What Is Weighing on Reddit (NYSE:RDDT) Shares Down 3.30% Amid Google Data Talks?",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMm9NT2l4UjVWZFNwam40TERYZXpQRzBnNHFyaVd6cnVxSlpoUnVWanVUV2hUbE9tVHJhZlVlTnBQc0hDZG1OenJhTG45OHdpOGpSSTlLVXJLNGRld1l4WDRkWV9sZUF6bHBEeG9YMTBhOVFDRmtYNC11c0lHUWZIelpfZkswRTBqYXBiWmlCVXBmcEllWnpFNHBrVzBmSFlRd0lBSjVPV0Jqdk5MZ2lGclJvWQ?oc=5",
+              "source": "Kalkine",
+              "date": "2026-12-29"
+            }
+          ],
+          "sectorMove": {
+            "level": "섹터",
+            "name": "COMMUNICATION SERVICES",
+            "avgPct": -1.19,
+            "n": 20,
             "weighting": "시총가중"
           }
         },
@@ -1213,12 +1225,12 @@
           "company": "Teradyne",
           "sector": "TECHNOLOGY",
           "industry": "Semiconductor Materials & Equipment",
-          "changePct": 3.5,
-          "close": 228.05999755859375,
-          "tradingValue": 588938945,
+          "changePct": -3.4,
+          "close": 220.30999755859375,
+          "tradingValue": 588080526,
           "priceSource": "yahoo",
-          "marketCapB": 35.606,
-          "reason": "GF 점수 89/100 기록",
+          "marketCapB": 34.396,
+          "reason": "AI 인프라 수요 강세",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -1227,227 +1239,31 @@
           "evidence": [
             {
               "type": "news",
-              "title": "Teradyne (TER) Jumps 3.5%, GF Score 89/100",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNUZqNVp1ODUtV1Vod2NtZU1wSTNKRUdZZ0RfcGtkX09WeGhWLVI3alpkUWg1VHZjMGZDV3lERFZ2NVc0VDRCekU2RkFBWHJrU0VrTDdvUnpkSkdIX0ZIZzZmaC1lQTZseGVBZlhKNnQzaUFhdXRQY2J3ajdDczQxeA?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-28"
+              "title": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC?",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXVxNW5lcTVsbFQtWl9GRUxOSjROZ2xFU1VMdHNIN1ZfbWkxQXV5Q2x2M2cxWnR4YmpKbGFWR1A3NURqZ1JYYkdGd3dXX01BOGpZQVk5c1BuUFhsZUNSVy1vNzh2Z253QmNiTzkxdkJVMXpubGtReWZGUGota0d6Zjk2a2NEM3psQmx0aFpUSmJDMkU3SExJR0Zyaw?oc=5",
+              "source": "Nasdaq",
+              "date": "2026-12-29"
             }
           ],
           "sectorMove": {
             "level": "섹터",
             "name": "TECHNOLOGY",
-            "avgPct": -0.15,
+            "avgPct": -0.64,
             "n": 76,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "DG",
-          "company": "Dollar General",
-          "sector": "CONSUMER DEFENSIVE",
-          "industry": "Consumer Staples Merchandise Retail",
-          "changePct": 3.52,
-          "close": 144.4199981689453,
-          "tradingValue": 316822093,
-          "priceSource": "yahoo",
-          "marketCapB": 31.54,
-          "reason": "EVP, 스토어 운영 부문 지분 매도",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Dollar General EVP, Store Operations Sold Shares Worth Over $841K",
-              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWmRTcWpiOTkycTFwY1kzZ1o2SDVjUThsOGNReFd5dE1jUHpBQXdHUm9mV2NYaC1oaFpfV2JidTIwNmRqNTloUXVZb1ZQdDI0UDNJRWxaZktVMzg3eldqX0hhdnZkdncwc0ZhZ2E3TzhIckdnTUZxU2ZIcGtjZ3Rwa2FsRVRRYV9FQVhubXUzaHJ2ZFZXNGx2Ymo5bDBJUnhYMmQ3TkpDZDZ4aWNjMm1zZHpaNE9LZVFkQUxIcWh1U3ZhNnc?oc=5",
-              "source": "TradingView",
-              "date": "2026-12-28"
-            },
-            {
-              "type": "news",
-              "title": "Dollar General EVP Herrmann Sells 6,000 Shares",
-              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTRmUG1lMWNIVkUzeFZ5Q0RLajZJUlNsRWxIZXFfLTRSUU5saHNLeWhRVGVoSzZGcTBtWlphRWlIYWZrWjVZbkNMRTl6VVVmNVF6QjJPcGRlbDVzOVVzT1pMOWNqbXVoTXUzTThTazVnMUdmZldrMkNUQVJhbFNaLUpLNXVZaDc5Mkl3cDdUMFB4TTVydmZzLS12TTZtMVpXNTFmQ1VyUUNwN3FBVFpYMA?oc=5",
-              "source": "StockTitan",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "CONSUMER DEFENSIVE",
-            "avgPct": 0.09,
-            "n": 32,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "HSY",
-          "company": "Hershey Company (The)",
-          "sector": "CONSUMER DEFENSIVE",
-          "industry": "Packaged Foods & Meats",
-          "changePct": 3.15,
-          "close": 180.25,
-          "tradingValue": 303155085,
-          "priceSource": "yahoo",
-          "marketCapB": 36.227,
-          "reason": "",
-          "reasonStatus": "failed",
-          "sectorNote": "",
-          "tags": [],
-          "evidence": [],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Packaged Foods & Meats",
-            "avgPct": 0.65,
-            "n": 7,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "LULU",
-          "company": "Lululemon Athletica",
-          "sector": "CONSUMER CYCLICAL",
-          "industry": "Apparel, Accessories & Luxury Goods",
-          "changePct": 3.02,
-          "close": 99.08000183105469,
-          "tradingValue": 312927243,
-          "priceSource": "yahoo",
-          "marketCapB": 10.692,
-          "reason": "뚜렷한 재료 확인 안 됨",
-          "reasonStatus": "none",
-          "sectorNote": "",
-          "tags": [
-            "불명"
-          ],
-          "evidence": [],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "CONSUMER CYCLICAL",
-            "avgPct": -0.51,
-            "n": 47,
-            "weighting": "시총가중"
-          }
-        }
-      ],
-      "down": [
-        {
-          "ticker": "MRNA",
-          "company": "Moderna",
-          "sector": "HEALTHCARE",
-          "industry": "Biotechnology",
-          "changePct": -6.39,
-          "close": 234.82000732421875,
-          "tradingValue": 2054848596,
-          "priceSource": "yahoo",
-          "marketCapB": 95.013,
-          "reason": "단기 상승세 둔화",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Moderna loses 8% as one-month gains cool (MRNA)",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObUM1UlgwcUJrdDlKN2ROT0hjRUVUVnFQam9yZi15ZVJSOHoxVnk2TjRYaFRBUXBIZm9Ka0Y1NkhYcFhPRFRHVVBtRFFFb055a2t5SGJwMlQ2bWxoUW9DZF8yOHlSdXlVUzhueVA2VHl1NWpVYmlPU3lzN25ralFjZUctX2ttZkhENXBCN2VR?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Biotechnology",
-            "avgPct": 0.09,
-            "n": 8,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "IONQ",
-          "company": "IonQ",
-          "sector": "TECHNOLOGY",
-          "industry": "Computer Hardware",
-          "changePct": -4.67,
-          "close": 29.56999969482422,
-          "tradingValue": 628580040,
-          "priceSource": "yahoo",
-          "marketCapB": 13.687,
-          "reason": "중국 반도체법 압박 및 주식 과잉 공급",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "IonQ Stock Slides on China Chip Law Pressure",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOXdHQ19LTzNUZFcxc0dVd1FPYUFfRFo5bW13Zjd4UFFTSm9DSF9ONnNfTnh1MGctbXM1WGUtei1JVFlIci1qekxhdms5Tmt6Yk9INmN4SnpveW1jaVdYdVFLal8zMHZaZUlJLURmS3gtZ1VqMmRPemJpTjZTdGNlQWRmQUhZOGM3aEk0d0ZocHdTOW5zWkFmeV9UcGk0YUJHRUdIYklPSUc?oc=5",
-              "source": "Benzinga",
-              "date": "2026-12-28"
-            },
-            {
-              "type": "news",
-              "title": "IonQ stock drops on chip export law and share overhang",
-              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2dMS0RHVmJRQzQwQjU0a2hnSEY2N05GNURYUXJGS21tUDVvczFVZ0piZmlTUGs0UDEzanE3NzVWejJaVHM3cmRFSjB3aWZZcndvX2xxVk1aOHR3dGJMMlhxcWVoZ3BPRUVhR2JkVW1Zc3A4S0VJMGZGYkVQZWxsMVNsQWRDblhyMmtnTjRlQkplUGJVYU9pem9QNEw0VWFYdmpUQkJPOFMzWUUz?oc=5",
-              "source": "StreetInsider",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "섹터",
-            "name": "TECHNOLOGY",
-            "avgPct": -0.14,
-            "n": 76,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "EXE",
-          "company": "Expand Energy",
-          "sector": "ENERGY",
-          "industry": "Oil & Gas Exploration & Production",
-          "changePct": -4.39,
-          "close": 82.36000061035156,
-          "tradingValue": 230386783,
-          "priceSource": "yahoo",
-          "marketCapB": 19.022,
-          "reason": "천연가스 가격 하락 영향",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Why Is Expand Energy (EXE) Stock Down Today? Natural Gas Slump Hits Producers",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2p1cF9rVnRLTmw4UFZneGJsTGYwdEZJLTZFb195WUxjNExUY1hJV2dVcHBOYTBMck1QY19jcVpybkQtbFlsb2dmR1BNY252OGtPaG9hUWp2bUwwckgxR2VnV2lOaHRad1BIYmZMMTJpQzVpaTR0WVhyb0FBME9ZWm9BY242M2p2Rko0eFJMaFI3ay1vVVNkUFotUzlQTW50dkFxU1h4VVRXOGxIWDFCX3EwUQ?oc=5",
-              "source": "GuruFocus",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Oil & Gas Exploration & Production",
-            "avgPct": 0.37,
-            "n": 8,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "RKLB",
-          "company": "Rocket Lab",
+          "ticker": "UBER",
+          "company": "Uber",
           "sector": "INDUSTRIALS",
-          "industry": "Aerospace & Defense",
-          "changePct": -3.96,
-          "close": 54.20500183105469,
-          "tradingValue": 686045497,
+          "industry": "Passenger Ground Transportation",
+          "changePct": -3.29,
+          "close": 58.86000061035156,
+          "tradingValue": 1232776684,
           "priceSource": "yahoo",
-          "marketCapB": 36.478,
-          "reason": "이라듐 인수 거래에 대한 부정적 평가",
+          "marketCapB": 120.186,
+          "reason": "사우디 투자자 지분 매각",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -1456,64 +1272,45 @@
           "evidence": [
             {
               "type": "news",
-              "title": "Rocket Lab: I Think The Iridium Acquisition Is A Bad Deal (NASDAQ:RKLB)",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNlJNTWhTdlYzajRJMlNMSUVIUEgycWpuOEZXaVU1ZzhadGV5LXJpRHJrR1pGT3Y0Ni00MFRFU0VFVkJGdnY1YUxZdUZUNDFvRWlxSlNhZFFMcVRyalU3bmJQV0hoY1RjSS1sME1xcllWbGpDbGNBb3AycDlkU1NfcWE3WDZLVm1IY2w5SWh5cDdUbmtUTWJLTVRxMENGQQ?oc=5",
-              "source": "Seeking Alpha",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Aerospace & Defense",
-            "avgPct": -0.28,
-            "n": 13,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "HOOD",
-          "company": "Robinhood Markets",
-          "sector": "FINANCIAL",
-          "industry": "Investment Banking & Brokerage",
-          "changePct": -3.67,
-          "close": 73.83000183105469,
-          "tradingValue": 832454460,
-          "priceSource": "yahoo",
-          "marketCapB": 66.483,
-          "reason": "암호화폐 약세 및 위험 회피 심리",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
+              "title": "Uber shares fall as Kingdom Holding discloses partial stake sale",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWg3RVpxSU05ZE1kNW95NEFtLVNDcDJsNVJSbVNQM2tzRGZBSHVVTzRMQUtWd0dXV21IYS1kM01RWS1LN2NFTUtPZHQ3VXZsT0tULWxvM211dktXM245SmYzZnJmZ1FFc0M2bzR4Yzdfc3VvSXB3akZOa0R5ZEhncll4ZTBvYW9YYTZRMm5wVGxVUEpBWFE?oc=5",
+              "source": "PrimeXBT",
+              "date": "2026-12-29"
+            },
             {
               "type": "news",
-              "title": "Robinhood slips as crypto weakness and risk-off sentiment weigh on trading-linked names",
-              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjZiZnNFV0d2aDVPUjFQTHgyMnk2SGkzNFhIWld5T2FSUWdfSlhsRHY1QkxSaG0xc1pSYXNJNUxpdlR6MDl4eFN5NDJpSVVVZTNPUE5KNjFEVzhOc1A1Z3RiY2h6eDNUdF85bHhGWjVUVThkd0J1WENrQkxidm5fMm9vM2p2NXNWWmprVndFM2ZGeUMyMjNlbG1sOTNsRm5YaUxJX04ySWh5UU5hX1pELS14a0JoeFBQVWxnbQ?oc=5",
+              "title": "Uber shares drop as Saudi investor sells stake amid $2.07B divestiture",
+              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1pUZm4xajJTOV9rUmJoR1lRVVJXN0lTcWJxNGFXWUd1RWJhSExxel9CSEV6c0x3Z1h6b2s1VGl5VXpxZ1k3OWYyZ0lfR2JOejVpMENmRXdJSTVMMkJzcVd4Q1V1b0htWnVwZU40TGNEa21uRTdPMEpreXNoU01UYnRaNGhodUQxNlM1UHFHZFFWYTMwUUItSFp1cXAzNnppak9wVkdaSU9EelRHdEJWTkpYVEFnenNaV3d0VHkybjZjbENN?oc=5",
+              "source": "StreetInsider",
+              "date": "2026-12-29"
+            },
+            {
+              "type": "news",
+              "title": "Uber Falls as Large Shareholder Sale Appears to Pressure Shares",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEd1Yl9uQXF5cjJXajhMTTZMXzhiRlNNN3dEeHZaWFA5cjJOOVVFTGl1NkZDeEU4LTlfclJ3bzluY19IaWZrWFVvN2phN3dmT29JQWJqYy1wQ3liX3F5TXljT2pxbkRYTElVN2JDbHk4alVlcjQ1blBudkZpdS1xUDMyWFhIejV3UTFORFp2VjhyMVdibE1lZjJWV1o?oc=5",
               "source": "Quiver Quantitative",
-              "date": "2026-12-28"
+              "date": "2026-12-29"
             }
           ],
           "sectorMove": {
-            "level": "업종",
-            "name": "Investment Banking & Brokerage",
-            "avgPct": -0.49,
-            "n": 5,
+            "level": "섹터",
+            "name": "INDUSTRIALS",
+            "avgPct": -0.24,
+            "n": 82,
             "weighting": "시총가중"
           }
         },
         {
-          "ticker": "EQT",
-          "company": "EQT Corporation",
-          "sector": "ENERGY",
-          "industry": "Oil & Gas Exploration & Production",
-          "changePct": -3.61,
-          "close": 46.9900016784668,
-          "tradingValue": 296917979,
+          "ticker": "PODD",
+          "company": "Insulet Corporation",
+          "sector": "HEALTHCARE",
+          "industry": "Health Care Equipment",
+          "changePct": -3.1,
+          "close": 139.39999389648438,
+          "tradingValue": 100851435,
           "priceSource": "yahoo",
-          "marketCapB": 29.395,
-          "reason": "카카쿠닷컴 인수 제안 상향",
+          "marketCapB": 9.67,
+          "reason": "NXP USA와 구매 계약 개정",
           "reasonStatus": "ok",
           "sectorNote": "",
           "tags": [
@@ -1522,163 +1319,24 @@
           "evidence": [
             {
               "type": "news",
-              "title": "EQT Consortium Further Raises Kakaku.com Offer to JPY3,751 Per Share",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeDBuNUxEUU5EVThWMjZRcWp0MjFwbXNmUWRjNEQxYlBpa1RBbGQxVWQ2RnpRbDRnUldNUzR5a0ZTR01Kb3ltT25Lcm1sM2JLcDFjRmNKQ3lLLWhuQ3JBcE0yNUpObi1PeDNzSHBOVFBOOExLNjRwelBNVk5BbjdvblBsZnFMdTNObW5WMW5QaWUxb3JnUk5fLUlLWF8tU2hBa01lVW9aUGtqZ0xDZ3REdEJHbHFxcW5OQjZ2V1BB?oc=5",
+              "title": "Insulet Corporation Enters into Amendment No. 2 to Purchase Agreement with NXP USA, Inc.",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXJvVEdyZEtBMTI3c0U2UlpQR1VXa054N3ZIMk9oUUR6MjZNVXpfMmRub2xhQ3VhN0ZVT2pLRk9HQ1BJSnAzS0sybHBveVp0VkJyZElOMzYtTUVmQzRpbWhTTTI1M1Z1N1VNSksxRHMzcWZIU0xEa1hhRU9QMUhLRjVMR3JlMDR3dlBsLXp0Mzk3eHhHSWZFY3JTMnBWOVNBUjJ1eDVGdw?oc=5",
+              "source": "Nasdaq",
+              "date": "2026-12-29"
+            },
+            {
+              "type": "news",
+              "title": "Insulet, NXP USA Extend Purchase Agreement",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRUI1Wi0xaGRZVnZMZm5CejBVck1BYlR1V3Fwa1RMNjRWSHRGUEVTQ01XWTZGRjlRa1hHalBBNTNQeGNxcVlzcDdwWEMzc3l6Zk5Edzh3WXpYVDVfWWRuSXBydnh2QTRNSnFFbHF2enkxRzZIWlU3dHV1Sy1STHdfallqRXUtbHc1dGNDNjNSWlh3amZfRGwwVkRn?oc=5",
               "source": "marketscreener.com",
-              "date": "2026-12-28"
+              "date": "2026-12-29"
             }
           ],
           "sectorMove": {
             "level": "업종",
-            "name": "Oil & Gas Exploration & Production",
-            "avgPct": 0.42,
-            "n": 8,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "COIN",
-          "company": "Coinbase",
-          "sector": "FINANCIAL",
-          "industry": "Financial Exchanges & Data",
-          "changePct": -3.58,
-          "close": 98.08000183105469,
-          "tradingValue": 654557685,
-          "priceSource": "yahoo",
-          "marketCapB": 25.968,
-          "reason": "크리스마스 해킹으로 인한 손실 및 비트코인 하락",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbW9GVnE0WjFmaGxMek1sYUJOM3h1R0J0Tkt2YkoxSXYwNFZKb1dKOWNqNHlmc0JrTnFKNUpjWGF6ZXM2SHNUOUQxS0FMWGNLRXB0UDNyOUF3bU00b1F5clRzZ0FnUG0wdGlyOFFGYV8zX1pyTWpWRERkQ0s3Y0R3UEJaS2lRdk03SUpMLUJ3TkRucWVFMXVEWE9SZw?oc=5",
-              "source": "WSJ",
-              "date": "2026-12-28"
-            },
-            {
-              "type": "news",
-              "title": "Coinbase Stock Dinged by Christmas Day Hack, Bitcoin Drop",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU2VuUjFCMDZOdGRyZnBPODhObV9sN3FqdkFQbkJkYkVmekhsTXl5UnY4TUQ3Q3dDeURzOTU2R3EzLUh3RElHb1NadG5SMDQyV0NJeVpLSktLbjNDXzNvTzRfTVgwT2FnbzZSX295YkVBdkFnXzNpTTktZlJCVG16dzVibXJ2Y2RQTjhaQ1NUbWRPOWVfa25qQk9CSkZoUGpEME1MczE2TVJhS0EtbzNYWm1EbFZ5dw?oc=5",
-              "source": "Schaeffer's Investment Research",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Financial Exchanges & Data",
-            "avgPct": 0.03,
-            "n": 8,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "SMCI",
-          "company": "Supermicro",
-          "sector": "TECHNOLOGY",
-          "industry": "Technology Hardware, Storage & Peripherals",
-          "changePct": -3.43,
-          "close": 26.729999542236328,
-          "tradingValue": 518164917,
-          "priceSource": "yahoo",
-          "marketCapB": 17.621,
-          "reason": "주식 희석 우려",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Why Is Super Micro Computer (NASDAQ:SMCI) Stock Falling Today? SMCI Shares Slide 4% as Dilution Concerns Grow",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04d2ZxcFRtdmFEYlpjcDNEV20ybHNaMVZCbkRGR240OW1VZkpHdHBCbnRPYmFjT3BKM3EyUnRKZHprMWxPTWJ5Z3JWbzcteFpCejh4dTZoRTdyWDZRbVNuYkZySm5MUjkzUjZiOUJhcEoyaWpfanh2WGMyZnU4YTg?oc=5",
-              "source": "Stocks Down Under",
-              "date": "2026-12-28"
-            },
-            {
-              "type": "news",
-              "title": "SMCI Stock Sinks 6% as Supermicro Share Authorization Plan Stirs Dilution Fears",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWVpa2w5RWY5RjYxZy04Uy1aaExGWC1abnRTa0JXc2xrbWhCNjZOUEVFb09Td3hucHpYd2YwWU5PaWVKMlZfbVJZTktONGpDQnNvb1J1MkdkQjBoSVVLb3oxZ2k1UW1NNlQxVkJEcWFSSVZnMUZpRF9Uc2F2Q2gyblVWNXJCN25Gd0hhV3N6R3U2RGFuQW04bWlUZGIwck05UTlsM0J2QXpsbmVFangzNy14blN4QQ?oc=5",
-              "source": "CoinCodex",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Technology Hardware, Storage & Peripherals",
-            "avgPct": -0.69,
-            "n": 9,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "DELL",
-          "company": "Dell Technologies",
-          "sector": "TECHNOLOGY",
-          "industry": "Technology Hardware, Storage & Peripherals",
-          "changePct": -3.27,
-          "close": 357.6300048828125,
-          "tradingValue": 1537764675,
-          "priceSource": "yahoo",
-          "marketCapB": 222.994,
-          "reason": "AI 칩 수출 규제 및 엔비디아 공급망 변화",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "Dell (NYSE:DELL) Stock Falls Nearly 4% as New AI Chip Export Rules and Nvidia Supply Shift Raise Growth Concerns",
-              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tTWhreVZSUDVhQTZwSzNfZmF5VmRyajF0Sjl2NWVfZzl0RXdZVG16YjhZcTJ6YjZxamlhcDhrWmFxX2FQVnRYQUYwM051N3Q5SnVhV3VKS1BqcXlGX003ZEF5MmRsWTUxeUxnWmlQR0UzTlJlWGNkLVZxZw?oc=5",
-              "source": "Stocks Down Under",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Technology Hardware, Storage & Peripherals",
-            "avgPct": -0.59,
-            "n": 9,
-            "weighting": "시총가중"
-          }
-        },
-        {
-          "ticker": "NCLH",
-          "company": "Norwegian Cruise Line Holdings",
-          "sector": "CONSUMER CYCLICAL",
-          "industry": "Hotels, Resorts & Cruise Lines",
-          "changePct": -2.98,
-          "close": 17.899999618530273,
-          "tradingValue": 367389598,
-          "priceSource": "yahoo",
-          "marketCapB": 8.221,
-          "reason": "쿠바 파업 및 유가 공급 우려",
-          "reasonStatus": "ok",
-          "sectorNote": "",
-          "tags": [
-            "뉴스"
-          ],
-          "evidence": [
-            {
-              "type": "news",
-              "title": "RCL, CCH, NCLH Stocks Dip: US Cruise Liner Stocks Suffer Amid US Strike On Cuba, But Oil Supply Concerns Quickly Fade",
-              "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOblB3dUdPZnFuV2lzcE1UTjBPMTYwbUdrR21rd3ZOZlZ0MWFiRW1EaE9pNVdMY3FaZU5JYlhTYnJLVmJwWDlQMy1GUUphbzVxbVBIUzNJZ0F3eU13Ty1TNGxuemtKT3dxZ2JEUjF1dXVtWm9UaGdUYk9sTm9fTnpIblVnZXJNUUI2YV9TNDBjWFh5M3FIaXVnOGNVdGxZU0tzREg1Tzd0dkVIWXoyQzZvRkUxOEhlQ0oxeXFNbnZyOEdSa19LMEhSMVdKc2laSUZ6OUw2ZTRBbks5Sm5vQUdyS2IzYXNkNVNRUmJ4aDlFMU5iVXB3X1BheHdESndERXVFM2JrMWI2Vml6WjdhMUE?oc=5",
-              "source": "Stocktwits",
-              "date": "2026-12-28"
-            }
-          ],
-          "sectorMove": {
-            "level": "업종",
-            "name": "Hotels, Resorts & Cruise Lines",
-            "avgPct": -0.77,
-            "n": 7,
+            "name": "Health Care Equipment",
+            "avgPct": -0.6,
+            "n": 15,
             "weighting": "시총가중"
           }
         }

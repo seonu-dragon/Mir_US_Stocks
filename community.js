@@ -441,28 +441,59 @@ async function mirTurnstileToken(action = "community") {
     host.style.cssText = "position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2147483000;";
     document.body.appendChild(host);
   }
+  // AI 확인 상자는 한가운데 카드로 띄운다. 화면 맨 아래에 안내 없이 뜨면 채팅창을 보던 사람이 놓친다(2026-12-29).
+  const card = document.createElement("div");
   const slot = document.createElement("div");
-  host.appendChild(slot);
+  card.appendChild(slot);
+  host.appendChild(card);
   return new Promise((resolve, reject) => {
     let widgetId = null;
     let settled = false;
+    let asked = false;
+    let lastCode = "";
     const finish = (err, token) => {
       if (settled) return;
       settled = true;
       clearTimeout(timer);
       try { if (widgetId != null) ts.remove(widgetId); } catch (_) { /* 이미 제거됨 */ }
-      slot.remove();
+      card.remove();
+      host.style.transform = "translateX(-50%)";
       if (err) reject(err); else resolve(token);
     };
-    const fail = () => finish(new Error(MIR_WORKER_ERROR_KO.turnstile_failed));
-    const timer = setTimeout(fail, MIR_TURNSTILE_TIMEOUT_MS);
+    const fail = () => {
+      const err = new Error(MIR_WORKER_ERROR_KO.turnstile_failed);
+      if (lastCode) err.userMessage = `보안 확인을 완료하지 못했습니다(코드 ${lastCode}). 새로고침 후 다시 시도해 주세요.`;
+      else if (asked) err.userMessage = "보안 확인 시간이 지났습니다. 다시 질문한 뒤 '사람인지 확인' 상자를 눌러 주세요.";
+      finish(err);
+    };
+    let timer = setTimeout(fail, MIR_TURNSTILE_TIMEOUT_MS);
+    // 위젯은 일시 오류를 스스로 다시 시도한다. 설정 오류(110·400 번대)만 바로 끝내고 나머지는 시간 초과까지 기다린다.
+    const onError = (code) => {
+      lastCode = String(code || "");
+      if (!lastCode || /^(110|400)/.test(lastCode)) fail();
+      return true;
+    };
+    const onAsk = () => {
+      if (settled || asked) return;
+      asked = true;
+      clearTimeout(timer);
+      timer = setTimeout(fail, MIR_TURNSTILE_TIMEOUT_MS * 2);
+      if (action !== "ai") return;
+      card.style.cssText = "position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);padding:20px;border-radius:12px;background:#1c1d22;color:#fff;box-shadow:0 0 0 100vmax rgba(0,0,0,.55);text-align:center;font-size:15px;";
+      const note = document.createElement("p");
+      note.textContent = "AI 답변을 받으려면 아래 상자를 눌러 주세요.";
+      note.style.cssText = "margin:0 0 12px;";
+      card.insertBefore(note, slot);
+      host.style.transform = "none"; // transform 이 있으면 안쪽 fixed 가 host 기준이 된다
+    };
     try {
       widgetId = ts.render(slot, {
         sitekey,
         action,
         appearance: "interaction-only",
         callback: (token) => finish(null, String(token || "")),
-        "error-callback": fail,
+        "before-interactive-callback": onAsk,
+        "error-callback": onError,
         "expired-callback": fail,
         "timeout-callback": fail,
       });
@@ -510,7 +541,11 @@ function mirAiPassFetch(url) {
       body: JSON.stringify({ turnstileToken }),
     });
     const data = await res.json();
-    if (!res.ok || !data || !data.pass) throw new Error("ai_pass");
+    if (!res.ok || !data || !data.pass) {
+      const err = new Error("ai_pass");
+      err.userMessage = data && typeof data.message === "string" ? data.message : "";
+      throw err;
+    }
     try { sessionStorage.setItem(MIR_AI_PASS_KEY, JSON.stringify(data)); } catch (_) { /* 저장 못 해도 이번엔 쓴다 */ }
     return data.pass;
   })().finally(() => { mirAiPassPromise = null; });
@@ -531,8 +566,26 @@ async function mirAiFetch(url, body, signal) {
   if (code !== "ai_pass_required") return res;
   try { sessionStorage.removeItem(MIR_AI_PASS_KEY); } catch (_) { /* 저장소 없음 */ }
   let pass = "";
-  try { pass = await mirAiPassFetch(url); } catch (_) { return res; }
-  return send(pass);
+  try {
+    pass = await mirAiPassFetch(url);
+  } catch (err) {
+    // 어느 단계에서 막혔는지 보여 준다. 예전엔 모두 "새로고침 후 다시 시도" 한 문구라 원인을 알 수 없었다.
+    const message = (err && err.userMessage) || (err && /[가-힣]/.test(err.message) ? err.message : "");
+    return message ? mirAiDenied(message) : res;
+  }
+  const retried = await send(pass);
+  if (retried.status !== 403) return retried;
+  try { code = String((await retried.clone().json()).error || ""); } catch (_) { code = ""; }
+  return code === "ai_pass_required"
+    ? mirAiDenied("확인은 됐지만 접속 주소가 바뀌어 연결하지 못했습니다. VPN·비공개 릴레이를 끄고 다시 시도해 주세요.")
+    : retried;
+}
+
+function mirAiDenied(message) {
+  return new Response(JSON.stringify({ error: "ai_pass_failed", message }), {
+    status: 403,
+    headers: { "Content-Type": "application/json" },
+  });
 }
 
 // status 도 함께 본다 — 코드가 없는 5xx/네트워크 실패에도 한국어 문구를 준다.

@@ -563,6 +563,8 @@ async function turnstileVerify(request, env, rawToken) {
     return noStoreJson({ error: "turnstile_unavailable", message: "보안 확인 서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요." }, 503);
   }
   if (!result.success) {
+    // 비밀 키가 틀린 것(invalid-input-secret)과 토큰 문제를 구분할 수 있게 코드만 남긴다(토큰·IP 는 남기지 않음).
+    console.error("turnstile rejected:", JSON.stringify(result["error-codes"] || []), "host:", String(result.hostname || ""));
     return noStoreJson({ error: "turnstile_failed", message: "보안 확인에 실패했습니다. 다시 시도해 주세요." }, 403);
   }
   return null;

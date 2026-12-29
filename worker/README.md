@@ -195,6 +195,12 @@ DO 경로에서는 요청이 이미 한 줄로 직렬화되므로, 이 플래그
   본문 `turnstileToken` 을 siteverify 로 확인한 뒤에만 핸들러(KV 또는 DO)로 간다. 토큰 없음 `403 turnstile_required`,
   검증 실패 `403 turnstile_failed`, siteverify 불통 `503 turnstile_unavailable`(통과시키지 않는다). 검증은 DO 디스패치
   앞(엣지)에서 한다. 토큰을 헤더가 아닌 본문으로 받는 건 CORS Allow-Headers 를 늘리지 않기 위해서다.
+- **AI 사람 확인 통과증(2026-12-29)** — `TURNSTILE_SECRET` 이 있으면 `POST /chat`·`/formula` 는 본문 `aiPass` 가 있어야 한다.
+  없거나 만료·다른 IP 면 `403 ai_pass_required`. 화면(`community.js` 의 `mirAiFetch`)은 이 답을 받았을 때만 Turnstile 토큰으로
+  `POST /ai-pass` 를 불러 1시간짜리 통과증을 받고 한 번 더 보낸다. 변수 `AI_PASS=off` 로 끈다.
+- **AI 하루 한도(2026-12-29)** — `AI_DAILY_CHAT`(기본 200)·`AI_DAILY_CHAT_PER_IP`(30)·`AI_DAILY_OTHER`(1000). 넘으면
+  `429 ai_daily_total`/`ai_daily_ip`. Durable Object `AI_BUDGET`(class `AiBudget`)이 정확히 세고, 없으면 KV 근사치다.
+  세지 못하면(DO 고장, KV 도 없음) 유료 Claude 채팅은 막는다. 캐시에서 나간 답은 세지 않는다.
 - **Rate Limiting 바인딩** — `RL_<BUCKET>`(대문자 버킷명) 바인딩이 있으면 `ipRateLimited` 가 그것만 쓴다(키 `버킷:IP`).
   없거나 `limit()` 이 throw 하면 KV 고정창. 코드의 `RATE_LIMIT_BUCKETS` 가 권장 한도표이고, 테스트가 실제 호출부와
   일치하는지 확인한다.
@@ -206,7 +212,7 @@ DO 경로에서는 요청이 이미 한 줄로 직렬화되므로, 이 플래그
 
 ```bash
 node --check worker/yahoo-proxy.js
-node worker/test_worker.mjs      # Node 18+, 네트워크 없이 도는 65개 케이스
+node worker/test_worker.mjs      # Node 18+, 네트워크 없이 도는 142개 케이스
 ```
 
 Origin 게이트·캐시 우회·`?model=` 관리자 제한·IP 리밋·DO/KV 동등성·동시 글쓰기와

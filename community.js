@@ -425,7 +425,7 @@ function mirTurnstilePreload() {
 }
 
 // 키가 없으면 "" (토큰 없이 보낸다 = 기존 동작). 키가 있으면 새 토큰을 받거나 실패 시 throw.
-async function mirTurnstileToken() {
+async function mirTurnstileToken(action = "community") {
   const sitekey = mirTurnstileSiteKey();
   if (!sitekey) return "";
   let ts;
@@ -459,7 +459,7 @@ async function mirTurnstileToken() {
     try {
       widgetId = ts.render(slot, {
         sitekey,
-        action: "community",
+        action,
         appearance: "interaction-only",
         callback: (token) => finish(null, String(token || "")),
         "error-callback": fail,
@@ -484,6 +484,55 @@ async function mirWithTurnstile(body) {
     token = null;
   }
   return token ? { ...body, turnstileToken: token } : body;
+}
+
+// ===== AI 사람 확인 통과증(2026-12-29) =====
+// 워커의 AI 경로(/chat·/formula)를 부를 때 fetch 대신 쓴다. 워커가 403 ai_pass_required 로 답할 때만
+// Turnstile 토큰을 받아 /ai-pass 에서 1시간짜리 통과증으로 바꾸고, 같은 요청을 한 번 더 보낸다.
+// 그 밖의 응답은 fetch 와 똑같다(옛 워커·시크릿 없는 워커에서는 통과증을 요구하지 않는다).
+const MIR_AI_PASS_KEY = "mirAiPass:v1";
+let mirAiPassPromise = null;
+
+function mirAiPassRead() {
+  try {
+    const v = JSON.parse(sessionStorage.getItem(MIR_AI_PASS_KEY) || "null");
+    return v && typeof v.pass === "string" && Number(v.expiresAt) > Date.now() + 5000 ? v.pass : "";
+  } catch (_) { return ""; }
+}
+
+function mirAiPassFetch(url) {
+  if (mirAiPassPromise) return mirAiPassPromise;
+  mirAiPassPromise = (async () => {
+    const turnstileToken = await mirTurnstileToken("ai");
+    const res = await fetch(new URL("/ai-pass", url).href, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ turnstileToken }),
+    });
+    const data = await res.json();
+    if (!res.ok || !data || !data.pass) throw new Error("ai_pass");
+    try { sessionStorage.setItem(MIR_AI_PASS_KEY, JSON.stringify(data)); } catch (_) { /* 저장 못 해도 이번엔 쓴다 */ }
+    return data.pass;
+  })().finally(() => { mirAiPassPromise = null; });
+  return mirAiPassPromise;
+}
+
+async function mirAiFetch(url, body, signal) {
+  const send = (pass) => fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(pass ? { ...body, aiPass: pass } : body),
+    signal,
+  });
+  const res = await send(mirAiPassRead());
+  if (res.status !== 403) return res;
+  let code = "";
+  try { code = String((await res.clone().json()).error || ""); } catch (_) { code = ""; }
+  if (code !== "ai_pass_required") return res;
+  try { sessionStorage.removeItem(MIR_AI_PASS_KEY); } catch (_) { /* 저장소 없음 */ }
+  let pass = "";
+  try { pass = await mirAiPassFetch(url); } catch (_) { return res; }
+  return send(pass);
 }
 
 // status 도 함께 본다 — 코드가 없는 5xx/네트워크 실패에도 한국어 문구를 준다.

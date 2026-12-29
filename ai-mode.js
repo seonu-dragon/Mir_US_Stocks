@@ -566,12 +566,7 @@ function renderAiFollowups(msgEl, list) {
 // /chat 호출 공용 헬퍼. stream:true 를 요청하되, 응답이 JSON 이면(구 워커) 그대로
 // 파싱해 비스트리밍으로 처리한다. 중단(abort) 시에도 지금까지 받은 부분 텍스트를 돌려준다.
 async function requestAiChatReply(payload, { signal, onDelta, endpoint } = {}) {
-  const res = await fetch(endpoint || `${LIVE_DATA_PROXY.replace(/\/$/, "")}/chat`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ ...payload, stream: true }),
-    signal,
-  });
+  const res = await mirAiFetch(endpoint || `${LIVE_DATA_PROXY.replace(/\/$/, "")}/chat`, { ...payload, stream: true }, signal);
   if (!res.ok) {
     // 워커의 429("잠시 후 다시 시도")·4xx 메시지를 살려 사용자에게 보여준다. 예전엔 오류
     // 본문을 그냥 JSON 으로 읽고 reply 가 비어 "답변을 가져오지 못했습니다" 만 남았다.

@@ -926,11 +926,7 @@ function fxAiConvert() {
   fxAiBusy = true;
   fxAiSyncButton();
   fxAiShow(`<p class="muted">변환 중…</p>`);
-  fetch(`${wxBase()}/formula`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ text, market: marketCfg().id === "kr" ? "kr" : "us", fields: av.list.map((f) => [f.key, f.label || f.key]) }),
-  })
+  mirAiFetch(`${wxBase()}/formula`, { text, market: marketCfg().id === "kr" ? "kr" : "us", fields: av.list.map((f) => [f.key, f.label || f.key]) })
     .then(async (r) => {
       let body = null;
       try { body = await r.json(); } catch (_) { body = null; }
@@ -939,7 +935,7 @@ function fxAiConvert() {
         fxAiShow("");
         return;
       }
-      if (r.status === 429) { fxAiShow(`<p class="fx-error">요청이 잦습니다. 잠시 후 다시 시도해 주세요.</p>`); return; }
+      if (r.status === 429) { fxAiShow(`<p class="fx-error">${escapeHtml(String((body && body.message) || "요청이 잦습니다. 잠시 후 다시 시도해 주세요."))}</p>`); return; }
       const raw = body && typeof body.formula === "string" ? body.formula : "";
       if (!r.ok || !raw) { fxAiShow(`<p class="fx-error">이 문장은 수식으로 바꾸지 못했습니다. 필드 이름으로 직접 적어 주세요.</p>`); return; }
       const v = window.MirFormulaCore.acceptConverted(raw, { ...fxCompileOptions("bool"), sourceText: text });

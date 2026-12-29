@@ -1346,18 +1346,20 @@ function setupChatbot() {
     try {
       if (!LIVE_DATA_PROXY) throw new Error("no proxy configured");
       const stockContext = await buildStockChatContext(text);
-      const res = await fetch(`${LIVE_DATA_PROXY.replace(/\/$/, "")}/chat`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          messages: chatHistory.slice(-10),
-          stockContext,
-          snapshotContext: buildMarketChatContext(),
-          market: isKrMarket() ? "kr" : "us",
-          searchHints: buildChatSearchHints(text),
-        }),
+      const res = await mirAiFetch(`${LIVE_DATA_PROXY.replace(/\/$/, "")}/chat`, {
+        messages: chatHistory.slice(-10),
+        stockContext,
+        snapshotContext: buildMarketChatContext(),
+        market: isKrMarket() ? "kr" : "us",
+        searchHints: buildChatSearchHints(text),
       });
-      if (!res.ok) throw new Error(`chat ${res.status}`);
+      if (!res.ok) {
+        // 하루 한도·분당 한도·보안 확인 문구는 워커가 보낸 그대로 보여 준다.
+        const denied = await res.json().catch(() => null);
+        const denial = new Error(`chat ${res.status}`);
+        denial.userMessage = denied && typeof denied.message === "string" ? denied.message : "";
+        throw denial;
+      }
       const payload = await res.json();
       let reply = stripEmoji((payload && payload.reply) || "답변을 가져오지 못했어요. 잠시 후 다시 시도해 주세요.");
       // 깨진 답변('. of the the…' 반복)은 도우미 챗에도 새어 나온다(ai-mode.js 와 같은 가드).
@@ -1371,7 +1373,7 @@ function setupChatbot() {
       if (!brokenReply) chatHistory.push({ role: "assistant", content: reply }); // 대체 문구는 컨텍스트로 넘기지 않는다
     } catch (err) {
       typing.classList.remove("typing");
-      typing.textContent = "지금은 도우미에 연결할 수 없어요. 잠시 후 다시 시도해 주세요.";
+      typing.textContent = (err && err.userMessage) || "지금은 도우미에 연결할 수 없어요. 잠시 후 다시 시도해 주세요.";
     } finally {
       chatBusy = false;
       log.scrollTop = log.scrollHeight;
@@ -9099,16 +9101,12 @@ async function loadAiDeepReport(ticker, customQuery = null) {
     const query = customQuery || `${stock.company} (${stock.ticker})의 최근 차트, 펀더멘탈, 리스크를 이 사이트 데이터와 함께 짚어 줘.`;
     const stockContext = await buildStockChatContext(ticker);
     
-    const res = await fetch(`${LIVE_DATA_PROXY.replace(/\/$/, "")}/chat`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        messages: [{ role: "user", content: query }],
-        stockContext,
-        snapshotContext: buildMarketChatContext(),
-        market: isKrMarket() ? "kr" : "us",
-        searchHints: { tickers: [ticker], companies: [stock.company] },
-      }),
+    const res = await mirAiFetch(`${LIVE_DATA_PROXY.replace(/\/$/, "")}/chat`, {
+      messages: [{ role: "user", content: query }],
+      stockContext,
+      snapshotContext: buildMarketChatContext(),
+      market: isKrMarket() ? "kr" : "us",
+      searchHints: { tickers: [ticker], companies: [stock.company] },
     });
     
     if (!res.ok) throw new Error(`report ${res.status}`);

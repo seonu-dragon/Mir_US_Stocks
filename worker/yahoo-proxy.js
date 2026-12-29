@@ -27,10 +27,13 @@
 // (DEPLOY.md "Cloudflare Worker 바인딩"). 바인딩: AI, MOVE_CACHE(KV), COMMUNITY_KV(KV),
 // (선택) COMMUNITY_DO(Durable Object, class CommunityStore — 유료 플랜 + wrangler 필요.
 // 없으면 커뮤니티는 KV 경로로 그대로 동작한다),
-// Secrets: FINNHUB_API_KEY, GEMINI_API_KEY, (선택) REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET(주가 움직임 이유의 레딧), NAVER_APIHUB_KEY_ID/KEY(또는 옛 NAVER_CLIENT_ID/SECRET), COMMUNITY_ADMIN_KEY,
-// (선택) GEMINI_MODEL, IP_HASH_SALT.
+// Secrets: FINNHUB_API_KEY, GEMINI_API_KEY, ANTHROPIC_API_KEY(/chat 만. 있으면 클로드가 데이터 그룹을 골라 연다. 없으면 기존 Gemini·Workers AI),
+// (선택) REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET(주가 움직임 이유의 레딧), NAVER_APIHUB_KEY_ID/KEY(또는 옛 NAVER_CLIENT_ID/SECRET), COMMUNITY_ADMIN_KEY,
+// (선택) ANTHROPIC_MODEL(기본 claude-sonnet-5-5), GEMINI_MODEL, SITE_DATA_BASE, IP_HASH_SALT.
 // (선택, 2026-10-21) TURNSTILE_SECRET — 있으면 커뮤니티 글·댓글·투표 쓰기에 Turnstile 검증 필수,
-// 없으면 검증 생략. Rate Limiting 바인딩 RL_<BUCKET>(RL_POST·RL_VOTE 등) — 있으면 그 버킷은
+// 없으면 검증 생략. AI 경로(/chat·/formula)도 이 시크릿이 있으면 사람 확인 통과증(POST /ai-pass)이 필요하다(AI_PASS=off 로 끔).
+// (권장, 2026-12-29) AI_BUDGET(Durable Object, class AiBudget) — AI 하루 총량·1인당 한도를 정확히 센다. 없으면 KV 근사치.
+// 변수 AI_DAILY_CHAT·AI_DAILY_CHAT_PER_IP·AI_DAILY_OTHER 로 한도를 바꾼다. Rate Limiting 바인딩 RL_<BUCKET>(RL_POST·RL_VOTE 등) — 있으면 그 버킷은
 // KV 카운터 대신 바인딩으로 센다. 둘 다 없어도 기존 동작 그대로(mir_design/OWNER_TODO.md).
 // =============================================================================
 
@@ -80,7 +83,7 @@ export function llmOriginAllowed(request) {
 // 글쓰기(분당 3)와 공감(분당 30)을 같은 한도로 묶게 된다.
 export const RATE_LIMIT_BUCKETS = {
   chat: 10, summary: 10, move: 6, evnews: 20, reasons: 6, formula: 6,
-  post: 3, comment: 6, like: 30, report: 5, vote: 5, clear: 2, sync_put: 10,
+  post: 3, comment: 6, like: 30, report: 5, vote: 5, clear: 2, sync_put: 10, pass: 10,
 };
 
 export function rateLimitBinding(env, bucket) {
@@ -112,6 +115,184 @@ async function ipRateLimited(request, env, bucket, limit, windowSec) {
   } catch {
     return false;
   }
+}
+
+// =============================================================================
+// AI 하루 한도 (2026-12-29)
+//
+// /chat 은 유료 Claude 를 질문 하나에 최대 3번 부른다. Origin 은 브라우저 밖에서 속일 수 있고
+// KV 분당 카운터는 최종 일관성이라 새는 것이 확인됐다(라이브 24번 중 19번 통과). 그래서 하루 총량을
+// 따로 센다 — 다른 방어가 뚫려도 비용은 여기서 멈춘다.
+//   · AI_BUDGET(Durable Object)이 있으면 원자적으로 센다. 호출이 실패하면 막는다(유료라 안전한 쪽).
+//   · 없으면 KV 근사치. KV 도 없으면 Claude 채팅만 막고 나머지 무료 모델은 통과.
+// kind: "chat"(총량 + 1인당) · "other"(요약·등락 이유·날짜별 뉴스·수식 변환 총량).
+// 캐시에서 나간 답은 세지 않는다. 날짜는 한국 시각 기준이다.
+// =============================================================================
+export const AI_DAILY_DEFAULTS = { chat: 200, chatPerIp: 30, other: 1000 };
+
+function dailyLimit(env, name, fallback) {
+  const raw = env && env[name];
+  if (raw === undefined || raw === null || String(raw).trim() === "") return fallback;
+  const n = Number(raw);
+  return Number.isFinite(n) && n >= 0 ? Math.floor(n) : fallback;
+}
+
+export function aiDailyLimits(env) {
+  return {
+    chat: dailyLimit(env, "AI_DAILY_CHAT", AI_DAILY_DEFAULTS.chat),
+    chatPerIp: dailyLimit(env, "AI_DAILY_CHAT_PER_IP", AI_DAILY_DEFAULTS.chatPerIp),
+    other: dailyLimit(env, "AI_DAILY_OTHER", AI_DAILY_DEFAULTS.other),
+  };
+}
+
+export function kstDay(now = Date.now()) {
+  return new Date(now + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+}
+
+// "" = 통과(1회 차감), "total" = 전체 한도, "ip" = 1인당 한도, "unavailable" = 셀 수 없어 막음.
+export async function aiBudgetTake(request, env, kind) {
+  const limits = aiDailyLimits(env);
+  const limit = kind === "chat" ? limits.chat : limits.other;
+  const ipLimit = kind === "chat" ? limits.chatPerIp : 0; // 0 = 1인당 한도 없음
+  const day = kstDay();
+  const ip = ipLimit ? await hashedIp(request, env) : "";
+  if (limit <= 0) return "total";
+  const ns = env && env.AI_BUDGET;
+  if (ns && typeof ns.idFromName === "function") {
+    try {
+      const res = await ns.get(ns.idFromName("ai-budget-v1")).fetch("https://ai-budget/take", {
+        method: "POST",
+        body: JSON.stringify({ day, kind, limit, ip, ipLimit }),
+      });
+      const data = await res.json();
+      if (!res.ok || typeof data.reason !== "string") throw new Error(`status ${res.status}`);
+      return data.reason;
+    } catch (err) {
+      console.error("AI_BUDGET failed:", err && err.message);
+      return "unavailable";
+    }
+  }
+  const paid = kind === "chat" && Boolean(anthropicKey(env));
+  const kv = env && (env.MOVE_CACHE || env.COMMUNITY_KV);
+  if (!kv) return paid ? "unavailable" : "";
+  try {
+    const totalKey = `aib:${day}:${kind}`;
+    const ipKey = ip ? `aib:${day}:${kind}:${ip}` : "";
+    const [total, mine] = await Promise.all([kv.get(totalKey), ipKey ? kv.get(ipKey) : null]);
+    if ((Number(total) || 0) >= limit) return "total";
+    if (ipKey && (Number(mine) || 0) >= ipLimit) return "ip";
+    await kv.put(totalKey, String((Number(total) || 0) + 1), { expirationTtl: 172800 });
+    if (ipKey) await kv.put(ipKey, String((Number(mine) || 0) + 1), { expirationTtl: 172800 });
+    return "";
+  } catch (err) {
+    console.error("AI budget KV failed:", err && err.message);
+    return paid ? "unavailable" : "";
+  }
+}
+
+const AI_BUDGET_MESSAGE = {
+  total: "오늘 준비된 AI 사용량을 모두 썼습니다. 내일 다시 이용해 주세요.",
+  ip: "오늘 질문할 수 있는 횟수를 모두 썼습니다. 내일 다시 이용해 주세요.",
+  unavailable: "지금은 AI 를 사용할 수 없습니다. 잠시 후 다시 시도해 주세요.",
+};
+
+// 화면이 res.ok 만 보고 일반 오류로 바꾸는 곳이 있어 /chat 은 reply 에도 같은 문구를 싣는다.
+function aiBudgetDenied(reason) {
+  const message = AI_BUDGET_MESSAGE[reason] || AI_BUDGET_MESSAGE.unavailable;
+  return noStoreJson({ error: `ai_daily_${reason}`, message, reply: message }, reason === "unavailable" ? 503 : 429);
+}
+
+// AI 하루 사용량 카운터. 인스턴스 하나로 모아 읽고-더하고-쓰기를 한 번에 하나씩만 한다.
+export class AiBudget {
+  constructor(state) {
+    this.storage = state.storage;
+    this.chain = Promise.resolve();
+  }
+
+  async take({ day, kind, limit, ip, ipLimit }) {
+    if ((await this.storage.get("day")) !== day) {
+      await this.storage.deleteAll();
+      await this.storage.put("day", day);
+    }
+    const totalKey = `t:${kind}`;
+    const total = Number(await this.storage.get(totalKey)) || 0;
+    if (total >= limit) return "total";
+    if (ip && ipLimit) {
+      const ipKey = `i:${kind}:${ip}`;
+      const mine = Number(await this.storage.get(ipKey)) || 0;
+      if (mine >= ipLimit) return "ip";
+      await this.storage.put(ipKey, mine + 1);
+    }
+    await this.storage.put(totalKey, total + 1);
+    return "";
+  }
+
+  async fetch(request) {
+    const body = await request.json();
+    const run = this.chain.then(() => this.take(body));
+    this.chain = run.then(() => {}, () => {});
+    return Response.json({ reason: await run });
+  }
+}
+
+// =============================================================================
+// AI 사람 확인 통과증 (2026-12-29)
+//
+// Turnstile 토큰은 1회용이라 질문마다 받으면 느리다. 토큰을 한 번 확인하고 1시간짜리 서명 값을 준다.
+// 서명에 IP 해시를 넣어 다른 곳에서 돌려 쓰지 못하게 한다. TURNSTILE_SECRET 이 없거나 AI_PASS=off 면 끈다.
+// 프런트는 403 ai_pass_required 를 받았을 때만 /ai-pass 를 부르므로 옛 워커에서도 그대로 동작한다.
+// =============================================================================
+const AI_PASS_TTL_MS = 60 * 60 * 1000;
+
+function turnstileSecret(env) {
+  return env && typeof env.TURNSTILE_SECRET === "string" ? env.TURNSTILE_SECRET.trim() : "";
+}
+
+export function aiPassRequired(env) {
+  return Boolean(turnstileSecret(env)) && String((env && env.AI_PASS) || "").trim().toLowerCase() !== "off";
+}
+
+async function aiPassSign(request, env, exp) {
+  const enc = new TextEncoder();
+  const key = await crypto.subtle.importKey("raw", enc.encode(turnstileSecret(env)), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const sig = await crypto.subtle.sign("HMAC", key, enc.encode(`ai-pass:v1:${exp}:${await hashedIp(request, env)}`));
+  return [...new Uint8Array(sig)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+export async function aiPassValid(request, env, pass, now = Date.now()) {
+  const m = /^(\d{13})\.([0-9a-f]{64})$/.exec(String(pass || ""));
+  if (!m) return false;
+  const exp = Number(m[1]);
+  if (exp <= now || exp > now + AI_PASS_TTL_MS) return false;
+  const want = await aiPassSign(request, env, exp);
+  let diff = 0;
+  for (let i = 0; i < want.length; i += 1) diff |= want.charCodeAt(i) ^ m[2].charCodeAt(i);
+  return diff === 0;
+}
+
+// null = 통과, Response = 거부.
+async function aiPassGate(request, env) {
+  if (!aiPassRequired(env)) return null;
+  let pass = "";
+  try {
+    const body = await request.clone().json();
+    pass = body && typeof body.aiPass === "string" ? body.aiPass : "";
+  } catch { pass = ""; }
+  if (await aiPassValid(request, env, pass)) return null;
+  return noStoreJson({ error: "ai_pass_required", message: "보안 확인이 필요합니다. 새로고침 후 다시 시도해 주세요." }, 403);
+}
+
+async function handleAiPass(request, env) {
+  if (!aiPassRequired(env)) return noStoreJson({ pass: "", expiresAt: 0 });
+  let token = "";
+  try {
+    const body = await request.json();
+    token = body && typeof body.turnstileToken === "string" ? body.turnstileToken : "";
+  } catch { token = ""; }
+  const denied = await turnstileVerify(request, env, token);
+  if (denied) return denied;
+  const exp = Date.now() + AI_PASS_TTL_MS;
+  return noStoreJson({ pass: `${exp}.${await aiPassSign(request, env, exp)}`, expiresAt: exp });
 }
 
 // 모든 업스트림 fetch 의 공통 타임아웃. 헤더가 올 때까지만 재는 "헤더 타임아웃"
@@ -350,8 +531,14 @@ export async function turnstileGate(request, url, env) {
   let token = "";
   try {
     const body = await request.clone().json();
-    token = body && typeof body.turnstileToken === "string" ? body.turnstileToken.trim().slice(0, 2048) : "";
+    token = body && typeof body.turnstileToken === "string" ? body.turnstileToken : "";
   } catch { token = ""; }
+  return turnstileVerify(request, env, token);
+}
+
+// 토큰 하나를 siteverify 로 확인한다. null = 통과, Response = 거부. 커뮤니티 쓰기와 /ai-pass 가 같이 쓴다.
+async function turnstileVerify(request, env, rawToken) {
+  const token = String(rawToken || "").trim().slice(0, 2048);
   if (!token) {
     return noStoreJson({ error: "turnstile_required", message: "보안 확인이 필요합니다. 다시 시도해 주세요." }, 403);
   }
@@ -442,6 +629,8 @@ export async function handleFetch(request, env) {
       if (await ipRateLimited(request, env, "chat", 10, 60)) {
         return cors(json({ error: "rate_limited", message: "요청이 너무 잦습니다. 잠시 후 다시 시도해 주세요." }, 429, 0));
       }
+      const denied = await aiPassGate(request, env);
+      if (denied) return cors(denied);
       return cors(await handleChat(request, env));
     }
 
@@ -453,7 +642,18 @@ export async function handleFetch(request, env) {
       if (await ipRateLimited(request, env, "formula", 6, 60)) {
         return cors(json({ error: "rate_limited", message: "요청이 너무 잦습니다. 잠시 후 다시 시도해 주세요." }, 429, 0));
       }
+      const denied = await aiPassGate(request, env);
+      if (denied) return cors(denied);
       return cors(await handleFormula(request, env));
+    }
+
+    // AI 사람 확인 통과증 발급(POST /ai-pass). 위 aiPassGate 설명 참고.
+    if (request.method === "POST" && url.pathname === "/ai-pass") {
+      if (!llmOriginAllowed(request)) return cors(json({ error: "forbidden_origin" }, 403, 0));
+      if (await ipRateLimited(request, env, "pass", 10, 60)) {
+        return cors(json({ error: "rate_limited", message: "요청이 너무 잦습니다. 잠시 후 다시 시도해 주세요." }, 429, 0));
+      }
+      return cors(await handleAiPass(request, env));
     }
 
     // Shared community board.
@@ -594,6 +794,8 @@ export async function handleFetch(request, env) {
       if (await ipRateLimited(request, env, "evnews", 20, 60)) {
         return cors(json({ error: "rate_limited", message: "요청이 너무 잦습니다. 잠시 후 다시 시도해 주세요." }, 429, 0));
       }
+      const spent = await aiBudgetTake(request, env, "other");
+      if (spent) return cors(aiBudgetDenied(spent));
       const payload = await eventNewsPayload(env, ticker, symbol, kr, eventDate);
       if (env && env.MOVE_CACHE) {
         // 최근 1주 안의 날짜는 기사가 더 붙을 수 있어 6시간, 그보다 오래된 날짜는 30일.
@@ -634,6 +836,8 @@ export async function handleFetch(request, env) {
       if (await ipRateLimited(request, env, "move", 6, 60)) {
         return cors(json({ error: "rate_limited", message: "요청이 너무 잦습니다. 잠시 후 다시 시도해 주세요." }, 429, 0));
       }
+      const spent = await aiBudgetTake(request, env, "other");
+      if (spent) return cors(aiBudgetDenied(spent));
       // Benchmarks: Korean stocks compare against KOSPI/KOSDAQ, US against S&P/Nasdaq.
       const benchmarks = kr
         ? [["^KS11", "KOSPI"], ["^KQ11", "KOSDAQ"]]
@@ -714,6 +918,7 @@ export async function cachedTickerSummary(request, env, ticker, news, isKr, mode
     } catch (_) { /* KV 장애는 캐시 미스로 취급 */ }
   }
   if (await ipRateLimited(request, env, "summary", 10, 60)) return { text: "", error: "rate_limited" };
+  if (await aiBudgetTake(request, env, "other")) return { text: "", error: "ai_daily_limit" };
   const result = await summarizeKorean(env, ticker, news, modelOverride || null, isKr);
   if (result.text && kv && !modelOverride) {
     try {
@@ -2192,6 +2397,8 @@ async function handleMoveReasons(request, env, url, rawTicker) {
   if (await ipRateLimited(request, env, "reasons", 6, 60)) {
     return cors(json({ error: "rate_limited", message: "요청이 너무 잦습니다. 잠시 후 다시 시도해 주세요." }, 429, 0));
   }
+  const spent = await aiBudgetTake(request, env, "other");
+  if (spent) return cors(aiBudgetDenied(spent));
   const tz = kr ? "Asia/Seoul" : "America/New_York";
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
   const company = (await resolveCompanyName(ticker, symbol, kr)) || ticker;
@@ -4373,6 +4580,8 @@ async function handleFormula(request, env) {
     .map(([k, label]) => [String(k), String(label || "").replace(/[\r\n]+/g, " ").slice(0, 40)]);
   if (!fields.length) return json({ error: "no_fields" }, 400, 0);
   if (!env || !env.AI) return json({ formula: "", error: "no_ai_binding" }, 503, 0);
+  const spent = await aiBudgetTake(request, env, "other");
+  if (spent) return aiBudgetDenied(spent);
   const market = body.market === "kr" ? "kr" : "us";
   const messages = [
     { role: "system", content: "You translate stock-screening sentences (Korean or English) into one formula line in the given grammar, using only the listed field names. Output only the formula, or NONE." },
@@ -4392,6 +4601,701 @@ async function handleFormula(request, env) {
   return json({ formula: "", error: lastError }, 200, 0);
 }
 
+// =============================================================================
+// /chat × Claude — 그룹 이름을 먼저 보여주고, 고른 그룹만 연다
+//
+// ANTHROPIC_API_KEY 가 있을 때만 이 경로를 탄다. 말투·문장 수·매수/매도 금지 문구는
+// 넣지 않는다. 모델은 아래 카탈로그의 이름만 보고 read_site_data 를 호출하고,
+// 워커는 그 그룹의 종목 조각만(용량 상한) 공개 사이트에서 읽어 돌려준다.
+// 요약·등락 원인·수식 변환은 이 경로를 쓰지 않는다.
+// 키를 저장소나 OWNER_TODO 에 적지 않는다. 워커 시크릿으로만 둔다.
+// =============================================================================
+
+const CLAUDE_MODEL_DEFAULT = "claude-sonnet-5-5";
+const CLAUDE_MAX_TOKENS = 4096;
+const CLAUDE_TIMEOUT_MS = 25000;
+const CLAUDE_TOOL_ROUNDS = 3;
+const CLAUDE_TOOLS_PER_ROUND = 4;
+const SITE_TABLE_MAX = 800000;
+const SITE_ONE_MAX = 2000000;
+const SITE_OUT_MAX = 6000;
+const SITE_MEMO_MS = 10 * 60 * 1000;
+const SITE_MEMO_MAX = 24;
+const siteDataMemo = new Map();
+
+// id 는 모델이 그대로 넘긴다. path 는 Pages 의 /data/ 아래. marketSpecific 이면 국내는 korea/ 를 붙인다.
+// kind: file(표) · ticker(종목 파일 하나) · news · instShard · hashShard · closed(통째로 열지 않음)
+const SITE_GROUPS = [
+  { id: "details", kind: "ticker", ticker: "required", us: "details/{ticker}.json", kr: "korea/details/{ticker}.json", desc: "한 종목의 시세·일봉·실적 이력. 긴 차트는 최근만 돌려준다." },
+  { id: "financials", kind: "ticker", ticker: "required", us: "financials/{ticker}.json", kr: "korea/financials/{ticker}.json", desc: "한 종목의 재무제표(매출·이익·현금·부채)." },
+  { id: "segments", kind: "ticker", only: "us", ticker: "required", us: "segments/{ticker}.json", desc: "미국 사업부문·지역별 매출." },
+  { id: "riskFactors", kind: "ticker", only: "us", ticker: "required", us: "risk_factors/tk/{ticker}.json", desc: "미국 10-K 위험요인 변화 문단." },
+  { id: "companyProfile", kind: "hashShard", ticker: "required", hash: "crc", shardsDefault: 16, indexPick: "markets", index: "company_profile/index.js", dir: "company_profile", prefix: { us: "us_", kr: "kr_" }, desc: "기업개요(사명, 업종, 대표, 직원, 주소)." },
+  { id: "priceTargets", kind: "hashShard", only: "us", ticker: "required", hash: "crc", shardsDefault: 16, indexPick: "self", index: "us_price_targets/index.js", dir: "us_price_targets", prefix: "", desc: "미국 목표주가 범위(최고·평균·최저)." },
+  { id: "valuationBand", kind: "hashShard", ticker: "required", hash: "val", shardsDefault: 32, indexPick: "self", index: { us: "valuation_band/meta.js", kr: "korea/valuation_band/meta.js" }, dir: { us: "valuation_band", kr: "korea/valuation_band" }, prefix: "s", desc: "PER·PBR이 그 종목의 과거 분포에서 어디쯤인지." },
+  { id: "instHolders", kind: "instShard", only: "us", ticker: "required", desc: "미국 13F 기관 보유 변화. 종목 한 곳만(보유 기관 수·주식 수·상위 보유자)." },
+  { id: "news", kind: "news", ticker: "optional", desc: "최근 뉴스. ticker 나 query 가 있으면 그 검색만." },
+  { id: "short", kind: "file", marketSpecific: true, ticker: "optional", path: "short_interest.js", desc: "공매도 잔고(공매도 주식 수, 커버일수). 종목이 있으면 그 행만." },
+  { id: "macro", kind: "file", ticker: "no", path: "macro_indicators.js", desc: "물가·고용·금리·신용 스프레드 같은 매크로 지표." },
+  { id: "yieldCurve", kind: "file", ticker: "no", path: "yield_curve.js", desc: "미국 국채 수익률 곡선." },
+  { id: "macroOdds", kind: "file", ticker: "no", path: "macro_odds.js", desc: "예측시장 확률과 침체 관련 지표." },
+  { id: "cot", kind: "file", ticker: "no", path: "cot_positioning.js", desc: "CFTC 선물 투기 포지션." },
+  { id: "sentiment", kind: "file", ticker: "no", path: "sentiment_gauges.js", desc: "공포·탐욕 게이지." },
+  { id: "calendar", kind: "file", ticker: "no", path: "market_calendar.js", desc: "휴장·만기·FOMC 일정." },
+  { id: "auctions", kind: "file", ticker: "no", path: "treasury_auctions.js", desc: "미 국채 입찰 수요(bid-to-cover)." },
+  { id: "movers", kind: "file", marketSpecific: true, ticker: "optional", path: "movers_reasons.js", desc: "오늘의 특징주와 한 줄 사유." },
+  { id: "marketIssues", kind: "file", marketSpecific: true, ticker: "no", path: "market_issues.js", desc: "오늘 이슈 묶음." },
+  { id: "breadth", kind: "file", marketSpecific: true, ticker: "no", path: "market_breadth.js", desc: "시장 폭(상승·하락 종목 수 추이)." },
+  { id: "signals", kind: "file", ticker: "no", path: "signal_scorecard.js", desc: "신호별 과거 성적." },
+  { id: "crossMarket", kind: "file", ticker: "optional", path: "cross_market_links.js", desc: "국내와 미국 연관 종목." },
+  { id: "wiki", kind: "file", ticker: "optional", path: "wiki_attention.js", desc: "위키 조회수로 본 관심도." },
+  { id: "events", kind: "file", ticker: "optional", path: "material_events.js", desc: "주요 공시·이벤트." },
+  { id: "ipo", kind: "file", marketSpecific: true, ticker: "optional", path: "ipo_calendar.js", desc: "신규 상장 일정." },
+  { id: "earningsCal", kind: "file", ticker: "optional", path: "earnings_calendar.json", desc: "실적 발표 예정과 예상 EPS." },
+  { id: "crisis", kind: "file", ticker: "optional", path: "crisis_history.js", desc: "과거 위기 구간 가격 경로." },
+  { id: "optionsStats", kind: "file", only: "us", ticker: "optional", path: "options_stats.js", desc: "미국 옵션 풋콜 비율·맥스페인." },
+  { id: "optionsFlow", kind: "file", only: "us", ticker: "optional", path: "options_flow.js", desc: "미국 옵션 감마·이상 거래." },
+  { id: "analystConsensus", kind: "file", only: "us", ticker: "optional", path: "analyst_consensus.js", desc: "미국 애널리스트 컨센서스·실적 서프라이즈." },
+  { id: "earningsMove", kind: "file", only: "us", ticker: "optional", path: "earnings_move_compare.js", desc: "미국 과거 실적 반응과 옵션 예상 변동폭." },
+  { id: "earningsReleases", kind: "file", only: "us", ticker: "optional", path: "earnings_releases.js", desc: "미국 실적 보도자료 요약." },
+  { id: "mda", kind: "file", only: "us", ticker: "optional", path: "mda_summaries.js", desc: "미국 10-K·10-Q MD&A 한국어 요약." },
+  { id: "earningsSeason", kind: "file", only: "us", ticker: "no", path: "earnings_scoreboard.js", desc: "미국 이번 실적 시즌 집계." },
+  { id: "finraShort", kind: "file", only: "us", ticker: "optional", path: "finra_short_volume.js", desc: "미국 FINRA 일일 공매도 거래량." },
+  { id: "usCalendar", kind: "file", only: "us", ticker: "optional", path: "us_calendar.js", desc: "미국 배당·다음 실적일." },
+  { id: "federalContracts", kind: "file", only: "us", ticker: "optional", path: "federal_contracts.js", desc: "미국 연방 계약." },
+  { id: "ratingChanges", kind: "file", only: "us", ticker: "optional", path: "us_rating_changes.js", desc: "미국 최근 투자의견 변경." },
+  { id: "estimateRevisions", kind: "file", only: "us", ticker: "optional", path: "us_estimate_revisions.js", desc: "미국 EPS 추정치 변화." },
+  { id: "form144", kind: "file", only: "us", ticker: "optional", path: "form144.js", desc: "미국 Form 144 매도 예정 신고." },
+  { id: "activist", kind: "file", only: "us", ticker: "optional", path: "activist_stakes.js", desc: "미국 행동주의 지분." },
+  { id: "companyKpis", kind: "file", only: "us", ticker: "optional", path: "company_kpis.js", desc: "미국 실적 보도자료에서 뽑은 회사 KPI." },
+  { id: "fdic", kind: "file", only: "us", ticker: "optional", path: "fdic_banks.js", desc: "미국 은행 건전성(FDIC)." },
+  { id: "finraAts", kind: "file", only: "us", ticker: "optional", path: "finra_ats.js", desc: "미국 다크풀(ATS) 거래 비중." },
+  { id: "dividendGrowth", kind: "file", only: "us", ticker: "optional", path: "dividend_growth.js", desc: "미국 배당 성장 이력." },
+  { id: "seohak", kind: "file", only: "us", ticker: "optional", path: "seohak_top.js", desc: "서학개미 보관 상위." },
+  { id: "wsb", kind: "file", only: "us", ticker: "optional", path: "wsb_sentiment.js", desc: "월스트리트베츠 댓글 감성." },
+  { id: "leveraged", kind: "file", only: "us", ticker: "optional", path: "leveraged_etf_catalog.js", desc: "미국 레버리지 ETF 목록." },
+  { id: "whitehouse", kind: "file", only: "us", ticker: "no", path: "white_house_schedule.js", desc: "백악관 일정." },
+  { id: "krFlow", kind: "file", only: "kr", ticker: "optional", path: "korea/investor_flow.js", desc: "국내 외국인·기관·개인 수급과 외국인 보유율." },
+  { id: "krDart", kind: "file", only: "kr", ticker: "optional", path: "kr_disclosures.js", desc: "국내 DART 공시." },
+  { id: "krConsensus", kind: "file", only: "kr", ticker: "optional", path: "korea/consensus.js", desc: "국내 목표주가·투자의견·추정 실적." },
+  { id: "krOwnership", kind: "file", only: "kr", ticker: "optional", path: "kr_ownership.js", desc: "국내 지분 공시 이벤트." },
+  { id: "krOwnProfile", kind: "file", only: "kr", ticker: "optional", path: "korea/ownership_profile.js", desc: "국내 유통물량·자사주·최대주주 지분율." },
+  { id: "krDividends", kind: "file", only: "kr", ticker: "optional", path: "korea/dividends.js", desc: "국내 배당 공시." },
+  { id: "krContracts", kind: "file", only: "kr", ticker: "optional", path: "korea/contracts.js", desc: "국내 공급계약 공시." },
+  { id: "krAudit", kind: "file", only: "kr", ticker: "optional", path: "korea/audit_opinion.js", desc: "국내 감사의견." },
+  { id: "krNps", kind: "file", only: "kr", ticker: "optional", path: "korea/nps_holdings.js", desc: "국민연금 보유." },
+  { id: "krCorpGroups", kind: "file", only: "kr", ticker: "optional", path: "korea/corp_groups.js", desc: "대기업집단 소속." },
+  { id: "krAlerts", kind: "file", only: "kr", ticker: "optional", path: "korea/market_alerts.js", desc: "투자주의·거래정지·상하한가 등 시장경보." },
+  { id: "ecos", kind: "file", only: "kr", ticker: "no", path: "korea/ecos_macro.js", desc: "한국은행 기준금리·국고채·물가." },
+  { id: "krThemes", kind: "file", only: "kr", ticker: "optional", path: "korea/themes.js", desc: "국내 테마와 편입 종목." },
+  { id: "krFunds", kind: "file", only: "kr", ticker: "no", path: "korea/market_funds.js", desc: "국내 증시 자금·투자자별 매매." },
+  { id: "krEarnings", kind: "file", only: "kr", ticker: "optional", path: "korea/earnings_reactions.js", desc: "국내 잠정실적과 발표 다음 날 반응." },
+  { id: "snapshot", kind: "closed", ticker: "no", desc: "전 종목 시세 파일은 너무 커서 열지 않는다. 한 종목은 details." },
+  { id: "inst13f", kind: "closed", only: "us", ticker: "no", desc: "13F 원본 전체는 열지 않는다. 종목 기관 보유는 instHolders." },
+  { id: "congress", kind: "closed", only: "us", ticker: "no", desc: "의회 매매 원본 전체는 너무 커서 열지 않는다." },
+  { id: "insider", kind: "closed", only: "us", ticker: "no", desc: "내부자 매매 원본 전체는 너무 커서 열지 않는다." },
+  { id: "industry", kind: "closed", ticker: "no", desc: "산업 지표 원본은 너무 커서 열지 않는다." },
+  { id: "krValueup", kind: "closed", only: "kr", ticker: "no", desc: "밸류업 원본 전체는 너무 커서 열지 않는다." },
+];
+
+const READ_SITE_DATA_TOOL = {
+  name: "read_site_data",
+  description: "사이트 데이터 그룹 하나를 연다. group 은 카탈로그에 있는 id 만. 종목이 필요한 그룹은 ticker 를 넣는다. 사이트 숫자가 필요 없으면 호출하지 않는다.",
+  input_schema: {
+    type: "object",
+    properties: {
+      group: { type: "string", description: "카탈로그의 그룹 id" },
+      ticker: { type: "string", description: "티커 또는 6자리 종목코드. 없으면 생략" },
+      query: { type: "string", description: "그 그룹 안에서 더 좁힐 단어. 없으면 생략" },
+    },
+    required: ["group"],
+  },
+};
+
+function anthropicKey(env) {
+  return env && typeof env.ANTHROPIC_API_KEY === "string" ? env.ANTHROPIC_API_KEY.trim() : "";
+}
+
+function anthropicModel(env) {
+  const name = env && typeof env.ANTHROPIC_MODEL === "string" ? env.ANTHROPIC_MODEL.trim() : "";
+  return name || CLAUDE_MODEL_DEFAULT;
+}
+
+export function resetSiteDataMemo() {
+  siteDataMemo.clear();
+}
+
+function normTicker(value) {
+  return String(value || "").trim().toUpperCase().replace(/\.(KS|KQ)$/i, "");
+}
+
+function tickerShape(raw) {
+  const s = String(raw || "").trim().toUpperCase();
+  if (/^\d{6}(\.K[SQ])?$/.test(s)) return "kr";
+  if (/^[A-Z][A-Z0-9.\-]{0,11}$/.test(s)) return "us";
+  return "";
+}
+
+function sanitizeSiteTicker(raw, market) {
+  const s = normTicker(raw);
+  if (market === "kr") return /^\d{6}$/.test(s) ? s : "";
+  return /^[A-Z][A-Z0-9.\-]{0,11}$/.test(s) ? s : "";
+}
+
+function siteGroup(id) {
+  const key = String(id || "").trim();
+  if (!key) return null;
+  return SITE_GROUPS.find((g) => g.id === key) || SITE_GROUPS.find((g) => g.id.toLowerCase() === key.toLowerCase()) || null;
+}
+
+function siteMeta(data) {
+  if (!data || typeof data !== "object" || Array.isArray(data)) return {};
+  const out = {};
+  for (const k of ["updatedAtKst", "updated_at_kst", "asOf", "source", "settlementDate", "count", "date", "note"]) {
+    const v = data[k];
+    if (v == null || typeof v === "object") continue;
+    const s = String(v);
+    out[k] = s.length > 240 ? s.slice(0, 240) + "…" : v;
+  }
+  return out;
+}
+
+function objectTicker(row) {
+  if (!row || typeof row !== "object" || Array.isArray(row)) return "";
+  for (const k of ["ticker", "symbol", "code", "stock"]) {
+    if (typeof row[k] === "string" && row[k].trim()) return normTicker(row[k]);
+  }
+  return "";
+}
+
+const SITE_SERIES_KEYS = new Set(["chartSeries", "series", "bars", "ohlcv", "prices", "closes", "volumes"]);
+
+function trimForModel(value, depth) {
+  if (value == null || typeof value === "number" || typeof value === "boolean") return value;
+  if (typeof value === "string") return value.length > 400 ? value.slice(0, 400) + "…" : value;
+  if (depth > 5) return null;
+  if (Array.isArray(value)) {
+    const seriesLike = value.length > 20 && value.every((x) => Array.isArray(x) || (x && typeof x === "object" && ("close" in x || "c" in x || "date" in x)));
+    if (value.length > 16) {
+      const sample = (seriesLike ? value.slice(-8) : value.slice(0, 8)).map((x) => trimForModel(x, depth + 1));
+      return { _count: value.length, _note: seriesLike ? "최근 일부만" : "일부만. ticker 가 있으면 그 종목만 연다.", _sample: sample };
+    }
+    return value.map((x) => trimForModel(x, depth + 1));
+  }
+  if (typeof value === "object") {
+    const keys = Object.keys(value);
+    const tickerish = keys.filter((k) => /^[A-Z0-9.]{1,12}$/.test(k) || /^\d{6}$/.test(k)).length;
+    if (tickerish > 25 && keys.length > 30) {
+      return { _count: keys.length, _note: "종목 키가 많다. ticker 를 주면 그 종목만 연다.", _sampleKeys: keys.slice(0, 10) };
+    }
+    const out = {};
+    const use = keys.slice(0, 36);
+    for (const k of use) {
+      if (SITE_SERIES_KEYS.has(k) && Array.isArray(value[k])) {
+        out[k] = value[k].slice(-8);
+        out[`${k}Count`] = value[k].length;
+        continue;
+      }
+      out[k] = trimForModel(value[k], depth + 1);
+    }
+    if (keys.length > use.length) out._moreKeys = keys.length - use.length;
+    return out;
+  }
+  return null;
+}
+
+function jsonCap(value) {
+  const s = JSON.stringify(value);
+  if (s.length <= SITE_OUT_MAX) return s;
+  return `${s.slice(0, SITE_OUT_MAX)}…(잘림)`;
+}
+
+function collectHits(data, want, out, depth = 0) {
+  if (out.length >= 8 || data == null || depth > 4) return;
+  if (Array.isArray(data)) {
+    for (const row of data) {
+      if (out.length >= 8) return;
+      if (objectTicker(row) === want) out.push(row);
+    }
+    return;
+  }
+  if (typeof data !== "object") return;
+  if (objectTicker(data) === want) {
+    out.push(data);
+    return;
+  }
+  const preferred = nestedSiteTable(data);
+  if (preferred) {
+    collectHits(preferred, want, out, depth + 1);
+    if (out.length) return;
+  }
+  for (const k of Object.keys(data)) {
+    if (normTicker(k) === want && data[k] && typeof data[k] === "object") {
+      out.push(data[k]);
+      return;
+    }
+  }
+}
+
+function collectQueryRows(data, q, out, depth = 0) {
+  if (out.length >= 8 || data == null || depth > 3) return;
+  if (Array.isArray(data)) {
+    for (const row of data) {
+      if (out.length >= 8) return;
+      if (row && typeof row === "object" && JSON.stringify(row).toLowerCase().includes(q)) out.push(row);
+    }
+    return;
+  }
+  if (typeof data !== "object") return;
+  const nested = nestedSiteTable(data);
+  if (Array.isArray(nested)) collectQueryRows(nested, q, out, depth + 1);
+}
+
+function nestedSiteTable(data) {
+  if (!data || typeof data !== "object" || Array.isArray(data)) return null;
+  const named = data.t || data.rows || data.items || data.earnings || data.records || data.data || data.list || data.byTicker;
+  if (named && typeof named === "object") return named;
+  const arrays = Object.keys(data).filter((k) => Array.isArray(data[k]) && data[k].length && data[k][0] && typeof data[k][0] === "object");
+  return arrays.length === 1 ? data[arrays[0]] : null;
+}
+
+// window.NAME = {...}; 와 순수 JSON 을 둘 다 읽는다. 사이트 데이터 파일은 앞의 형태다.
+export function parseSiteDataPayload(text) {
+  let s = String(text || "").replace(/^\uFEFF/, "").trim();
+  if (!s) throw new Error("empty");
+  if (s.startsWith("{") || s.startsWith("[")) return JSON.parse(s);
+  const eq = s.indexOf("=");
+  if (eq < 0) throw new Error("not_assignment");
+  s = s.slice(eq + 1).trim();
+  if (s.endsWith(";")) s = s.slice(0, -1).trim();
+  return JSON.parse(s);
+}
+
+export function sliceSiteData(data, { ticker = "", query = "" } = {}) {
+  const want = normTicker(ticker);
+  const q = String(query || "").trim().toLowerCase().slice(0, 80);
+  const meta = siteMeta(data);
+  if (want) {
+    const hits = [];
+    collectHits(data, want, hits);
+    if (!hits.length) {
+      return { found: false, text: jsonCap({ ...meta, ticker: want, note: "이 그룹에서 해당 종목 행이 없다." }) };
+    }
+    let rows = hits.slice(0, 8);
+    if (q) {
+      const filtered = rows.filter((row) => JSON.stringify(row).toLowerCase().includes(q));
+      if (filtered.length) rows = filtered;
+    }
+    return { found: true, text: jsonCap({ ...meta, ticker: want, rows: rows.map((row) => trimForModel(row, 0)) }) };
+  }
+  if (q) {
+    const rows = [];
+    collectQueryRows(data, q, rows);
+    if (rows.length) return { found: true, text: jsonCap({ ...meta, query: q, rows: rows.map((row) => trimForModel(row, 0)) }) };
+  }
+  return { found: true, text: jsonCap({ ...meta, data: trimForModel(data, 0) }) };
+}
+
+export function claudeChatSystemPrompt(market) {
+  const screen = market === "us" ? "미국" : "국내";
+  const lines = SITE_GROUPS.map((g) => {
+    const tag = g.only === "us" ? "미국" : g.only === "kr" ? "국내" : "공통";
+    const need = g.ticker === "required" ? ", 종목 필요" : g.ticker === "optional" ? ", 종목 있으면 그 행만" : "";
+    return `- ${g.id} [${tag}${need}] ${g.desc}`;
+  });
+  return [
+    "당신은 범용 AI다. 말투, 길이, 형식을 미리 정하지 않는다. 사용자가 쓴 언어로, 질문만큼 답한다.",
+    "",
+    "아래는 이 웹사이트에 있는 데이터 그룹 이름이다. 사이트의 숫자·날짜·공시·수급·재무·뉴스가 필요하면 답하기 전에 이름을 보고 read_site_data 로 필요한 그룹만 연다. 연 조각에 있는 것만 이 사이트의 사실로 쓴다. 열지 않았거나 조각에 없는 숫자는 만들지 않는다. 일반 지식과 대화는 도구 없이 답한다.",
+    "이 사이트 데이터는 실시간 시세가 아니라 하루 단위로 갱신된 자료다.",
+    "",
+    `지금 화면: ${screen} 주식. 그룹 옆 표시가 다른 시장이면, 그 시장 종목이 아니면 열리지 않는다.`,
+    "",
+    "[데이터 그룹]",
+    lines.join("\n"),
+  ].join("\n");
+}
+
+function hintTickers(searchHints, stockContext) {
+  const out = [];
+  const add = (t) => {
+    const s = String(t || "").trim();
+    if (!s || out.some((x) => x.toUpperCase() === s.toUpperCase())) return;
+    out.push(s);
+  };
+  const hints = searchHints && typeof searchHints === "object" ? searchHints : {};
+  (Array.isArray(hints.tickers) ? hints.tickers : []).forEach(add);
+  parseStockContextEntities(stockContext).forEach((row) => add(row.ticker));
+  return out.slice(0, 4);
+}
+
+function claudeScreenHint(stockContext, snapshotContext, searchHints) {
+  const lines = [];
+  const tickers = hintTickers(searchHints, stockContext);
+  if (tickers.length) {
+    lines.push(`화면에 보이는 종목: ${tickers.join(", ")}. 그 종목의 사이트 숫자가 필요하면 ticker 에 넣어 그룹을 연다. 이 줄은 화면 발췌라 전체 데이터가 아니다.`);
+  }
+  const snap = String(snapshotContext || "").trim().slice(0, 600);
+  if (snap) lines.push(`화면의 시장 요약 발췌:\n${snap}`);
+  const stock = String(stockContext || "").trim().slice(0, 800);
+  if (stock) lines.push(`화면의 종목 발췌:\n${stock}`);
+  return lines.join("\n\n");
+}
+
+function siteDataOrigin(env) {
+  const custom = env && typeof env.SITE_DATA_BASE === "string" ? env.SITE_DATA_BASE.trim() : "";
+  if (!custom) return "https://seonu-dragon.github.io/Mir_US_Stocks";
+  return custom.replace(/\/+$/, "").replace(/\/data$/, "");
+}
+
+function publishedDataUrls(rel, env) {
+  const pages = `${siteDataOrigin(env)}/data/${rel}`;
+  const pathOnly = String(rel || "").split("?")[0];
+  const r2 = (env && typeof env.MIR_DETAILS_BASE === "string" && env.MIR_DETAILS_BASE.trim()) || MIR_DETAILS_BASE;
+  if (r2 && /^(korea\/)?details\//.test(pathOnly)) {
+    return [`${String(r2).replace(/\/+$/, "")}/data/${rel}`, pages];
+  }
+  return [pages];
+}
+
+async function responseTextCap(res, max) {
+  const len = Number(res.headers.get("content-length") || 0);
+  if (len > max) {
+    if (res.body && res.body.cancel) await res.body.cancel().catch(() => {});
+    return null;
+  }
+  if (len > 0) {
+    const text = await res.text();
+    return text.length > max ? null : text;
+  }
+  if (!res.body || typeof res.body.getReader !== "function") {
+    const text = await res.text();
+    return text.length > max ? null : text;
+  }
+  const reader = res.body.getReader();
+  const chunks = [];
+  let n = 0;
+  while (true) {
+    const step = await reader.read();
+    if (step.done) break;
+    n += step.value.byteLength;
+    if (n > max) {
+      await reader.cancel().catch(() => {});
+      return null;
+    }
+    chunks.push(step.value);
+  }
+  const buf = new Uint8Array(n);
+  let offset = 0;
+  for (const chunk of chunks) {
+    buf.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return new TextDecoder("utf-8").decode(buf);
+}
+
+async function fetchPublishedText(rel, env, maxBytes) {
+  const urls = publishedDataUrls(rel, env);
+  let lastErr = "없는 파일";
+  for (const url of urls) {
+    const hit = siteDataMemo.get(url);
+    if (hit && Date.now() - hit.at < SITE_MEMO_MS) return { text: hit.text };
+    let res = null;
+    try {
+      res = await fetchT(url, { headers: { Accept: "*/*" } }, 8000);
+    } catch (e) {
+      lastErr = "연결 실패";
+      continue;
+    }
+    if (!res || !res.ok) {
+      lastErr = res && res.status === 404 ? "없는 파일" : `HTTP ${res ? res.status : 0}`;
+      continue;
+    }
+    const text = await responseTextCap(res, maxBytes);
+    if (text == null) return { error: "파일이 너무 커서 열지 않았다" };
+    if (text.length <= 400000) {
+      siteDataMemo.set(url, { at: Date.now(), text });
+      while (siteDataMemo.size > SITE_MEMO_MAX) siteDataMemo.delete(siteDataMemo.keys().next().value);
+    }
+    return { text };
+  }
+  return { error: lastErr };
+}
+
+function resolveGroupMarket(group, screen, ticker) {
+  const shaped = tickerShape(ticker);
+  if (group.only === "us" || group.only === "kr") {
+    const name = group.only === "us" ? "미국" : "국내";
+    if (shaped && shaped !== group.only) return { error: `이 그룹은 ${name} 종목용이다.` };
+    if (!shaped && screen !== group.only) return { error: `이 그룹은 ${name} 데이터다.` };
+    return { market: group.only };
+  }
+  return { market: shaped || screen || "kr" };
+}
+
+function specPath(spec, market) {
+  if (spec && typeof spec === "object") return spec[market] || "";
+  return spec || "";
+}
+
+// company-info-core.js shardOf 와 같아야 샤드 번호가 맞다.
+function profileShardOf(ticker, n) {
+  let c = ~0 >>> 0;
+  const s = unescape(encodeURIComponent(String(ticker)));
+  for (let i = 0; i < s.length; i += 1) {
+    c ^= s.charCodeAt(i);
+    for (let k = 0; k < 8; k += 1) c = (c >>> 1) ^ (0xEDB88320 & -(c & 1));
+  }
+  return ((c ^ ~0) >>> 0) % (n || 16);
+}
+
+// valuation-band-core.js shardOf 와 같아야 한다.
+function valBandShardOf(code, n) {
+  let h = 0;
+  const s = String(code);
+  for (let i = 0; i < s.length; i += 1) h = (h * 31 + s.charCodeAt(i)) % 1000003;
+  return h % n;
+}
+
+function sliceInstHolders(parsed, ticker) {
+  const table = parsed && parsed.t;
+  if (!table || typeof table !== "object") return { found: false, text: "기관 보유 샤드에 종목 표가 없다." };
+  const want = normTicker(ticker);
+  const key = Object.keys(table).find((k) => normTicker(k) === want);
+  if (!key || !table[key]) return { found: false, text: "이 샤드에 해당 종목 기관 보유가 없다." };
+  const rec = table[key];
+  const names = parsed && parsed.n && typeof parsed.n === "object" ? parsed.n : {};
+  let top = rec.top;
+  if (Array.isArray(top)) {
+    top = top.slice(0, 8).map((row) => (
+      Array.isArray(row)
+        ? { cik: row[0], name: names[row[0]] || "", shares: row[1], prevShares: row[2], value: row[3] }
+        : row
+    ));
+  }
+  const rest = { ...rec };
+  delete rest.top;
+  return {
+    found: true,
+    text: jsonCap({ quarters: parsed.quarters || null, ticker: key, record: trimForModel(rest, 0), top: top || null }),
+  };
+}
+
+async function readParsedGroup(rel, env, maxBytes) {
+  const got = await fetchPublishedText(rel, env, maxBytes);
+  if (got.error) return { error: got.error };
+  try {
+    return { data: parseSiteDataPayload(got.text) };
+  } catch (e) {
+    return { error: "형식을 해석하지 못했다" };
+  }
+}
+
+async function readHashShard(group, env, market, ticker) {
+  const safe = sanitizeSiteTicker(ticker, market);
+  if (!safe) return { found: false, text: "이 그룹은 종목 코드가 필요하다." };
+  const indexRel = specPath(group.index, market) || group.index;
+  const indexGot = await readParsedGroup(indexRel, env, SITE_TABLE_MAX);
+  if (indexGot.error) return { found: false, text: `인덱스를 열지 못했다. ${indexGot.error}` };
+  const meta = group.indexPick === "markets"
+    ? (indexGot.data && indexGot.data.markets && indexGot.data.markets[market])
+    : indexGot.data;
+  if (!meta || typeof meta !== "object") return { found: false, text: "인덱스에 이 시장이 없다." };
+  const why = meta.excluded && (meta.excluded[safe] || meta.excluded[ticker]);
+  if (why != null) return { found: false, opened: true, text: jsonCap({ ticker: safe, excluded: why }) };
+  const n = Number(meta.shards) || group.shardsDefault || 16;
+  const idx = group.hash === "val" ? valBandShardOf(safe, n) : profileShardOf(safe, n);
+  const pad = String(idx).padStart(2, "0");
+  const prefix = specPath(group.prefix, market);
+  const ver = meta.ver && (meta.ver[pad] || meta.ver[String(idx)] || "");
+  const dir = specPath(group.dir, market) || group.dir;
+  const rel = `${dir}/${prefix}${pad}.json${ver ? `?v=${encodeURIComponent(String(ver))}` : ""}`;
+  const shard = await readParsedGroup(rel, env, SITE_ONE_MAX);
+  if (shard.error) return { found: false, text: `샤드를 열지 못했다. ${shard.error}` };
+  const table = shard.data && shard.data.t;
+  if (!table || typeof table !== "object") return { found: false, text: "샤드에 종목 표가 없다." };
+  const key = Object.keys(table).find((k) => normTicker(k) === normTicker(safe));
+  if (!key || !table[key]) return { found: false, text: "이 샤드에 해당 종목이 없다." };
+  const rec = table[key];
+  if (rec && rec.alias && !rec.name) {
+    return { found: true, opened: true, text: jsonCap({ ticker: safe, alias: rec.alias, note: "이 코드는 다른 종목을 가리킨다. 그 ticker 로 다시 연다." }) };
+  }
+  return { found: true, opened: true, text: jsonCap({ ticker: key, asOf: meta.updatedAtKst || rec.asOf || null, record: trimForModel(rec, 0) }) };
+}
+
+function formatNewsSlice(items) {
+  if (!items.length) return "최근 뉴스 검색 결과가 없다.";
+  return items.slice(0, 6).map((item, i) => {
+    const title = stripNewsHtml(item.title);
+    const date = item.publishedAt ? String(item.publishedAt).slice(0, 10) : "";
+    const who = item.publisher || item.provider || "";
+    const summary = item.summary ? stripNewsHtml(item.summary).slice(0, 220) : "";
+    const link = /^https?:\/\//i.test(String(item.link || "")) ? String(item.link) : "";
+    return [`[N${i + 1}] ${title}`, [date, who].filter(Boolean).join(" · "), summary, link].filter(Boolean).join("\n");
+  }).join("\n\n");
+}
+
+async function readNewsSlice(env, market, ticker, args) {
+  const entities = [];
+  const add = (t) => {
+    const s = String(t || "").trim();
+    if (!s || entities.some((e) => e.ticker.toUpperCase() === s.toUpperCase())) return;
+    entities.push({ ticker: s, company: "" });
+  };
+  add(ticker);
+  hintTickers(args.searchHints, args.stockContext).forEach(add);
+  const text = `${args.userText || ""} ${args.query || ""}`.trim();
+  try {
+    const items = await retrieveChatNewsRag(text, entities.slice(0, 2), env, market, null);
+    return { id: "news", found: items.length > 0, opened: true, news: items, text: formatNewsSlice(items), ticker: ticker || "" };
+  } catch (e) {
+    return { id: "news", found: false, opened: false, text: "뉴스 검색에 실패했다.", ticker: ticker || "" };
+  }
+}
+
+export async function readSiteDataGroup(env, args) {
+  const group = siteGroup(args && args.group);
+  const screen = args && args.market === "us" ? "us" : "kr";
+  if (!group) {
+    return { id: String((args && args.group) || ""), opened: false, text: `없는 그룹이다. id: ${SITE_GROUPS.map((g) => g.id).join(", ")}` };
+  }
+  try {
+    let ticker = String((args && args.ticker) || "").trim();
+    if (!ticker && group.ticker === "required") {
+      const hints = hintTickers(args.searchHints, args.stockContext);
+      if (hints.length === 1) ticker = hints[0];
+    }
+    if (group.kind === "news") return readNewsSlice(env, screen, ticker, args || {});
+    const gate = resolveGroupMarket(group, screen, ticker);
+    if (gate.error) return { id: group.id, opened: false, text: gate.error, ticker };
+    if (group.kind === "closed") return { id: group.id, opened: false, text: group.desc, ticker };
+    const market = gate.market;
+    if (group.ticker === "required" && !sanitizeSiteTicker(ticker, market)) {
+      return { id: group.id, opened: false, text: "이 그룹은 종목 코드가 필요하다.", ticker };
+    }
+    if (group.kind === "ticker") {
+      const safe = sanitizeSiteTicker(ticker, market);
+      const rel = (market === "kr" ? group.kr : group.us || "").split("{ticker}").join(encodeURIComponent(safe));
+      if (!rel) return { id: group.id, opened: false, text: "이 시장에는 이 종목 파일이 없다.", ticker: safe };
+      const got = await readParsedGroup(rel, env, SITE_ONE_MAX);
+      if (got.error) return { id: group.id, opened: false, text: `종목 파일을 열지 못했다. ${got.error}`, ticker: safe };
+      return { id: group.id, opened: true, found: true, ticker: safe, text: jsonCap({ ticker: safe, ...siteMeta(got.data), record: trimForModel(got.data, 0) }) };
+    }
+    if (group.kind === "instShard") {
+      const safe = sanitizeSiteTicker(ticker, "us");
+      const letter = (safe.charAt(0) || "_").toUpperCase();
+      const key = letter >= "A" && letter <= "Z" ? letter : "_";
+      const got = await readParsedGroup(`institutional_holders/${key}.json`, env, SITE_ONE_MAX);
+      if (got.error) return { id: group.id, opened: false, text: `기관 보유를 열지 못했다. ${got.error}`, ticker: safe };
+      const sliced = sliceInstHolders(got.data, safe);
+      return { id: group.id, opened: true, found: sliced.found, ticker: safe, text: sliced.text };
+    }
+    if (group.kind === "hashShard") {
+      const sliced = await readHashShard(group, env, market, ticker);
+      return { id: group.id, opened: Boolean(sliced.opened || sliced.found), found: Boolean(sliced.found), ticker: sanitizeSiteTicker(ticker, market), text: sliced.text };
+    }
+    const rel = group.marketSpecific && market === "kr" ? `korea/${group.path}` : group.path;
+    const got = await readParsedGroup(rel, env, SITE_TABLE_MAX);
+    if (got.error) return { id: group.id, opened: false, text: `이 그룹을 열지 못했다. ${got.error}`, ticker };
+    const safe = sanitizeSiteTicker(ticker, market);
+    const sliced = sliceSiteData(got.data, { ticker: safe, query: args.query || "" });
+    return { id: group.id, opened: true, found: sliced.found, ticker: safe, text: sliced.text };
+  } catch (e) {
+    return { id: group.id, opened: false, text: "이 그룹을 열지 못했다." };
+  }
+}
+
+async function anthropicMessages(env, payload) {
+  const res = await fetchT("https://api.anthropic.com/v1/messages", {
+    method: "POST",
+    headers: {
+      "content-type": "application/json",
+      "x-api-key": anthropicKey(env),
+      "anthropic-version": "2023-06-01",
+    },
+    body: JSON.stringify(payload),
+  }, CLAUDE_TIMEOUT_MS);
+  const raw = await res.text();
+  let data = null;
+  try { data = raw ? JSON.parse(raw) : null; } catch (e) { data = null; }
+  if (!res.ok || !data) {
+    const msg = data && data.error && data.error.message ? data.error.message : raw;
+    throw new Error(`anthropic_${res.status}:${String(msg || "").slice(0, 160)}`);
+  }
+  return data;
+}
+
+function claudeRagMeta(news, groups) {
+  const base = chatRagMeta(news) || { newsCount: 0, sources: [], items: [] };
+  const opened = [];
+  for (const g of groups || []) {
+    if (!g || !g.id) continue;
+    const ticker = g.ticker || "";
+    if (opened.some((x) => x.id === g.id && x.ticker === ticker)) continue;
+    opened.push({ id: g.id, ticker });
+  }
+  return { ...base, newsCount: (Array.isArray(news) ? news.length : 0) + opened.length, groups: opened };
+}
+
+async function respondClaudeChat(env, ctx) {
+  const market = ctx.market === "us" ? "us" : "kr";
+  const system = [{ type: "text", text: claudeChatSystemPrompt(market), cache_control: { type: "ephemeral" } }];
+  const hint = claudeScreenHint(ctx.stockContext, ctx.snapshotContext, ctx.searchHints);
+  if (hint) system.push({ type: "text", text: hint });
+  const messages = ctx.history.map((m) => ({ role: m.role, content: m.content }));
+  const opened = [];
+  let newsItems = [];
+  let reply = "";
+  let usedModel = anthropicModel(env);
+  for (let round = 0; round < CLAUDE_TOOL_ROUNDS; round += 1) {
+    const payload = { model: usedModel, max_tokens: CLAUDE_MAX_TOKENS, system, messages };
+    if (round < CLAUDE_TOOL_ROUNDS - 1) payload.tools = [READ_SITE_DATA_TOOL];
+    const data = await anthropicMessages(env, payload);
+    if (data && data.model) usedModel = data.model;
+    const content = Array.isArray(data && data.content) ? data.content : [];
+    const tools = content.filter((b) => b && b.type === "tool_use" && b.id);
+    reply = content.filter((b) => b && b.type === "text" && typeof b.text === "string").map((b) => b.text).join("").trim();
+    if (!tools.length || round === CLAUDE_TOOL_ROUNDS - 1) break;
+    messages.push({ role: "assistant", content });
+    const batch = tools.slice(0, CLAUDE_TOOLS_PER_ROUND);
+    const results = await Promise.all(batch.map(async (tool) => {
+      let text = "지원하는 도구는 read_site_data 뿐이다.";
+      if (tool.name === "read_site_data") {
+        const input = tool.input && typeof tool.input === "object" ? tool.input : {};
+        const got = await readSiteDataGroup(env, {
+          group: input.group,
+          ticker: input.ticker,
+          query: input.query,
+          market,
+          userText: ctx.userText,
+          searchHints: ctx.searchHints,
+          stockContext: ctx.stockContext,
+        });
+        text = `[${got.id || input.group || "group"}]\n${got.text || ""}`;
+        if (got.opened) opened.push({ id: got.id, ticker: got.ticker || "" });
+        if (Array.isArray(got.news) && got.news.length) newsItems = got.news;
+      }
+      return { type: "tool_result", tool_use_id: tool.id, content: text };
+    }));
+    for (const extra of tools.slice(CLAUDE_TOOLS_PER_ROUND)) {
+      results.push({
+        type: "tool_result",
+        tool_use_id: extra.id,
+        is_error: true,
+        content: "한 번에 여는 그룹은 4개까지다.",
+      });
+    }
+    messages.push({ role: "user", content: results });
+    reply = "";
+  }
+  if (!reply) throw new Error("claude_empty");
+  const expectKorean = /[가-힣]/.test(ctx.userText || "");
+  if (looksDegenerateReply(reply, expectKorean)) {
+    return json({ reply: "답변 생성이 불안정했어요. 같은 질문을 한 번 더 보내 주세요.", error: "degenerate_response", model: usedModel });
+  }
+  return json({ reply, model: usedModel, rag: claudeRagMeta(newsItems, opened) });
+}
+
 async function handleChat(request, env) {
   let body;
   try {
@@ -4409,9 +5313,6 @@ async function handleChat(request, env) {
   if (!history.length || history[history.length - 1].role !== "user") {
     return json({ reply: "", error: "no_user_message" }, 400);
   }
-  if (!env || !env.AI) {
-    return json({ reply: "지금은 도우미를 사용할 수 없어요. 잠시 후 다시 시도해 주세요.", error: "no_ai_binding" });
-  }
 
   const wantStream = body.stream === true; // 구 클라이언트는 이 플래그가 없어 JSON 경로 유지
   const userText = history[history.length - 1].content;
@@ -4419,6 +5320,25 @@ async function handleChat(request, env) {
   const snapshotContext = typeof body.snapshotContext === "string" ? body.snapshotContext.trim().slice(0, 2500) : "";
   const market = resolveChatMarket(body);
   const searchHints = body.searchHints && typeof body.searchHints === "object" ? body.searchHints : {};
+
+  // 하루 한도는 요청이 유효할 때만 차감한다.
+  const spent = await aiBudgetTake(request, env, "chat");
+  if (spent) return aiBudgetDenied(spent);
+
+  // 키가 있으면 /chat 만 클로드다. 실패해도 Gemini 로 넘어가지 않는다(말투가 다시 고정된다).
+  // 키가 없으면 아래 Gemini → Workers AI 라, 시크릿을 넣기 전 화면은 지금과 같다.
+  if (anthropicKey(env)) {
+    try {
+      return await respondClaudeChat(env, { history, market, stockContext, snapshotContext, searchHints, userText });
+    } catch (e) {
+      console.error("claude chat:", String((e && e.message) || e).slice(0, 200));
+      return json({ reply: "클로드 호출에 실패했어요. 잠시 후 다시 시도해 주세요.", error: "claude_failed" });
+    }
+  }
+
+  if (!env || !env.AI) {
+    return json({ reply: "지금은 도우미를 사용할 수 없어요. 잠시 후 다시 시도해 주세요.", error: "no_ai_binding" });
+  }
 
   let newsRagBlock = "";
   let newsSources = [];

@@ -13,7 +13,8 @@
 #   npm i -g wrangler
 #   wrangler kv namespace create MOVE_CACHE      # 출력된 id 를 아래에 붙여넣기
 #   wrangler kv namespace create COMMUNITY_KV
-#   wrangler secret put FINNHUB_API_KEY          # GEMINI_API_KEY, NAVER_*, COMMUNITY_ADMIN_KEY, IP_HASH_SALT 도 동일
+#   wrangler secret put FINNHUB_API_KEY          # GEMINI_API_KEY, ANTHROPIC_API_KEY, NAVER_*, COMMUNITY_ADMIN_KEY, IP_HASH_SALT 도 동일
+#   (ANTHROPIC_API_KEY 는 /chat 전용. 모델은 선택 변수 ANTHROPIC_MODEL, 기본 claude-sonnet-5-5)
 #   wrangler deploy
 #
 # COMMUNITY_DO 바인딩이 없으면 커뮤니티는 지금까지처럼 COMMUNITY_KV +
@@ -48,6 +49,22 @@ class_name = "CommunityStore"
 tag = "v1"
 new_classes = ["CommunityStore"]
 
+# --- AI 하루 한도 (2026-12-29) ----------------------------------------------------
+# /chat 이 유료 Claude 를 부르므로 총량을 정확히 센다. 없으면 KV 근사치로 센다.
+[[durable_objects.bindings]]
+name = "AI_BUDGET"
+class_name = "AiBudget"
+
+[[migrations]]
+tag = "ai-budget-v1"
+new_sqlite_classes = ["AiBudget"]
+
+# 한도를 바꾸려면 숫자만 고친다(문자열). 0 이면 그 기능을 끈다.
+[vars]
+AI_DAILY_CHAT = "200"         # 챗봇 전체 하루 질문 수
+AI_DAILY_CHAT_PER_IP = "30"   # 챗봇 한 사람 하루 질문 수
+AI_DAILY_OTHER = "1000"       # 요약·등락 이유·날짜별 뉴스·수식 변환 합계
+
 # --- Secrets (선택, 2026-10-21) ---------------------------------------------------
 #   wrangler secret put TURNSTILE_SECRET   # 있으면 커뮤니티 글·댓글·투표 쓰기에 Turnstile 검증 필수
 #                                          # (없으면 검증 생략 = 기존 동작). 사이트 키는 프런트 market_config.js.
@@ -78,5 +95,41 @@ new_classes = ["CommunityStore"]
 # namespace_id = "1004"
 # simple = { limit = 30, period = 60 }
 #
-# 나머지 버킷(같은 형식): RL_REPORT 5 · RL_CLEAR 2 · RL_SYNC_PUT 10 · RL_CHAT 10 ·
-# RL_SUMMARY 10 · RL_MOVE 6 · RL_EVNEWS 20 · RL_REASONS 6 (전부 period = 60)
+# 나머지 버킷(같은 형식): RL_REPORT 5 · RL_CLEAR 2 · RL_SYNC_PUT 10 (전부 period = 60)
+
+# AI 경로는 켠다(2026-12-29). KV 카운터는 라이브에서 24번 중 19번을 통과시켰다.
+[[ratelimits]]
+name = "RL_CHAT"
+namespace_id = "1011"
+simple = { limit = 10, period = 60 }
+
+[[ratelimits]]
+name = "RL_SUMMARY"
+namespace_id = "1012"
+simple = { limit = 10, period = 60 }
+
+[[ratelimits]]
+name = "RL_MOVE"
+namespace_id = "1013"
+simple = { limit = 6, period = 60 }
+
+[[ratelimits]]
+name = "RL_EVNEWS"
+namespace_id = "1014"
+simple = { limit = 20, period = 60 }
+
+[[ratelimits]]
+name = "RL_REASONS"
+namespace_id = "1015"
+simple = { limit = 6, period = 60 }
+
+[[ratelimits]]
+name = "RL_FORMULA"
+namespace_id = "1016"
+simple = { limit = 6, period = 60 }
+
+[[ratelimits]]
+name = "RL_PASS"
+namespace_id = "1017"
+simple = { limit = 10, period = 60 }
+

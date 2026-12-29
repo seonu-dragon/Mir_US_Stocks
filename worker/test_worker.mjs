@@ -72,6 +72,16 @@ import {
   claimDirection,
   contradictsMove,
   chatSystemPrompt,
+  claudeChatSystemPrompt,
+  AiBudget,
+  aiBudgetTake,
+  aiDailyLimits,
+  aiPassValid,
+  kstDay,
+  parseSiteDataPayload,
+  sliceSiteData,
+  readSiteDataGroup,
+  resetSiteDataMemo,
   cleanFormulaReply,
   resolveChatMarket,
   formatChatNewsRagBlock,
@@ -145,6 +155,7 @@ function memStorage(delayMs = 0) {
     async get(key) { await wait(); return map.get(key); },
     async put(key, value) { await wait(); map.set(key, value); },
     async delete(key) { await wait(); map.delete(key); },
+    async deleteAll() { await wait(); map.clear(); },
   };
 }
 
@@ -624,8 +635,8 @@ await test("LLM 게이트가 데이터 프록시(fx·indices·calendar)까지 �
   const gated = src.split("\n")
     .filter((l) => l.includes("llmOriginAllowed(request)") && !l.includes("function llmOriginAllowed"));
   // /chat, move_analysis, cachedTickerSummary, /sync/prefs PUT, event_news(뉴스 수집 비용),
-  // move_reasons(주가 움직임 이유, 2026-10-22), /formula(문장 → 수식, 2026-10-23) 일곱 곳에서만 게이트한다.
-  eq(gated.length, 7, "게이트 호출 지점 수");
+  // move_reasons(주가 움직임 이유, 2026-10-22), /formula(문장 → 수식, 2026-10-23), /ai-pass(통과증, 2026-12-29) 여덟 곳에서만 게이트한다.
+  eq(gated.length, 8, "게이트 호출 지점 수");
   for (const marker of ['url.searchParams.get("fx")', 'url.searchParams.get("indices")', 'url.searchParams.get("calendar")']) {
     ok(src.includes(marker), `${marker} 경로가 사라졌다`);
   }
@@ -1092,11 +1103,12 @@ await test("looksDegenerateReply: 같은 3-gram 반복·한글 없는 한국어 
   eq(looksDegenerateReply("짧음", true), false, "40자 미만은 판정하지 않음");
 });
 
-await test("깨진 답 판정이 4개 응답 경로 전부에 걸려 있다", () => {
+await test("깨진 답 판정이 응답 경로 전부에 걸려 있다", () => {
   const src = readFileSync(WORKER_SRC, "utf8");
   const sites = src.split("\n").filter((l) => l.includes("looksDegenerateReply(") && !l.includes("function looksDegenerateReply"));
-  // Gemini 비스트리밍 / 스트리밍 flush(제미나이·Workers AI 공용) / WAI 스트림 객체 폴백 / WAI 비스트리밍
-  eq(sites.length, 4, `판정 호출 지점 수: ${sites.join(" | ")}`);
+  // Gemini 비스트리밍 / 스트리밍 flush(제미나이·Workers AI 공용) / WAI 스트림 객체 폴백 / WAI 비스트리밍 / 클로드
+  eq(sites.length, 5, `판정 호출 지점 수: ${sites.join(" | ")}`);
+  ok(sites.some((l) => l.includes("reply")), "클로드 최종 답도 판정");
 });
 
 await test("/chat: Gemini 첫 모델이 깨진 답을 주면 다음 모델로 넘어간다", async () => {
@@ -2061,6 +2073,206 @@ await test("chatRagMeta — sources(제목) 유지 + items(ID·http 링크만)",
   eq(m.items[0].date, "2026-10-20", "date");
   eq(m.items[0].publisher, "Google News", "publisher 폴백");
   eq(m.items[1].link, "", "http 아닌 링크 제거");
+});
+
+console.log("\n[claude] 그룹 카탈로그 후 선택 조회");
+
+await test("claudeChatSystemPrompt — 말투 고정 없이 그룹 이름만", () => {
+  const us = claudeChatSystemPrompt("us");
+  const kr = claudeChatSystemPrompt("kr");
+  ok(us.includes("지금 화면: 미국") && kr.includes("지금 화면: 국내"), "화면 시장");
+  for (const id of ["details", "financials", "news", "instHolders", "short", "krFlow", "snapshot"]) {
+    ok(us.includes(`- ${id} `), id);
+  }
+  for (const banned of ["따뜻하고 친근하게", "2~5문장", "원문 평가", "매수/매도"]) {
+    ok(!us.includes(banned) && !kr.includes(banned), `없어야 함: ${banned}`);
+  }
+});
+
+await test("parseSiteDataPayload / sliceSiteData — 종목 행만, 다른 종목은 빼기", () => {
+  const parsed = parseSiteDataPayload('window.SHORT_INTEREST = {"updatedAtKst":"2026-10-23","rows":[{"ticker":"NVDA","daysToCover":1.2},{"ticker":"AAPL","daysToCover":9}]};');
+  const hit = sliceSiteData(parsed, { ticker: "nvda" });
+  eq(hit.found, true, "찾음");
+  ok(hit.text.includes("1.2") && !hit.text.includes("AAPL"), "NVDA 만");
+  ok(hit.text.includes("2026-10-23"), "기준 시각");
+  const miss = sliceSiteData(parsed, { ticker: "ZZZZ" });
+  eq(miss.found, false, "없는 종목");
+  ok(miss.text.includes("없다") && !miss.text.includes("AAPL"), "다른 행을 채우지 않음");
+  const raw = parseSiteDataPayload('{"rows":[{"ticker":"005930","v":1}]}');
+  eq(sliceSiteData(raw, { ticker: "005930.KS" }).found, true, "접미사 무시");
+});
+
+await test("readSiteDataGroup — 다른 시장 그룹은 파일을 열지 않음", async () => {
+  resetSiteDataMemo();
+  let fetches = 0;
+  await withMockFetch(() => { fetches += 1; return jsonResp({}); }, async () => {
+    const out = await readSiteDataGroup({}, { group: "krFlow", market: "us", ticker: "NVDA" });
+    ok(out.text.includes("국내"), out.text);
+    eq(out.opened, false, "열지 않음");
+    eq(fetches, 0, "fetch 없음");
+  });
+});
+
+await test("/chat: 클로드는 고른 그룹만 열고 JSON 으로 답한다", async () => {
+  resetSiteDataMemo();
+  const env = kvEnv({ ANTHROPIC_API_KEY: "test-anthropic", GEMINI_API_KEY: "should-not-use" });
+  let aiCalls = 0;
+  env.AI = { async run() { aiCalls += 1; return { response: "워커 AI" }; } };
+  const file = 'window.SHORT_INTEREST = {"updatedAtKst":"2026-10-23","rows":[{"ticker":"NVDA","daysToCover":1.2},{"ticker":"AAPL","daysToCover":9}]};';
+  await withMockFetch((url, init) => {
+    if (String(url).includes("api.anthropic.com")) {
+      const body = JSON.parse(init.body);
+      const asked = Array.isArray(body.messages) && body.messages.some((m) => Array.isArray(m.content) && m.content.some((b) => b.type === "tool_result"));
+      if (!asked) {
+        return jsonResp({
+          model: "claude-sonnet-5-5",
+          content: [
+            { type: "tool_use", id: "toolu_short", name: "read_site_data", input: { group: "short", ticker: "NVDA" } },
+            { type: "tool_use", id: "toolu_snap", name: "read_site_data", input: { group: "snapshot" } },
+          ],
+        });
+      }
+      return jsonResp({
+        model: "claude-sonnet-5-5",
+        content: [{ type: "text", text: "사이트에 있는 엔비디아 공매도 커버일수는 1.2일이다." }],
+      });
+    }
+    if (String(url).includes("short_interest.js")) return new Response(file, { status: 200, headers: { "Content-Type": "text/javascript" } });
+    if (String(url).includes("market_snapshot")) throw new Error("snapshot must not be fetched");
+    throw new Error(`unexpected fetch ${url}`);
+  }, async (calls) => {
+    const res = await handleFetch(req("https://w/chat", {
+      method: "POST", origin: ALLOWED,
+      body: { ...chatBody, market: "us", stream: true },
+    }), env);
+    eq(res.status, 200, "status");
+    ok(!(res.headers.get("Content-Type") || "").includes("text/event-stream"), "도구 루프는 JSON");
+    const data = await res.json();
+    eq(data.reply, "사이트에 있는 엔비디아 공매도 커버일수는 1.2일이다.", "reply");
+    eq(data.model, "claude-sonnet-5-5", "model");
+    eq(aiCalls, 0, "Workers AI 미사용");
+    const anthropic = calls.filter((c) => c.url.includes("api.anthropic.com"));
+    eq(anthropic.length, 2, "도구 한 번 다음 답");
+    eq(anthropic[0].init.headers["x-api-key"], "test-anthropic", "키는 헤더");
+    eq(anthropic[0].init.headers["anthropic-version"], "2023-06-01", "버전 헤더");
+    const first = JSON.parse(anthropic[0].init.body);
+    ok(JSON.stringify(first.system).includes("details") && !JSON.stringify(first.system).includes("원문 평가"), "카탈로그만, 말투 고정 없음");
+    const second = JSON.parse(anthropic[1].init.body);
+    const blob = JSON.stringify(second.messages);
+    ok(blob.includes("1.2") && !blob.includes("AAPL"), "고른 종목 행만 전달");
+    ok(blob.includes("열지 않는다"), "큰 파일은 안내만");
+    ok(!calls.some((c) => c.url.includes("market_snapshot") || c.url.includes("generativelanguage")), "스냅샷·제미나이 없음");
+    eq(data.rag.groups.map((g) => g.id).join(","), "short", "연 그룹");
+  });
+});
+
+await test("/chat: 클로드가 실패하면 Gemini 로 넘어가지 않는다", async () => {
+  resetSiteDataMemo();
+  const env = kvEnv({ ANTHROPIC_API_KEY: "test-anthropic", GEMINI_API_KEY: "g" });
+  let aiCalls = 0;
+  env.AI = { async run() { aiCalls += 1; return { response: "워커 AI" }; } };
+  await withMockFetch(() => jsonResp({ error: { message: "nope" } }, 500), async (calls) => {
+    const res = await handleFetch(req("https://w/chat", { method: "POST", origin: ALLOWED, body: { ...chatBody, market: "us" } }), env);
+    const data = await res.json();
+    eq(data.error, "claude_failed", "error");
+    eq(aiCalls, 0, "폴백 없음");
+    eq(calls.length, 1, "클로드 한 번");
+  });
+});
+
+// ── AI 하루 한도 · 사람 확인 통과증 (2026-12-29) ─────────────────────────────
+
+console.log("\n[AI 방어] 하루 한도 · 통과증");
+
+function budgetNs(delayMs = 0) {
+  const instance = new AiBudget({ storage: memStorage(delayMs) });
+  return { idFromName: (name) => name, get: () => ({ fetch: (url, init) => instance.fetch(new Request(url, init)) }) };
+}
+const chatReq = (ip, extra = {}) => req("https://w/chat", {
+  method: "POST", origin: ALLOWED, headers: { "CF-Connecting-IP": ip },
+  body: { messages: [{ role: "user", content: "PER이 뭐야?" }], ...extra },
+});
+const claudeOk = (url) => {
+  if (String(url).includes("api.anthropic.com")) return jsonResp({ model: "claude-sonnet-5-5", content: [{ type: "text", text: "주가를 주당순이익으로 나눈 값입니다." }] });
+  throw new Error("unexpected " + url);
+};
+
+await test("하루 한도: 동시에 20번 와도 총량을 넘지 않는다(AI_BUDGET)", async () => {
+  const env = kvEnv({ AI_BUDGET: budgetNs(1), AI_DAILY_CHAT: "5", AI_DAILY_CHAT_PER_IP: "100" });
+  const got = await Promise.all(Array.from({ length: 20 }, () => aiBudgetTake(chatReq("1.1.1.1"), env, "chat")));
+  eq(got.filter((r) => r === "").length, 5, "통과");
+  eq(got.filter((r) => r === "total").length, 15, "차단");
+});
+
+await test("하루 한도: 1인당 한도는 그 사람만 막고, chat 과 other 는 따로 센다", async () => {
+  const env = kvEnv({ AI_BUDGET: budgetNs(), AI_DAILY_CHAT_PER_IP: "2" });
+  for (const want of ["", "", "ip"]) eq(await aiBudgetTake(chatReq("1.1.1.1"), env, "chat"), want, "1.1.1.1");
+  eq(await aiBudgetTake(chatReq("2.2.2.2"), env, "chat"), "", "다른 사람");
+  eq(await aiBudgetTake(chatReq("1.1.1.1"), env, "other"), "", "other");
+});
+
+await test("하루 한도: 날이 바뀌면 다시 센다", async () => {
+  const budget = new AiBudget({ storage: memStorage() });
+  const take = (day) => budget.take({ day, kind: "chat", limit: 1, ip: "", ipLimit: 0 });
+  eq(await take("2026-12-29"), "", "첫날");
+  eq(await take("2026-12-29"), "total", "첫날 초과");
+  eq(await take("2026-12-30"), "", "다음 날");
+  eq(kstDay(Date.UTC(2026, 11, 29, 15, 0)), "2026-12-30", "한국 자정");
+});
+
+await test("하루 한도: 카운터가 고장 나면 막고, 저장소가 없으면 유료 Claude 만 막는다", async () => {
+  const broken = { idFromName: () => "x", get: () => ({ fetch: async () => { throw new Error("down"); } }) };
+  eq(await aiBudgetTake(chatReq("1.1.1.1"), kvEnv({ AI_BUDGET: broken }), "chat"), "unavailable", "DO 고장");
+  eq(await aiBudgetTake(chatReq("1.1.1.1"), { ANTHROPIC_API_KEY: "k" }, "chat"), "unavailable", "Claude");
+  eq(await aiBudgetTake(chatReq("1.1.1.1"), {}, "chat"), "", "무료 모델");
+});
+
+await test("하루 한도: AI_BUDGET 이 없으면 KV 로 세고, 잘못된 설정값은 기본값", async () => {
+  const env = kvEnv({ AI_DAILY_CHAT: "2" });
+  for (const want of ["", "", "total"]) eq(await aiBudgetTake(chatReq("1.1.1.1"), env, "chat"), want, "KV");
+  eq(aiDailyLimits({ AI_DAILY_CHAT: "많이", AI_DAILY_OTHER: "0" }).chat, 200, "기본값");
+  eq(aiDailyLimits({ AI_DAILY_OTHER: "0" }).other, 0, "0 은 끄기");
+});
+
+await test("/chat: 한도를 넘으면 429 이고 Claude 를 부르지 않는다. 빈 요청은 차감하지 않는다", async () => {
+  const env = kvEnv({ ANTHROPIC_API_KEY: "k", AI_BUDGET: budgetNs(), AI_DAILY_CHAT: "1" });
+  await withMockFetch(claudeOk, async (calls) => {
+    eq((await handleFetch(chatReq("1.1.1.1", { messages: [] }), env)).status, 400, "빈 요청");
+    eq((await handleFetch(chatReq("1.1.1.1"), env)).status, 200, "첫 질문");
+    const over = await handleFetch(chatReq("1.1.1.1"), env);
+    eq(over.status, 429, "초과");
+    const data = await over.json();
+    eq(data.error, "ai_daily_total", "error");
+    ok(data.message && data.reply === data.message, "화면 문구");
+    eq(calls.length, 1, "Claude 호출 수");
+  });
+});
+
+await test("/chat: TURNSTILE_SECRET 이 있으면 통과증 없이는 403, /ai-pass 로 받으면 같은 IP 에서만 통과", async () => {
+  const env = kvEnv({ ANTHROPIC_API_KEY: "k", TURNSTILE_SECRET: TS_SECRET, AI_BUDGET: budgetNs() });
+  const mock = (url, init) => (String(url).includes("anthropic") ? claudeOk(url) : turnstileMock(true)(url, init));
+  await withMockFetch(mock, async (calls) => {
+    const no = await handleFetch(chatReq("1.1.1.1"), env);
+    eq(no.status, 403, "통과증 없음");
+    eq((await no.json()).error, "ai_pass_required", "error");
+    const issue = (token) => handleFetch(req("https://w/ai-pass", { method: "POST", origin: ALLOWED, headers: { "CF-Connecting-IP": "1.1.1.1" }, body: { turnstileToken: token } }), env);
+    eq((await issue("wrong")).status, 403, "틀린 토큰");
+    const { pass, expiresAt } = await (await issue("tok-ok")).json();
+    eq((await handleFetch(chatReq("1.1.1.1", { aiPass: pass }), env)).status, 200, "통과");
+    eq((await handleFetch(chatReq("9.9.9.9", { aiPass: pass }), env)).status, 403, "다른 IP");
+    eq(await aiPassValid(chatReq("1.1.1.1"), env, pass, expiresAt + 1), false, "만료");
+    eq(await aiPassValid(chatReq("1.1.1.1"), env, `${expiresAt + 1000}.${pass.split(".")[1]}`), false, "시간 변조");
+    eq(calls.filter((c) => c.url.includes("anthropic")).length, 1, "Claude 는 통과한 한 번만");
+  });
+});
+
+await test("/chat·/formula: AI_PASS=off 면 통과증을 요구하지 않고, /formula 도 통과증이 필요하다", async () => {
+  await withMockFetch(claudeOk, async () => {
+    const off = kvEnv({ ANTHROPIC_API_KEY: "k", TURNSTILE_SECRET: TS_SECRET, AI_PASS: "off" });
+    eq((await handleFetch(chatReq("1.1.1.1"), off)).status, 200, "off");
+    const on = kvEnv({ TURNSTILE_SECRET: TS_SECRET });
+    eq((await handleFetch(req("https://w/formula", { method: "POST", origin: ALLOWED, body: { text: "ROE 15 이상" } }), on)).status, 403, "formula");
+  });
 });
 
 // ── 결과 ────────────────────────────────────────────────────────────────────

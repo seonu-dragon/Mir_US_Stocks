@@ -152,6 +152,9 @@ git push 충돌은 각 빌더의 `fetch → pull --rebase -X theirs → push` �
      업스트림(야후·CNN·investing.com)이 죽으면 7일 이내 값을 `stale: true, storedAt`
      마커와 함께 서빙한다. `MOVE_CACHE` 가 없으면 `COMMUNITY_KV` 를 대신 쓴다)
    - Workers AI 바인딩: `AI`
+   - `ANTHROPIC_API_KEY`(Secret) — 있으면 `/chat` 은 Claude(`ANTHROPIC_MODEL`, 기본 `claude-sonnet-5-5`)로만 답한다. **유료**라서
+     하루 한도(`AI_DAILY_CHAT`·`AI_DAILY_CHAT_PER_IP`·`AI_DAILY_OTHER`)와 `AI_BUDGET` 바인딩을 같이 둔다(`worker/README.md`,
+     `worker/wrangler.toml`). Claude 콘솔의 월 지출 한도도 걸어 둘 것
    - (선택, 2026-10-21) Secret `TURNSTILE_SECRET` — 있으면 커뮤니티 글·댓글·투표 POST 에 Turnstile 토큰
      (본문 `turnstileToken`) 검증 필수, 없으면 검증 생략. 사이트 키는 `market_config.js` 의 `MIR_CLOUDFLARE_DEFAULTS`.
    - (선택, 2026-10-21) Rate Limiting 바인딩 `RL_<버킷>`(RL_POST·RL_COMMENT·RL_VOTE·RL_LIKE 등) — 있으면 그 버킷은

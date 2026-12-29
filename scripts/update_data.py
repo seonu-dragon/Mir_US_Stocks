@@ -911,10 +911,19 @@ SECTOR_MAP = {
     "Utilities": "UTILITIES",
 }
 
+# api.nasdaq.com 이 응답하지 않을 때 쓰는 전체 명단(2026-12-21 정기 변경 반영, GOOG 는 GOOGL 로 합침).
+# 2026-12-17~ 응답이 끊겨 예전 29종목짜리로 떨어지면서 'Nasdaq 100' 필터가 29종목만 보여 줬다.
+# 구성종목은 매년 12월과 수시로 바뀐다 — API 가 계속 죽어 있으면 이 명단을 손으로 갱신한다.
 NASDAQ_100_FALLBACK = {
-    "AAPL", "MSFT", "NVDA", "AMZN", "META", "AVGO", "GOOGL", "TSLA", "COST",
-    "NFLX", "AMD", "PEP", "CSCO", "LIN", "ADBE", "QCOM", "TXN", "AMGN", "INTU",
-    "AMAT", "ISRG", "BKNG", "HON", "CMCSA", "PDD", "VRTX", "SBUX", "PANW", "ADP",
+    "AAPL", "ABNB", "ADBE", "ADI", "ADP", "ADSK", "AEP", "ALAB", "AMAT", "AMD", "AMGN", "AMZN",
+    "ANT", "APP", "ARM", "ASML", "AVGO", "AXON", "BKNG", "BKR", "CCEP", "CDNS", "CEG", "CMCSA",
+    "COST", "CPRT", "CRWD", "CSCO", "CSX", "CTAS", "DASH", "DDOG", "EXC", "FANG", "FAST", "FER",
+    "FTNT", "GEHC", "GILD", "GM", "GOOGL", "HLT", "HON", "HONA", "IDXX", "INTC", "INTU", "ISRG",
+    "KDP", "KLAC", "KMB", "LIN", "LITE", "LRCX", "MAR", "MDLN", "MDLZ", "MELI", "META", "MNST",
+    "MPWR", "MRNA", "MRVL", "MSFT", "MSTR", "MU", "NBIS", "NFLX", "NVDA", "NXPI", "ORLY", "PANW",
+    "PAYX", "PCAR", "PDD", "PEP", "PLTR", "PYPL", "QCOM", "REGN", "RKLB", "ROP", "ROST", "SBUX",
+    "SHOP", "SNDK", "SNPS", "STX", "TER", "TMUS", "TRI", "TSLA", "TTWO", "TXN", "VRTX", "WDAY",
+    "WDC", "WMT", "XEL",
 }
 
 DUPLICATE_SHARE_CLASSES = {

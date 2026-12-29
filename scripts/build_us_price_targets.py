@@ -8,6 +8,9 @@
     차트용 값). 목표주가 월별 이력은 이 API 에 없다. z.latest(high/avg/low)도 주가 쪽이라 싣지 않는다.
   커버리지가 없으면 data=null · status.rCode=400("Symbol not exists") 또는 rCode 200 + "No record found".
 
+Nasdaq 이 연달아 응답하지 않으면(2026-12-17~ 전체 시간 초과) 남은 종목과 실패한 종목을 Yahoo 로 받는다.
+  레코드에 "src":"yahoo", 월별 의견 이력(hist)은 직전 Nasdaq 값 유지, 목표가 이력(th)·변경 목록은 출처가 달라 쌓지 않는다.
+
 1건 약 3초(응답 지연)라 시총 상위 --top(기본 1,000) 종목만, 순차 호출 + 짧은 대기로 받는다(주 2회, ~55분).
 네트워크 실패 종목은 직전 레코드를 그대로 두고(기준일 asOf 가 오래된 채), 커버리지 없음(rCode 400)은 뺀다.
 성공이 대상의 절반 미만이면 소스 이상으로 보고 아무것도 쓰지 않고 exit 1.
@@ -77,6 +80,7 @@ HEADERS = {
 }
 PAUSE = 0.35
 MIN_SUCCESS_RATIO = 0.5
+DOWN_AFTER = 4   # 연속 이만큼 실패하면 Nasdaq 이 멈춘 것으로 보고 Yahoo 로 바꾼다
 ETF_SECTORS = {"EXCHANGE TRADED FUNDS", "ETF"}
 
 
@@ -277,6 +281,16 @@ def carry_target_history(old: dict, rec: dict, stamp: str) -> tuple[list, dict |
     return th[-TH_MAX:], chg
 
 
+def yahoo_fallback_record(old: dict, rec: dict) -> dict:
+    """Nasdaq 대신 Yahoo 로 받은 레코드에 직전 Nasdaq 이력을 그대로 붙인다. 두 출처의 평균 목표가는 집계 대상이 달라
+    이어 붙이면 없던 '목표가 변경'이 생긴다 — th 에 점을 더하지 않고 변경 목록에도 올리지 않는다."""
+    out = dict(rec)
+    for k in ("hist", "th"):
+        if old.get(k):
+            out[k] = old[k]
+    return out
+
+
 def merge_changes(prev: list | None, fresh: list[dict], stamp: str, keep: set) -> list[dict]:
     """직전 인덱스의 변경 목록 + 이번 실행분, CHANGE_DAYS 안·커버리지에 남은 종목만, 같은 (종목, 날짜)는 새 값."""
     cutoff = (datetime.fromisoformat(stamp) - timedelta(days=CHANGE_DAYS)).date().isoformat()
@@ -303,13 +317,21 @@ def main() -> int:
     yahoo_ok = 0
     changes: list[dict] = []
     yahoo = YahooTargets()
+    fallback: list[str] = []
+    streak = 0
     t0 = time.time()
     for i, t in enumerate(tickers, 1):
+        if streak >= DOWN_AFTER:
+            fallback += tickers[i - 1:]
+            print(f"  [Nasdaq] {streak}종목 연속 실패 — 남은 {len(tickers) - i + 1}종목을 Yahoo 로 받는다")
+            break
         try:
-            payload = fetch(t)
+            payload = fetch(t, retries=2 if streak else 3)
+            streak = 0
         except Exception as exc:
-            fail += 1
-            if fail <= 5:
+            streak += 1
+            fallback.append(t)
+            if len(fallback) <= 5:
                 print(f"  {t} 실패: {exc}")
             continue
         finally:
@@ -341,6 +363,28 @@ def main() -> int:
             fail += 1
         if i % 100 == 0:
             print(f"  {i}/{len(tickers)} · 성공 {ok} · 없음 {none} · 실패 {fail} · {(time.time() - t0) / 60:.0f}분")
+    yahoo_fallback = 0
+    for j, t in enumerate(fallback, 1):
+        kind, rec = yahoo.lookup(t)
+        time.sleep(PAUSE)
+        if kind == "ok":
+            old = records.get(t) or {}
+            if old.get("avg") and "avg" not in rec:
+                none += 1  # Yahoo 가 달러 목표가를 안 주는 종목(TSM 등) — 있던 목표가를 지우지 않는다
+                continue
+            rec = yahoo_fallback_record(old, rec)
+            same = {k: v for k, v in old.items() if k != "asOf"} == rec
+            rec["asOf"] = old.get("asOf") if same else stamp
+            records[t] = rec
+            ok += 1
+            yahoo_fallback += 1
+        elif kind == "none":
+            none += 1  # Yahoo 에 없다고 Nasdaq 커버리지가 없는 것은 아니다 — 직전 레코드를 지우지 않는다
+        else:
+            fail += 1
+        if j % 200 == 0:
+            print(f"  Yahoo {j}/{len(fallback)} · 성공 {yahoo_fallback} · {(time.time() - t0) / 60:.0f}분")
+    print(f"[목표주가] Nasdaq 대신 Yahoo 로 받은 종목 {yahoo_fallback}/{len(fallback)}")
     print(f"[목표주가] 대상 {len(tickers)} · 성공 {ok}(점 티커 Yahoo 보충 {yahoo_ok}) · 커버리지 없음 {none} · 실패 {fail}")
 
     if (ok + none) < len(tickers) * MIN_SUCCESS_RATIO:
@@ -365,6 +409,7 @@ def main() -> int:
         "universe": len(tickers),
         "failed": fail,
         "yahooShareClass": yahoo_ok,
+        "yahooFallback": yahoo_fallback,
         "shards": SHARDS,
         "ver": ver,
         "changes": merge_changes(prev_index.get("changes"), changes, stamp, set(records)),

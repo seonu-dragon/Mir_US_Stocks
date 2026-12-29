@@ -786,7 +786,7 @@ GitHub Pages의 정적 호스팅 한계를 극복하기 위해 Cloudflare Worker
 - **중대 공시 빌더 (`build_material_events.py`)**:
   - 기업들의 실시간 8-K 제출 내역에서 주요 항목(실적 발표 등)만 수집.
 - **공매도 및 IPO 빌더 (`build_short_interest.py` / `build_ipo_calendar.py`)**:
-  - 공매도 잔고일수 랭킹 및 상장 예정 IPO 정보 수집.
+  - 공매도 잔고일수 랭킹(FINRA 공개 API, 시가총액 상위 700종목) 및 상장 예정 IPO 정보 수집.
 
 ### ③ 차트 패턴 백테스팅 및 확률 모델링
 - **과거 차트 패턴 통계 빌더 (`build_pattern_stats.py`)**:

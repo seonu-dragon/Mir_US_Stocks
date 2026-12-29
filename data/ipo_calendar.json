@@ -1,11 +1,151 @@
 {
-  "updatedAtKst": "2026-12-28 13:34 KST",
-  "lastFileDate": "2026-12-23",
+  "updatedAtKst": "2026-12-29 13:35 KST",
+  "lastFileDate": "2026-12-28",
   "partialFetch": false,
-  "count": 455,
+  "count": 461,
   "source": "SEC EDGAR S-1 / 424B4",
   "note": "424B4=가격확정(상장 임박/직후), S-1=등록 신청. 티커는 prospectus에 표기된 경우만. offerPrice(공모가 USD)는 424B4 원문에서 단일 값으로 확정된 경우만 채운다. offerPriceKind='unit'이면 주당이 아니라 유닛당 가격(SPAC 등). offerPriceNone=true는 공모가가 존재하지 않는 공시(리세일/직상장/ATM/채권/보충서, 사유는 offerPriceNoneReason). 둘 다 없으면 '아직 모름'이다.",
   "ipos": [
+    {
+      "company": "Lavenzia Corp",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-28",
+      "accession": "0002166689-26-000003:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/s1_lavenzia.htm"
+    },
+    {
+      "company": "AMASS BRANDS",
+      "ticker": "AMSS",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-28",
+      "accession": "0001575872-26-000858:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000858/amass044_s1.htm"
+    },
+    {
+      "company": "PGGC Technology Holding Group Inc.",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-28",
+      "accession": "0001520138-26-000600:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000600/pggc_s1a1.htm"
+    },
+    {
+      "company": "PGGC Technology Holding Group Inc.",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-28",
+      "accession": "0001520138-26-000600:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000600/pggc_s1a1.htm"
+    },
+    {
+      "company": "Elements Ventures Group Inc.",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-28",
+      "accession": "0001477932-26-007755:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226007755/elements_s1a.htm"
+    },
+    {
+      "company": "Elements Ventures Group Inc.",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-28",
+      "accession": "0001477932-26-007755:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226007755/elements_s1a.htm"
+    },
+    {
+      "company": "iSpecimen Inc.",
+      "ticker": "ISPC",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-28",
+      "accession": "0001213900-26-133161:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026133161/ea0316359-s1a1_ispecimen.htm"
+    },
+    {
+      "company": "iSpecimen Inc.",
+      "ticker": "ISPC",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-28",
+      "accession": "0001213900-26-133161:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026133161/ea0316359-s1a1_ispecimen.htm"
+    },
+    {
+      "company": "Aptevo Therapeutics Inc.",
+      "ticker": "APVO",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-28",
+      "accession": "0001193125-26-509266:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526509266/apvo-20261228.htm"
+    },
+    {
+      "company": "ClearThink 2 Acquisition Corp.",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-28",
+      "accession": "0001185185-26-006258:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2164352/000118518526006258/ct2acs1120826.htm"
+    },
+    {
+      "company": "T3 Defense Inc.  (DFNS, DFNSW)",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-28",
+      "accession": "0001185185-26-006243:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1787518/000118518526006243/dfnss1122326.htm"
+    },
+    {
+      "company": "Z Squared Inc.",
+      "ticker": "ZSQR",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-28",
+      "accession": "0001185185-26-006231:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1759186/000118518526006231/zsquareds1122326.htm"
+    },
+    {
+      "company": "Giant Oak Acquisition Corp",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-28",
+      "accession": "0001104659-26-140689:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926140689/tm2623801d2_s1a.htm"
+    },
+    {
+      "company": "Giant Oak Acquisition Corp",
+      "ticker": null,
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-28",
+      "accession": "0001104659-26-140689:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926140689/tm2623801d2_s1a.htm"
+    },
     {
       "company": "RZ Wellness Ltd",
       "ticker": null,
@@ -4578,86 +4718,6 @@
       "fileDate": "2026-10-29",
       "accession": "0001074828-26-000089:S-1",
       "link": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000089/usbc-20261029.htm"
-    },
-    {
-      "company": "Glow Holdings, Inc.",
-      "ticker": "GLOH",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-28",
-      "accession": "0001683168-26-008135:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826008135/glow_s1a1.htm"
-    },
-    {
-      "company": "Glow Holdings, Inc.",
-      "ticker": "GLOH",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-28",
-      "accession": "0001683168-26-008135:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826008135/glow_s1a1.htm"
-    },
-    {
-      "company": "Imunon, Inc.",
-      "ticker": "IMNN",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-28",
-      "accession": "0001493152-26-048776:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/749647/000149315226048776/forms-1a.htm"
-    },
-    {
-      "company": "Imunon, Inc.",
-      "ticker": "IMNN",
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-28",
-      "accession": "0001493152-26-048776:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/749647/000149315226048776/forms-1a.htm"
-    },
-    {
-      "company": "Starton Holdings, Inc.",
-      "ticker": null,
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-28",
-      "accession": "0001213900-26-113388:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026113388/ea0225405-18.htm"
-    },
-    {
-      "company": "Starton Holdings, Inc.",
-      "ticker": null,
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-28",
-      "accession": "0001213900-26-113388:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026113388/ea0225405-18.htm"
-    },
-    {
-      "company": "Simwon America Corp.",
-      "ticker": null,
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-28",
-      "accession": "0001213900-26-112998:S-1/A",
-      "link": "https://www.sec.gov/Archives/edgar/data/1698506/000121390026112998/ea0270032-19.htm"
-    },
-    {
-      "company": "Simwon America Corp.",
-      "ticker": null,
-      "stage": "amended",
-      "stageLabel": "등록 정정",
-      "form": "S-1/A",
-      "fileDate": "2026-10-28",
-      "accession": "0001213900-26-112998:S-1",
-      "link": "https://www.sec.gov/Archives/edgar/data/1698506/000121390026112998/ea0270032-19.htm"
     }
   ]
 }

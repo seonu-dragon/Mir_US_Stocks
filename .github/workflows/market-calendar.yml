@@ -67,7 +67,7 @@ jobs:
         continue-on-error: true
         run: python scripts/build_kr_lockups.py --push
       - name: Build US splits calendar (Nasdaq)
-        # Nasdaq 이 죽어도 나머지 달력은 발행돼야 하므로 continue-on-error — 멈추면 신선도 게이트(나이 4일)가 잡는다.
+        # Nasdaq 이 죽으면 Yahoo 로 대신한다(ETF 제외). 둘 다 죽어도 나머지 달력은 발행돼야 하므로 continue-on-error — 멈추면 신선도 게이트(나이 4일)가 잡는다.
         continue-on-error: true
         run: python scripts/build_us_splits.py --push
       - name: Data freshness gate

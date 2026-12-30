@@ -1,12 +1,495 @@
 {
-  "updatedAtKst": "2026-12-29 13:24 KST",
-  "lastFileDate": "2026-12-28",
+  "updatedAtKst": "2026-12-30 13:24 KST",
+  "lastFileDate": "2026-12-29",
   "partialFetch": false,
-  "count": 838,
+  "count": 857,
   "source": "SEC EDGAR 8-K",
   "note": "추적 종목 한정. item 코드 기반 이벤트 분류이며 상세는 원문 링크 참조. kind=buyback 은 전문검색 매칭 자사주 발표, amountUsd 는 원문에서 단일 값으로 확정된 경우만. summary 는 8-K 본문에서 규칙(템플릿+정규식)으로 뽑은 3줄 요약(숫자·이름은 원문 표기 그대로), aiSummary 는 시총 상위 일부만 Gemini 요약 후 원문에 없는 숫자가 든 줄을 버린 것.",
-  "summaryCount": 498,
+  "summaryCount": 514,
   "events": [
+    {
+      "ticker": "SYM",
+      "company": "Symbotic Inc.  (SYM)",
+      "items": [
+        {
+          "code": "4.01",
+          "label": "회계법인 변경"
+        },
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001837240-26-000055",
+      "link": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000055/sym-20261222.htm",
+      "summary": {
+        "item": "4.01",
+        "what": "감사인(회계법인) 교체 — 회사·감사인 간 이견 없음 명시",
+        "who": "",
+        "amount": "",
+        "date": "2026-12-22",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "INUV",
+      "company": "Inuvo, Inc.  (INUV)",
+      "items": [
+        {
+          "code": "1.01",
+          "label": "중요계약 체결"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001654954-26-010873",
+      "link": "https://www.sec.gov/Archives/edgar/data/829323/000165495426010873/inuvo_8k.htm",
+      "summary": {
+        "item": "1.01",
+        "what": "중요 계약 체결 — Purchase Agreement",
+        "who": "",
+        "amount": "",
+        "date": "2026-12-21",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "WYY",
+      "company": "WIDEPOINT CORP  (WYY)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001654954-26-010868",
+      "link": "https://www.sec.gov/Archives/edgar/data/1034760/000165495426010868/wyy_8k.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 선임 1명",
+        "who": "Zeesuon Grace Park(CFO) 선임",
+        "amount": "기본급 $250,000",
+        "date": "2026-12-28",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)",
+      "items": [
+        {
+          "code": "1.05",
+          "label": "Item 1.05"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-29",
+      "accession": "0001652044-26-000091",
+      "link": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+      "ticker": "AXON",
+      "company": "AXON ENTERPRISE, INC.  (AXON)",
+      "items": [
+        {
+          "code": "2.01",
+          "label": "자산 인수·처분"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001628280-26-081411",
+      "link": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm",
+      "summary": {
+        "item": "2.01",
+        "what": "인수 완료",
+        "who": "",
+        "amount": "$914.9 million",
+        "date": "2026-12-22",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "NWSA",
+      "company": "NEWS CORP  (NWS, NWSA, NWSLL)",
+      "items": [
+        {
+          "code": "8.01",
+          "label": "기타 주요 이벤트"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-29",
+      "accession": "0001564708-26-000290",
+      "link": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000290/nws-20261224.htm",
+      "buybackMention": true,
+      "amountUsd": 1000000000.0,
+      "kind": "buyback",
+      "buybackChecked": true,
+      "summary": {
+        "item": "8.01",
+        "what": "자사주 매입 프로그램",
+        "who": "",
+        "amount": "$1 billion",
+        "date": "",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "AIM",
+      "company": "AIM ImmunoTech Inc.  (AIM)",
+      "items": [
+        {
+          "code": "1.01",
+          "label": "중요계약 체결"
+        },
+        {
+          "code": "3.02",
+          "label": "주식 비등록 매각"
+        },
+        {
+          "code": "3.03",
+          "label": "주주 권리 변경"
+        },
+        {
+          "code": "5.03",
+          "label": "정관 변경"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001493152-26-058554",
+      "link": "https://www.sec.gov/Archives/edgar/data/946644/000149315226058554/form8-k.htm",
+      "summaryChecked": true
+    },
+    {
+      "ticker": "JOB",
+      "company": "GEE Group Inc.  (JOB)",
+      "items": [
+        {
+          "code": "2.02",
+          "label": "실적 발표"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001477932-26-007799",
+      "link": "https://www.sec.gov/Archives/edgar/data/40570/000147793226007799/job_8k.htm"
+    },
+    {
+      "ticker": "KIDZ",
+      "company": "KIDZ AI Inc.  (KIDZ, KIDZW)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001477932-26-007797",
+      "link": "https://www.sec.gov/Archives/edgar/data/2022308/000147793226007797/kidz_8k.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 보수·계약 변경",
+        "who": "",
+        "amount": "",
+        "date": "2026-12-24",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "APUS",
+      "company": "Apimeds Pharmaceuticals US, Inc.  (APUS)",
+      "items": [
+        {
+          "code": "5.07",
+          "label": "주총 투표결과"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-29",
+      "accession": "0001213900-26-133585",
+      "link": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026133585/ea0316854-8k_apimeds.htm",
+      "summary": {
+        "item": "5.07",
+        "what": "연례 주주총회 투표 결과",
+        "who": "",
+        "amount": "안건 3건 (안건별 표 수는 원문)",
+        "date": "2026-12-23",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "ZONE",
+      "company": "Zone Frontier Inc.  (ZONE)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001213900-26-133570",
+      "link": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026133570/ea0316731-8k_zone.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 사임 2명 · 선임 2명",
+        "who": "Tim Stebbing(이사) 사임, Peter Frei(이사) 사임, Brian Inskeep 선임 외 1명",
+        "amount": "",
+        "date": "2026-12-21",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "AIRI",
+      "company": "AIR INDUSTRIES GROUP  (AIRI)",
+      "items": [
+        {
+          "code": "5.07",
+          "label": "주총 투표결과"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-29",
+      "accession": "0001213900-26-133339",
+      "link": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026133339/ea0316758-8k_airindustries.htm",
+      "summary": {
+        "item": "5.07",
+        "what": "연례 주주총회 투표 결과",
+        "who": "",
+        "amount": "안건 2건 (안건별 표 수는 원문)",
+        "date": "2026-12-28",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "FLYX",
+      "company": "FLYEXCLUSIVE INC.  (FLYX, FLYX-WT)",
+      "items": [
+        {
+          "code": "5.07",
+          "label": "주총 투표결과"
+        }
+      ],
+      "hot": false,
+      "fileDate": "2026-12-29",
+      "accession": "0001193125-26-513437",
+      "link": "https://www.sec.gov/Archives/edgar/data/1843973/000119312526513437/flyx-20261228.htm",
+      "summary": {
+        "item": "5.07",
+        "what": "연례 주주총회 투표 결과",
+        "who": "",
+        "amount": "안건 2건 · 이사 7명 선임 (안건별 표 수는 원문)",
+        "date": "2026-12-28",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "PODD",
+      "company": "INSULET CORP  (PODD)",
+      "items": [
+        {
+          "code": "1.01",
+          "label": "중요계약 체결"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001145197-26-000231",
+      "link": "https://www.sec.gov/Archives/edgar/data/1145197/000114519726000231/podd-20261222.htm",
+      "summary": {
+        "item": "1.01",
+        "what": "중요 계약 체결 — Amendment",
+        "who": "상대방 NXP USA, Inc.",
+        "amount": "",
+        "date": "2026-12-22",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "WAFD",
+      "company": "WAFD INC  (WAFD, WAFDP)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001140361-26-049763",
+      "link": "https://www.sec.gov/Archives/edgar/data/936528/000114036126049763/ef20088914_8k.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 사임 2명 · 선임 1명",
+        "who": "Kelli Holz(EVP·CFO) 사임, Ryan Mauer(EVP) 사임, Severance Prepayment Brent Beardall(사장·CEO) 선임",
+        "amount": "",
+        "date": "2026-09-06",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "COHN",
+      "company": "Cohen & Co Inc.  (COHN)",
+      "items": [
+        {
+          "code": "1.01",
+          "label": "중요계약 체결"
+        },
+        {
+          "code": "3.03",
+          "label": "주주 권리 변경"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001104659-26-141360",
+      "link": "https://www.sec.gov/Archives/edgar/data/1270436/000110465926141360/tm2632834d1_8k.htm",
+      "summary": {
+        "item": "1.01",
+        "what": "중요 계약 체결 — Amendment",
+        "who": "상대방 Computershare Inc.",
+        "amount": "",
+        "date": "2026-12-29",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "FLEX",
+      "company": "FLEX LTD.  (FLEX)",
+      "items": [
+        {
+          "code": "1.01",
+          "label": "중요계약 체결"
+        },
+        {
+          "code": "2.03",
+          "label": "채무·부외부채 발생"
+        },
+        {
+          "code": "9.01",
+          "label": "재무제표·첨부"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0001104659-26-141180",
+      "link": "https://www.sec.gov/Archives/edgar/data/866374/000110465926141180/tm2632564d1_8k.htm",
+      "summary": {
+        "item": "1.01",
+        "what": "중요 계약 체결 — Amendment",
+        "who": "",
+        "amount": "$135 million",
+        "date": "2026-12-21",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "CLF",
+      "company": "CLEVELAND-CLIFFS INC.  (CLF)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0000764065-26-000132",
+      "link": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000132/clf-20261128.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 선임 1명",
+        "who": "Paul Finan 선임",
+        "amount": "기본급 $1,000,000",
+        "date": "2026-12-22",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
+    {
+      "ticker": "GL",
+      "company": "GLOBE LIFE INC.  (GL, GL-PD)",
+      "items": [
+        {
+          "code": "5.02",
+          "label": "임원·이사 변동"
+        }
+      ],
+      "hot": true,
+      "fileDate": "2026-12-29",
+      "accession": "0000320335-26-000244",
+      "link": "https://www.sec.gov/Archives/edgar/data/320335/000032033526000244/gl-20261229.htm",
+      "summary": {
+        "item": "5.02",
+        "what": "임원·이사 변동 — 선임 1명",
+        "who": "Dolores Skarjune 선임",
+        "amount": "",
+        "date": "2026-12-23",
+        "src": "rule"
+      },
+      "summaryChecked": true
+    },
     {
       "ticker": "MKC",
       "company": "MCCORMICK & CO INC  (MKC, MKC-V)",

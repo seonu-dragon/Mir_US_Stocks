@@ -1,7 +1,7 @@
 {
- "updatedAtKst": "2026-12-31 06:41 KST",
- "from": "2026-12-31",
- "to": "2027-03-31",
+ "updatedAtKst": "2027-01-01 06:41 KST",
+ "from": "2027-01-01",
+ "to": "2027-04-01",
  "horizonDays": 90,
  "source": "exchange_calendars 4.13.2 (XKRX·XNYS) · 만기는 거래소 규칙으로 계산 · FOMC 는 연준 공개 일정표",
  "coverage": {
@@ -11,18 +11,11 @@
   },
   "us": {
    "exchange": "XNYS",
-   "lastSession": "2027-12-30"
+   "lastSession": "2027-12-31"
   }
  },
  "count": 17,
  "events": [
-  {
-   "date": "2026-12-31",
-   "market": "kr",
-   "kind": "holiday",
-   "title": "한국 휴장",
-   "name": "연말 휴장"
-  },
   {
    "date": "2027-01-01",
    "market": "kr",
@@ -144,6 +137,14 @@
    "kind": "holiday",
    "title": "미국 휴장",
    "name": "성금요일"
+  },
+  {
+   "date": "2027-04-01",
+   "market": "kr",
+   "kind": "expiry",
+   "quarterly": false,
+   "title": "코스피200 옵션 월물 만기",
+   "detail": "매월 둘째 목요일, 휴장이라 직전 거래일로 당김"
   }
  ]
 }

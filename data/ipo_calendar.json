@@ -1,11 +1,153 @@
 {
-  "updatedAtKst": "2026-12-31 13:35 KST",
-  "lastFileDate": "2026-12-30",
+  "updatedAtKst": "2027-01-01 13:34 KST",
+  "lastFileDate": "2026-12-31",
   "partialFetch": false,
-  "count": 438,
+  "count": 453,
   "source": "SEC EDGAR S-1 / 424B4",
   "note": "424B4=가격확정(상장 임박/직후), S-1=등록 신청. 티커는 prospectus에 표기된 경우만. offerPrice(공모가 USD)는 424B4 원문에서 단일 값으로 확정된 경우만 채운다. offerPriceKind='unit'이면 주당이 아니라 유닛당 가격(SPAC 등). offerPriceNone=true는 공모가가 존재하지 않는 공시(리세일/직상장/ATM/채권/보충서, 사유는 offerPriceNoneReason). 둘 다 없으면 '아직 모름'이다.",
   "ipos": [
+    {
+      "company": "ACE GREEN HOLDINGS, INC.",
+      "ticker": "AGXI",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-31",
+      "accession": "0001753926-26-002559:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1882198/000175392626002559/g086083_s1.htm"
+    },
+    {
+      "company": "CITYLIFE CREATOR Ltd",
+      "ticker": null,
+      "stage": "priced",
+      "stageLabel": "상장(가격확정)",
+      "form": "424B4",
+      "fileDate": "2026-12-31",
+      "accession": "0001683168-26-009849:424B4",
+      "link": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009849/citylife_424b4.htm",
+      "offerPrice": 1.0,
+      "offerPriceChecked": 2
+    },
+    {
+      "company": "Cortex Acquisition Corp",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-31",
+      "accession": "0001493152-26-059135:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2163666/000149315226059135/forms-1.htm"
+    },
+    {
+      "company": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
+      "ticker": "NIMU",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-31",
+      "accession": "0001493152-26-059131:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/720762/000149315226059131/forms-1a.htm"
+    },
+    {
+      "company": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
+      "ticker": "NIMU",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-31",
+      "accession": "0001493152-26-059131:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/720762/000149315226059131/forms-1a.htm"
+    },
+    {
+      "company": "Newton Golf Company, Inc.",
+      "ticker": "NWTG",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-31",
+      "accession": "0001493152-26-059056:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226059056/forms-1.htm"
+    },
+    {
+      "company": "ConsumerDirect, Inc",
+      "ticker": "CNDR",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-31",
+      "accession": "0001493152-26-059021:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226059021/forms-1a.htm"
+    },
+    {
+      "company": "ConsumerDirect, Inc",
+      "ticker": "CNDR",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-31",
+      "accession": "0001493152-26-059021:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226059021/forms-1a.htm"
+    },
+    {
+      "company": "KUSTOM ENTERTAINMENT, INC.",
+      "ticker": "KUST",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-31",
+      "accession": "0001493152-26-058927:S-1/A",
+      "link": "https://www.sec.gov/Archives/edgar/data/1342958/000149315226058927/forms-1a.htm"
+    },
+    {
+      "company": "KUSTOM ENTERTAINMENT, INC.",
+      "ticker": "KUST",
+      "stage": "amended",
+      "stageLabel": "등록 정정",
+      "form": "S-1/A",
+      "fileDate": "2026-12-31",
+      "accession": "0001493152-26-058927:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1342958/000149315226058927/forms-1a.htm"
+    },
+    {
+      "company": "CTT PHARMACEUTICAL HOLDINGS, INC.",
+      "ticker": "CTTH",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-31",
+      "accession": "0001477932-26-007855:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226007855/ctth_s1.htm"
+    },
+    {
+      "company": "Elroy Air, Inc.  (ELRY, ELRYW)",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-31",
+      "accession": "0001213900-26-134665:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026134665/ea0316084-01.htm"
+    },
+    {
+      "company": "JATT IV Acquisition Corp",
+      "ticker": null,
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-31",
+      "accession": "0001213900-26-134653:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/2155936/000121390026134653/ea0316575-s1_jattacqu4.htm"
+    },
+    {
+      "company": "Apimeds Pharmaceuticals US, Inc.",
+      "ticker": "APUS",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-31",
+      "accession": "0001213900-26-134625:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026134625/ea0316409-s1_apimeds.htm"
+    },
     {
       "company": "Oura Inc.",
       "ticker": "OURA",
@@ -45,6 +187,16 @@
       "fileDate": "2026-12-30",
       "accession": "0001493152-26-058887:S-1",
       "link": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226058887/forms-1.htm"
+    },
+    {
+      "company": "Protagenic Therapeutics, Inc.\\new",
+      "ticker": "PTIX",
+      "stage": "filed",
+      "stageLabel": "등록 신청",
+      "form": "S-1",
+      "fileDate": "2026-12-30",
+      "accession": "0001493152-26-058854:S-1",
+      "link": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226058854/forms-1.htm"
     },
     {
       "company": "ContextLogic Holdings Inc.",

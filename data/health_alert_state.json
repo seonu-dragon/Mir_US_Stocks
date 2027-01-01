@@ -1,9 +1,15 @@
 {
  "sent": {
-  "workflow:hidden:Korea close briefing": "2027-01-01",
-  "workflow:hidden:Daily US market snapshot": "2027-01-01",
-  "workflow:cancelled:Industry indicators": "2027-01-01",
-  "freshness:data/industry_indicators.js": "2027-01-01",
-  "workflow:failed:Daily earnings calendar": "2027-01-01"
+  "workflow:hidden:Korea close briefing": "2027-01-02",
+  "workflow:hidden:Daily US market snapshot": "2027-01-02",
+  "workflow:cancelled:Industry indicators": "2027-01-02",
+  "freshness:data/industry_indicators.js": "2027-01-02",
+  "freshness:data/industry_by_ticker.js": "2027-01-02",
+  "freshness:data/industry_signal.js": "2027-01-02",
+  "deploy:lag:data/korea/ir_schedule.js": "2027-01-02",
+  "deploy:lag:data/korea/lockups.js": "2027-01-02",
+  "deploy:lag:data/market_calendar.js": "2027-01-02",
+  "deploy:lag:data/us_splits.js": "2027-01-02",
+  "values:change:us": "2027-01-02"
  }
 }
